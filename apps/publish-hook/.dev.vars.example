@@ -1,0 +1,6 @@
+# Local secrets for `wrangler dev` (copy to .dev.vars – never commit .dev.vars).
+
+# Shared secret configured on the Sanity webhook (Sanity → API → Webhooks → Secret).
+SANITY_WEBHOOK_SECRET=
+# Fine-grained GitHub token limited to the website repository with "Contents: write" permission.
+GITHUB_TOKEN=

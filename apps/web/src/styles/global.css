@@ -1,0 +1,275 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/ibm-plex-sans/wdth.css';
+
+/*
+ * Design tokens. Components use these utilities (bg-navy, text-ink, border-line …),
+ * never raw hex values. Contrast-checked pairs:
+ *   ink/white 14.9:1 · muted/white 5.0:1 · teal/white 4.8:1 · navy on orange 5.2:1 · white/navy 14.5:1
+ */
+@theme {
+  --font-sans: 'IBM Plex Sans Variable', 'IBM Plex Sans', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  --color-navy-950: #081a2b;
+  --color-navy-900: #0b2136;
+  --color-navy: #102b46;
+  --color-navy-700: #1b3d5f;
+  --color-navy-500: #3c5f82;
+  --color-teal: #087e86;
+  --color-teal-700: #066a71;
+  --color-teal-300: #7cc6cb;
+  --color-teal-50: #e7f4f5;
+  --color-orange: #f97332;
+  --color-orange-600: #ea6420;
+  --color-orange-50: #fff1e9;
+  --color-canvas: #f7f9fb;
+  --color-surface: #ffffff;
+  --color-ink: #15283a;
+  --color-muted: #586878;
+  --color-line: #dbe3ea;
+  --color-line-strong: #c3cfda;
+  --color-warn: #8a5a00;
+  --color-warn-bg: #fff6dd;
+  --color-danger: #b42318;
+  --color-danger-bg: #fdeceb;
+  --color-success: #0f6b3a;
+  --color-success-bg: #e8f6ee;
+
+  --radius-card: 0.75rem;
+  --shadow-card: 0 1px 2px rgb(16 43 70 / 0.06), 0 8px 24px -12px rgb(16 43 70 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(16 43 70 / 0.06), 0 18px 40px -18px rgb(16 43 70 / 0.35);
+
+  --container-content: 76rem;
+  --container-prose: 44rem;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 8.5rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    font-variation-settings: 'wdth' 100;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-navy;
+    font-stretch: 87.5%;
+    font-weight: 650;
+    letter-spacing: -0.012em;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  a {
+    @apply text-teal-700 underline decoration-1 underline-offset-[0.2em];
+  }
+  a:hover {
+    @apply text-navy;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-orange);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  ::selection {
+    background: var(--color-teal-50);
+    color: var(--color-navy);
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-(--container-content) px-5 sm:px-6 lg:px-8;
+  }
+  .eyebrow {
+    @apply text-[0.78rem] font-semibold tracking-[0.14em] text-teal-700 uppercase;
+    font-stretch: 100%;
+  }
+  .eyebrow-light {
+    @apply text-teal-300;
+  }
+  .lead {
+    @apply text-lg leading-relaxed text-muted sm:text-xl;
+  }
+
+  /* Buttons: min 44px touch target */
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-base font-semibold no-underline transition-colors duration-150;
+    font-stretch: 100%;
+  }
+  .btn-primary {
+    @apply bg-orange text-navy hover:bg-orange-600 hover:text-navy;
+  }
+  .btn-secondary {
+    @apply border border-navy bg-surface text-navy hover:bg-navy hover:text-white;
+  }
+  .btn-ghost-light {
+    @apply border border-white/40 text-white hover:border-white hover:bg-white/10 hover:text-white;
+  }
+  .btn-teal {
+    @apply bg-teal text-white hover:bg-teal-700 hover:text-white;
+  }
+
+  .card {
+    @apply rounded-(--radius-card) border border-line bg-surface;
+  }
+  .card-interactive {
+    @apply transition-[border-color,box-shadow] duration-150 hover:border-teal hover:shadow-(--shadow-lift);
+  }
+
+  .placeholder-token {
+    @apply rounded bg-warn-bg px-1 font-semibold text-warn outline-1 outline-warn/40 outline-dashed;
+  }
+
+  /* Blueprint grid used on dark technical sections */
+  .blueprint {
+    background-color: var(--color-navy);
+    background-image:
+      linear-gradient(rgb(255 255 255 / 0.045) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.045) 1px, transparent 1px),
+      linear-gradient(rgb(255 255 255 / 0.025) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 0.025) 1px, transparent 1px);
+    background-size:
+      96px 96px,
+      96px 96px,
+      24px 24px,
+      24px 24px;
+  }
+
+  /* Long-form text (Portable Text) */
+  .prose-content {
+    @apply max-w-(--container-prose) text-ink;
+  }
+  .prose-content > * + * {
+    margin-top: 1.1em;
+  }
+  .prose-content h2 {
+    @apply mt-12 text-2xl sm:text-[1.75rem];
+  }
+  .prose-content h3 {
+    @apply mt-9 text-xl;
+  }
+  .prose-content h4 {
+    @apply mt-7 text-lg;
+  }
+  .prose-content ul,
+  .prose-content ol {
+    @apply space-y-2 pl-6;
+  }
+  .prose-content ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  .prose-content ul > li {
+    @apply relative pl-7;
+  }
+  .prose-content ul > li::before {
+    content: '';
+    @apply absolute top-[0.7em] left-1 h-1.5 w-3 rounded-full bg-teal;
+  }
+  .prose-content ol {
+    @apply list-decimal marker:font-semibold marker:text-teal-700;
+  }
+  .prose-content strong {
+    @apply font-semibold text-navy;
+  }
+}
+
+@layer utilities {
+  .sr-only-focusable:not(:focus):not(:focus-within) {
+    @apply sr-only;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * Interaction layer (progressive enhancement)
+ * Content is fully visible without JavaScript; motion is off for
+ * prefers-reduced-motion. Only opacity/transform animate (no layout shift).
+ * ------------------------------------------------------------------------- */
+:root {
+  interpolate-size: allow-keywords;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal] {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 0.55s ease,
+      transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: calc(var(--reveal-index, 0) * 70ms);
+  }
+  .js [data-reveal].is-revealed {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Smooth FAQ open/close where ::details-content is supported */
+  details.faq-item::details-content {
+    block-size: 0;
+    overflow-y: clip;
+    transition:
+      block-size 0.28s ease,
+      content-visibility 0.28s allow-discrete;
+  }
+  details.faq-item[open]::details-content {
+    block-size: auto;
+  }
+}
+
+[data-site-header] {
+  transition: box-shadow 0.2s ease;
+}
+[data-site-header][data-scrolled] {
+  box-shadow: 0 6px 24px -12px rgb(16 43 70 / 0.35);
+}
+
+/* Interactive SVG parts (diagram + map) */
+[data-diagram] [data-part],
+[data-diagram] [data-marker] {
+  transition: opacity 0.2s ease;
+}
+[data-diagram][data-active] [data-part]:not(.is-active),
+[data-diagram][data-active] [data-marker]:not(.is-active) {
+  opacity: 0.28;
+}
+[data-diagram] [data-marker] circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.2s ease;
+}
+[data-diagram] [data-marker].is-active circle {
+  transform: scale(1.25);
+}
+
+[data-city-dot] {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition:
+    transform 0.18s ease,
+    opacity 0.18s ease;
+}
+[data-city-dot].is-active {
+  transform: scale(1.6);
+  stroke: var(--color-orange);
+}
+[data-city-dot].is-dimmed,
+[data-city-label].is-dimmed {
+  opacity: 0.25;
+}
+[data-city-label].is-active {
+  fill: var(--color-orange-600);
+}
+[data-directory-entry].is-active > :first-child {
+  background: var(--color-teal-50);
+}

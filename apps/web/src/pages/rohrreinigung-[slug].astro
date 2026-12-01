@@ -1,0 +1,221 @@
+---
+import {
+  breadcrumbJsonLd,
+  breadcrumbs,
+  buildMetaDescription,
+  canonicalUrl,
+  nearbyCityLinks,
+  organizationId,
+  paths,
+  relatedPosts,
+  richTextToPlain,
+  type PublishedCityPage,
+} from '@nsp/domain'
+import RichText from '../components/content/RichText.astro'
+import CostFactors from '../components/sections/CostFactors.astro'
+import ProcessSteps from '../components/sections/ProcessSteps.astro'
+import FAQAccordion from '../components/ui/FAQAccordion.astro'
+import Icon from '../components/ui/Icon.astro'
+import InPageNav from '../components/ui/InPageNav.astro'
+import DistrictDetails from '../features/geography/DistrictDetails.astro'
+import RelatedArticles from '../features/blog/RelatedArticles.astro'
+import CityHero from '../features/geography/CityHero.astro'
+import NearbyCities from '../features/geography/NearbyCities.astro'
+import ContactForm from '../features/leads/ContactForm.astro'
+import ServicesGrid from '../features/services/ServicesGrid.astro'
+import { getSite } from '../infrastructure/content'
+import BaseLayout from '../layouts/BaseLayout.astro'
+
+/** City landing page template. One generated page per published CityLandingPage. */
+export async function getStaticPaths() {
+  const site = await getSite()
+  return site.cityPages.map((entry) => ({ params: { slug: entry.city.slug }, props: { entry } }))
+}
+
+interface Props {
+  entry: PublishedCityPage
+}
+const site = await getSite()
+// `astro dev` caches getStaticPaths props; re-resolve from the current content so CMS edits show on reload.
+const entry = site.cityPages.find((e) => e.city.id === Astro.props.entry.city.id) ?? Astro.props.entry
+const { page, city } = entry
+const path = paths.city(city.slug)
+const crumbs = breadcrumbs(site, path)
+
+const services = page.serviceIds.flatMap((id) => {
+  const service = site.serviceById.get(id)
+  return service && !service.isEmergency ? [service] : []
+})
+// A small, contextual selection; the complete list lives on the area directory.
+const nearby = nearbyCityLinks(site, page, city, 6)
+const posts = relatedPosts(site, { postIds: page.articleIds, cityIds: [city.id], serviceIds: page.serviceIds, limit: 3 })
+const caseStudies = site.content.caseStudies.filter(
+  (c) =>
+    c.cityId === city.id && c.publicationAuthorized && (c.status === 'approved' || (site.env !== 'production' && c.status !== 'archived')),
+)
+const steps = site.content.home.processSteps
+const pageNav = [
+  { id: 'verfuegbarkeit', label: `Verfügbarkeit in ${city.name}` },
+  ...(services.length > 0 ? [{ id: 'leistungen', label: 'Leistungen' }] : []),
+  ...(steps.length > 0 ? [{ id: 'ablauf', label: 'Ablauf' }] : []),
+  ...(page.sections[0] ? [{ id: `section-${page.sections[0].key}`, label: `${city.name} vor Ort` }] : []),
+  ...(city.districtGroups.length > 0 ? [{ id: 'stadtteile', label: city.districtLabel }] : []),
+  { id: 'kosten', label: 'Kosten' },
+  ...(page.faqs.length > 0 ? [{ id: 'fragen', label: 'Häufige Fragen' }] : []),
+  { id: 'kontakt', label: 'Rückruf' },
+]
+const preview = site.env !== 'production'
+
+const jsonLd = [
+  breadcrumbJsonLd(crumbs, site.siteUrl, path),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: page.h1,
+    serviceType: 'Rohrreinigung',
+    url: canonicalUrl(site.siteUrl, path),
+    ...(site.identity.passes ? { provider: { '@id': organizationId(site.siteUrl) } } : {}),
+    ...(city.coverage === 'confirmed' ? { areaServed: { '@type': 'City', name: city.name } } : {}),
+  },
+]
+---
+
+<BaseLayout
+  site={site}
+  path={path}
+  title={page.seoTitle || page.h1}
+  description={buildMetaDescription(page.metaDescription, richTextToPlain(page.intro))}
+  image={page.heroImage}
+  jsonLd={jsonLd}
+  status={page.status}
+>
+  <CityHero site={site} page={page} city={city} crumbs={crumbs} />
+  <InPageNav items={pageNav} />
+
+  <div class="container-page grid gap-14 py-14 sm:py-20">
+    <!-- Local availability -->
+    <section
+      id="verfuegbarkeit"
+      data-reveal
+      aria-labelledby="availability-heading"
+      class="grid gap-6 rounded-2xl border border-line bg-surface p-6 sm:p-8 lg:grid-cols-[auto_1fr]"
+    >
+      <span class="inline-flex size-12 items-center justify-center rounded-lg bg-teal-50 text-teal-700">
+        <Icon name="pin" class="size-6" />
+      </span>
+      <div>
+        <h2 id="availability-heading" class="text-2xl">
+          Rohrreinigung in {city.name}: Verfügbarkeit und Ablauf
+        </h2>
+        <RichText value={page.localServiceInfo} class="prose-content mt-4" />
+      </div>
+    </section>
+
+    <!-- Services -->
+    {services.length > 0 && (
+      <section id="leistungen" aria-labelledby="city-services-heading">
+        <h2 id="city-services-heading" class="text-2xl sm:text-[1.9rem]">
+          Rohrreinigung und weitere Leistungen in {city.name}
+        </h2>
+        <p class="mt-3 max-w-2xl text-muted">Die fachlichen Erklärungen zu jedem Verfahren finden Sie auf den Leistungsseiten.</p>
+        <div class="mt-8">
+          <ServicesGrid site={site} services={services} placeSuffix={`in ${city.name}`} includeEmergency={false} />
+        </div>
+      </section>
+    )}
+  </div>
+
+  <ProcessSteps heading={`So läuft ein Einsatz in ${city.name} ab`} steps={steps} id="ablauf" />
+
+  <div class="container-page grid gap-14 py-14 sm:py-20 lg:grid-cols-[1.6fr_1fr] lg:gap-16">
+    <div class="space-y-14">
+      <!-- Local context -->
+      {page.sections.map((section) => (
+        <section id={`section-${section.key}`} aria-labelledby={`section-${section.key}-heading`} data-reveal>
+          <h2 id={`section-${section.key}-heading`} class="text-2xl sm:text-[1.75rem]">
+            {section.heading}
+          </h2>
+          <RichText value={section.body} class="prose-content mt-4" />
+        </section>
+      ))}
+      {page.sections.length === 0 && preview && (
+        <p class="rounded-lg border border-dashed border-warn/50 bg-warn-bg p-5 text-sm text-warn">
+          Redaktioneller Platzhalter: Für {city.name} fehlen noch Abschnitte mit örtlichem Bezug. Ohne sie besteht die Seite die
+          Qualitätsprüfung nicht.
+        </p>
+      )}
+
+      <DistrictDetails city={city} id="stadtteile" />
+
+      <!-- Case studies: only real, authorized projects -->
+      {caseStudies.length > 0 ? (
+        <section aria-labelledby="cases-heading">
+          <h2 id="cases-heading" class="text-2xl sm:text-[1.75rem]">
+            Einsätze in {city.name}
+          </h2>
+          <div class="mt-6 grid gap-5">
+            {caseStudies.map((study) => (
+              <article class="card p-6">
+                <h3 class="text-lg">{study.title}</h3>
+                {study.locationDetail && <p class="text-sm text-muted">{study.locationDetail}</p>}
+                <RichText value={study.description} class="prose-content mt-3" />
+              </article>
+            ))}
+          </div>
+        </section>
+      ) : (
+        preview && (
+          <p class="rounded-lg border border-dashed border-line-strong bg-surface p-5 text-sm text-muted">
+            Platz für Referenzen aus {city.name}: Erscheint erst, wenn ein realer Einsatz mit Genehmigung des Kunden im CMS freigegeben ist.
+          </p>
+        )
+      )}
+
+      <div id="kosten" data-reveal>
+        <CostFactors site={site} heading={`Kosten einer Rohrreinigung in ${city.name}`} />
+      </div>
+
+      {page.faqs.length > 0 && (
+        <section id="fragen" aria-labelledby="city-faq-heading">
+          <h2 id="city-faq-heading" class="text-2xl sm:text-[1.75rem]">
+            Häufige Fragen zur Rohrreinigung in {city.name}
+          </h2>
+          <div class="mt-6">
+            <FAQAccordion items={page.faqs} />
+          </div>
+        </section>
+      )}
+    </div>
+
+    <aside class="space-y-8 lg:sticky lg:top-28 lg:self-start">
+      <NearbyCities links={nearby} heading={`Rohrreinigung in der Nähe von ${city.name}`} />
+      <p class="text-sm">
+        <a href={paths.areas()} class="inline-flex items-center gap-1.5 font-semibold">
+          Alle Einsatzgebiete rund um Nürnberg <Icon name="arrow-right" class="size-4" />
+        </a>
+      </p>
+    </aside>
+  </div>
+
+  <section id="kontakt" class="bg-surface py-14 sm:py-20" aria-label={`Rückruf für ${city.name}`}>
+    <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
+      <div>
+        <p class="eyebrow">Kontakt</p>
+        <h2 class="mt-3 text-[1.9rem] sm:text-[2.2rem]">Rohrreinigung in {city.name} anfragen</h2>
+        <p class="mt-4 text-lg text-muted">
+          Nennen Sie uns kurz das Problem und den Einsatzort in {city.name}. Wir rufen zurück und besprechen Vorgehen und Kosten, bevor
+          Arbeiten beginnen.
+        </p>
+      </div>
+      <ContactForm site={site} defaultLocation={city.name} />
+    </div>
+  </section>
+
+  {posts.length > 0 && (
+    <section class="py-14 sm:py-20">
+      <div class="container-page">
+        <RelatedArticles site={site} posts={posts} heading="Ratgeber: Rohre und Abflüsse richtig behandeln" />
+      </div>
+    </section>
+  )}
+</BaseLayout>

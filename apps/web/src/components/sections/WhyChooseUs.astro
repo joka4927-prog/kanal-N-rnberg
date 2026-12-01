@@ -1,0 +1,107 @@
+---
+import { cityLinkLabel, regionDirectory, type SiteModel } from '@nsp/domain'
+import RegionMap from '../../features/geography/RegionMap.astro'
+import { mapEntriesFromDirectory } from '../../lib/mapLayout'
+import Icon from '../ui/Icon.astro'
+import SectionHeading from '../ui/SectionHeading.astro'
+import FeatureIllustration from './FeatureIllustration.astro'
+
+/**
+ * "Warum …" section: alternating image/text rows from the homepage document.
+ * Photos are shown only with confirmed usage rights (preview: also unconfirmed,
+ * with a note); otherwise an own illustration fills the slot. The region row
+ * lists only places whose page exists in this build.
+ */
+interface Props {
+  site: SiteModel
+}
+const { site } = Astro.props
+const { featuresHeading, featuresIntro, featureRows } = site.content.home
+const preview = site.env !== 'production'
+const directory = regionDirectory(site)
+const cityLinks = site.cityPages.slice(0, 6).map(({ city }) => ({ href: site.cityHref(city.id) as string, label: cityLinkLabel(city) }))
+---
+
+{featureRows.length > 0 && (
+  <section class="bg-surface py-16 sm:py-24" aria-labelledby="why-heading">
+    <div class="container-page">
+      <div class="flex flex-col gap-3">
+        <span class="h-0.5 w-10 bg-navy" aria-hidden="true" />
+        <SectionHeading id="why-heading" title={featuresHeading || 'Warum Eigentümer in Nürnberg auf uns setzen'} intro={featuresIntro} />
+      </div>
+
+      <div class="mt-12 space-y-16 sm:mt-16 sm:space-y-24">
+        {featureRows.map((row, index) => {
+          const showPhoto = row.image && (row.image.rightsConfirmed || preview)
+          const reversed = index % 2 === 1
+          return (
+            <article class="grid items-center gap-8 md:grid-cols-2 md:gap-12 lg:gap-20" data-reveal>
+              <div class:list={['group relative', reversed && 'md:order-2']}>
+                {showPhoto && row.image ? (
+                  <div class="overflow-hidden rounded-2xl shadow-(--shadow-card)">
+                    <img
+                      src={`${row.image.url}&w=960&h=720&fit=crop`}
+                      srcset={`${row.image.url}&w=640&h=480&fit=crop 640w, ${row.image.url}&w=960&h=720&fit=crop 960w`}
+                      sizes="(min-width: 768px) 50vw, 100vw"
+                      width="960"
+                      height="720"
+                      alt={row.image.alt}
+                      loading="lazy"
+                      decoding="async"
+                      class="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                  </div>
+                ) : row.visual === 'region' ? (
+                  <div class="rounded-2xl border border-line bg-canvas p-4 shadow-(--shadow-card) sm:p-6">
+                    <RegionMap entries={mapEntriesFromDirectory(directory)} height={420} />
+                  </div>
+                ) : (
+                  <div class="shadow-(--shadow-card) transition-transform duration-300 group-hover:-translate-y-1">
+                    <FeatureIllustration visual={row.visual === 'pricing' ? 'pricing' : 'equipment'} />
+                  </div>
+                )}
+                {preview && !row.image?.rightsConfirmed && (
+                  <p class="mt-2 text-xs text-muted">
+                    Redaktion: Hier ein eigenes Foto (Team, Fahrzeug, Technik) mit bestätigten Nutzungsrechten einsetzen – Sanity:
+                    Startseite → Abschnitte.
+                  </p>
+                )}
+              </div>
+              <div class:list={[reversed && 'md:order-1']}>
+                <span class="block h-0.5 w-10 bg-navy" aria-hidden="true" />
+                <h3 class="mt-4 text-[1.6rem] leading-tight sm:text-[1.9rem]">{row.title}</h3>
+                <p class="mt-4 text-lg leading-relaxed text-muted">{row.text}</p>
+                {row.points.length > 0 && (
+                  <ul class="mt-6 space-y-3">
+                    {row.points.map((point) => (
+                      <li class="flex items-center gap-3 font-medium text-navy">
+                        <span class="inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-teal-50 text-teal-700">
+                          <Icon name="check" class="size-4" />
+                        </span>
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {row.visual === 'region' && cityLinks.length > 0 && (
+                  <ul class="mt-6 flex flex-wrap gap-2" aria-label="Orte mit eigener Seite">
+                    {cityLinks.map((link) => (
+                      <li>
+                        <a
+                          href={link.href}
+                          class="inline-flex min-h-10 items-center rounded-full border border-line px-3.5 text-sm font-medium text-navy no-underline transition-colors hover:border-teal hover:bg-teal-50"
+                        >
+                          {link.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            </article>
+          )
+        })}
+      </div>
+    </div>
+  </section>
+)}

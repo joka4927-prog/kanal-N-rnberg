@@ -1,0 +1,79 @@
+---
+import type { City } from '@nsp/domain'
+import Icon from '../../components/ui/Icon.astro'
+
+/**
+ * ConsentAwareMap: the self-drawn map in the default slot is always shown; an
+ * OpenStreetMap embed is only loaded after the visitor's explicit consent.
+ */
+interface Props {
+  cities: City[]
+  title?: string
+}
+const { cities, title = 'Interaktive Karte des Einsatzgebiets' } = Astro.props
+const located = cities.flatMap((c) => (c.location ? [c.location] : []))
+const pad = 0.05
+const bbox =
+  located.length > 0
+    ? [
+        Math.min(...located.map((l) => l.lng)) - pad,
+        Math.min(...located.map((l) => l.lat)) - pad,
+        Math.max(...located.map((l) => l.lng)) + pad,
+        Math.max(...located.map((l) => l.lat)) + pad,
+      ]
+        .map((n) => n.toFixed(4))
+        .join('%2C')
+    : '10.8%2C49.3%2C11.3%2C49.6'
+const src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik`
+---
+
+<div class="relative" data-consent-map data-src={src} data-title={title}>
+  <slot />
+  <div class="mt-4 flex flex-col items-start gap-3 rounded-lg border border-line bg-canvas p-4 text-sm" data-map-controls>
+    <p class="text-muted">
+      Schematische Darstellung. Eine interaktive Karte von OpenStreetMap wird erst nach Ihrer Zustimmung geladen; dabei wird Ihre IP-Adresse
+      an die OpenStreetMap Foundation übertragen.
+    </p>
+    <button type="button" class="btn btn-secondary shrink-0 text-sm" data-load-map>
+      <Icon name="map" class="size-4" />
+      Interaktive Karte laden
+    </button>
+  </div>
+</div>
+
+<script>
+  type Consent = { maps: boolean }
+  type ConsentApi = { read: () => Consent; write: (c: Consent) => void }
+  const consentApi = () => (window as unknown as { nspConsent?: ConsentApi }).nspConsent
+
+  function mount(container: HTMLElement) {
+    if (container.querySelector('iframe')) return
+    const iframe = document.createElement('iframe')
+    iframe.src = container.dataset.src ?? ''
+    iframe.title = container.dataset.title ?? 'Karte'
+    iframe.loading = 'lazy'
+    iframe.referrerPolicy = 'no-referrer'
+    iframe.className = 'mt-4 aspect-[4/3] w-full rounded-lg border border-line'
+    container.appendChild(iframe)
+    container.querySelector<HTMLElement>('[data-map-controls]')?.setAttribute('hidden', '')
+  }
+
+  function unmount(container: HTMLElement) {
+    container.querySelector('iframe')?.remove()
+    container.querySelector<HTMLElement>('[data-map-controls]')?.removeAttribute('hidden')
+  }
+
+  const containers = document.querySelectorAll<HTMLElement>('[data-consent-map]')
+  containers.forEach((container) => {
+    container.querySelector('[data-load-map]')?.addEventListener('click', () => {
+      const api = consentApi()
+      api?.write({ ...api.read(), maps: true })
+      mount(container)
+    })
+    if (consentApi()?.read().maps) mount(container)
+  })
+  window.addEventListener('nsp:consent', (event) => {
+    const allowed = (event as CustomEvent<Consent>).detail.maps
+    containers.forEach((container) => (allowed ? mount(container) : unmount(container)))
+  })
+</script>

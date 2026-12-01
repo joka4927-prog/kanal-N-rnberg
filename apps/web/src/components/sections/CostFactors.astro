@@ -1,0 +1,60 @@
+---
+import type { SiteModel } from '@nsp/domain'
+import Icon from '../ui/Icon.astro'
+
+/**
+ * Shared, location-independent explanation of what determines the price.
+ * Deliberately without figures: prices are only stated once the business
+ * has confirmed them. Links to the cost article when it is published.
+ */
+interface Props {
+  site: SiteModel
+  heading: string
+}
+const { site, heading } = Astro.props
+const costArticle = site.posts.find((p) => p.slug.includes('kosten'))
+const factors = [
+  {
+    title: 'Art und Ort der Verstopfung',
+    text: 'Ein einzelner Waschbeckensiphon ist schneller gelöst als eine Ablagerung tief in der Grundleitung.',
+  },
+  { title: 'Erforderliches Verfahren', text: 'Spirale, Hochdruckspülung oder Fräsen erfordern unterschiedlichen Geräte- und Zeitaufwand.' },
+  { title: 'Zugänglichkeit', text: 'Ob ein Revisionsschacht oder eine Reinigungsöffnung vorhanden ist, beeinflusst die Arbeitszeit.' },
+  {
+    title: 'Zeitpunkt des Einsatzes',
+    text: 'Einsätze außerhalb üblicher Zeiten können anders berechnet werden – das wird vorher besprochen.',
+  },
+]
+---
+
+<section aria-labelledby="cost-heading" class="rounded-2xl border border-line bg-surface p-6 sm:p-8">
+  <div class="flex items-start gap-4">
+    <span class="inline-flex size-12 shrink-0 items-center justify-center rounded-lg bg-teal-50 text-teal-700">
+      <Icon name="euro" class="size-6" />
+    </span>
+    <div>
+      <h2 id="cost-heading" class="text-2xl">
+        {heading}
+      </h2>
+      <p class="mt-2 text-muted">
+        Pauschale Festpreise ohne Kenntnis des Problems sind selten seriös. Vor Beginn der Arbeiten werden Vorgehen und voraussichtliche
+        Kosten besprochen.
+      </p>
+    </div>
+  </div>
+  <ul class="mt-6 grid gap-4 sm:grid-cols-2" data-reveal-group>
+    {factors.map((factor) => (
+      <li class="rounded-lg border border-transparent bg-canvas p-4 transition-colors duration-200 hover:border-teal/40 hover:bg-teal-50">
+        <p class="font-semibold text-navy">{factor.title}</p>
+        <p class="mt-1 text-[0.95rem] text-muted">{factor.text}</p>
+      </li>
+    ))}
+  </ul>
+  {costArticle && (
+    <p class="mt-6">
+      <a href={site.postHref(costArticle.id)} class="font-semibold">
+        Mehr dazu im Ratgeber: {costArticle.title}
+      </a>
+    </p>
+  )}
+</section>

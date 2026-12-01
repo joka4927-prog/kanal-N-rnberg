@@ -1,0 +1,160 @@
+---
+import { formatGermanDate, paths, type City, type NearbyCityLink, type SiteModel } from '@nsp/domain'
+import Icon from '../../components/ui/Icon.astro'
+import SectionHeading from '../../components/ui/SectionHeading.astro'
+
+/**
+ * Homepage "Nürnberg und Umgebung": photo cards for an editorial selection of
+ * surrounding places (CMS: homePage.featuredCities) plus a link to the full area
+ * directory. The complete list is intentionally not repeated on other pages.
+ */
+interface Props {
+  site: SiteModel
+  links: NearbyCityLink[]
+  /** The remaining linkable places (largest first), shown as a compact list below the cards. */
+  more?: NearbyCityLink[]
+  /** Number of all places with a page (the directory count). */
+  total: number
+  heading: string
+  intro?: string
+}
+const { site, links, more = [], total, heading, intro } = Astro.props
+const hasDirectory = site.registry.has(paths.areas())
+const pageByCity = new Map(site.cityPages.map((entry) => [entry.city.id, entry.page]))
+const people = new Intl.NumberFormat('de-DE')
+
+const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+/** Card text: the page's meta description without its leading "Rohrreinigung in Ort:". */
+const teaser = (city: City) => {
+  const text = pageByCity.get(city.id)?.metaDescription?.trim() ?? ''
+  const short = text.replace(new RegExp(`^Rohrreinigung (in|für) ${escapeRegExp(city.name)}\\s*[:–-]\\s*`, 'i'), '')
+  return short.charAt(0).toUpperCase() + short.slice(1)
+}
+const photo = (city: City) => {
+  const image = pageByCity.get(city.id)?.heroImage
+  return image && (image.rightsConfirmed || site.env !== 'production') ? image : undefined
+}
+const badge = (city: City) =>
+  !city.district ? undefined : city.district === 'kreisfreie Stadt' ? 'Kreisfreie Stadt' : city.district.replace(/^Landkreis /, 'Lkr. ')
+/** Rank badges only when every shown place has an official population (the list is sorted by it). */
+const ranked = links.length > 0 && links.every((l) => l.city.population)
+const dates = [...new Set([...links, ...more].flatMap((l) => (l.city.population ? [l.city.population.asOf] : [])))]
+---
+
+{(links.length > 0 || hasDirectory) && (
+  <section class="py-16 sm:py-24" aria-labelledby="umgebung-heading" data-area-preview>
+    <div class="container-page">
+      <SectionHeading id="umgebung-heading" eyebrow="Nürnberg und Umgebung" title={heading} intro={intro} />
+
+      {links.length > 0 && (
+        <>
+          <div
+            class="mt-10 flex items-center justify-between border-b border-line pb-3 text-[0.75rem] font-semibold tracking-[0.14em] text-muted uppercase"
+            style="font-stretch:100%"
+          >
+            <span>Großraum Nürnberg</span>
+            <span>{total} Standorte</span>
+          </div>
+          <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-reveal-group>
+            {links.map((link, index) => {
+              const image = photo(link.city)
+              const label = badge(link.city)
+              return (
+                <li>
+                  <article class="card card-interactive group relative flex h-full flex-col overflow-hidden transition-transform duration-200 hover:-translate-y-1 focus-within:border-teal">
+                    <div class="relative overflow-hidden">
+                      {image ? (
+                        <img
+                          src={`${image.url}&w=800&h=500&fit=crop`}
+                          srcset={`${image.url}&w=480&h=300&fit=crop 480w, ${image.url}&w=800&h=500&fit=crop 800w, ${image.url}&w=1200&h=750&fit=crop 1200w`}
+                          sizes="(min-width: 1024px) 24rem, (min-width: 640px) 50vw, 100vw"
+                          width="800"
+                          height="500"
+                          alt={image.alt}
+                          loading="lazy"
+                          decoding="async"
+                          class="aspect-[16/10] w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+                        />
+                      ) : (
+                        <div class="blueprint flex aspect-[16/10] items-end p-5" aria-hidden="true">
+                          <span class="font-mono text-xs tracking-[0.2em] text-teal-300 uppercase">{link.city.name}</span>
+                        </div>
+                      )}
+                      {label && (
+                        <span class="absolute top-3 left-3 rounded-md bg-navy/85 px-2 py-1 text-[0.66rem] font-semibold tracking-[0.12em] text-white uppercase">
+                          {label}
+                        </span>
+                      )}
+                      {ranked && (
+                        <span
+                          class="absolute top-3 right-3 rounded-md bg-white/90 px-2 py-1 text-xs font-semibold text-navy"
+                          title={`Platz ${index + 1} nach Einwohnerzahl`}
+                        >
+                          <span aria-hidden="true">#{index + 1}</span>
+                          <span class="sr-only">Platz {index + 1} nach Einwohnerzahl</span>
+                        </span>
+                      )}
+                    </div>
+                    <div class="flex flex-1 flex-col p-5">
+                      <h3 class="text-lg leading-snug">
+                        <a href={link.href} class="text-navy no-underline after:absolute after:inset-0 hover:text-navy">
+                          {link.label}
+                        </a>
+                      </h3>
+                      <p class="mt-2 line-clamp-3 text-[0.95rem] text-muted">{teaser(link.city)}</p>
+                      <div class="mt-auto flex items-center justify-between gap-3 pt-4 text-sm">
+                        <span class="text-muted">{link.city.population && `${people.format(link.city.population.count)} Einwohner`}</span>
+                        <span class="inline-flex items-center gap-1 text-[0.78rem] font-semibold tracking-[0.1em] text-teal-700 uppercase">
+                          Öffnen <Icon name="arrow-right" class="size-4 transition-transform group-hover:translate-x-0.5" />
+                        </span>
+                      </div>
+                      {image?.credit && <p class="mt-3 text-[0.7rem] leading-snug text-muted">{image.credit}</p>}
+                    </div>
+                  </article>
+                </li>
+              )
+            })}
+          </ul>
+        </>
+      )}
+
+      {more.length > 0 && (
+        <div class="mt-12">
+          <h3
+            class="border-b border-line pb-3 text-[0.75rem] font-semibold tracking-[0.14em] text-muted uppercase"
+            style="font-stretch:100%"
+          >
+            Weitere Einsatzgebiete nach Einwohnerzahl
+          </h3>
+          <ul class="mt-3 gap-x-10 sm:columns-2 lg:columns-3">
+            {more.map((link) => (
+              <li class="break-inside-avoid">
+                <a
+                  href={link.href}
+                  class="flex min-h-11 items-center justify-between gap-3 rounded-md px-2 font-medium text-navy no-underline hover:bg-teal-50"
+                >
+                  <span>{link.label}</span>
+                  {link.city.population && (
+                    <span class="text-sm font-normal text-muted tabular-nums">{people.format(link.city.population.count)} Einw.</span>
+                  )}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {hasDirectory && (
+        <a href={paths.areas()} class="btn btn-secondary mt-10">
+          Alle {total > 0 ? `${total} ` : ''}Einsatzgebiete mit Karte ansehen <Icon name="arrow-right" class="size-4" />
+        </a>
+      )}
+      {dates.length > 0 && (
+        <p class="mt-4 text-sm text-muted">
+          Sortiert nach Einwohnerzahl (Bayerisches Landesamt für Statistik, Stand{' '}
+          {dates.length === 1 ? formatGermanDate(dates[0]!) : 'jeweils letzter veröffentlichter Wert'}).
+        </p>
+      )}
+    </div>
+  </section>
+)}

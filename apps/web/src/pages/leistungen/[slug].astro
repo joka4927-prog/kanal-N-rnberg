@@ -1,0 +1,19 @@
+---
+import { paths, type Service } from '@nsp/domain'
+import ServicePage from '../../components/sections/ServicePage.astro'
+import { getSite } from '../../infrastructure/content'
+
+export async function getStaticPaths() {
+  const site = await getSite()
+  return site.services.map((service) => ({ params: { slug: service.slug }, props: { service } }))
+}
+
+interface Props {
+  service: Service
+}
+const site = await getSite()
+// `astro dev` caches getStaticPaths props; re-resolve from the current content so CMS edits show on reload.
+const service = site.services.find((s) => s.id === Astro.props.service.id) ?? Astro.props.service
+---
+
+<ServicePage site={site} service={service} path={paths.service(service.slug)} />

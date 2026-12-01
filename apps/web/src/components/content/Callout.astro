@@ -1,0 +1,20 @@
+---
+import type { TypedObject } from 'astro-portabletext/types'
+import Icon from '../ui/Icon.astro'
+
+const { node } = Astro.props as { node: TypedObject & { tone?: 'tip' | 'warning'; title?: string; text?: string } }
+const warning = node.tone === 'warning'
+---
+
+<aside
+  class:list={[
+    'not-prose flex gap-3.5 rounded-(--radius-card) border p-5',
+    warning ? 'border-orange/40 bg-orange-50' : 'border-teal/30 bg-teal-50',
+  ]}
+>
+  <Icon name={warning ? 'alert' : 'info'} class:list={['mt-0.5 size-6 shrink-0', warning ? 'text-orange-600' : 'text-teal-700']} />
+  <div>
+    {node.title && <p class="font-semibold text-navy">{node.title}</p>}
+    <p class="mt-1 text-[0.98rem]">{node.text}</p>
+  </div>
+</aside>

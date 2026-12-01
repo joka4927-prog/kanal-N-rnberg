@@ -1,0 +1,202 @@
+---
+import { buildMetaDescription, featuredCityLinks, organizationJsonLd, relatedPosts, websiteJsonLd } from '@nsp/domain'
+import BusinessModelNote from '../components/sections/BusinessModelNote.astro'
+import DrainageDiagram from '../components/sections/DrainageDiagram.astro'
+import ProcessSteps from '../components/sections/ProcessSteps.astro'
+import ReviewsSection from '../components/sections/ReviewsSection.astro'
+import WhyChooseUs from '../components/sections/WhyChooseUs.astro'
+import TrustSection from '../components/sections/TrustSection.astro'
+import FAQAccordion from '../components/ui/FAQAccordion.astro'
+import Icon from '../components/ui/Icon.astro'
+import SectionHeading from '../components/ui/SectionHeading.astro'
+import RelatedArticles from '../features/blog/RelatedArticles.astro'
+import AreaPreview from '../features/geography/AreaPreview.astro'
+import DistrictDetails from '../features/geography/DistrictDetails.astro'
+import ContactForm from '../features/leads/ContactForm.astro'
+import ServicesGrid from '../features/services/ServicesGrid.astro'
+import { getSite } from '../infrastructure/content'
+import BaseLayout from '../layouts/BaseLayout.astro'
+import { emailView, phoneView } from '../lib/view'
+
+const site = await getSite()
+const { home, settings } = site.content
+const phone = phoneView(site)
+const email = emailView(site)
+const previewLinks = featuredCityLinks(site, home.featuredCityIds, 8)
+const allAreaLinks = featuredCityLinks(site, [], Infinity)
+const previewIds = new Set(previewLinks.map((l) => l.city.id))
+const moreAreaLinks = allAreaLinks.filter((l) => !previewIds.has(l.city.id))
+const featured = relatedPosts(site, { postIds: home.featuredPostIds, limit: 3 })
+const hub = site.content.cities.find((c) => c.isPrimary)
+const hubDistricts = hub ? hub.districtGroups.reduce((n, g) => n + g.districts.length, 0) : 0
+const intermediaryNote = settings.businessModel === 'intermediary' ? settings.intermediaryDisclosure : undefined
+const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(settings, site.siteUrl, site.identity.passes)]
+---
+
+<BaseLayout
+  site={site}
+  path="/"
+  title={home.seoTitle || home.heroTitle}
+  description={buildMetaDescription(home.metaDescription, settings.defaultMetaDescription, home.heroIntro)}
+  image={home.heroImage ?? settings.defaultOgImage}
+  jsonLd={jsonLd}
+>
+  <!-- Hero -->
+  <section class="blueprint relative overflow-hidden text-white" aria-labelledby="hero-title">
+    <div class="container-page grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-[1.1fr_1fr] lg:gap-16 lg:py-24">
+      <div>
+        <p class="eyebrow eyebrow-light">{home.heroEyebrow ?? 'Rohr- und Kanaltechnik · Region Nürnberg'}</p>
+        <h1 id="hero-title" class="mt-4 text-[2.4rem] leading-[1.05] text-white sm:text-[3.4rem] lg:text-[3.75rem]">
+          {home.heroTitle}
+        </h1>
+        <p class="mt-6 max-w-xl text-lg leading-relaxed text-white/80 sm:text-xl">{home.heroIntro}</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href={phone.href} class="btn btn-primary px-6 text-[1.05rem]">
+            <Icon name="phone" class="size-5" />
+            Jetzt anrufen
+          </a>
+          <a href="#rueckruf" class="btn btn-ghost-light px-6 text-[1.05rem]">
+            <Icon name="callback" class="size-5" />
+            Rückruf anfordern
+          </a>
+        </div>
+        {phone.isPlaceholder && (
+          <p class="mt-3 text-sm text-white/60">
+            Telefonnummer: <span class="placeholder-token">{phone.display}</span>
+          </p>
+        )}
+        {home.heroPoints.length > 0 && (
+          <ul class="mt-9 grid gap-3 text-[0.98rem] text-white/85 sm:grid-cols-1">
+            {home.heroPoints.map((point) => (
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-teal/25 text-teal-300">
+                  <Icon name="check" class="size-4" />
+                </span>
+                {point}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+      <div class="rounded-2xl border border-white/12 bg-navy-900/90 p-5 shadow-2xl shadow-navy-950/40 sm:p-7">
+        <p class="font-mono text-xs tracking-[0.2em] text-teal-300 uppercase">Hausentwässerung im Schnitt</p>
+        <p class="mt-2 text-sm text-white/70">Wo Verstopfungen typischerweise entstehen – vom Spülbecken bis zum öffentlichen Kanal.</p>
+        <DrainageDiagram class="mt-4" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="py-16 sm:py-24" aria-labelledby="services-heading">
+    <div class="container-page">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <SectionHeading id="services-heading" eyebrow="Leistungen" title={home.servicesHeading} intro={home.servicesIntro} />
+        {site.registry.has('/leistungen/') && (
+          <a href="/leistungen/" class="inline-flex items-center gap-1.5 font-semibold">
+            Alle Leistungen <Icon name="arrow-right" class="size-4" />
+          </a>
+        )}
+      </div>
+      <div class="mt-10">
+        <ServicesGrid site={site} />
+      </div>
+    </div>
+  </section>
+
+  <WhyChooseUs site={site} />
+
+  <ProcessSteps heading={home.processHeading} intro={home.processIntro} steps={home.processSteps} note={intermediaryNote} />
+
+  <ReviewsSection site={site} />
+
+  <TrustSection heading={home.trustHeading} intro={home.trustIntro} points={home.trustPoints} />
+
+  {hub && hubDistricts > 0 && (
+    <div class="border-t border-line py-12 sm:py-16">
+      <div class="container-page">
+        <DistrictDetails
+          city={hub}
+          id="stadtteile"
+          wide
+          eyebrow="Stadtteile im Detail"
+          title={`Rohrreinigung in ${hub.name} – Stadtteile und Wohngebiete`}
+        />
+      </div>
+    </div>
+  )}
+
+  <AreaPreview
+    site={site}
+    links={previewLinks}
+    more={moreAreaLinks}
+    total={allAreaLinks.length}
+    heading={home.areasHeading}
+    intro={home.areasIntro}
+  />
+
+  {featured.length > 0 && (
+    <section class="bg-surface py-16 sm:py-24">
+      <div class="container-page">
+        <RelatedArticles site={site} posts={featured} heading={home.articlesHeading} id="articles-heading" />
+      </div>
+    </section>
+  )}
+
+  <!-- FAQ -->
+  {home.faqs.length > 0 && (
+    <section class="py-16 sm:py-24" aria-labelledby="faq-heading">
+      <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-16">
+        <div>
+          <SectionHeading id="faq-heading" eyebrow="Fragen & Antworten" title={home.faqHeading} />
+          <div class="mt-8 hidden rounded-(--radius-card) border border-line bg-surface p-6 lg:block">
+            <p class="font-semibold text-navy">Ihre Frage ist nicht dabei?</p>
+            <p class="mt-2 text-[0.95rem] text-muted">Schildern Sie uns Ihr Anliegen am Telefon oder fordern Sie einen Rückruf an.</p>
+            <a href="#rueckruf" class="btn btn-teal mt-4">
+              Rückruf anfordern
+            </a>
+          </div>
+        </div>
+        <FAQAccordion items={home.faqs} />
+      </div>
+    </section>
+  )}
+
+  <!-- Contact -->
+  <section class="bg-surface py-16 sm:py-24" aria-labelledby="contact-heading">
+    <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
+      <div>
+        <SectionHeading id="contact-heading" eyebrow="Kontakt" title={home.contactHeading} intro={home.contactIntro} />
+        <ul class="mt-8 space-y-4">
+          <li>
+            <a href={phone.href} class="card card-interactive flex items-center gap-4 p-5 no-underline">
+              <span class="inline-flex size-12 items-center justify-center rounded-lg bg-orange-50 text-orange-600">
+                <Icon name="phone" class="size-6" />
+              </span>
+              <span>
+                <span class="block text-sm text-muted">Telefon</span>
+                <span class:list={['text-lg font-semibold text-navy', phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
+              </span>
+            </a>
+          </li>
+          <li class="card flex items-center gap-4 p-5">
+            <span class="inline-flex size-12 items-center justify-center rounded-lg bg-teal-50 text-teal-700">
+              <Icon name="mail" class="size-6" />
+            </span>
+            <span>
+              <span class="block text-sm text-muted">E-Mail</span>
+              {email.href ? (
+                <a href={email.href} class="text-lg font-semibold">
+                  {email.display}
+                </a>
+              ) : (
+                <span class="placeholder-token text-lg">{email.display}</span>
+              )}
+            </span>
+          </li>
+        </ul>
+        <BusinessModelNote site={site} class="mt-6" />
+      </div>
+      <ContactForm site={site} />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,37 @@
+---
+import type { Breadcrumb } from '@nsp/domain'
+import Icon from '../../components/ui/Icon.astro'
+
+interface Props {
+  items: Breadcrumb[]
+  tone?: 'light' | 'dark'
+}
+const { items, tone = 'light' } = Astro.props
+---
+
+{items.length > 1 && (
+  <nav aria-label="Brotkrümelnavigation" class="text-sm">
+    <ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1">
+      {items.map((item, index) => (
+        <li class="flex items-center gap-1.5">
+          {index > 0 && <Icon name="chevron-right" class:list={['size-3.5', tone === 'dark' ? 'text-white/40' : 'text-muted/60']} />}
+          {item.href ? (
+            <a
+              href={item.href}
+              class:list={[
+                'no-underline hover:underline',
+                tone === 'dark' ? 'text-white/75 hover:text-white' : 'text-muted hover:text-navy',
+              ]}
+            >
+              {item.label}
+            </a>
+          ) : (
+            <span aria-current="page" class:list={['font-medium', tone === 'dark' ? 'text-white' : 'text-navy']}>
+              {item.label}
+            </span>
+          )}
+        </li>
+      ))}
+    </ol>
+  </nav>
+)}

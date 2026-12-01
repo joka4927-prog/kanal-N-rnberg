@@ -1,0 +1,50 @@
+---
+import Icon from '../components/ui/Icon.astro'
+import { getSite } from '../infrastructure/content'
+import BaseLayout from '../layouts/BaseLayout.astro'
+
+const site = await getSite()
+const links = [
+  { href: '/leistungen/', label: 'Leistungen', text: 'Rohrreinigung, Kanalreinigung, Kanalinspektion' },
+  { href: '/einsatzgebiete/', label: 'Einsatzgebiete', text: 'Orte rund um Nürnberg' },
+  { href: '/ratgeber/', label: 'Ratgeber', text: 'Tipps bei verstopften Abflüssen' },
+  { href: '/kontakt/', label: 'Kontakt', text: 'Rückruf anfordern' },
+].filter((l) => site.registry.has(l.href))
+---
+
+<BaseLayout
+  site={site}
+  path="/404/"
+  title="Seite nicht gefunden"
+  description="Die angeforderte Seite existiert nicht oder wurde verschoben."
+  forceNoindex
+>
+  <section class="container-page py-16 sm:py-24" aria-labelledby="not-found-title">
+    <p class="font-mono text-sm tracking-[0.2em] text-orange-600">FEHLER 404</p>
+    <h1 id="not-found-title" class="mt-3 text-[2.2rem] sm:text-[2.8rem]">
+      Diese Seite gibt es nicht (mehr)
+    </h1>
+    <p class="lead mt-4 max-w-2xl">
+      Vielleicht wurde die Adresse geändert oder ein Ort ist noch nicht freigeschaltet. Hier geht es weiter:
+    </p>
+    <ul class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <li>
+        <a href="/" class="card card-interactive flex h-full flex-col gap-1 p-5 no-underline">
+          <span class="font-semibold text-navy">Startseite</span>
+          <span class="text-sm text-muted">Rohrreinigung in Nürnberg</span>
+        </a>
+      </li>
+      {links.map((link) => (
+        <li>
+          <a href={link.href} class="card card-interactive flex h-full flex-col gap-1 p-5 no-underline">
+            <span class="inline-flex items-center gap-1.5 font-semibold text-navy">
+              {link.label}
+              <Icon name="arrow-right" class="size-4 text-teal" />
+            </span>
+            <span class="text-sm text-muted">{link.text}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>

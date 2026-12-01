@@ -1,0 +1,18 @@
+node_modules
+dist
+dist-fixtures
+.astro
+.wrangler
+.sanity
+.reports
+pnpm-lock.yaml
+apps/web/fixtures/content.snapshot.json
+apps/studio/dist
+playwright-report
+test-results
+*.md
+
+# test reports (generated)
+coverage/
+reports/
+.stryker-tmp/

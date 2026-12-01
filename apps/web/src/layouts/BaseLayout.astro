@@ -1,0 +1,63 @@
+---
+import type { ImageAsset, PublicationStatus, SiteModel } from '@nsp/domain'
+import fontUrl from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-wdth-normal.woff2?url'
+import MobileCallBar from '../components/layout/MobileCallBar.astro'
+import PreviewBanner from '../components/layout/PreviewBanner.astro'
+import PrivacySettings from '../components/layout/PrivacySettings.astro'
+import SiteFooter from '../components/layout/SiteFooter.astro'
+import SiteHeader from '../components/layout/SiteHeader.astro'
+import Icon from '../components/ui/Icon.astro'
+import SeoHead from '../features/seo/SeoHead.astro'
+import '../styles/global.css'
+
+interface Props {
+  site: SiteModel
+  path: string
+  title: string
+  description: string
+  image?: ImageAsset
+  type?: 'website' | 'article'
+  jsonLd?: (Record<string, unknown> | null | undefined)[]
+  /** Editorial status of the main document, shown in preview builds. */
+  status?: PublicationStatus
+  forceNoindex?: boolean
+}
+const { site, path, status, ...seo } = Astro.props
+---
+
+<!doctype html>
+<html lang="de-DE">
+  <head>
+    <meta charset="utf-8" />
+    <script is:inline>
+      document.documentElement.classList.add('js')
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#102B46" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
+    <SeoHead site={site} path={path} {...seo} />
+  </head>
+  <body class="flex min-h-dvh flex-col pb-[4.25rem] md:pb-0">
+    <PreviewBanner site={site} status={status} />
+    <SiteHeader site={site} currentPath={path} />
+    <main id="inhalt" class="flex-1" tabindex="-1">
+      <slot />
+    </main>
+    <SiteFooter site={site} />
+    <MobileCallBar site={site} />
+    <PrivacySettings />
+    <button
+      type="button"
+      hidden
+      data-back-to-top
+      class="fixed right-4 bottom-[5.5rem] z-40 inline-flex size-12 items-center justify-center rounded-full border border-line bg-surface text-navy shadow-(--shadow-lift) transition-colors hover:bg-navy hover:text-white md:right-6 md:bottom-6"
+    >
+      <Icon name="chevron-down" class="size-5 rotate-180" />
+      <span class="sr-only">Nach oben</span>
+    </button>
+    <script>
+      import '../scripts/ui'
+    </script>
+  </body>
+</html>

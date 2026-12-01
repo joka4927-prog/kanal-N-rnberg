@@ -1,0 +1,193 @@
+---
+import type { City, DistrictLabel } from '@nsp/domain'
+import Icon from '../../components/ui/Icon.astro'
+
+/**
+ * "Stadtteile im Detail": the official subdivisions of a place, grouped when the
+ * place has named groups (Nürnberg's statistical Stadtteile), otherwise one list.
+ * Plain text on purpose – districts get no pages of their own (no doorway pages).
+ */
+interface Props {
+  city: City
+  id: string
+  title?: string
+  eyebrow?: string
+  intro?: string
+  /** Full-width layout (homepage) instead of the content column of a place page. */
+  wide?: boolean
+}
+const SINGULAR: Record<DistrictLabel, string> = { Stadtteile: 'Stadtteil', Ortsteile: 'Ortsteil', Gemeindeteile: 'Gemeindeteil' }
+const { city, id, eyebrow, wide = false } = Astro.props
+const groups = city.districtGroups
+const count = groups.reduce((n, g) => n + g.districts.length, 0)
+const grouped = groups.length > 1 && groups.every((g) => g.name)
+// Statistical subdivisions are named as such: their names are not always the everyday neighbourhood names.
+const statistical = city.districtsStatistical
+const singular = statistical ? 'Bezirk' : SINGULAR[city.districtLabel]
+const title = Astro.props.title ?? `${city.districtLabel} von ${city.name} im Detail`
+const unit = grouped ? `${groups.length} statistische Stadtteile mit ${count} Bezirken` : `${count} statistische Bezirke`
+const intro =
+  Astro.props.intro ??
+  (statistical
+    ? `${city.name} nach amtlicher Statistik: ${unit}. Die Bezirksnamen entsprechen nicht immer den im Alltag gebräuchlichen Viertelnamen – nennen Sie bei Ihrer Anfrage einfach Ihre Adresse.`
+    : `Zu ${city.name} gehören ${count} ${city.districtLabel}. Nennen Sie bei Ihrer Anfrage einfach Ihren ${singular} – das erleichtert die Planung des Einsatzes.`)
+const showFilter = count > 12
+// Long grouped lists (Nürnberg: 87 Bezirke) start collapsed to keep the section compact;
+// the names stay in the HTML and the search opens the groups with hits.
+const collapsible = grouped && count > 30
+const searchKey = (name: string) => name.toLowerCase()
+---
+
+{count > 0 && (
+  <section id={id} aria-labelledby={`${id}-heading`} data-district-details>
+    <div class:list={[wide && 'max-w-3xl']} data-reveal>
+      {eyebrow && <p class="eyebrow mb-3">{eyebrow}</p>}
+      <h2 id={`${id}-heading`} class:list={[wide ? 'text-[1.75rem] sm:text-[2.1rem]' : 'text-2xl sm:text-[1.75rem]']}>
+        {title}
+      </h2>
+      <p class="mt-3 max-w-2xl text-muted">{intro}</p>
+    </div>
+
+    {(showFilter || collapsible) && (
+      <div class="mt-5 flex flex-wrap items-end gap-3">
+        {showFilter && (
+          <div class="w-full max-w-sm" hidden data-district-filter>
+            <label for={`${id}-filter`} class="mb-1.5 block text-sm font-semibold text-navy">
+              {singular} suchen
+            </label>
+            <div class="relative">
+              <Icon name="search" class="pointer-events-none absolute top-1/2 left-3 size-4.5 -translate-y-1/2 text-muted" />
+              <input
+                id={`${id}-filter`}
+                type="search"
+                autocomplete="off"
+                class="min-h-11 w-full rounded-lg border border-line-strong bg-surface pr-3 pl-10 text-base placeholder:text-muted/70 focus:border-teal"
+                placeholder={`z. B. ${groups[0]?.districts[1] ?? groups[0]?.districts[0] ?? ''}`}
+                aria-describedby={`${id}-filter-status`}
+              />
+            </div>
+          </div>
+        )}
+        {collapsible && (
+          <button type="button" class="btn btn-secondary min-h-11 px-4 text-sm" hidden aria-expanded="false" data-district-toggle>
+            Alle {count} anzeigen
+          </button>
+        )}
+        {showFilter && <p id={`${id}-filter-status`} class="min-h-5 w-full text-sm text-muted" role="status" aria-live="polite" />}
+      </div>
+    )}
+
+    {grouped ? (
+      <div
+        class:list={['mt-4 grid items-start gap-3', wide ? 'sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5' : 'sm:grid-cols-2']}
+        data-reveal-group
+      >
+        {groups.map((group) => (
+          <details class="card group" open={!collapsible} data-district-group>
+            <summary class="flex cursor-pointer list-none items-start justify-between gap-3 rounded-(--radius-card) px-4 py-3 hover:bg-canvas [&::-webkit-details-marker]:hidden">
+              <span class="text-[0.92rem] leading-snug font-semibold text-navy">{group.name}</span>
+              <span class="flex shrink-0 items-center gap-1 pt-0.5 text-xs text-muted">
+                {group.districts.length}
+                <Icon name="chevron-down" class="size-4 transition-transform group-open:rotate-180" />
+              </span>
+            </summary>
+            <ul class="flex flex-wrap gap-1 px-4 pb-3.5">
+              {group.districts.map((name) => (
+                <li class="district-chip" data-district={searchKey(name)}>
+                  {name}
+                </li>
+              ))}
+            </ul>
+          </details>
+        ))}
+      </div>
+    ) : (
+      <ul class="mt-4 flex flex-wrap gap-1.5" data-district-group data-reveal>
+        {groups
+          .flatMap((group) => group.districts)
+          .map((name) => (
+            <li class="district-chip" data-district={searchKey(name)}>
+              {name}
+            </li>
+          ))}
+      </ul>
+    )}
+  </section>
+)}
+
+<style>
+  .district-chip {
+    border-radius: 9999px;
+    background: var(--color-surface);
+    padding: 0.2rem 0.6rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--color-navy);
+    box-shadow: inset 0 0 0 1px var(--color-line);
+    transition:
+      background-color 0.15s,
+      box-shadow 0.15s;
+  }
+  .district-chip.is-match {
+    background: var(--color-teal-50);
+    box-shadow: inset 0 0 0 1px var(--color-teal);
+  }
+</style>
+
+<script>
+  // Search: hides non-matching districts and empty groups, opens groups with hits and restores
+  // the previous open state when the search is cleared. "Alle anzeigen" opens or closes all groups.
+  document.querySelectorAll<HTMLElement>('[data-district-details]').forEach((root) => {
+    const groups = [...root.querySelectorAll<HTMLElement>('[data-district-group]')]
+    const details = groups.filter((group): group is HTMLDetailsElement => group instanceof HTMLDetailsElement)
+    const toggle = root.querySelector<HTMLButtonElement>('[data-district-toggle]')
+    const total = root.querySelectorAll('[data-district]').length
+    const syncToggle = () => {
+      if (!toggle) return
+      const allOpen = details.every((d) => d.open)
+      toggle.setAttribute('aria-expanded', String(allOpen))
+      toggle.textContent = allOpen ? 'Alle einklappen' : `Alle ${total} anzeigen`
+    }
+    if (toggle) {
+      toggle.hidden = false
+      toggle.addEventListener('click', () => {
+        const open = !details.every((d) => d.open)
+        details.forEach((d) => (d.open = open))
+        syncToggle()
+      })
+      details.forEach((d) => d.addEventListener('toggle', syncToggle))
+    }
+
+    const wrapper = root.querySelector<HTMLElement>('[data-district-filter]')
+    const input = wrapper?.querySelector<HTMLInputElement>('input')
+    const status = root.querySelector<HTMLElement>('[role="status"]')
+    if (!wrapper || !input || !status) return
+    wrapper.hidden = false
+    let saved: boolean[] | null = null
+    input.addEventListener('input', () => {
+      const query = input.value.trim().toLowerCase()
+      if (query && !saved) saved = details.map((d) => d.open)
+      let visible = 0
+      root.querySelectorAll<HTMLElement>('[data-district]').forEach((item) => {
+        const match = !query || (item.dataset.district ?? '').includes(query)
+        item.hidden = !match
+        item.classList.toggle('is-match', Boolean(query) && match)
+        if (match) visible++
+      })
+      groups.forEach((group) => {
+        const hit = Boolean(group.querySelector('[data-district]:not([hidden])'))
+        group.hidden = !hit
+        if (query && hit && group instanceof HTMLDetailsElement) group.open = true
+      })
+      if (!query && saved) {
+        const previous = saved
+        details.forEach((d, i) => (d.open = previous[i] ?? false))
+        saved = null
+      }
+      syncToggle()
+      if (!query) status.textContent = ''
+      else if (visible === 0) status.textContent = 'Kein passender Eintrag. Nennen Sie uns Ihren Ort einfach bei der Anfrage.'
+      else status.textContent = `${visible} Treffer gefunden.`
+    })
+  })
+</script>

@@ -1,0 +1,18 @@
+{
+  "name": "@nsp/publish-hook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker that verifies Sanity publish webhooks and triggers the GitHub deploy workflow.",
+  "scripts": {
+    "dev": "wrangler dev --port 8789",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.test.json",
+    "test:mutation": "stryker run"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "~6.0.3",
+    "wrangler": "^4.169.1"
+  }
+}

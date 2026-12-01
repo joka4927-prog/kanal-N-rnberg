@@ -1,0 +1,189 @@
+---
+import {
+  blogPostingJsonLd,
+  breadcrumbJsonLd,
+  breadcrumbs,
+  buildMetaDescription,
+  formatGermanDate,
+  paths,
+  readingMinutes,
+  relatedPosts,
+  richTextToPlain,
+  serviceLinks,
+  type BlogPost,
+} from '@nsp/domain'
+import RichText from '../../components/content/RichText.astro'
+import CtaBand from '../../components/sections/CtaBand.astro'
+import Icon from '../../components/ui/Icon.astro'
+import RelatedArticles from '../../features/blog/RelatedArticles.astro'
+import TableOfContents from '../../features/blog/TableOfContents.astro'
+import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
+import { getSite } from '../../infrastructure/content'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import { tableOfContents } from '../../lib/headings'
+
+export async function getStaticPaths() {
+  const site = await getSite()
+  return site.posts.map((post) => ({ params: { slug: post.slug }, props: { post } }))
+}
+
+interface Props {
+  post: BlogPost
+}
+const site = await getSite()
+// `astro dev` caches getStaticPaths props; re-resolve from the current content so CMS edits show on reload.
+const post = site.posts.find((p) => p.id === Astro.props.post.id) ?? Astro.props.post
+const path = paths.post(post.slug)
+const crumbs = breadcrumbs(site, path)
+const category = site.content.categories.find((c) => c.id === post.categoryId)
+const author = site.content.authors.find((a) => a.id === post.authorId)
+const authorName = author ? author.name.replace('[COMPANY_NAME]', site.brand) : `Redaktion ${site.brand}`
+const toc = tableOfContents(post.body)
+const minutes = readingMinutes(richTextToPlain(post.body))
+const services = serviceLinks(site, post.serviceIds)
+const cityLinks = post.cityIds.flatMap((id) => {
+  const city = site.cityById.get(id)
+  const href = site.cityHref(id)
+  return city && href ? [{ href, label: `Rohrreinigung ${city.name}` }] : []
+})
+const related = relatedPosts(site, { serviceIds: post.serviceIds, cityIds: post.cityIds, excludeId: post.id, limit: 3 })
+const updated = post.publishedAt && post.updatedAt.slice(0, 10) > post.publishedAt.slice(0, 10)
+const image = post.heroImage && (post.heroImage.rightsConfirmed || site.env !== 'production') ? post.heroImage : undefined
+const jsonLd = [
+  breadcrumbJsonLd(crumbs, site.siteUrl, path),
+  blogPostingJsonLd({
+    post,
+    siteUrl: site.siteUrl,
+    path,
+    authorName,
+    authorIsOrganization: author?.isOrganization ?? true,
+    imageUrl: image?.rightsConfirmed ? `${image.url}&w=1200` : undefined,
+    identityVerified: site.identity.passes,
+  }),
+]
+---
+
+<BaseLayout
+  site={site}
+  path={path}
+  title={post.seoTitle || post.title}
+  description={buildMetaDescription(post.metaDescription, post.excerpt)}
+  image={image}
+  type="article"
+  jsonLd={jsonLd}
+  status={post.status}
+>
+  <article>
+    <header class="border-b border-line bg-surface">
+      <div class="container-page py-10 sm:py-14">
+        <Breadcrumbs items={crumbs} />
+        <div class="mt-8 max-w-3xl">
+          {category && <p class="eyebrow">{category.title}</p>}
+          <h1 class="mt-3 text-[2.1rem] leading-[1.1] sm:text-[2.8rem]">{post.title}</h1>
+          <p class="lead mt-5">{post.excerpt}</p>
+          <p class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted">
+            <span class="inline-flex items-center gap-1.5">
+              <Icon name="user" class="size-4" />
+              {authorName}
+            </span>
+            {post.publishedAt && (
+              <span class="inline-flex items-center gap-1.5">
+                <Icon name="calendar" class="size-4" />
+                Veröffentlicht am <time datetime={post.publishedAt}>{formatGermanDate(post.publishedAt)}</time>
+              </span>
+            )}
+            {updated && (
+              <span>
+                Aktualisiert am <time datetime={post.updatedAt}>{formatGermanDate(post.updatedAt)}</time>
+              </span>
+            )}
+            <span class="inline-flex items-center gap-1.5">
+              <Icon name="clock" class="size-4" />
+              {minutes} Min. Lesezeit
+            </span>
+          </p>
+        </div>
+      </div>
+    </header>
+
+    {image && (
+      <figure class="container-page pt-10">
+        <img
+          src={`${image.url}&w=1400&h=600&fit=crop`}
+          srcset={`${image.url}&w=640&h=274&fit=crop 640w, ${image.url}&w=960&h=411&fit=crop 960w, ${image.url}&w=1400&h=600&fit=crop 1400w, ${image.url}&w=2000&h=857&fit=crop 2000w`}
+          sizes="(min-width: 1280px) 1216px, 100vw"
+          width="1400"
+          height="600"
+          alt={image.alt}
+          class="aspect-[7/3] w-full rounded-2xl object-cover"
+          fetchpriority="high"
+          decoding="async"
+        />
+        {image.credit && <figcaption class="mt-2 text-sm text-muted">{image.credit}</figcaption>}
+      </figure>
+    )}
+
+    <div class="container-page grid gap-10 py-12 sm:py-16 lg:grid-cols-[1fr_17rem] lg:gap-16">
+      <div class="min-w-0">
+        <div class="mb-10 lg:hidden">
+          <TableOfContents entries={toc} />
+        </div>
+        <RichText value={post.body} />
+        {author?.bio && (
+          <div class="mt-12 max-w-(--container-prose) rounded-(--radius-card) border border-line bg-surface p-5 text-[0.95rem]">
+            <p class="font-semibold text-navy">Über die Redaktion</p>
+            <p class="mt-1 text-muted">{author.bio}</p>
+          </div>
+        )}
+      </div>
+      <aside class="hidden space-y-6 lg:sticky lg:top-28 lg:block lg:self-start">
+        <TableOfContents entries={toc} />
+        {services.length > 0 && (
+          <nav class="card p-5" aria-labelledby="post-services-heading">
+            <p id="post-services-heading" class="eyebrow">
+              Passende Leistungen
+            </p>
+            <ul class="mt-3 space-y-2">
+              {services.map((link) => (
+                <li>
+                  <a href={link.href} class="font-medium">
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+      </aside>
+    </div>
+
+    {(services.length > 0 || cityLinks.length > 0) && (
+      <div class="container-page pb-6 lg:hidden">
+        <nav class="card p-5" aria-label="Weiterführende Seiten">
+          <ul class="flex flex-wrap gap-2">
+            {[...services, ...cityLinks].map((link) => (
+              <li>
+                <a href={link.href} class="inline-flex rounded-full bg-teal-50 px-3 py-1.5 text-sm font-medium text-teal-700 no-underline">
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    )}
+  </article>
+
+  {related.length > 0 && (
+    <section class="bg-surface py-14 sm:py-20">
+      <div class="container-page">
+        <RelatedArticles site={site} posts={related} heading="Weitere Ratgeber-Beiträge" />
+      </div>
+    </section>
+  )}
+  <CtaBand
+    site={site}
+    heading="Das Problem lässt sich nicht selbst lösen?"
+    text="Schildern Sie uns die Situation – wir besprechen Vorgehen und Kosten, bevor Arbeiten beginnen."
+  />
+</BaseLayout>

@@ -1,0 +1,204 @@
+---
+import {
+  breadcrumbJsonLd,
+  breadcrumbs,
+  buildMetaDescription,
+  formatGermanDate,
+  paths,
+  richTextToPlain,
+  type Service,
+  type StaticPage,
+} from '@nsp/domain'
+import RichText from '../components/content/RichText.astro'
+import BusinessModelNote from '../components/sections/BusinessModelNote.astro'
+import CtaBand from '../components/sections/CtaBand.astro'
+import ServicePage from '../components/sections/ServicePage.astro'
+import Icon from '../components/ui/Icon.astro'
+import TableOfContents from '../features/blog/TableOfContents.astro'
+import MapConsent from '../features/geography/MapConsent.astro'
+import RegionMap from '../features/geography/RegionMap.astro'
+import ContactForm from '../features/leads/ContactForm.astro'
+import Breadcrumbs from '../features/seo/Breadcrumbs.astro'
+import { getSite } from '../infrastructure/content'
+import BaseLayout from '../layouts/BaseLayout.astro'
+import { tableOfContents } from '../lib/headings'
+import { mapEntriesFromDirectory } from '../lib/mapLayout'
+import { emailView, phoneView } from '../lib/view'
+import { regionDirectory } from '@nsp/domain'
+
+/**
+ * Root-level pages: CMS static pages (/ueber-uns/, /kontakt/, /impressum/, /datenschutz/ …)
+ * and /notdienst/, which only exists when the emergency service is published (and,
+ * in production, confirmed). Slugs are validated against reserved sections in the domain.
+ */
+type Entry = { kind: 'page'; page: StaticPage } | { kind: 'emergency'; service: Service }
+
+export async function getStaticPaths() {
+  const site = await getSite()
+  const pages = site.pages.map((page) => ({ params: { slug: page.slug }, props: { entry: { kind: 'page', page } as Entry } }))
+  const emergency = site.emergencyService
+    ? [{ params: { slug: 'notdienst' }, props: { entry: { kind: 'emergency', service: site.emergencyService } as Entry } }]
+    : []
+  return [...pages, ...emergency]
+}
+
+interface Props {
+  entry: Entry
+}
+const site = await getSite()
+// `astro dev` caches getStaticPaths props; re-resolve from the current content so CMS edits show on reload.
+const cached = Astro.props.entry
+const entry: Entry =
+  cached.kind === 'page'
+    ? { kind: 'page', page: site.pages.find((p) => p.id === cached.page.id) ?? cached.page }
+    : { kind: 'emergency', service: site.emergencyService ?? cached.service }
+const page = entry.kind === 'page' ? entry.page : undefined
+const path = page ? paths.page(page.slug) : paths.emergency()
+const crumbs = breadcrumbs(site, path)
+const phone = phoneView(site)
+const email = emailView(site)
+const settings = site.content.settings
+const toc = page?.kind === 'legal' ? tableOfContents(page.body) : []
+const directory = page?.kind === 'contact' ? regionDirectory(site) : []
+---
+
+{entry.kind === 'emergency' && <ServicePage site={site} service={entry.service} path={path} />}
+{page && (
+  <BaseLayout
+    site={site}
+    path={path}
+    title={page.seoTitle || page.title}
+    description={buildMetaDescription(page.metaDescription, page.intro, richTextToPlain(page.body))}
+    jsonLd={[breadcrumbJsonLd(crumbs, site.siteUrl, path)]}
+    status={page.status}
+  >
+    <section class="border-b border-line bg-surface" aria-labelledby="page-title">
+      <div class="container-page py-10 sm:py-14">
+        <Breadcrumbs items={crumbs} />
+        <h1 id="page-title" class="mt-6 text-[2.2rem] sm:text-[2.8rem]">
+          {page.title}
+        </h1>
+        {page.intro && <p class="lead mt-4 max-w-3xl">{page.intro}</p>}
+        {page.kind === 'legal' && <p class="mt-4 text-sm text-muted">Stand: {formatGermanDate(page.updatedAt)}</p>}
+        {page.kind === 'legal' && !page.legalReviewCompleted && site.env !== 'production' && (
+          <p class="mt-5 flex max-w-3xl gap-2.5 rounded-lg border border-warn/30 bg-warn-bg p-4 text-sm text-warn">
+            <Icon name="alert" class="mt-0.5 size-5 shrink-0" />
+            Mustertext – vor der Veröffentlichung durch eine fachkundige Person prüfen und mit den tatsächlichen Angaben ergänzen. Ohne
+            Prüfung wird der Live-Build abgebrochen.
+          </p>
+        )}
+      </div>
+    </section>
+
+    {page.kind === 'legal' && (
+      <div class="container-page grid gap-10 py-12 sm:py-16 lg:grid-cols-[16rem_1fr] lg:gap-16">
+        <aside class="lg:sticky lg:top-28 lg:self-start">
+          <TableOfContents entries={toc} />
+        </aside>
+        <RichText value={page.body} />
+      </div>
+    )}
+
+    {page.kind === 'company' && (
+      <>
+        <div class="container-page grid gap-12 py-12 sm:py-16 lg:grid-cols-[1.6fr_1fr] lg:gap-16">
+          <RichText value={page.body} />
+          <aside class="space-y-6 lg:sticky lg:top-28 lg:self-start">
+            <div class="card p-6">
+              <p class="eyebrow">Unternehmensangaben</p>
+              <dl class="mt-4 space-y-3 text-[0.95rem]">
+                <div>
+                  <dt class="text-muted">Name</dt>
+                  <dd class:list={['font-semibold text-navy', !settings.legalName && 'placeholder-token']}>
+                    {settings.legalName || '[RECHTLICHER FIRMENNAME]'}
+                  </dd>
+                </div>
+                <div>
+                  <dt class="text-muted">Telefon</dt>
+                  <dd>
+                    <a href={phone.href} class:list={[phone.isPlaceholder && 'placeholder-token']}>
+                      {phone.display}
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt class="text-muted">E-Mail</dt>
+                  <dd>{email.href ? <a href={email.href}>{email.display}</a> : <span class="placeholder-token">{email.display}</span>}</dd>
+                </div>
+              </dl>
+              {site.registry.has('/impressum/') && (
+                <a href="/impressum/" class="mt-4 inline-block text-sm font-semibold">
+                  Vollständige Angaben im Impressum
+                </a>
+              )}
+            </div>
+            <BusinessModelNote site={site} />
+          </aside>
+        </div>
+        <CtaBand
+          site={site}
+          heading="Fragen zu einem Rohr- oder Kanalproblem?"
+          text="Rufen Sie an oder fordern Sie einen Rückruf an – wir besprechen das Vorgehen."
+        />
+      </>
+    )}
+
+    {page.kind === 'contact' && (
+      <div class="container-page grid gap-10 py-12 sm:py-16 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
+        <div class="space-y-8">
+          <RichText value={page.body} />
+          <ul class="space-y-4">
+            <li>
+              <a href={phone.href} class="card card-interactive flex items-center gap-4 p-5 no-underline">
+                <span class="inline-flex size-12 items-center justify-center rounded-lg bg-orange-50 text-orange-600">
+                  <Icon name="phone" class="size-6" />
+                </span>
+                <span>
+                  <span class="block text-sm text-muted">Telefon</span>
+                  <span class:list={['text-lg font-semibold text-navy', phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
+                </span>
+              </a>
+            </li>
+            <li class="card flex items-center gap-4 p-5">
+              <span class="inline-flex size-12 items-center justify-center rounded-lg bg-teal-50 text-teal-700">
+                <Icon name="mail" class="size-6" />
+              </span>
+              <span>
+                <span class="block text-sm text-muted">E-Mail</span>
+                {email.href ? (
+                  <a href={email.href} class="text-lg font-semibold">
+                    {email.display}
+                  </a>
+                ) : (
+                  <span class="placeholder-token text-lg">{email.display}</span>
+                )}
+              </span>
+            </li>
+            {settings.openingHoursVerified && settings.openingHours.length > 0 && (
+              <li class="card flex items-start gap-4 p-5">
+                <span class="inline-flex size-12 shrink-0 items-center justify-center rounded-lg bg-teal-50 text-teal-700">
+                  <Icon name="clock" class="size-6" />
+                </span>
+                <dl class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-[0.95rem]">
+                  {settings.openingHours.map((row) => (
+                    <>
+                      <dt class="text-muted">{row.label}</dt>
+                      <dd class="font-medium text-navy">{row.hours}</dd>
+                    </>
+                  ))}
+                </dl>
+              </li>
+            )}
+          </ul>
+          <BusinessModelNote site={site} />
+          <div class="card p-4">
+            <MapConsent cities={directory.flatMap((g) => g.entries.map((e) => e.city))}>
+              <RegionMap entries={mapEntriesFromDirectory(directory)} height={420} />
+            </MapConsent>
+          </div>
+        </div>
+        <ContactForm site={site} />
+      </div>
+    )}
+  </BaseLayout>
+)}

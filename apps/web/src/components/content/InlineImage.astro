@@ -1,0 +1,37 @@
+---
+import type { TypedObject } from 'astro-portabletext/types'
+import { getSite } from '../../infrastructure/content'
+
+/** Image inside rich text. Only images with confirmed usage rights are shown in production. */
+interface ImageNode extends TypedObject {
+  alt?: string
+  credit?: string
+  rightsConfirmed?: boolean
+  asset?: { url: string; width?: number; height?: number }
+}
+const { node } = Astro.props as { node: ImageNode }
+const site = await getSite()
+const show = node.asset?.url && node.alt && (node.rightsConfirmed || site.env !== 'production')
+const url = node.asset?.url ?? ''
+const width = node.asset?.width ?? 1600
+const height = node.asset?.height ?? 900
+// Portrait photos are shown narrower so they do not dominate the text column.
+const portrait = height > width
+---
+
+{show && (
+  <figure class:list={[portrait && 'mx-auto max-w-sm']}>
+    <img
+      src={`${url}?w=1200&auto=format`}
+      srcset={`${url}?w=480&auto=format 480w, ${url}?w=640&auto=format 640w, ${url}?w=960&auto=format 960w, ${url}?w=1200&auto=format 1200w`}
+      sizes={portrait ? '24rem' : '(min-width: 768px) 44rem, 100vw'}
+      width={width}
+      height={height}
+      alt={node.alt}
+      loading="lazy"
+      decoding="async"
+      class="h-auto w-full rounded-(--radius-card)"
+    />
+    {node.credit && <figcaption class="mt-2 text-sm text-muted">{node.credit}</figcaption>}
+  </figure>
+)}

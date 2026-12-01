@@ -1,0 +1,26 @@
+import { blogCategory, blogPost, author, caseStudy, page, redirect, service } from './documents/content'
+import { district } from './documents/district'
+import { city, cityLandingPage, region } from './documents/geography'
+import { homePage, siteSettings } from './documents/settings'
+import { objectTypes } from './objects'
+import { review } from './documents/review'
+
+export const SINGLETON_TYPES = new Set(['siteSettings', 'homePage'])
+
+export const schemaTypes = [
+  ...objectTypes,
+  siteSettings,
+  homePage,
+  service,
+  region,
+  city,
+  district,
+  cityLandingPage,
+  blogPost,
+  blogCategory,
+  author,
+  caseStudy,
+  review,
+  page,
+  redirect,
+]

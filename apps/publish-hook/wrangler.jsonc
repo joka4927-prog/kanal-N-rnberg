@@ -1,0 +1,21 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "nsp-publish-hook",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-30",
+  "observability": { "enabled": true },
+  // Placeholders: set the GitHub repository that hosts the deploy workflow and the Sanity dataset to accept.
+  "vars": {
+    "GITHUB_OWNER": "your-github-owner",
+    "GITHUB_REPO": "your-repo-name",
+    "SANITY_DATASET": "production",
+  },
+  "kv_namespaces": [
+    {
+      "binding": "HOOK_DEDUPE",
+      // Placeholder: replace with the id printed by `wrangler kv namespace create HOOK_DEDUPE`.
+      "id": "00000000000000000000000000000000",
+    },
+  ],
+  // Secrets (wrangler secret put …): SANITY_WEBHOOK_SECRET, GITHUB_TOKEN
+}

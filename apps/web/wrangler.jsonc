@@ -1,0 +1,23 @@
+{
+  // Static website on Cloudflare Workers static assets (no Worker script, no adapter).
+  // Docs: https://developers.cloudflare.com/workers/static-assets/
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "nsp-web",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+  },
+  "env": {
+    // Preview/staging deployment for editors (SITE_ENV=preview → noindex everywhere).
+    "preview": {
+      "name": "nsp-web-preview",
+      "assets": {
+        "directory": "./dist",
+        "not_found_handling": "404-page",
+        "html_handling": "auto-trailing-slash",
+      },
+    },
+  },
+}

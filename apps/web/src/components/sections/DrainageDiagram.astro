@@ -1,0 +1,201 @@
+---
+/**
+ * Technical cross-section of a building's drainage (own illustration, no stock
+ * imagery). With the legend enabled it is interactive: each numbered point can be
+ * selected (buttons, keyboard accessible) to highlight that part of the system
+ * and explain what typically happens there. Without JavaScript the legend is a
+ * plain list and the drawing stays fully visible.
+ */
+interface Props {
+  class?: string
+  showLegend?: boolean
+}
+const { class: className, showLegend = true } = Astro.props
+const pipe = '#7CC6CB'
+const points = [
+  {
+    label: 'Küchen- und Waschbeckenabfluss',
+    text: 'Fett, Speisereste, Seifenreste und Haare lagern sich im Siphon und in den ersten Metern der Leitung ab. Solche Verstopfungen lassen sich oft noch selbst lösen.',
+    marker: [118, 168],
+  },
+  {
+    label: 'WC-Anschluss und Fallleitung',
+    text: 'Feuchttücher, Hygieneartikel oder zu viel Papier verstopfen WC und Fallleitung. Steigt das Wasser im WC, bitte nicht weiter spülen.',
+    marker: [276, 250],
+  },
+  {
+    label: 'Grundleitung unter dem Gebäude',
+    text: 'Laufen mehrere Abflüsse gleichzeitig schlecht ab, sitzt die Ursache meist hier: Ablagerungen, eingewachsene Wurzeln oder versetzte Rohrverbindungen.',
+    marker: [330, 360],
+  },
+  {
+    label: 'Revisions- bzw. Kontrollschacht',
+    text: 'Über den Schacht wird die Leitung gereinigt und mit der Kamera untersucht – ohne aufzugraben. Er sollte deshalb frei zugänglich sein.',
+    marker: [452, 314],
+  },
+  {
+    label: 'Anschlusskanal und öffentlicher Kanal',
+    text: 'Wo die private Leitung endet und der Kanalnetzbetreiber zuständig ist, regelt die Entwässerungssatzung der jeweiligen Gemeinde.',
+    marker: [522, 344],
+  },
+] as const
+const intro = 'Wählen Sie eine Nummer, um zu sehen, was an dieser Stelle typischerweise passiert.'
+---
+
+<figure class={className} data-diagram={showLegend ? '' : undefined}>
+  <svg viewBox="0 0 560 430" class="h-auto w-full" role="img" aria-labelledby="drainage-title drainage-desc">
+    <title id="drainage-title">Schnitt durch die Entwässerung eines Wohnhauses</title>
+    <desc id="drainage-desc">
+      Schematische Darstellung: Abflüsse in Küche und Bad führen über die Fallleitung in die Grundleitung unter dem Gebäude, weiter zum
+      Revisionsschacht und über den Anschlusskanal in den öffentlichen Kanal. Die Grundstücksgrenze trennt private und öffentliche
+      Leitungen.
+    </desc>
+    <defs>
+      <pattern id="soil-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <line x1="0" y1="0" x2="0" y2="9" stroke="rgba(255,255,255,0.07)" stroke-width="3"></line>
+      </pattern>
+    </defs>
+
+    <!-- context: soil, building, property line -->
+    <rect x="0" y="292" width="560" height="138" fill="url(#soil-hatch)"></rect>
+    <line x1="0" y1="292" x2="560" y2="292" stroke="rgba(255,255,255,0.55)" stroke-width="1.5"></line>
+    <path d="M70 292V132L195 52l125 80v160" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.6)" stroke-width="1.5"></path>
+    <line x1="70" y1="212" x2="320" y2="212" stroke="rgba(255,255,255,0.28)" stroke-width="1.2"></line>
+    <rect
+      x="70"
+      y="292"
+      width="250"
+      height="56"
+      fill="rgba(255,255,255,0.025)"
+      stroke="rgba(255,255,255,0.3)"
+      stroke-dasharray="4 4"
+    ></rect>
+    <text x="84" y="338" fill="rgba(255,255,255,0.45)" font-size="11" letter-spacing="1.5">
+      KELLER
+    </text>
+    <line x1="474" y1="236" x2="474" y2="420" stroke="rgba(255,255,255,0.5)" stroke-width="1.2" stroke-dasharray="6 5"></line>
+    <text x="466" y="250" fill="rgba(255,255,255,0.6)" font-size="11" text-anchor="end">
+      Grundstück
+    </text>
+    <text x="482" y="250" fill="rgba(255,255,255,0.6)" font-size="11">
+      öffentlich
+    </text>
+
+    <!-- 1: kitchen sink + branch -->
+    <g data-part="1">
+      <path d="M118 178h46v7a6 6 0 0 1-6 6h-34a6 6 0 0 1-6-6z" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="1.5"></path>
+      <path d="M141 191v10h109" fill="none" stroke={pipe} stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path>
+    </g>
+
+    <!-- 2: WC, branch, vent and stack -->
+    <g data-part="2">
+      <path
+        d="M186 248h22v22h-4l-2 14h-14l-2-14h-4a4 4 0 0 1-4-4v-4a4 4 0 0 1 4-4z"
+        fill="none"
+        stroke="rgba(255,255,255,0.8)"
+        stroke-width="1.5"
+      ></path>
+      <path d="M204 282h46" fill="none" stroke={pipe} stroke-width="5" stroke-linecap="round"></path>
+      <path d="M250 74v262" fill="none" stroke={pipe} stroke-width="7" stroke-linecap="round"></path>
+    </g>
+
+    <!-- 3: Grundleitung with slope and typical blockage -->
+    <g data-part="3">
+      <path d="M250 336q0 8 12 8l158 9" fill="none" stroke={pipe} stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path>
+      <circle cx="300" cy="346" r="7" fill="#F97332"></circle>
+      <circle cx="300" cy="346" r="13" fill="none" stroke="#F97332" stroke-opacity="0.45" stroke-width="2"></circle>
+    </g>
+
+    <!-- 4: inspection chamber -->
+    <g data-part="4">
+      <rect x="404" y="292" width="34" height="74" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.8)" stroke-width="1.5"></rect>
+      <rect x="398" y="287" width="46" height="6" rx="1.5" fill="rgba(255,255,255,0.85)"></rect>
+    </g>
+
+    <!-- 5: connection + public sewer -->
+    <g data-part="5">
+      <path d="M438 356l64 26" fill="none" stroke={pipe} stroke-width="6" stroke-linecap="round"></path>
+      <circle cx="524" cy="392" r="24" fill="rgba(124,198,203,0.18)" stroke="rgba(255,255,255,0.85)" stroke-width="2"></circle>
+      <path d="M504 400q20 8 40 0" fill="none" stroke={pipe} stroke-width="3"></path>
+    </g>
+
+    <!-- numbered markers (pointer shortcut; keyboard users use the legend buttons) -->
+    {points.map((point, index) => (
+      <g data-marker={index + 1} class:list={[showLegend && 'cursor-pointer']}>
+        <circle cx={point.marker[0]} cy={point.marker[1]} r="11" fill="#F97332" />
+        <text x={point.marker[0]} y={point.marker[1] + 4} text-anchor="middle" font-size="12" font-weight="700" fill="#102B46">
+          {index + 1}
+        </text>
+      </g>
+    ))}
+  </svg>
+  {showLegend && (
+    <figcaption class="mt-5">
+      <ol class="grid gap-1.5 text-sm text-white/80 sm:grid-cols-2">
+        {points.map((point, index) => (
+          <li>
+            <button
+              type="button"
+              class="flex min-h-10 w-full items-center gap-2.5 rounded-md px-2 py-1.5 text-left transition-colors hover:bg-white/10 aria-pressed:bg-white/12 aria-pressed:text-white"
+              data-step={index + 1}
+              data-text={point.text}
+              aria-pressed="false"
+              aria-controls="drainage-explanation"
+            >
+              <span class="inline-flex size-5 shrink-0 items-center justify-center rounded-full bg-orange text-[0.7rem] font-bold text-navy">
+                {index + 1}
+              </span>
+              {point.label}
+            </button>
+          </li>
+        ))}
+      </ol>
+      <p
+        id="drainage-explanation"
+        class="mt-4 min-h-[4.5rem] rounded-lg border border-white/12 bg-white/5 p-3.5 text-sm leading-relaxed text-white/85"
+        aria-live="polite"
+        data-diagram-text
+        data-default={intro}
+      >
+        {intro}
+      </p>
+    </figcaption>
+  )}
+</figure>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-diagram]').forEach((root) => {
+    const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-step]'))
+    const text = root.querySelector<HTMLElement>('[data-diagram-text]')
+    const textFor = (step: string) => buttons.find((b) => b.dataset.step === step)?.dataset.text ?? ''
+    let pinned: string | undefined
+
+    const show = (step: string | undefined) => {
+      if (step) root.dataset.active = step
+      else delete root.dataset.active
+      root.querySelectorAll('[data-part], [data-marker]').forEach((el) => {
+        const id = (el as HTMLElement).dataset.part ?? (el as SVGElement).dataset.marker
+        el.classList.toggle('is-active', id === step)
+      })
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.step === step && step === pinned)))
+      if (text) text.textContent = step ? textFor(step) : (text.dataset.default ?? '')
+    }
+    const pin = (step: string) => {
+      pinned = pinned === step ? undefined : step
+      show(pinned)
+    }
+
+    buttons.forEach((button) => {
+      const step = button.dataset.step!
+      button.addEventListener('click', () => pin(step))
+      button.addEventListener('pointerenter', () => !pinned && show(step))
+      button.addEventListener('pointerleave', () => !pinned && show(undefined))
+    })
+    root.querySelectorAll<SVGGElement>('[data-marker]').forEach((marker) => {
+      const step = marker.dataset.marker!
+      marker.addEventListener('click', () => pin(step))
+      marker.addEventListener('pointerenter', () => !pinned && show(step))
+      marker.addEventListener('pointerleave', () => !pinned && show(undefined))
+    })
+  })
+</script>

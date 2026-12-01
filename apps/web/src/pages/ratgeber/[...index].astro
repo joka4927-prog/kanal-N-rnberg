@@ -1,0 +1,110 @@
+---
+import { breadcrumbJsonLd, breadcrumbs, paths } from '@nsp/domain'
+import BlogCard from '../../features/blog/BlogCard.astro'
+import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
+import { getSite } from '../../infrastructure/content'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+
+export async function getStaticPaths() {
+  const site = await getSite()
+  // The listing only exists when at least one post is published.
+  return site.posts.length > 0 ? [{ params: { index: undefined } }] : []
+}
+
+const site = await getSite()
+const path = paths.blog()
+const crumbs = breadcrumbs(site, path)
+const usedCategories = new Set(site.posts.map((p) => p.categoryId))
+const categories = site.content.categories.filter((c) => usedCategories.has(c.id))
+---
+
+<BaseLayout
+  site={site}
+  path={path}
+  title="Ratgeber: Abfluss, Rohr und Kanal"
+  description="Praktische Ratgeber zu verstopften Abflüssen, Rohrreinigung, Kanalinspektion und Vorbeugung – verständlich erklärt, ohne Werbeversprechen."
+  jsonLd={[breadcrumbJsonLd(crumbs, site.siteUrl, path)]}
+>
+  <section class="border-b border-line bg-surface" aria-labelledby="blog-title">
+    <div class="container-page py-10 sm:py-14">
+      <Breadcrumbs items={crumbs} />
+      <p class="eyebrow mt-8">Ratgeber</p>
+      <h1 id="blog-title" class="mt-3 text-[2.3rem] sm:text-[3rem]">
+        Ratgeber rund um Abfluss, Rohr und Kanal
+      </h1>
+      <p class="lead mt-5 max-w-3xl">
+        Was Sie bei einer Verstopfung selbst tun können, wann Fachleute nötig sind und wie Sie Problemen vorbeugen.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-12 sm:py-16" aria-label="Beiträge">
+    <div class="container-page">
+      {categories.length > 1 && (
+        <div class="mb-8" hidden data-category-filter>
+          <p id="filter-label" class="mb-3 text-sm font-semibold text-navy">
+            Nach Thema filtern
+          </p>
+          <div class="flex flex-wrap gap-2" role="group" aria-labelledby="filter-label">
+            <button
+              type="button"
+              class="rounded-full border border-navy bg-navy px-4 py-2 text-sm font-medium text-white"
+              aria-pressed="true"
+              data-filter=""
+            >
+              Alle Themen
+            </button>
+            {categories.map((category) => (
+              <button
+                type="button"
+                class="rounded-full border border-line-strong bg-surface px-4 py-2 text-sm font-medium text-navy hover:border-navy"
+                aria-pressed="false"
+                data-filter={category.slug}
+              >
+                {category.title}
+              </button>
+            ))}
+          </div>
+          <p class="sr-only" role="status" aria-live="polite" data-filter-status />
+        </div>
+      )}
+      <ul class="grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-post-list data-reveal-group>
+        {site.posts.map((post) => (
+          <li data-post data-category={site.content.categories.find((c) => c.id === post.categoryId)?.slug ?? ''}>
+            <BlogCard site={site} post={post} headingLevel="h2" />
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const wrapper = document.querySelector<HTMLElement>('[data-category-filter]')
+  if (wrapper) {
+    wrapper.hidden = false
+    const buttons = wrapper.querySelectorAll<HTMLButtonElement>('[data-filter]')
+    const status = wrapper.querySelector<HTMLElement>('[data-filter-status]')
+    buttons.forEach((button) =>
+      button.addEventListener('click', () => {
+        const value = button.dataset.filter ?? ''
+        let visible = 0
+        document.querySelectorAll<HTMLElement>('[data-post]').forEach((item) => {
+          const show = !value || item.dataset.category === value
+          item.hidden = !show
+          if (show) visible++
+        })
+        buttons.forEach((b) => {
+          const active = b === button
+          b.setAttribute('aria-pressed', String(active))
+          b.classList.toggle('bg-navy', active)
+          b.classList.toggle('text-white', active)
+          b.classList.toggle('border-navy', active)
+          b.classList.toggle('bg-surface', !active)
+          b.classList.toggle('text-navy', !active)
+        })
+        if (status) status.textContent = `${visible} Beiträge angezeigt.`
+      }),
+    )
+  }
+</script>

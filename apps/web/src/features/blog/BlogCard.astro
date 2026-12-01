@@ -1,0 +1,64 @@
+---
+import { formatGermanDate, readingMinutes, richTextToPlain, type BlogPost, type SiteModel } from '@nsp/domain'
+import Icon from '../../components/ui/Icon.astro'
+
+interface Props {
+  site: SiteModel
+  post: BlogPost
+  headingLevel?: 'h2' | 'h3'
+}
+const { site, post, headingLevel = 'h3' } = Astro.props
+const Heading = headingLevel
+const href = site.postHref(post.id) as string
+const category = site.content.categories.find((c) => c.id === post.categoryId)
+const date = post.publishedAt ? formatGermanDate(post.publishedAt) : undefined
+const minutes = readingMinutes(richTextToPlain(post.body))
+const image = post.heroImage && (post.heroImage.rightsConfirmed || site.env !== 'production') ? post.heroImage : undefined
+---
+
+<article
+  class="card card-interactive group relative flex h-full flex-col overflow-hidden transition-transform duration-200 hover:-translate-y-1 focus-within:border-teal"
+  data-category={category?.slug}
+>
+  {image ? (
+    <div class="overflow-hidden">
+      <img
+        src={`${image.url}&w=640&h=360&fit=crop`}
+        srcset={`${image.url}&w=480&h=270&fit=crop 480w, ${image.url}&w=640&h=360&fit=crop 640w, ${image.url}&w=960&h=540&fit=crop 960w`}
+        sizes="(min-width: 1024px) 24rem, (min-width: 768px) 50vw, 100vw"
+        width="640"
+        height="360"
+        alt={image.alt}
+        loading="lazy"
+        decoding="async"
+        class="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+      />
+    </div>
+  ) : (
+    <div class="blueprint flex aspect-[16/9] items-end p-5" aria-hidden="true">
+      <span class="font-mono text-xs tracking-[0.2em] text-teal-300 uppercase">{category?.title ?? 'Ratgeber'}</span>
+    </div>
+  )}
+  <div class="flex flex-1 flex-col p-6">
+    {category && <p class="eyebrow">{category.title}</p>}
+    <Heading class="mt-2 text-xl leading-snug">
+      <a href={href} class="text-navy no-underline after:absolute after:inset-0 hover:text-navy">
+        {post.title}
+      </a>
+    </Heading>
+    <p class="mt-3 flex-1 text-[0.98rem] text-muted">{post.excerpt}</p>
+    <p class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
+      {date && (
+        <span class="inline-flex items-center gap-1.5">
+          <Icon name="calendar" class="size-4" />
+          <time datetime={post.publishedAt}>{date}</time>
+        </span>
+      )}
+      <span class="inline-flex items-center gap-1.5">
+        <Icon name="clock" class="size-4" />
+        {minutes} Min. Lesezeit
+      </span>
+    </p>
+    {image?.credit && <p class="mt-3 text-[0.72rem] leading-snug text-muted">{image.credit}</p>}
+  </div>
+</article>

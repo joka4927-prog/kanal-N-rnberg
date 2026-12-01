@@ -1,0 +1,67 @@
+---
+/**
+ * Sticky in-page navigation for long pages (city and service pages).
+ * Plain anchor links (works without JS); with JS the current section is
+ * highlighted (scroll-spy) and the active chip is kept in view on small screens.
+ */
+interface Props {
+  items: { id: string; label: string }[]
+  label?: string
+}
+const { items, label = 'Auf dieser Seite' } = Astro.props
+---
+
+{items.length > 2 && (
+  <nav aria-label={label} class="sticky top-[4.5rem] z-30 border-b border-line bg-surface" data-in-page-nav>
+    <div class="container-page">
+      <ul class="-mx-1 flex snap-x gap-1 overflow-x-auto py-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        {items.map((item) => (
+          <li class="shrink-0 snap-start">
+            <a
+              href={`#${item.id}`}
+              class="inline-flex min-h-10 items-center rounded-full px-3.5 text-sm font-medium whitespace-nowrap text-muted no-underline transition-colors hover:bg-canvas hover:text-navy aria-[current=true]:bg-navy aria-[current=true]:text-white"
+              data-target={item.id}
+            >
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </nav>
+)}
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-in-page-nav]').forEach((nav) => {
+    const links = Array.from(nav.querySelectorAll<HTMLAnchorElement>('a[data-target]'))
+    const list = nav.querySelector('ul')
+    const sections = links.map((l) => document.getElementById(l.dataset.target!)).filter((s): s is HTMLElement => Boolean(s))
+    if (!('IntersectionObserver' in window) || sections.length === 0) return
+
+    const visible = new Map<string, number>()
+    const setCurrent = (id: string | undefined) => {
+      links.forEach((link) => {
+        const active = link.dataset.target === id
+        if (active) link.setAttribute('aria-current', 'true')
+        else link.removeAttribute('aria-current')
+        if (active && list) {
+          const left = link.offsetLeft - list.clientWidth / 2 + link.clientWidth / 2
+          list.scrollTo({ left, behavior: 'smooth' })
+        }
+      })
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) visible.set(entry.target.id, entry.boundingClientRect.top)
+          else visible.delete(entry.target.id)
+        }
+        // The first section (in document order) that is in the upper part of the viewport wins.
+        const current = sections.find((s) => visible.has(s.id))
+        setCurrent(current?.id)
+      },
+      { rootMargin: '-30% 0px -60% 0px' },
+    )
+    sections.forEach((s) => observer.observe(s))
+  })
+</script>

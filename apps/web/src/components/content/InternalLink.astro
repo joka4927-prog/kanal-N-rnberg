@@ -1,0 +1,18 @@
+---
+import type { Mark } from 'astro-portabletext/types'
+import { getSite } from '../../infrastructure/content'
+
+/** Resolves a CMS reference to a generated route; unpublished targets render as plain text. */
+const { node } = Astro.props as { node: Mark<{ targetId?: string }> }
+const site = await getSite()
+const targetId = node.markDef.targetId
+const entry = targetId ? site.registry.byDocumentId(targetId) : undefined
+---
+
+{entry ? (
+  <a href={entry.path}>
+    <slot />
+  </a>
+) : (
+  <slot />
+)}

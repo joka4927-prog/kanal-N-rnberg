@@ -1,0 +1,127 @@
+/**
+ * Deterministic test scenario applied on top of the recorded content snapshot.
+ *
+ * The snapshot (content.snapshot.json) is real CMS output recorded with
+ * `pnpm --filter @nsp/web fixtures:snapshot`. This scenario turns it into a
+ * production-capable data set for CI and Playwright:
+ * - a clearly fictitious test identity (never deployed, see scripts/build-fixtures.ts)
+ * - Fürth, Erlangen and Zirndorf approved, confirmed and indexable
+ * - every other city page is reset to "in_review" and every other city to "unverified" → must NOT be routed
+ *   (the scenario is independent of what the editors have approved in the live dataset)
+ * - one blog post kept "in_review" → must NOT be routed
+ * - the emergency service stays unconfirmed → /notdienst/ must NOT exist
+ * - one CMS redirect (old URL scheme → city page) to prove the _redirects pipeline
+ * - two clearly labelled TEST reviews: one verified + consented (shown), one unverified (must stay hidden)
+ */
+
+type Doc = Record<string, unknown>
+type Snapshot = Record<string, unknown> & {
+  settings: Doc
+  home: Doc
+  regions: Doc[]
+  cities: Doc[]
+  services: Doc[]
+  landingPages: Doc[]
+  posts: Doc[]
+  pages: Doc[]
+}
+
+export const SCENARIO = {
+  approvedCities: ['fuerth', 'erlangen', 'zirndorf'],
+  confirmedCities: ['nuernberg', 'fuerth', 'erlangen', 'zirndorf', 'oberasbach', 'stein'],
+  unpublishedPostIndex: -1,
+} as const
+
+const block = (key: string, text: string, style = 'normal') => ({
+  _type: 'block',
+  _key: key,
+  style,
+  markDefs: [],
+  children: [{ _type: 'span', _key: `${key}s`, text, marks: [] }],
+})
+
+const LEGAL_TEXT =
+  'Dies ist ein Testtext für automatisierte Prüfungen. Er enthält keine echten Angaben und wird niemals veröffentlicht. Die Website wird in der Testumgebung mit fiktiven Daten erzeugt, damit Seitenaufbau, Verlinkung und Metadaten reproduzierbar geprüft werden können. Verantwortlich für diese Testdaten ist niemand Reales.'
+
+export function applyScenario(input: unknown): Snapshot {
+  const data = structuredClone(input) as Snapshot
+  const cityIdBySlug = new Map(data.cities.map((c) => [c.slug as string, c.id as string]))
+
+  data.settings = {
+    ...data.settings,
+    brandName: 'Testbetrieb Rohrtechnik',
+    legalName: 'Testbetrieb Rohrtechnik GmbH (Testdaten)',
+    phoneDisplay: '0911 0000000',
+    phoneE164: '+499110000000',
+    email: 'kontakt@example.org',
+    businessModel: 'direct',
+    emergencyServiceConfirmed: false,
+    serviceAreaStatement: 'Testdaten: Einsatzgebiet Nürnberg, Fürth, Erlangen und Zirndorf.',
+  }
+  data.home = { ...data.home, status: 'approved' }
+  for (const region of data.regions) region.status = 'approved'
+  for (const city of data.cities)
+    city.coverage = (SCENARIO.confirmedCities as readonly string[]).includes(city.slug as string) ? 'confirmed' : 'unverified'
+  for (const service of data.services) if (!service.isEmergency) service.status = 'approved'
+
+  const approvedIds = new Set(SCENARIO.approvedCities.map((slug) => cityIdBySlug.get(slug)))
+  for (const page of data.landingPages) {
+    const approved = approvedIds.has(page.cityId as string)
+    page.status = approved ? 'approved' : 'in_review'
+    page.indexingAllowed = approved
+  }
+
+  data.posts.forEach((post, index) => {
+    post.status = index === data.posts.length - 1 ? 'in_review' : 'approved'
+  })
+
+  for (const page of data.pages) {
+    page.status = 'approved'
+    if (page.kind === 'legal') {
+      page.legalReviewCompleted = true
+      page.body = [
+        block('t1', 'Testangaben', 'h2'),
+        block('t2', LEGAL_TEXT),
+        block('t3', 'Kontakt', 'h2'),
+        block('t4', LEGAL_TEXT),
+        block('t5', 'Hinweise', 'h2'),
+        block('t6', LEGAL_TEXT),
+      ]
+      page.intro = 'Testfassung für automatisierte Prüfungen.'
+    }
+  }
+  data.reviews = [
+    {
+      id: 'review-test-verified',
+      authorName: 'Test A.',
+      customerType: 'owner',
+      locationLabel: null,
+      cityId: cityIdBySlug.get('fuerth'),
+      rating: 5,
+      text: 'Testbewertung für automatisierte Prüfungen – geprüft und mit Einwilligung.',
+      date: '2026-11-20',
+      source: 'direct',
+      sourceUrl: null,
+      verified: true,
+      consentGiven: true,
+      status: 'approved',
+    },
+    {
+      id: 'review-test-unverified',
+      authorName: 'Test B.',
+      customerType: 'tenant',
+      locationLabel: null,
+      cityId: null,
+      rating: 1,
+      text: 'Ungeprüfte Testbewertung – darf nicht erscheinen.',
+      date: '2026-11-21',
+      source: 'direct',
+      sourceUrl: null,
+      verified: false,
+      consentGiven: true,
+      status: 'approved',
+    },
+  ]
+  data.redirects = [{ id: 'redirect-fixture', from: '/fuerth/', to: '/rohrreinigung-fuerth/', statusCode: 301 }]
+  return data
+}

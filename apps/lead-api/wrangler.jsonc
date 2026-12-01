@@ -1,0 +1,66 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "nsp-lead-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-30",
+  "observability": { "enabled": true },
+
+  // ---------------------------------------------------------------------------
+  // Top level = PRODUCTION and fails closed: until the secrets below are set and
+  // ALLOWED_ORIGINS names the real website, the API answers 503/403 and stores nothing.
+  // Secrets (wrangler secret put …): TURNSTILE_SECRET_KEY, RESEND_API_KEY,
+  // LEAD_NOTIFY_TO, LEAD_MAIL_FROM, IP_HASH_SALT
+  // ---------------------------------------------------------------------------
+  "vars": {
+    "LEAD_API_MODE": "production",
+    // Replace with the live website origin(s), comma separated.
+    "ALLOWED_ORIGINS": "https://www.example.invalid",
+    "LEAD_RETENTION_DAYS": "180",
+  },
+  "d1_databases": [
+    {
+      "binding": "LEADS_DB",
+      "database_name": "nsp-leads",
+      // Placeholder: replace with the id printed by `wrangler d1 create nsp-leads` before the first remote deploy.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations",
+    },
+  ],
+  // Approximate per-location limit: 5 submissions per minute per hashed client IP.
+  "ratelimits": [
+    {
+      "name": "LEAD_RATE_LIMITER",
+      "namespace_id": "1001",
+      "simple": { "limit": 5, "period": 60 },
+    },
+  ],
+  // Daily 03:00 UTC: retry failed notifications and delete leads older than LEAD_RETENTION_DAYS.
+  "triggers": { "crons": ["0 3 * * *"] },
+
+  "env": {
+    // Local development only (`pnpm --filter @nsp/lead-api dev`): leads are stored in the
+    // local D1 database and logged; no Turnstile, nobody is notified. Never deploy this env.
+    "development": {
+      "vars": {
+        "LEAD_API_MODE": "development",
+        "ALLOWED_ORIGINS": "http://localhost:4321,http://127.0.0.1:4321,http://localhost:8787,http://127.0.0.1:8790",
+        "LEAD_RETENTION_DAYS": "180",
+      },
+      "d1_databases": [
+        {
+          "binding": "LEADS_DB",
+          "database_name": "nsp-leads",
+          "database_id": "00000000-0000-0000-0000-000000000000",
+          "migrations_dir": "migrations",
+        },
+      ],
+      "ratelimits": [
+        {
+          "name": "LEAD_RATE_LIMITER",
+          "namespace_id": "1002",
+          "simple": { "limit": 5, "period": 60 },
+        },
+      ],
+    },
+  },
+}

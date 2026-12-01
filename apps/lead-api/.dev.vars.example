@@ -1,0 +1,15 @@
+# Local secrets for `wrangler dev` (copy to .dev.vars – never commit .dev.vars).
+# Local development (`pnpm dev` = wrangler dev --env development) needs none of these:
+# leads are stored in the local D1 database and only logged, nobody is notified.
+
+# Required when LEAD_API_MODE=production:
+# Cloudflare Turnstile secret key. Test key that always passes: 1x0000000000000000000000000000000AA
+TURNSTILE_SECRET_KEY=
+# Resend API key used to send the notification e-mail.
+RESEND_API_KEY=
+# Recipient(s) of new inquiries, comma separated.
+LEAD_NOTIFY_TO=
+# Verified sender address in Resend, e.g. "Website <anfragen@example.de>".
+LEAD_MAIL_FROM=
+# Random secret (32+ characters) used to hash client IPs for rate limiting.
+IP_HASH_SALT=

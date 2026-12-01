@@ -1,0 +1,43 @@
+{
+  "name": "nuernberg-seo-platform",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @nsp/web dev",
+    "dev:studio": "pnpm --filter @nsp/studio dev",
+    "dev:lead-api": "pnpm --filter @nsp/lead-api dev",
+    "build": "pnpm --filter @nsp/web build",
+    "build:fixtures": "pnpm --filter @nsp/web build:fixtures",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "pnpm --filter @nsp/web test:e2e",
+    "check:output": "pnpm --filter @nsp/web check:output",
+    "verify": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test && pnpm build:fixtures && pnpm check:output",
+    "test:coverage": "vitest run --coverage",
+    "test:mutation": "pnpm -r --no-bail --if-present --workspace-concurrency=1 test:mutation",
+    "test:e2e:smoke": "pnpm --filter @nsp/web test:e2e:smoke"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/vitest-runner": "^10.1.1",
+    "@types/node": "^24.10.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}

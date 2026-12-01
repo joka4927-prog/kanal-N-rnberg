@@ -1,0 +1,227 @@
+/**
+ * Seeds the editorial demo content (German) into the Sanity dataset.
+ *
+ *   pnpm --filter @nsp/studio seed            # create missing documents, keep existing ones
+ *   SEED_UPDATE=1 pnpm --filter @nsp/studio seed   # also overwrite seeded fields of existing documents
+ *
+ * Idempotent: documents are matched by type + slug (landing pages by city,
+ * authors by name, singletons by fixed id). Ordinary documents get
+ * Sanity-generated ids; references are resolved from the ids Sanity returns.
+ * Everything is published directly; the `status` field carries the workflow
+ * (demo content is "in_review" or "draft", never "approved").
+ *
+ * Never put form submissions or other personal data into this dataset – it is public.
+ */
+import { getCliClient } from 'sanity/cli'
+import { author, categories, posts } from './seed/blog'
+import { cityMediaBySlug } from './seed/cityMedia'
+import { importCityMedia } from './seed/cityMediaImport'
+import { districtsBySlug } from './seed/districts'
+import { cities, regions } from './seed/geography'
+import { landingPages } from './seed/landingPages'
+import { pages } from './seed/pages'
+import { ref, singleRef } from './seed/pt'
+import { services } from './seed/services'
+import { FEATURED_CITY_SLUGS, homePage, siteSettings } from './seed/settings'
+
+const client = getCliClient({ apiVersion: '2025-02-19' })
+const UPDATE = process.env.SEED_UPDATE === '1'
+
+type Fields = Record<string, unknown>
+const stats = { created: 0, updated: 0, skipped: 0 }
+
+async function upsert(type: string, lookup: string, params: Record<string, unknown>, fields: Fields): Promise<string> {
+  const existing = await client.fetch<string | null>(`*[_type == $type && ${lookup}][0]._id`, { type, ...params })
+  if (existing) {
+    if (UPDATE) {
+      await client.patch(existing).set(fields).commit()
+      stats.updated++
+    } else stats.skipped++
+    return existing
+  }
+  const created = await client.create({ _type: type, ...fields })
+  stats.created++
+  return created._id
+}
+
+const bySlug = (type: string, slug: string, fields: Fields) =>
+  upsert(type, 'slug.current == $slug', { slug }, { slug: { _type: 'slug', current: slug }, ...fields })
+
+function need(map: Map<string, string>, slug: string, what: string): string {
+  const id = map.get(slug)
+  if (!id) throw new Error(`Unbekannte Referenz: ${what} „${slug}“`)
+  return id
+}
+
+async function main() {
+  console.log(`Seeding ${client.config().projectId}/${client.config().dataset}${UPDATE ? ' (update mode)' : ''} …`)
+
+  // Blog taxonomy
+  const authorId = await upsert('author', 'name == $name', { name: author.name }, author)
+  const categoryIds = new Map<string, string>()
+  for (const c of categories)
+    categoryIds.set(c.slug, await bySlug('blogCategory', c.slug, { title: c.title, description: c.description, order: c.order }))
+
+  // Services (relations in a second pass)
+  const serviceIds = new Map<string, string>()
+  for (const s of services) {
+    const { slug, related: _related, ...fields } = s
+    serviceIds.set(slug, await bySlug('service', slug, fields))
+  }
+  for (const s of services) {
+    const id = need(serviceIds, s.slug, 'Leistung')
+    const existing = await client.fetch<number>('coalesce(count(*[_id == $id][0].relatedServices), 0)', { id })
+    if (UPDATE || existing === 0)
+      await client
+        .patch(id)
+        .set({ relatedServices: s.related.map((slug) => ref(need(serviceIds, slug, 'Leistung'))) })
+        .commit()
+  }
+  const coreServiceIds = services.filter((s) => !s.isEmergency).map((s) => need(serviceIds, s.slug, 'Leistung'))
+
+  // Regions and cities
+  const regionIds = new Map<string, string>()
+  for (const r of regions)
+    regionIds.set(r.slug, await bySlug('region', r.slug, { name: r.name, description: r.description, order: r.order, status: 'approved' }))
+
+  const cityIds = new Map<string, string>()
+  for (const c of cities)
+    cityIds.set(
+      c.slug,
+      await bySlug('city', c.slug, {
+        name: c.name,
+        state: 'Bayern',
+        district: c.district,
+        region: singleRef(need(regionIds, c.regionSlug, 'Region')),
+        location: { _type: 'geopoint', lat: c.lat, lng: c.lng },
+        postalCodes: c.postalCodes,
+        postalCodesVerified: false,
+        coverage: 'unverified',
+        rolloutPhase: c.rolloutPhase,
+        isPrimary: c.isPrimary ?? false,
+        services: coreServiceIds.map((id) => ref(id)),
+      }),
+    )
+  for (const c of cities) {
+    const id = need(cityIds, c.slug, 'Ort')
+    const existing = await client.fetch<number>('coalesce(count(*[_id == $id][0].nearbyCities), 0)', { id })
+    if (UPDATE || existing === 0)
+      await client
+        .patch(id)
+        .set({ nearbyCities: c.nearby.map((slug) => ref(need(cityIds, slug, 'Ort'))) })
+        .commit()
+  }
+  // Stadt-/Ortsteile as separate documents ("Stadtteile im Detail"); created for places that have none yet
+  const KIND = { Stadtteile: 'stadtteil', Ortsteile: 'ortsteil', Gemeindeteile: 'gemeindeteil' } as const
+  for (const [slug, d] of Object.entries(districtsBySlug)) {
+    const cityId = need(cityIds, slug, 'Ort')
+    const existing = await client.fetch<number>('count(*[_type == "district" && city._ref == $cityId])', { cityId })
+    if (existing > 0) {
+      stats.skipped++
+      continue
+    }
+    const tx = client.transaction()
+    let order = 0
+    for (const group of d.groups)
+      for (const name of group.districts)
+        tx.create({
+          _type: 'district',
+          name,
+          city: singleRef(cityId),
+          kind: d.statistical ? 'statistischer_bezirk' : KIND[d.label],
+          ...(group.name ? { group: group.name } : {}),
+          order: order++,
+          source: d.source,
+        })
+    await tx.commit()
+    stats.created += order
+  }
+  for (const r of regions)
+    if (r.primaryCitySlug)
+      await client
+        .patch(need(regionIds, r.slug, 'Region'))
+        .set({ primaryCity: singleRef(need(cityIds, r.primaryCitySlug, 'Ort')) })
+        .commit()
+
+  // Blog posts
+  const postIds = new Map<string, string>()
+  for (const post of posts)
+    postIds.set(
+      post.slug,
+      await bySlug('blogPost', post.slug, {
+        title: post.title,
+        excerpt: post.excerpt,
+        category: singleRef(need(categoryIds, post.categorySlug, 'Kategorie')),
+        author: singleRef(authorId),
+        body: post.body,
+        relatedServices: post.serviceSlugs.map((slug) => ref(need(serviceIds, slug, 'Leistung'))),
+        relatedCities: post.citySlugs.map((slug) => ref(need(cityIds, slug, 'Ort'))),
+        seoTitle: post.seoTitle,
+        metaDescription: post.metaDescription,
+        status: 'in_review',
+        publishedAt: post.publishedAt,
+      }),
+    )
+
+  // City landing pages (matched by city reference)
+  for (const lp of landingPages) {
+    const cityId = need(cityIds, lp.citySlug, 'Ort')
+    await upsert(
+      'cityLandingPage',
+      'city._ref == $cityId',
+      { cityId },
+      {
+        city: singleRef(cityId),
+        h1: lp.h1,
+        seoTitle: lp.seoTitle,
+        metaDescription: lp.metaDescription,
+        intro: lp.intro,
+        localServiceInfo: lp.localServiceInfo,
+        sections: lp.sections,
+        faqs: lp.faqs,
+        services: lp.serviceSlugs.map((slug) => ref(need(serviceIds, slug, 'Leistung'))),
+        relatedPosts: lp.postSlugs.map((slug) => ref(need(postIds, slug, 'Beitrag'))),
+        nearbyCities: lp.nearbySlugs.map((slug) => ref(need(cityIds, slug, 'Ort'))),
+        status: lp.status,
+        indexingAllowed: false,
+        reviewNotes: lp.reviewNotes,
+      },
+    )
+  }
+
+  // Town photos (Wikimedia Commons, credited) and official population; existing values are kept
+  const media = await importCityMedia(client, cityMediaBySlug, cityIds, UPDATE)
+  stats.updated += media.photos + media.populations
+
+  // Static pages
+  for (const page of pages)
+    await bySlug('page', page.slug, {
+      title: page.title,
+      kind: page.kind,
+      intro: page.intro,
+      body: page.body,
+      seoTitle: page.seoTitle,
+      metaDescription: page.metaDescription,
+      legalReviewCompleted: false,
+      status: 'in_review',
+    })
+
+  // Singletons
+  const settingsExists = await client.fetch<number>('count(*[_id == "siteSettings"])')
+  if (!settingsExists || UPDATE) await client.createOrReplace(siteSettings)
+  const featured = [
+    'abfluss-verstopft-was-koennen-sie-selbst-tun',
+    'was-kostet-eine-professionelle-rohrreinigung',
+    'wann-ist-eine-kanalinspektion-sinnvoll',
+  ].map((slug) => need(postIds, slug, 'Beitrag'))
+  const homeExists = await client.fetch<number>('count(*[_id == "homePage"])')
+  const featuredCities = FEATURED_CITY_SLUGS.map((slug) => need(cityIds, slug, 'Ort'))
+  if (!homeExists || UPDATE) await client.createOrReplace(homePage(featured, featuredCities))
+
+  console.log(`Fertig: ${stats.created} angelegt, ${stats.updated} aktualisiert, ${stats.skipped} übersprungen.`)
+}
+
+main().catch((error: unknown) => {
+  console.error(error)
+  process.exitCode = 1
+})

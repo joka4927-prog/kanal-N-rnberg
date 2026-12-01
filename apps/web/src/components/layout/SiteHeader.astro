@@ -1,0 +1,134 @@
+---
+import { primaryNavigation, type SiteModel } from '@nsp/domain'
+import Icon from '../ui/Icon.astro'
+import Logo from '../ui/Logo.astro'
+import { phoneView } from '../../lib/view'
+
+interface Props {
+  site: SiteModel
+  currentPath: string
+}
+const { site, currentPath } = Astro.props
+const nav = primaryNavigation(site)
+const phone = phoneView(site)
+const isActive = (href: string) => currentPath === href || (href !== '/' && currentPath.startsWith(href))
+---
+
+<a href="#inhalt" class="sr-only-focusable fixed top-2 left-2 z-[60] rounded-md bg-orange px-4 py-2 font-semibold text-navy no-underline">
+  Zum Inhalt springen
+</a>
+
+<div class="hidden bg-navy-950 text-sm text-white/80 md:block">
+  <div class="container-page flex h-10 items-center justify-between gap-6">
+    <p class="truncate">Rohr-, Abfluss- und Kanalreinigung für Nürnberg und Umgebung</p>
+    <div class="flex shrink-0 items-center gap-5">
+      <a href={phone.href} class="inline-flex items-center gap-1.5 text-white no-underline hover:text-orange">
+        <Icon name="phone" class="size-4" />
+        <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<header class="sticky top-0 z-50 border-b border-line bg-surface" data-site-header>
+  <div class="container-page flex h-[4.5rem] items-center justify-between gap-6">
+    <a href="/" class="shrink-0 no-underline">
+      <Logo brand={site.brand} />
+      <span class="sr-only"> – zur Startseite</span>
+    </a>
+
+    <nav aria-label="Hauptnavigation" class="hidden lg:block">
+      <ul class="flex items-center gap-1">
+        {nav.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              aria-current={currentPath === item.href ? 'page' : undefined}
+              class:list={[
+                'relative block rounded-md px-3.5 py-2 text-[0.98rem] font-medium no-underline transition-colors',
+                isActive(item.href)
+                  ? 'text-navy after:absolute after:inset-x-3.5 after:-bottom-[1.05rem] after:h-0.5 after:bg-orange'
+                  : 'text-ink/80 hover:bg-canvas hover:text-navy',
+              ]}
+            >
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <a href={phone.href} class="btn btn-primary hidden sm:inline-flex">
+        <Icon name="phone" class="size-[1.15rem]" />
+        <span>Jetzt anrufen</span>
+      </a>
+      <button
+        type="button"
+        class="inline-flex size-11 items-center justify-center rounded-lg border border-line text-navy lg:hidden"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        data-menu-toggle
+      >
+        <Icon name="menu" class="size-6" data-icon-open />
+        <Icon name="close" class="hidden size-6" data-icon-close />
+        <span class="sr-only" data-menu-label>
+          Menü öffnen
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-nav" class="hidden border-t border-line bg-surface lg:hidden" data-mobile-nav>
+    <nav aria-label="Mobile Navigation" class="container-page py-4">
+      <ul class="divide-y divide-line">
+        {nav.map((item) => (
+          <li>
+            <a
+              href={item.href}
+              aria-current={currentPath === item.href ? 'page' : undefined}
+              class="flex items-center justify-between py-3.5 text-lg font-medium text-navy no-underline"
+            >
+              {item.label}
+              <Icon name="chevron-right" class="size-5 text-teal" />
+            </a>
+          </li>
+        ))}
+      </ul>
+      <div class="mt-4 grid gap-2 pb-2">
+        <a href={phone.href} class="btn btn-primary w-full">
+          <Icon name="phone" class="size-5" />
+          <span>Jetzt anrufen{phone.isPlaceholder ? '' : `: ${phone.display}`}</span>
+        </a>
+        <a href="/kontakt/#rueckruf" class="btn btn-secondary w-full">
+          <Icon name="callback" class="size-5" />
+          Rückruf anfordern
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>('[data-menu-toggle]')
+  const panel = document.querySelector<HTMLElement>('[data-mobile-nav]')
+  if (toggle && panel) {
+    const label = toggle.querySelector('[data-menu-label]')
+    const setOpen = (open: boolean) => {
+      toggle.setAttribute('aria-expanded', String(open))
+      panel.classList.toggle('hidden', !open)
+      toggle.querySelector('[data-icon-open]')?.classList.toggle('hidden', open)
+      toggle.querySelector('[data-icon-close]')?.classList.toggle('hidden', !open)
+      if (label) label.textContent = open ? 'Menü schließen' : 'Menü öffnen'
+      if (open) panel.querySelector<HTMLElement>('a')?.focus()
+    }
+    toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'))
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        setOpen(false)
+        toggle.focus()
+      }
+    })
+    window.matchMedia('(min-width: 64rem)').addEventListener('change', (e) => e.matches && setOpen(false))
+  }
+</script>

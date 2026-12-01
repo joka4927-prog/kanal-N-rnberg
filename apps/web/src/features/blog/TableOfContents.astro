@@ -1,0 +1,25 @@
+---
+import type { TocEntry } from '../../lib/headings'
+
+interface Props {
+  entries: TocEntry[]
+}
+const { entries } = Astro.props
+---
+
+{entries.length >= 3 && (
+  <nav aria-labelledby="toc-heading" class="rounded-(--radius-card) border border-line bg-surface p-5">
+    <p id="toc-heading" class="eyebrow">
+      Inhalt
+    </p>
+    <ol class="mt-3 space-y-1.5 text-[0.95rem]">
+      {entries.map((entry) => (
+        <li class:list={[entry.level === 3 && 'pl-4']}>
+          <a href={`#${entry.id}`} class="text-ink/85 no-underline hover:text-teal-700 hover:underline">
+            {entry.text}
+          </a>
+        </li>
+      ))}
+    </ol>
+  </nav>
+)}

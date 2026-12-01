@@ -1,0 +1,36 @@
+import { expect, test } from '@playwright/test'
+
+test('9 · mobile navigation is usable', async ({ page }) => {
+  await page.goto('/')
+  const toggle = page.locator('[data-menu-toggle]')
+  await expect(toggle).toBeVisible()
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+  await expect(page.getByRole('navigation', { name: 'Mobile Navigation' })).toBeHidden()
+
+  await toggle.click()
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true')
+  const menu = page.getByRole('navigation', { name: 'Mobile Navigation' })
+  await expect(menu).toBeVisible()
+
+  await page.keyboard.press('Escape')
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false')
+  await expect(toggle).toBeFocused()
+
+  await toggle.click()
+  await menu.getByRole('link', { name: 'Einsatzgebiete' }).click()
+  await expect(page).toHaveURL('/einsatzgebiete/')
+  await expect(page.locator('h1')).toHaveText('Rohrreinigung in Nürnberg und Umgebung')
+})
+
+test('mobile call bar and no horizontal overflow', { tag: '@smoke' }, async ({ page }) => {
+  for (const path of ['/', '/rohrreinigung-fuerth/', '/ratgeber/', '/kontakt/']) {
+    await page.goto(path)
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+    expect(overflow, path).toBeLessThanOrEqual(0)
+  }
+  const bar = page.locator('[data-mobile-call-bar]')
+  await expect(bar).toBeVisible()
+  await expect(bar.getByRole('link', { name: 'Anrufen' })).toHaveAttribute('href', 'tel:+499110000000')
+  const box = await bar.getByRole('link', { name: 'Anrufen' }).boundingBox()
+  expect(box?.height ?? 0).toBeGreaterThanOrEqual(44)
+})

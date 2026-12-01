@@ -1,0 +1,85 @@
+# Quality gate: type checks, lint, format, unit/integration tests, deterministic
+# fixture build, SEO/output checks and Playwright end-to-end tests.
+# Uses no secrets. Also called by deploy.yml (workflow_call) before every deployment.
+# NOTE: not yet executed on GitHub – verify on the first push.
+name: CI
+
+on:
+  pull_request:
+  # Pushes to main run these checks through deploy.yml (workflow_call), so they are not duplicated here.
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  # Cancel superseded runs of the same pull request; every other run gets its own group.
+  group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Typecheck, lint, tests, build, E2E
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up pnpm (version from package.json "packageManager")
+        uses: pnpm/action-setup@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Type check
+        run: pnpm typecheck
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Format check
+        run: pnpm format:check
+
+      - name: Unit and integration tests with coverage (Vitest)
+        run: pnpm test:coverage
+
+      - name: Build from deterministic fixtures (production rules, never deployed)
+        run: pnpm build:fixtures
+
+      - name: Output checks (H1, titles, canonicals, robots/sitemap, internal links, JSON-LD)
+        run: pnpm --filter @nsp/web run check:output dist-fixtures
+
+      - name: Install Playwright Chromium
+        run: pnpm --filter @nsp/web exec playwright install --with-deps chromium
+
+      - name: End-to-end tests (Playwright)
+        run: pnpm test:e2e
+
+      - name: Upload Playwright report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-report
+          path: apps/web/playwright-report/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Upload build reports
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-reports-ci
+          path: apps/web/.reports/
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 14

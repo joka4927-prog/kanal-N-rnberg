@@ -1,0 +1,22 @@
+---
+interface Props {
+  eyebrow?: string
+  title: string
+  intro?: string
+  id?: string
+  level?: 'h2' | 'h3'
+  align?: 'left' | 'center'
+  tone?: 'light' | 'dark'
+  class?: string
+}
+const { eyebrow, title, intro, id, level = 'h2', align = 'left', tone = 'light', class: className } = Astro.props
+const Tag = level
+---
+
+<div class:list={['max-w-3xl', align === 'center' && 'mx-auto text-center', className]} data-reveal>
+  {eyebrow && <p class:list={['eyebrow mb-3', tone === 'dark' && 'eyebrow-light']}>{eyebrow}</p>}
+  <Tag id={id} class:list={['text-[1.9rem] sm:text-[2.35rem]', tone === 'dark' && 'text-white']}>
+    {title}
+  </Tag>
+  {intro && <p class:list={['mt-4 text-lg leading-relaxed', tone === 'dark' ? 'text-white/75' : 'text-muted']}>{intro}</p>}
+</div>

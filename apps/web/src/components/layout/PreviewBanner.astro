@@ -1,0 +1,22 @@
+---
+import type { PublicationStatus, SiteModel } from '@nsp/domain'
+import { statusLabel } from '../../lib/view'
+
+/** Visible in development/preview builds only. Production never renders it. */
+interface Props {
+  site: SiteModel
+  status?: PublicationStatus
+}
+const { site, status } = Astro.props
+const missingIdentity = site.identity.issues.filter((i) => i.severity === 'error').length
+---
+
+{site.env !== 'production' && (
+  <div class="bg-warn-bg text-sm text-warn" role="note" data-preview-banner>
+    <div class="container-page flex flex-wrap items-center gap-x-4 gap-y-1 py-2">
+      <strong class="font-semibold">Vorschau ({site.env === 'preview' ? 'Staging' : 'Entwicklung'}) – nicht indexiert.</strong>
+      {status && <span>Status dieser Seite: {statusLabel(status)}.</span>}
+      {missingIdentity > 0 && <span>{missingIdentity} Pflichtangaben in den Firmendaten fehlen noch (Platzhalter sind markiert).</span>}
+    </div>
+  </div>
+)}

@@ -1,0 +1,254 @@
+---
+import { LEAD_FIELD_MESSAGES, LEAD_LIMITS, LEAD_SERVICE_OPTIONS } from '@nsp/contracts/lead-fields'
+import type { SiteModel } from '@nsp/domain'
+import Icon from '../../components/ui/Icon.astro'
+import { leadFormConfig, phoneView } from '../../lib/view'
+
+/**
+ * Callback form. Sends JSON to the lead API (apps/lead-api). Without a
+ * configured endpoint it is shown as "not yet active" and cannot be submitted –
+ * it never pretends to send or store data.
+ */
+interface Props {
+  site: SiteModel
+  /** Pre-fills "Ort / PLZ" on location pages. */
+  defaultLocation?: string
+  id?: string
+}
+const { site, defaultLocation = '', id = 'rueckruf' } = Astro.props
+const config = leadFormConfig()
+const active = Boolean(config.endpoint)
+const phone = phoneView(site)
+const privacyHref = site.pageHref('datenschutz') ?? '/datenschutz/'
+const field =
+  'mt-1.5 block min-h-12 w-full rounded-lg border border-line-strong bg-surface px-3.5 text-base text-ink placeholder:text-muted/70 focus:border-teal aria-[invalid=true]:border-danger disabled:cursor-not-allowed disabled:bg-canvas'
+const label = 'block text-[0.95rem] font-semibold text-navy'
+const error = 'mt-1.5 hidden text-sm font-medium text-danger'
+---
+
+<form
+  id={id}
+  class="card relative scroll-mt-28 p-6 shadow-(--shadow-card) sm:p-8"
+  novalidate
+  data-lead-form
+  data-endpoint={config.endpoint}
+  data-turnstile-sitekey={config.turnstileSiteKey}
+  aria-labelledby={`${id}-title`}
+>
+  <div class="flex items-start gap-3">
+    <span class="inline-flex size-11 shrink-0 items-center justify-center rounded-lg bg-orange-50 text-orange-600">
+      <Icon name="callback" class="size-6" />
+    </span>
+    <div>
+      <h2 id={`${id}-title`} class="text-2xl">
+        Rückruf anfordern
+      </h2>
+      <p class="mt-1 text-[0.95rem] text-muted">
+        Beschreiben Sie kurz das Problem. Wir melden uns telefonisch, um Einsatzort, Vorgehen und Kosten zu besprechen.
+      </p>
+    </div>
+  </div>
+
+  {!active && (
+    <p class="mt-5 flex gap-2.5 rounded-lg border border-warn/30 bg-warn-bg p-4 text-sm text-warn" data-form-inactive>
+      <Icon name="info" class="mt-0.5 size-5 shrink-0" />
+      <span>
+        Das Rückrufformular ist noch nicht freigeschaltet und versendet keine Daten. Bitte rufen Sie uns an
+        {phone.isPlaceholder ? (
+          '.'
+        ) : (
+          <>
+            {' '}
+            unter <a href={phone.href}>{phone.display}</a>.
+          </>
+        )}
+      </span>
+    </p>
+  )}
+
+  <div
+    class="mt-5 hidden rounded-lg border border-danger/30 bg-danger-bg p-4 text-sm text-danger"
+    role="alert"
+    tabindex="-1"
+    data-form-error
+  ></div>
+
+  <fieldset class="mt-6 grid gap-5 sm:grid-cols-2" disabled={!active}>
+    <legend class="sr-only">Ihre Angaben</legend>
+    <div>
+      <label for={`${id}-name`} class={label}>
+        Name{' '}
+        <span class="text-danger" aria-hidden="true">
+          *
+        </span>
+      </label>
+      <input
+        id={`${id}-name`}
+        name="name"
+        type="text"
+        autocomplete="name"
+        required
+        minlength={LEAD_LIMITS.name.min}
+        maxlength={LEAD_LIMITS.name.max}
+        class={field}
+        aria-describedby={`${id}-name-error`}
+      />
+      <p id={`${id}-name-error`} class={error} data-error-for="name">
+        {LEAD_FIELD_MESSAGES.name}
+      </p>
+    </div>
+    <div>
+      <label for={`${id}-phone`} class={label}>
+        Telefon{' '}
+        <span class="text-danger" aria-hidden="true">
+          *
+        </span>
+      </label>
+      <input
+        id={`${id}-phone`}
+        name="phone"
+        type="tel"
+        autocomplete="tel"
+        inputmode="tel"
+        required
+        maxlength={LEAD_LIMITS.phone.max}
+        class={field}
+        aria-describedby={`${id}-phone-error`}
+      />
+      <p id={`${id}-phone-error`} class={error} data-error-for="phone">
+        {LEAD_FIELD_MESSAGES.phone}
+      </p>
+    </div>
+    <div>
+      <label for={`${id}-email`} class={label}>
+        E-Mail <span class="font-normal text-muted">(optional)</span>
+      </label>
+      <input
+        id={`${id}-email`}
+        name="email"
+        type="email"
+        autocomplete="email"
+        maxlength={LEAD_LIMITS.email.max}
+        class={field}
+        aria-describedby={`${id}-email-error`}
+      />
+      <p id={`${id}-email-error`} class={error} data-error-for="email">
+        {LEAD_FIELD_MESSAGES.email}
+      </p>
+    </div>
+    <div>
+      <label for={`${id}-location`} class={label}>
+        Ort oder PLZ des Einsatzortes{' '}
+        <span class="text-danger" aria-hidden="true">
+          *
+        </span>
+      </label>
+      <input
+        id={`${id}-location`}
+        name="location"
+        type="text"
+        autocomplete="postal-code"
+        required
+        maxlength={LEAD_LIMITS.location.max}
+        value={defaultLocation}
+        class={field}
+        aria-describedby={`${id}-location-error`}
+      />
+      <p id={`${id}-location-error`} class={error} data-error-for="location">
+        {LEAD_FIELD_MESSAGES.location}
+      </p>
+    </div>
+    <div class="sm:col-span-2">
+      <label for={`${id}-service`} class={label}>
+        Worum geht es?{' '}
+        <span class="text-danger" aria-hidden="true">
+          *
+        </span>
+      </label>
+      <select id={`${id}-service`} name="service" required class={field} aria-describedby={`${id}-service-error`}>
+        <option value="">Bitte auswählen</option>
+        {LEAD_SERVICE_OPTIONS.map((option) => (
+          <option value={option.value}>{option.label}</option>
+        ))}
+      </select>
+      <p id={`${id}-service-error`} class={error} data-error-for="service">
+        {LEAD_FIELD_MESSAGES.service}
+      </p>
+    </div>
+    <div class="sm:col-span-2">
+      <label for={`${id}-message`} class={label}>
+        Kurze Beschreibung <span class="font-normal text-muted">(optional)</span>
+      </label>
+      <textarea
+        id={`${id}-message`}
+        name="message"
+        rows="4"
+        maxlength={LEAD_LIMITS.message.max}
+        class:list={[field, 'py-3']}
+        placeholder="z. B. Küchenabfluss läuft seit gestern langsam ab, Erdgeschoss"
+        aria-describedby={`${id}-message-error ${id}-message-count`}
+        data-count-target={`${id}-message-count`}
+      ></textarea>
+      <p id={`${id}-message-count`} class="mt-1.5 text-right text-xs text-muted" data-char-count data-max={LEAD_LIMITS.message.max}>
+        0 / {LEAD_LIMITS.message.max} Zeichen
+      </p>
+      <p id={`${id}-message-error`} class={error} data-error-for="message">
+        {LEAD_FIELD_MESSAGES.message}
+      </p>
+    </div>
+    <div class="hidden" aria-hidden="true">
+      <label for={`${id}-website`}>Website (bitte leer lassen)</label>
+      <input id={`${id}-website`} name="website" type="text" tabindex="-1" autocomplete="off" />
+    </div>
+    <div class="sm:col-span-2">
+      <label class="flex items-start gap-3 text-[0.95rem]">
+        <input
+          type="checkbox"
+          name="privacyAccepted"
+          required
+          class="mt-1 size-5 shrink-0 accent-teal"
+          aria-describedby={`${id}-privacy-error`}
+        />
+        <span>
+          Ich habe die <a href={privacyHref}>Datenschutzhinweise</a> gelesen. Meine Angaben werden nur zur Bearbeitung dieser Anfrage
+          verwendet.{' '}
+          <span class="text-danger" aria-hidden="true">
+            *
+          </span>
+        </span>
+      </label>
+      <p id={`${id}-privacy-error`} class={error} data-error-for="privacyAccepted">
+        {LEAD_FIELD_MESSAGES.privacyAccepted}
+      </p>
+    </div>
+    {config.turnstileSiteKey && <div class="sm:col-span-2" data-turnstile-container />}
+    <div class="flex flex-col gap-3 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
+      <p class="text-sm text-muted">
+        <span class="text-danger" aria-hidden="true">
+          *
+        </span>{' '}
+        Pflichtfeld
+      </p>
+      <button type="submit" class="btn btn-primary disabled:cursor-not-allowed disabled:opacity-60" data-submit>
+        <span data-submit-label>Rückruf anfordern</span>
+      </button>
+    </div>
+  </fieldset>
+
+  <div class="mt-6 hidden rounded-lg border border-success/30 bg-success-bg p-5 text-success" role="status" tabindex="-1" data-form-success>
+    <p class="flex items-center gap-2 font-semibold">
+      <Icon name="check" class="size-5" /> Vielen Dank, Ihre Anfrage ist eingegangen.
+    </p>
+    <p class="mt-1 text-sm" data-success-detail>
+      Wir melden uns telefonisch bei Ihnen.
+    </p>
+  </div>
+  <noscript>
+    <p class="mt-4 text-sm text-muted">Zum Absenden wird JavaScript benötigt. Alternativ erreichen Sie uns telefonisch.</p>
+  </noscript>
+</form>
+
+<script>
+  import { initLeadForms } from './lead-form'
+  initLeadForms()
+</script>

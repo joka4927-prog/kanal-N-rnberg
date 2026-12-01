@@ -1,0 +1,32 @@
+---
+import type { BlogPost, SiteModel } from '@nsp/domain'
+import BlogCard from './BlogCard.astro'
+
+interface Props {
+  site: SiteModel
+  posts: BlogPost[]
+  heading: string
+  id?: string
+}
+const { site, posts, heading, id = 'ratgeber-heading' } = Astro.props
+---
+
+{posts.length > 0 && (
+  <section aria-labelledby={id}>
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <h2 id={id} class="text-2xl sm:text-[1.75rem]">
+        {heading}
+      </h2>
+      {site.registry.has('/ratgeber/') && (
+        <a href="/ratgeber/" class="font-semibold">
+          Alle Ratgeber-Beiträge
+        </a>
+      )}
+    </div>
+    <div class="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-reveal-group>
+      {posts.map((post) => (
+        <BlogCard site={site} post={post} />
+      ))}
+    </div>
+  </section>
+)}

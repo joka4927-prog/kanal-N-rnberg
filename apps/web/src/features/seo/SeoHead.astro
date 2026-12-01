@@ -1,0 +1,43 @@
+---
+import { buildPageTitle, canonicalUrl, robotsDirective, serializeJsonLd, type ImageAsset, type SiteModel } from '@nsp/domain'
+
+/**
+ * Head metadata for every page. Indexability comes from the route registry,
+ * so a page can only be "index" if the domain model allowed it.
+ */
+interface Props {
+  site: SiteModel
+  path: string
+  title: string
+  description: string
+  image?: ImageAsset
+  type?: 'website' | 'article'
+  jsonLd?: (Record<string, unknown> | null | undefined)[]
+  /** Pages outside the registry (404) are never indexable. */
+  forceNoindex?: boolean
+}
+
+const { site, path, title, description, image, type = 'website', jsonLd = [], forceNoindex = false } = Astro.props
+const indexable = !forceNoindex && site.isIndexable(path)
+const fullTitle = buildPageTitle(title, site.brand)
+const canonical = canonicalUrl(site.siteUrl, path)
+const ogImage = image?.rightsConfirmed ? `${image.url}${image.url.includes('?') ? '&' : '?'}w=1200&h=630&fit=crop` : undefined
+const structured = jsonLd.filter((d): d is Record<string, unknown> => Boolean(d))
+---
+
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+<meta name="robots" content={robotsDirective(indexable)} />
+{!forceNoindex && <link rel="canonical" href={canonical} />}
+<meta property="og:type" content={type} />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:site_name" content={site.brand} />
+{ogImage && <meta property="og:image" content={ogImage} />}
+{ogImage && <meta property="og:image:alt" content={image?.alt} />}
+<meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
+{structured.map((data) => (
+  <script type="application/ld+json" set:html={serializeJsonLd(data)} />
+))}

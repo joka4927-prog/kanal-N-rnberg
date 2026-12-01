@@ -1,0 +1,44 @@
+---
+import type { Service, SiteModel } from '@nsp/domain'
+import ServiceCard from './ServiceCard.astro'
+
+/**
+ * Service cards for all published services. The emergency card only appears when the
+ * emergency page exists in this build (confirmed in production, marked in preview).
+ */
+interface Props {
+  site: SiteModel
+  services?: Service[]
+  /** Place name for headings on location pages, e.g. "in Fürth". */
+  placeSuffix?: string
+  includeEmergency?: boolean
+  headingLevel?: 'h2' | 'h3'
+}
+const { site, services = site.services, placeSuffix, includeEmergency = true, headingLevel = 'h3' } = Astro.props
+const emergency = includeEmergency ? site.emergencyService : undefined
+const emergencyPending = site.env !== 'production' && !site.content.settings.emergencyServiceConfirmed
+---
+
+<div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-reveal-group>
+  {services.map((service, index) => (
+    <ServiceCard
+      href={site.serviceHref(service.id) as string}
+      title={placeSuffix ? `${service.shortTitle} ${placeSuffix}` : service.shortTitle}
+      summary={service.summary}
+      icon={service.icon}
+      index={index}
+      headingLevel={headingLevel}
+    />
+  ))}
+  {emergency && (
+    <ServiceCard
+      href={site.serviceHref(emergency.id) as string}
+      title={placeSuffix ? `${emergency.shortTitle} ${placeSuffix}` : emergency.shortTitle}
+      summary={emergency.summary}
+      icon="alert"
+      variant="emergency"
+      headingLevel={headingLevel}
+      badge={emergencyPending ? 'Verfügbarkeit wird geprüft' : undefined}
+    />
+  )}
+</div>

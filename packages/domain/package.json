@@ -1,0 +1,14 @@
+{
+  "name": "@nsp/domain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pure domain logic: geography, publication policy, content quality, routing, internal linking, SEO metadata. No framework or CMS imports.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test:mutation": "stryker run"
+  }
+}

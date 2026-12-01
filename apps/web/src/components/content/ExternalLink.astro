@@ -1,0 +1,15 @@
+---
+import type { Mark } from 'astro-portabletext/types'
+
+const { node } = Astro.props as { node: Mark<{ href?: string }> }
+const href = node.markDef.href ?? ''
+const external = /^https?:/i.test(href)
+---
+
+{href ? (
+  <a href={href} rel={external ? 'noopener noreferrer' : undefined}>
+    <slot />
+  </a>
+) : (
+  <slot />
+)}

@@ -1,0 +1,24 @@
+{
+  "name": "@nsp/lead-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker that accepts, validates, stores and forwards customer inquiries.",
+  "scripts": {
+    "dev": "wrangler dev --env development --port 8788",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.test.json",
+    "db:migrate:local": "wrangler d1 migrations apply LEADS_DB --local --env development",
+    "db:migrate:remote": "wrangler d1 migrations apply LEADS_DB --remote",
+    "test:mutation": "stryker run"
+  },
+  "dependencies": {
+    "@nsp/contracts": "workspace:*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "~6.0.3",
+    "wrangler": "^4.169.1"
+  }
+}

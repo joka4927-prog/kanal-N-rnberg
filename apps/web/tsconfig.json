@@ -1,0 +1,11 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "compilerOptions": {
+    "types": ["@sanity/astro/module", "node"],
+    "noUncheckedIndexedAccess": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true
+  },
+  "include": [".astro/types.d.ts", "src", "scripts", "tests", "e2e", "playwright.config.ts"],
+  "exclude": ["dist", "dist-fixtures", "node_modules"]
+}

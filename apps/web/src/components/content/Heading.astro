@@ -1,0 +1,12 @@
+---
+import type { BlockProps } from 'astro-portabletext/types'
+import { headingId } from '../../lib/headings'
+
+const { node } = Astro.props as BlockProps
+const id = headingId(node as never)
+const Tag = (node.style === 'h3' ? 'h3' : node.style === 'h4' ? 'h4' : 'h2') as 'h2' | 'h3' | 'h4'
+---
+
+<Tag id={id}>
+  <slot />
+</Tag>

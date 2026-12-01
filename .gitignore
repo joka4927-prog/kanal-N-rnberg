@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+.sanity/
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+playwright-report/
+test-results/
+apps/web/.reports/
+apps/studio/dist/
+.DS_Store
+Thumbs.db
+apps/web/dist-fixtures/
+.dev.vars
+.stryker-tmp/
+
+# generated test reports (mutation)
+reports/

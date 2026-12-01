@@ -1,0 +1,174 @@
+---
+import type { DirectoryGroup } from '@nsp/domain'
+import Icon from '../../components/ui/Icon.astro'
+
+/**
+ * Location directory grouped by region. Locations with a published page are links;
+ * confirmed or planned locations without a page are plain text (no dead links).
+ */
+interface Props {
+  groups: DirectoryGroup[]
+  showFilter?: boolean
+  showLegend?: boolean
+  headingLevel?: 'h2' | 'h3'
+  /** Use 3 columns only when the directory spans the full content width. */
+  /** "split": 3 columns when full width (lg), 2 when placed next to the map (xl). */
+  columns?: 2 | 3 | 'split'
+  /** One ranked list (e.g. by population) flowing into columns, with rank numbers and population. */
+  ranked?: boolean
+}
+const { groups, showFilter = false, showLegend = false, headingLevel = 'h3', columns = 2, ranked = false } = Astro.props
+const List = ranked ? 'ol' : 'ul'
+const people = new Intl.NumberFormat('de-DE')
+const Heading = headingLevel
+const hasPlanned = groups.some((g) => g.entries.some((e) => e.state === 'planned'))
+const searchText = (entry: DirectoryGroup['entries'][number]) =>
+  [entry.city.name, ...(entry.city.postalCodesVerified ? entry.city.postalCodes : [])].join(' ').toLowerCase()
+---
+
+<div data-directory>
+  {showFilter && (
+    <div class="mb-8" hidden data-directory-filter>
+      <label for="ort-filter" class="mb-2 block text-sm font-semibold text-navy">
+        Ort oder Postleitzahl suchen
+      </label>
+      <div class="relative max-w-md">
+        <Icon name="search" class="pointer-events-none absolute top-1/2 left-3.5 size-5 -translate-y-1/2 text-muted" />
+        <input
+          id="ort-filter"
+          type="search"
+          autocomplete="off"
+          class="min-h-12 w-full rounded-lg border border-line-strong bg-surface pr-4 pl-11 text-base placeholder:text-muted/70 focus:border-teal"
+          placeholder="z. B. Fürth oder 90762"
+          aria-describedby="ort-filter-status"
+        />
+      </div>
+      <p id="ort-filter-status" class="mt-2 min-h-5 text-sm text-muted" role="status" aria-live="polite" />
+    </div>
+  )}
+  <div
+    class:list={
+      ranked
+        ? 'block'
+        : [
+            'grid gap-x-8 gap-y-10 sm:grid-cols-2',
+            columns === 3 && 'lg:grid-cols-3',
+            columns === 'split' && 'lg:grid-cols-3 xl:grid-cols-2',
+          ]
+    }
+    data-reveal-group
+  >
+    {groups.map((group) => (
+      <section data-directory-group>
+        <Heading
+          class="flex items-center gap-2 border-b border-line pb-2 text-[0.82rem] tracking-[0.12em] text-navy uppercase"
+          style="font-stretch:100%"
+        >
+          <Icon name="map" class="size-4 text-teal" />
+          {group.heading}
+        </Heading>
+        <List class:list={['mt-3', ranked ? 'gap-x-8 sm:columns-2 lg:columns-3 xl:columns-2' : 'space-y-0.5']}>
+          {group.entries.map((entry, index) => (
+            <li
+              class:list={[ranked && 'break-inside-avoid']}
+              data-directory-entry
+              data-search={searchText(entry)}
+              data-city-id={entry.city.id}
+            >
+              {entry.href ? (
+                <a
+                  href={entry.href}
+                  class="group flex min-h-11 items-center justify-between gap-3 rounded-md px-2 font-medium text-navy no-underline hover:bg-teal-50"
+                >
+                  <span class="flex items-baseline gap-2">
+                    {ranked && <span class="w-6 shrink-0 text-right text-sm font-normal text-muted tabular-nums">{index + 1}.</span>}
+                    <span>{entry.label}</span>
+                  </span>
+                  <span class="flex shrink-0 items-center gap-2">
+                    {ranked && entry.city.population && (
+                      <span class="text-sm font-normal text-muted tabular-nums">{people.format(entry.city.population.count)} Einw.</span>
+                    )}
+                    <Icon name="arrow-right" class="size-4 text-teal transition-transform group-hover:translate-x-0.5" />
+                  </span>
+                </a>
+              ) : (
+                <span class="flex min-h-11 items-center justify-between gap-3 px-2 text-muted">
+                  <span class="flex items-baseline gap-2">
+                    {ranked && <span class="w-6 shrink-0 text-right text-sm tabular-nums">{index + 1}.</span>}
+                    <span>{entry.label}</span>
+                  </span>
+                  <span class="shrink-0 rounded-full bg-canvas px-2 py-0.5 text-xs whitespace-nowrap ring-1 ring-line">
+                    {entry.state === 'covered' ? 'Seite folgt' : 'in Planung'}
+                  </span>
+                </span>
+              )}
+            </li>
+          ))}
+        </List>
+      </section>
+    ))}
+  </div>
+  {showLegend && hasPlanned && (
+    <p class="mt-8 text-sm text-muted">
+      „in Planung“ bedeutet: Der Ort ist als mögliches Einsatzgebiet vorgesehen, die Versorgung ist noch nicht bestätigt.
+    </p>
+  )}
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-directory]').forEach((root) => {
+    const wrapper = root.querySelector<HTMLElement>('[data-directory-filter]')
+    const input = wrapper?.querySelector<HTMLInputElement>('input')
+    const status = wrapper?.querySelector<HTMLElement>('[role="status"]')
+    if (!wrapper || !input || !status) return
+    wrapper.hidden = false
+    input.addEventListener('input', () => {
+      const query = input.value.trim().toLowerCase()
+      let visible = 0
+      root.querySelectorAll<HTMLElement>('[data-directory-entry]').forEach((entry) => {
+        const match = !query || (entry.dataset.search ?? '').includes(query)
+        entry.hidden = !match
+        if (match) visible++
+      })
+      root.querySelectorAll<HTMLElement>('[data-directory-group]').forEach((group) => {
+        group.hidden = !group.querySelector('[data-directory-entry]:not([hidden])')
+      })
+      if (!query) status.textContent = ''
+      else if (visible === 0) status.textContent = 'Kein passender Ort gefunden. Fragen Sie gern telefonisch nach.'
+      else status.textContent = `${visible} ${visible === 1 ? 'Ort' : 'Orte'} gefunden.`
+    })
+  })
+</script>
+
+<script>
+  // Links directory entries and schematic map dots (same page): hover/focus on either side
+  // highlights the place on both; the search filter dims places that do not match.
+  const mapEls = (id: string) => document.querySelectorAll<SVGElement>(`[data-city-dot="${id}"], [data-city-label="${id}"]`)
+  const entries = (id: string) => document.querySelectorAll<HTMLElement>(`[data-directory-entry][data-city-id="${id}"]`)
+  const highlight = (id: string, on: boolean) => {
+    mapEls(id).forEach((el) => el.classList.toggle('is-active', on))
+    entries(id).forEach((el) => el.classList.toggle('is-active', on))
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-directory-entry][data-city-id]').forEach((entry) => {
+    const id = entry.dataset.cityId!
+    entry.addEventListener('pointerenter', () => highlight(id, true))
+    entry.addEventListener('pointerleave', () => highlight(id, false))
+    entry.addEventListener('focusin', () => highlight(id, true))
+    entry.addEventListener('focusout', () => highlight(id, false))
+  })
+  document.querySelectorAll<SVGElement>('[data-city-dot]').forEach((dot) => {
+    const id = dot.dataset.cityDot!
+    dot.addEventListener('pointerenter', () => highlight(id, true))
+    dot.addEventListener('pointerleave', () => highlight(id, false))
+  })
+
+  document.querySelectorAll<HTMLInputElement>('[data-directory-filter] input').forEach((input) => {
+    input.addEventListener('input', () => {
+      const query = input.value.trim()
+      document.querySelectorAll<HTMLElement>('[data-directory-entry][data-city-id]').forEach((entry) => {
+        mapEls(entry.dataset.cityId!).forEach((el) => el.classList.toggle('is-dimmed', Boolean(query) && entry.hidden === true))
+      })
+    })
+  })
+</script>

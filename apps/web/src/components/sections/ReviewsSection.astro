@@ -1,0 +1,219 @@
+---
+import { formatGermanDate, initials, summarizeReviews, type ReviewCustomerType, type SiteModel } from '@nsp/domain'
+import Icon from '../ui/Icon.astro'
+
+/**
+ * Customer reviews ("Was Kundinnen und Kunden aus Nürnberg sagen").
+ *
+ * - Production: only real reviews from the CMS (verified + consented, see
+ *   domain/reviews.ts); the summary is calculated from them. Without reviews the
+ *   section is not rendered at all.
+ * - Development/preview (never indexed): while no real review exists, the layout
+ *   is shown with clearly labelled EXAMPLE texts so the design can be reviewed.
+ *   They are marked "Beispiel" and can never reach a production build.
+ *
+ * The authenticity note below real reviews is required by § 5b Abs. 3 UWG.
+ */
+interface Props {
+  site: SiteModel
+  heading?: string
+  /** Number of reviews shown before "Weitere Bewertungen anzeigen". */
+  initial?: number
+}
+const { site, heading, initial = 6 } = Astro.props
+
+interface CardView {
+  id: string
+  authorName: string
+  meta: string
+  text: string
+  rating: number
+  date?: string
+  sourceLink?: { href: string; label: string }
+}
+
+const typeLabel: Record<ReviewCustomerType, string> = {
+  owner: 'Wohneigentum',
+  landlord: 'Vermietung',
+  property_manager: 'Hausverwaltung',
+  tenant: 'Mietwohnung',
+  business: 'Gewerbe',
+}
+
+/** Example texts for the design preview only (translated from the provided mock-up). Never real customers. */
+const EXAMPLES: CardView[] = [
+  {
+    id: 'beispiel-1',
+    authorName: 'Kerstin W.',
+    meta: 'Wohneigentum · St. Johannis, Nürnberg',
+    rating: 5,
+    text: 'Der Techniker kam wie vereinbart, hat genau erklärt, was verstopft war und warum, und uns den Preis vor Beginn genannt. Der Küchenabfluss läuft seitdem einwandfrei.',
+  },
+  {
+    id: 'beispiel-2',
+    authorName: 'Markus H.',
+    meta: 'Hausverwaltung · Fürth',
+    rating: 5,
+    text: 'Wir verwalten 14 Mietwohnungen und brauchen einen Partner, der sauber berichtet. Alles war dokumentiert, und das Angebot stimmte auf den Cent mit der Rechnung überein.',
+  },
+  {
+    id: 'beispiel-3',
+    authorName: 'Elena R.',
+    meta: 'Vermietung · Erlangen',
+    rating: 5,
+    text: 'Der Abwassergeruch im Keller war noch am selben Tag behoben. Die Kamerainspektion hat die beschädigte Stelle gefunden – ohne unnötiges Aufgraben.',
+  },
+  {
+    id: 'beispiel-4',
+    authorName: 'Thomas B.',
+    meta: 'Wohneigentum · Schwabach',
+    rating: 5,
+    text: 'Klar, freundlich und absolut professionell. Kein Aufschwatzen, keine versteckten Kosten, und die Arbeitsstelle war sauberer als vorher.',
+  },
+  {
+    id: 'beispiel-5',
+    authorName: 'Sabine K.',
+    meta: 'Mietwohnung · Zirndorf',
+    rating: 4,
+    text: 'Das WC war an einem Freitagabend komplett verstopft. Ein Anruf, ein klares Zeitfenster, und innerhalb einer Stunde war das Problem behoben.',
+  },
+]
+
+const real: CardView[] = site.reviews.map((review) => {
+  const cityName = review.cityId ? site.cityById.get(review.cityId)?.name : undefined
+  const place = [review.locationLabel, cityName].filter(Boolean).join(', ')
+  return {
+    id: review.id,
+    authorName: review.authorName,
+    meta: [review.customerType ? typeLabel[review.customerType] : undefined, place].filter(Boolean).join(' · '),
+    text: review.text,
+    rating: review.rating,
+    date: review.date,
+    sourceLink:
+      review.source !== 'direct' && review.sourceUrl
+        ? { href: review.sourceUrl, label: `Bewertung bei ${review.source === 'google' ? 'Google' : 'der Plattform'} ansehen` }
+        : undefined,
+  }
+})
+
+const isExample = real.length === 0 && site.env !== 'production'
+const cards = isExample ? EXAMPLES : real
+const summary = isExample
+  ? { count: EXAMPLES.length, average: Math.round((EXAMPLES.reduce((s, r) => s + r.rating, 0) / EXAMPLES.length) * 10) / 10 }
+  : summarizeReviews(site.reviews)
+const title = heading || site.content.home.reviewsHeading || 'Was Kundinnen und Kunden aus Nürnberg sagen'
+const decimal = new Intl.NumberFormat('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
+const stars = (value: number) => Array.from({ length: 5 }, (_, i) => (value >= i + 0.75 ? 'full' : value >= i + 0.25 ? 'half' : 'empty'))
+---
+
+{cards.length > 0 && summary.average !== undefined && (
+  <section class="py-16 sm:py-24" aria-labelledby="reviews-heading" data-reviews data-reviews-example={isExample ? '' : undefined}>
+    <div class="container-page">
+      <span class="block h-0.5 w-10 bg-teal" aria-hidden="true" />
+      <h2 id="reviews-heading" class="mt-3 text-[1.9rem] sm:text-[2.35rem]" data-reveal>
+        {title}
+      </h2>
+
+      <div class="mt-8 grid gap-5 lg:grid-cols-[minmax(15rem,20rem)_1fr]">
+        <div class="flex flex-col justify-center rounded-2xl bg-teal px-8 py-10 text-white lg:py-16" data-reveal>
+          <p class="text-6xl leading-none font-semibold sm:text-7xl" style="font-stretch:87.5%">
+            {decimal.format(summary.average)}
+          </p>
+          <p class="mt-4 flex gap-1 text-orange" role="img" aria-label={`${decimal.format(summary.average)} von 5 Sternen`}>
+            {stars(summary.average).map((kind) => (
+              <svg viewBox="0 0 24 24" class="size-5" aria-hidden="true">
+                <path
+                  d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5-4.9-4.6 6.6-.8z"
+                  fill={kind === 'empty' ? 'none' : 'currentColor'}
+                  fill-opacity={kind === 'half' ? 0.5 : 1}
+                  stroke="currentColor"
+                  stroke-width="1.2"
+                />
+              </svg>
+            ))}
+          </p>
+          <p class="mt-3 flex items-center gap-2 text-sm font-medium text-white/90">
+            <span class="size-2 rounded-full bg-orange" aria-hidden="true" />
+            {isExample
+              ? `Beispiel · ${summary.count} Mustertexte`
+              : `${summary.count} ${summary.count === 1 ? 'geprüfte Kundenbewertung' : 'geprüfte Kundenbewertungen'}`}
+          </p>
+        </div>
+
+        <div>
+          <ul class="grid gap-5 sm:grid-cols-2" data-reveal-group>
+            {cards.map((card, index) => (
+              <li hidden={index >= initial} data-review-extra={index >= initial ? '' : undefined}>
+                <figure class="card relative flex h-full flex-col p-6 transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-1 hover:border-teal hover:shadow-(--shadow-lift)">
+                  {isExample && (
+                    <span class="absolute top-4 right-4 rounded-full bg-warn-bg px-2 py-0.5 text-[0.7rem] font-semibold text-warn">
+                      Beispiel
+                    </span>
+                  )}
+                  <svg viewBox="0 0 24 24" class="size-7 text-teal/45" aria-hidden="true">
+                    <path
+                      d="M4 18v-5.5C4 8.4 6.2 6 10 5.5V8c-2 .5-3 1.8-3 4h3v6zm10 0v-5.5c0-4.1 2.2-6.5 6-7V8c-2 .5-3 1.8-3 4h3v6z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                  <blockquote class="mt-3 flex-1 text-[0.98rem] leading-relaxed text-ink">
+                    <p>{card.text}</p>
+                  </blockquote>
+                  <figcaption class="mt-6 flex items-center gap-3">
+                    <span
+                      class="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-teal text-sm font-semibold text-white"
+                      aria-hidden="true"
+                    >
+                      {initials(card.authorName)}
+                    </span>
+                    <span class="min-w-0 text-sm">
+                      <span class="block font-semibold text-navy">{card.authorName}</span>
+                      <span class="block text-muted">{card.meta}</span>
+                    </span>
+                    <span class="sr-only">
+                      {card.rating} von 5 Sternen{card.date ? `, ${formatGermanDate(card.date)}` : ''}
+                    </span>
+                  </figcaption>
+                  {card.sourceLink && (
+                    <a href={card.sourceLink.href} rel="noopener noreferrer" class="mt-3 text-xs">
+                      {card.sourceLink.label}
+                    </a>
+                  )}
+                </figure>
+              </li>
+            ))}
+          </ul>
+          {cards.length > initial && (
+            <button type="button" class="btn btn-secondary mt-6" data-reviews-more>
+              Weitere Bewertungen anzeigen ({cards.length - initial})
+            </button>
+          )}
+          {!isExample && (
+            <p class="mt-6 flex gap-2 text-sm text-muted">
+              <Icon name="shield" class="mt-0.5 size-4 shrink-0 text-teal" />
+              Hinweis zur Echtheit: Hier erscheinen nur Bewertungen, die einem tatsächlich ausgeführten Auftrag zugeordnet wurden und deren
+              Verfasser der Veröffentlichung zugestimmt haben. Der Durchschnitt wird aus den angezeigten Bewertungen berechnet.
+            </p>
+          )}
+        </div>
+      </div>
+    </div>
+  </section>
+)}
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-reviews-more]').forEach((button) => {
+    button.addEventListener('click', () => {
+      const section = button.closest('[data-reviews]')
+      const extras = Array.from(section?.querySelectorAll<HTMLElement>('[data-review-extra]') ?? [])
+      extras.forEach((el) => {
+        el.hidden = false
+        el.classList.add('is-revealed')
+      })
+      button.remove()
+      const first = extras[0]?.querySelector<HTMLElement>('blockquote')
+      first?.setAttribute('tabindex', '-1')
+      first?.focus()
+    })
+  })
+</script>

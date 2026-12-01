@@ -1,0 +1,126 @@
+# Deployment pipeline:
+#   Sanity publish → publish-hook Worker (verified signature, deduplicated) → repository_dispatch
+#   push to main / manual dispatch → same path
+#   → CI checks (ci.yml) → build from Sanity → output checks → wrangler deploy
+#
+# Target selection (fail-safe): workflow_dispatch input, else repository variable DEPLOY_TARGET,
+# else "preview". Production must be enabled explicitly; a production build additionally refuses to
+# run while business data, homepage approval or legal pages are incomplete (ProductionReadinessError).
+#
+# Required repository settings: secrets CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID;
+# variables PUBLIC_SITE_URL, PREVIEW_SITE_URL, PUBLIC_LEAD_API_URL, PUBLIC_TURNSTILE_SITE_KEY, DEPLOY_TARGET.
+# Deployment is OPT-IN (owner approval): pushes and CMS publishes only run the quality gate until the
+# repository variable DEPLOY_ENABLED is set to 'true'. A manual "Run workflow" (workflow_dispatch) by
+# someone with write access counts as explicit approval.
+# NOTE: not yet executed on GitHub – verify before relying on it.
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  repository_dispatch:
+    types: [sanity-publish]
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Deployment target
+        type: choice
+        options: [preview, production]
+        default: preview
+
+permissions:
+  contents: read
+
+# Bursts of CMS publishes coalesce: a newer run cancels the running one and builds the latest content.
+concurrency:
+  group: production-deploy
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Quality gate
+    uses: ./.github/workflows/ci.yml
+
+  deploy:
+    name: Build from Sanity and deploy
+    needs: checks
+    # No automatic deployment until the owner enables it (see header).
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.DEPLOY_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: ${{ (github.event.inputs.target || vars.DEPLOY_TARGET) == 'production' && 'production' || 'preview' }}
+    env:
+      REQUESTED_TARGET: ${{ github.event.inputs.target || vars.DEPLOY_TARGET || 'preview' }}
+      PRODUCTION_SITE_URL: ${{ vars.PUBLIC_SITE_URL }}
+      PREVIEW_SITE_URL: ${{ vars.PREVIEW_SITE_URL }}
+      PUBLIC_LEAD_API_URL: ${{ vars.PUBLIC_LEAD_API_URL }}
+      PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.PUBLIC_TURNSTILE_SITE_KEY }}
+      CONTENT_SOURCE: sanity
+      DEPLOY: 'true'
+      ASTRO_TELEMETRY_DISABLED: '1'
+      WRANGLER_SEND_METRICS: 'false'
+      DOCUMENT_ID: ${{ github.event.client_payload.documentId }}
+      DOCUMENT_TYPE: ${{ github.event.client_payload.documentType }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Resolve target
+        shell: bash
+        run: |
+          case "$REQUESTED_TARGET" in
+            production)
+              echo "SITE_ENV=production" >> "$GITHUB_ENV"
+              echo "PUBLIC_SITE_URL=$PRODUCTION_SITE_URL" >> "$GITHUB_ENV"
+              echo "WRANGLER_ARGS=" >> "$GITHUB_ENV"
+              ;;
+            *)
+              echo "SITE_ENV=preview" >> "$GITHUB_ENV"
+              echo "PUBLIC_SITE_URL=$PREVIEW_SITE_URL" >> "$GITHUB_ENV"
+              echo "WRANGLER_ARGS=--env preview" >> "$GITHUB_ENV"
+              ;;
+          esac
+          echo "Trigger: $GITHUB_EVENT_NAME, target: $REQUESTED_TARGET, document: ${DOCUMENT_TYPE:-n/a} ${DOCUMENT_ID:-}"
+
+      - name: Require canonical origin
+        shell: bash
+        run: |
+          if [ -z "$PUBLIC_SITE_URL" ]; then
+            echo "::error::Repository variable PUBLIC_SITE_URL (production) or PREVIEW_SITE_URL (preview) is not set."
+            exit 1
+          fi
+
+      - name: Build website from Sanity
+        run: pnpm build
+
+      - name: Output checks
+        run: pnpm --filter @nsp/web run check:output dist
+
+      - name: Deploy to Cloudflare Workers (static assets)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        shell: bash
+        run: pnpm --filter @nsp/web exec wrangler deploy $WRANGLER_ARGS
+
+      - name: Upload build report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-report-deploy
+          path: apps/web/.reports/
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 30

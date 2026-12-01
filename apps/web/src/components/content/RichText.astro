@@ -1,0 +1,26 @@
+---
+import type { RichText as RichTextValue } from '@nsp/domain'
+import { PortableText } from 'astro-portabletext'
+import Callout from './Callout.astro'
+import ExternalLink from './ExternalLink.astro'
+import Heading from './Heading.astro'
+import InlineImage from './InlineImage.astro'
+import InternalLink from './InternalLink.astro'
+
+interface Props {
+  value: RichTextValue
+  class?: string
+}
+const { value, class: className = 'prose-content' } = Astro.props
+const components = {
+  type: { imageWithRights: InlineImage, callout: Callout },
+  block: { h2: Heading, h3: Heading, h4: Heading },
+  mark: { internalLink: InternalLink, link: ExternalLink },
+}
+---
+
+{value.length > 0 && (
+  <div class={className}>
+    <PortableText value={value as never} components={components} />
+  </div>
+)}

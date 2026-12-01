@@ -1,0 +1,85 @@
+---
+import type { City } from '@nsp/domain'
+import { layoutMap, type MapPoint } from '../../lib/mapLayout'
+
+/**
+ * Schematic region map drawn from city coordinates (no third-party tiles).
+ * Decorative for assistive technology: the directory list next to it is the
+ * accessible version, so map links are removed from the tab order.
+ */
+interface Props {
+  entries: { city: City; href?: string; state: MapPoint['state'] }[]
+  highlightId?: string
+  class?: string
+  height?: number
+}
+const { entries, highlightId, class: className, height = 560 } = Astro.props
+const map = layoutMap(entries, { highlightId, height })
+const dotFill: Record<MapPoint['state'], string> = { primary: '#F97332', page: '#087E86', covered: '#3C5F82', planned: '#FFFFFF' }
+const center = map.center
+---
+
+<svg
+  viewBox={`0 0 ${map.width} ${map.height}`}
+  class:list={['h-auto w-full', className]}
+  aria-hidden="true"
+  focusable="false"
+  data-region-map
+>
+  {center &&
+    map.rings.map((ring) => (
+      <g>
+        <circle cx={center.x} cy={center.y} r={ring.r} fill="none" stroke="#C3CFDA" stroke-dasharray="3 5" />
+        <text x={center.x + ring.r * 0.71 + 4} y={center.y - ring.r * 0.71 - 4} font-size="12" fill="#586878">
+          {ring.km} km
+        </text>
+      </g>
+    ))}
+  {map.labels.map((label) =>
+    Math.abs(label.y - 4 - label.point.y) > 2 ? (
+      <line
+        x1={label.point.x}
+        y1={label.point.y}
+        x2={label.x + (label.anchor === 'end' ? 3 : -3)}
+        y2={label.y - 4}
+        stroke="#C3CFDA"
+        stroke-width="1"
+      />
+    ) : null,
+  )}
+  {map.points.map((point) => {
+    const r = point.state === 'primary' ? 10 : point.highlighted ? 9 : 6.5
+    const fill = point.highlighted ? '#F97332' : dotFill[point.state]
+    const stroke = point.state === 'planned' && !point.highlighted ? '#586878' : '#FFFFFF'
+    return point.href ? (
+      <a href={point.href} tabindex="-1">
+        <circle cx={point.x} cy={point.y} r={r} fill={fill} stroke={stroke} stroke-width="2" data-city-dot={point.city.id}>
+          <title>{point.city.name}</title>
+        </circle>
+      </a>
+    ) : (
+      <circle cx={point.x} cy={point.y} r={r} fill={fill} stroke={stroke} stroke-width="1.5" data-city-dot={point.city.id}>
+        <title>{point.city.name}</title>
+      </circle>
+    )
+  })}
+  {map.labels.map((label) => {
+    const strong = label.point.state === 'primary' || label.point.highlighted
+    return (
+      <text
+        x={label.x}
+        y={label.y}
+        text-anchor={label.anchor}
+        font-size={strong ? 18 : 15}
+        font-weight={strong ? 700 : label.point.href ? 600 : 400}
+        fill={label.point.state === 'planned' ? '#586878' : '#102B46'}
+        paint-order="stroke"
+        stroke="#FFFFFF"
+        stroke-width="3"
+        data-city-label={label.point.city.id}
+      >
+        {label.point.city.name}
+      </text>
+    )
+  })}
+</svg>
