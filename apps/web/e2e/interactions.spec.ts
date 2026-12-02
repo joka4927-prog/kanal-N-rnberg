@@ -36,7 +36,9 @@ test.describe('interactive sections', () => {
     await expect(button).toHaveText('Noch einmal verstopfen')
 
     // another cause starts over with its own tool and links to the matching service page
-    await lab.getByRole('radio', { name: /Wurzeln und Kalk/ }).check({ force: true })
+    // (click the visible card like a visitor; the radio input itself is visually hidden)
+    await lab.getByText('Wurzeln und Kalk', { exact: true }).click()
+    await expect(lab.getByRole('radio', { name: /Wurzeln und Kalk/ })).toBeChecked()
     await expect(lab.getByRole('heading', { level: 3 })).toHaveText(/Wurzeln und Kalk: Fräse/)
     await expect(button).toHaveText('Rohr jetzt reinigen')
     await expect(lab.getByRole('link', { name: /Kanalinspektion mit der Kamera/ })).toHaveAttribute('href', '/leistungen/kanalinspektion/')
