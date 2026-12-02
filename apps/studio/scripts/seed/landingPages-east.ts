@@ -24,10 +24,10 @@ export const landingPagesEast: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Ob unser Einsatzgebiet Lauf an der Pegnitz einschließt, ist noch nicht abschließend geklärt. Solange das offen ist, nennen wir für Lauf weder Termine noch Preise oder Anfahrtszeiten.',
+        'Eigentümer in Lauf an der Pegnitz können uns mit der Reinigung und der Kamerabefahrung ihrer Grundleitungen beauftragen. Auch bei verstopften Rohren kommen wir, in die Kernstadt und in Ortsteile wie Heuchling, Schönberg, Neunhof oder Beerbach.',
       ),
       p(
-        'Schreiben Sie uns trotzdem, wenn eine Prüfung Ihrer Grundleitungen ansteht oder ein Abfluss nicht mehr frei wird. Wir antworten ehrlich, ob wir den Auftrag übernehmen können oder nicht.',
+        'Geht es um den Dichtheitsnachweis der Stadt, halten Sie das Schreiben mit der Frist und vorhandene Leitungspläne bereit. Wir besprechen dann mit Ihnen, welche Leitungen gereinigt und mit der Kamera befahren werden sollen.',
       ),
     ),
     sections: [
@@ -96,10 +96,10 @@ export const landingPagesEast: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Für Röthenbach an der Pegnitz steht noch nicht fest, ob und ab wann wir dort tätig werden. Aus diesem Grund machen wir für Röthenbach keine Zusagen zu Terminen, Kosten oder Wartezeiten.',
+        'Wir arbeiten in Röthenbach an der Pegnitz und in Haimendorf, Renzenhof, Rockenbrunn, Himmelgarten und Moritzberg. Unsere Leistungen reichen vom Lösen einer Verstopfung über die Reinigung des Anschlusskanals bis zur Untersuchung mit der Kamera.',
       ),
       p(
-        'Eine Anfrage lohnt sich trotzdem: Beschreiben Sie kurz das Problem und nennen Sie den Ortsteil. Sie erfahren dann offen, ob wir helfen können oder ob Sie sich besser an einen anderen Betrieb wenden.',
+        'Wissen Sie, ob auf Ihrem Grundstück ein Kontrollschacht liegt und wo die Leitung verläuft? Pläne oder eine Auskunft des Bauamts sparen vor Ort Sucharbeit. Fehlen sie, lässt sich der Verlauf oft mit der Kamera nachvollziehen.',
       ),
     ),
     sections: [
@@ -167,10 +167,10 @@ export const landingPagesEast: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Altdorf und seine Ortsteile sind als mögliches Einsatzgebiet vorgesehen, bestätigt ist das aber noch nicht. Feste Termine, Preise oder Reaktionszeiten können wir für Altdorf deshalb im Moment nicht nennen.',
+        'In Altdorf bei Nürnberg stehen wir Ihnen in der Kernstadt und in den Gemeindeteilen zur Verfügung, etwa in Rasch, Ludersheim, Eismannsberg, Grünsberg oder Hagenhausen. Wir beheben Verstopfungen, reinigen Grundleitungen und führen Kamerabefahrungen durch.',
       ),
       p(
-        'Haben Sie ein Problem mit Abfluss oder Kanal, schicken Sie uns gern eine Nachricht und nennen Sie den Ortsteil. Wir sagen Ihnen ohne Umschweife, ob ein Einsatz möglich ist.',
+        'Nennen Sie uns bitte immer den Gemeindeteil, denn davon hängt ab, ob die Stadt oder ein Zweckverband für den öffentlichen Kanal zuständig ist. Liegt die Störung dort und nicht in Ihrer Leitung, sagen wir Ihnen das offen.',
       ),
     ),
     sections: [
@@ -238,10 +238,10 @@ export const landingPagesEast: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Feucht liegt zwar nah an Nürnberg, ob wir den Markt aber tatsächlich bedienen, ist noch nicht bestätigt. Bis dahin versprechen wir für Feucht keine Termine und nennen keine Preise.',
+        'Der Markt Feucht grenzt an Nürnberg und gehört zu den Orten, in denen wir arbeiten. Wir kommen nach Feucht, Moosbach, Weiherhaus und Hahnhof, reinigen verstopfte Abflüsse und Rohre und sehen mit der Kamera nach, wo es in der Leitung hakt.',
       ),
       p(
-        'Melden Sie sich gern, wenn Sie Hilfe bei einer Verstopfung brauchen oder vor einem Umbau eine Kamerainspektion planen. Sie bekommen eine klare Antwort, ob das bei Ihnen möglich ist.',
+        'Soll im Untergeschoss ein Bad oder eine Waschküche entstehen, können Sie die vorhandene Leitung vorher prüfen lassen. Sagen Sie uns dazu, welche Räume geplant sind und ob die Abläufe tiefer liegen als die Straße.',
       ),
     ),
     sections: [
@@ -310,10 +310,10 @@ export const landingPagesEast: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Ob wir in Hersbruck Aufträge übernehmen können, ist noch offen. Deshalb nennen wir für Hersbruck derzeit weder Termine noch Kosten oder Anfahrtszeiten.',
+        'Hersbruck ist einer unserer Einsatzorte im Nürnberger Land. Wir helfen in der Altstadt, in Altensittenbach, Ellenbach, Kühnhofen, Großviehberg, Leutenbach und Weiher, wenn ein Rohr verstopft ist, eine Grundleitung gereinigt oder mit der Kamera untersucht werden soll.',
       ),
       p(
-        'Fragen Sie trotzdem an, wenn ein Ablauf im Keller zurückstaut oder Sie Ihren Rückstauschutz überprüfen lassen möchten. Sie erhalten eine offene Antwort, ob wir den Einsatz übernehmen können.',
+        'Kommt Wasser aus dem Bodenablauf im Keller, beobachten Sie bitte, ob das nur bei Regen geschieht oder auch dann, wenn im Haus Wasser abläuft. Daran lässt sich oft erkennen, ob der Kanal zurückstaut oder die eigene Leitung verstopft ist.',
       ),
     ),
     sections: [
@@ -387,10 +387,10 @@ export const landingPagesEast: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Amberg liegt deutlich weiter von Nürnberg entfernt als die meisten anderen Orte auf dieser Website, und ob wir dort tätig werden, ist offen. Für Amberg sagen wir deshalb derzeit keine Termine, Preise oder Anfahrtszeiten zu.',
+        'Amberg liegt rund 55 Kilometer östlich von Nürnberg und ist Teil unseres Einsatzgebiets. Wir reinigen hier Abflüsse, Rohre und Grundleitungen, in der Altstadt und in Gemeindeteilen wie Raigering, Gailoh, Karmensölden oder Oberammersricht.',
       ),
       p(
-        'Eine Anfrage aus Amberg prüfen wir trotzdem gern. Sie bekommen eine ehrliche Antwort – auch dann, wenn ein Einsatz von uns aus nicht sinnvoll ist.',
+        'Beschreiben Sie uns, welche Abläufe betroffen sind und ob Regenwasser vom Dach oder Hof in dieselbe Leitung fließt. Damit lässt sich besser einschätzen, ob das Problem im Haus oder weiter draußen in der Grundleitung liegt. Danach vereinbaren wir einen Termin mit Ihnen.',
       ),
     ),
     sections: [

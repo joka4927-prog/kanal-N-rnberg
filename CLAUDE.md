@@ -10,7 +10,7 @@ One website on **one domain** for a drain-cleaning business in the Nürnberg reg
 |---|---|---|
 | Homepage = **Rohrreinigung Nürnberg** | `/` | Main commercial page for Nürnberg. There is no `/rohrreinigung-nuernberg/` (it would compete with the homepage). |
 | Town landing page | `/rohrreinigung-{town}/` (e.g. `/rohrreinigung-fuerth/`) | A complete landing page for that town: hero, services, availability, how a job runs, local information, Stadt-/Ortsteile, costs, local FAQ, nearby towns, contact form. Visitors never need another page to get help. |
-| Area directory | `/einsatzgebiete/` | The only page listing **all** towns (Nürnberg first, then by population) with map and search. |
+| Area directory | `/einsatzgebiete/` | The full directory of all towns (Nürnberg first, then by population) with map and search. |
 | Services | `/leistungen/{service}/` | Shared technical explanations, linked from town pages, never copied into them. |
 | Ratgeber | `/ratgeber/{post}/` | Articles. |
 
@@ -49,13 +49,24 @@ Not planned (scaled-content / doorway risk): pages per district, pages per servi
 - Order towns **by population** (official figure + reference date on `city`, Bayerisches Landesamt für Statistik):
   - homepage „Nürnberg und Umgebung“: photo cards for the editorial selection (`homePage.featuredCities`, the largest nearby towns) with #rank, plus a compact list of the remaining towns, plus a link to `/einsatzgebiete/`;
   - `/einsatzgebiete/`: Nürnberg first, then by population.
-- Town pages link only a small **geographic** selection (≤ 6 nearest, editorial first) plus the directory. No sitewide list of all towns.
+- Town pages link only a small **geographic** selection (≤ 6 nearest, editorial first) plus the directory.
+- Footer (owner decision 2026-12-02, replaces „no sitewide list“): all published towns as a compact block, Nürnberg first, then by population, link text „Rohrreinigung {Ort}“ = the H1 of the target page (owner wants the keyword there). Besides the footer, only the homepage photo cards and the area directory repeat the keyword; do not add further keyword lists.
+- **One search phrase, one URL** (owner 2026-12-02: all links optimised for Google). „Rohrreinigung {Ort}“ links only to the homepage (Nürnberg) or that town page; other services are linked as „{Leistung} Nürnberg“; on town pages the card heading names the town as plain text and the link says „{Leistung} im Detail“. Use `cityLinkLabel`, `serviceKeywordLabel`, `serviceCardText`. Only the phrase is inside the `<a>` (no distances, numbers). `pnpm check:output` fails on empty, generic („Mehr erfahren“) and competing link texts.
 - In production only confirmed, published towns are linked anywhere.
 
 ## Districts (Stadt-/Ortsteile)
 
 - Separate `district` documents (kind: stadtteil / ortsteil / gemeindeteil / statistischer_bezirk). Statistical lists are labelled as statistical (names ≠ everyday neighbourhood names).
 - Shown as „Stadtteile im Detail“ (Nürnberg on the homepage, compact and searchable; each town on its page). Plain text, no district pages.
+
+## Design („Rohr“ theme, owner decision 2026-12-02)
+
+- The pipe is the theme: steel pipes, flanges, flowing water, valves. Building blocks in `components/pipes/`, look in `styles/pipes.css`, rules in `lib/pipes.ts` (unit tested). Reuse them instead of adding new decoration.
+- Interactive parts: house cross-section (a blockage backs the water up), „Blick ins Rohr“ (pull spiral / jet / cutter through the pipe), service drawings (play on hover, on touch screens when in view). Drawings are schematic and labelled as such; methods match the service texts.
+- Water that runs endlessly needs the valve button (`<PipeDivider valve />`) on the same page: it is the pause control (WCAG 2.2.2). Everything must be complete without JavaScript and calm with `prefers-reduced-motion`.
+- No pipe or scroll indicator along the left edge (owner, 2026-12-02). Phones and tablets keep the thin water line under the header.
+- `ContactCard` (phone, request, address, e-mail on a schematic map) is the contact block for one place: town pages, homepage and Kontakt (Nürnberg).
+- Do not use `content-visibility` on page sections: it saves layout time but the „Rückruf anfordern“ jump then misses the form (measured 2026-12-02).
 
 ## Images
 
@@ -96,12 +107,14 @@ Only the **testing** rules of the owner's CRM workflow apply here – not its ar
 ## Machine notes
 
 - The owner's `pnpm dev` runs on :4321 – never start a second dev/preview server for this project; it re-reads Sanity every 5 s.
-- Git Bash: `MSYS_NO_PATHCONV=1` when an argument is `/`. `C:\Users\Administrator\node_modules` shadows packages (cookie is bundled via `noExternal`). Large localhost cookies → dev scripts use `--max-http-header-size=65536`.
+- Git Bash: `MSYS_NO_PATHCONV=1` when an argument is `/`. `C:\Users\Administrator\node_modules` shadows packages (cookie is bundled via `noExternal`). Never link or junction this repo's `node_modules` into a copy: pnpm installs through the link and rewrites the originals (happened 2026-12-02; repaired with `pnpm install --offline --frozen-lockfile`). Large localhost cookies → dev scripts use `--max-http-header-size=65536`.
 - Git: own repo, no commits or pushes unless asked. The home folder is also a git repo – never commit there.
 
 ## Open points (owner)
 
-- Confirm the real service area town by town in Studio.
+- Service area: the owner confirmed all 25 places on 2026-12-02 (`coverage = confirmed`, `indexingAllowed` on all 24 town pages). The service texts („Wir sind in … im Einsatz“) were rewritten the same day; they cover each municipality with all its Ortsteile and promise no prices, arrival times or branches.
+- Notdienst: the owner confirmed a 24-hour emergency service on 2026-12-02 (`emergencyServiceConfirmed`). The site promises 24-hour phone availability only – no arrival times, no prices. Link it through `emergencyLink()`.
+- Approvals: the owner approved the 6 service pages, 4 Ratgeber posts, „Über uns“ and „Kontakt“ on 2026-12-02. Still open: homepage, Impressum, Datenschutz. Town pages need at least one approved service (`services_missing`), so judge „ready for live“ with production rules, never in preview.
 - Business details for production (see Publishing rules).
-- Niederlassungen (branches): the owner will provide the real list with addresses. Until then the site claims no branches; afterwards only listed branches get an address, towns without one stay „Einsatzgebiet“.
+- Niederlassungen (branches): the owner sent 25 addresses on 2026-12-02; keep them exactly as sent. They are stored on `city` (`branchStreet`, `branchPostalCode`) with `branchConfirmed = false`. `ContactCard` shows them in preview without a note (owner decision); production shows „Im Einsatz in {Ort} …“ until the owner confirms, per town, that the address is the company's own office (`branchAddress()`). Never set `branchConfirmed` on their behalf.
 - Content review: town pages should lead with service information; flagged facts in `reviewNotes` (e.g. Wendelstein 10 vs 20 years, Lauf 20 vs 30 years).

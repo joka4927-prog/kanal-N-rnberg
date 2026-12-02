@@ -1,4 +1,4 @@
-import type { PublicationStatus, SiteEnvironment } from './model'
+import type { City, CityBranch, PublicationStatus, SiteEnvironment } from './model'
 
 /**
  * Publication policy (fail-safe).
@@ -18,6 +18,15 @@ export const STATUS_LABELS: Record<PublicationStatus, string> = {
 export function isStatusVisible(status: PublicationStatus, env: SiteEnvironment): boolean {
   if (status === 'archived') return false
   return env === 'production' ? status === 'approved' : true
+}
+
+/**
+ * The office address a visitor may see. A wrong business address misleads customers, so
+ * production shows only addresses the business confirmed as its own office; preview
+ * builds show the others too.
+ */
+export function branchAddress(city: City, env: SiteEnvironment): CityBranch | undefined {
+  return city.branch?.confirmed || env !== 'production' ? city.branch : undefined
 }
 
 /** Unknown or misspelled values fall back to the most restrictive environment's opposite: never indexable. */

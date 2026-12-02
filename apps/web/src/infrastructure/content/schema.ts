@@ -161,6 +161,12 @@ export const rawContentSchema = z.object({
       isPrimary: bool,
       population: z.number().int().positive().nullish(),
       populationAsOf: optStr,
+      branchStreet: optStr,
+      branchPostalCode: z
+        .string()
+        .regex(/^\d{5}$/)
+        .nullish(),
+      branchConfirmed: bool,
       districts: z
         .array(
           z.object({ name: str, group: optStr, kind: z.enum(['stadtteil', 'ortsteil', 'gemeindeteil', 'statistischer_bezirk']).nullish() }),
@@ -461,6 +467,10 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
     nearbyCityIds: c.nearbyCitiesIds,
     ...toDistricts(c.districts ?? []),
     population: c.population && c.populationAsOf ? { count: c.population, asOf: c.populationAsOf } : undefined,
+    branch:
+      c.branchStreet && c.branchPostalCode
+        ? { street: c.branchStreet, postalCode: c.branchPostalCode, confirmed: c.branchConfirmed }
+        : undefined,
   }))
 
   const services: Service[] = data.services.map((svc) => ({

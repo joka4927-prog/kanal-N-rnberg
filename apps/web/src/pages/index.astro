@@ -1,6 +1,9 @@
 ---
-import { buildMetaDescription, featuredCityLinks, organizationJsonLd, relatedPosts, websiteJsonLd } from '@nsp/domain'
+import { buildMetaDescription, featuredCityLinks, organizationJsonLd, paths, relatedPosts, websiteJsonLd } from '@nsp/domain'
+import PipeDivider from '../components/pipes/PipeDivider.astro'
 import BusinessModelNote from '../components/sections/BusinessModelNote.astro'
+import ContactCard from '../components/sections/ContactCard.astro'
+import CleaningLab from '../components/sections/CleaningLab.astro'
 import DrainageDiagram from '../components/sections/DrainageDiagram.astro'
 import ProcessSteps from '../components/sections/ProcessSteps.astro'
 import ReviewsSection from '../components/sections/ReviewsSection.astro'
@@ -16,12 +19,11 @@ import ContactForm from '../features/leads/ContactForm.astro'
 import ServicesGrid from '../features/services/ServicesGrid.astro'
 import { getSite } from '../infrastructure/content'
 import BaseLayout from '../layouts/BaseLayout.astro'
-import { emailView, phoneView } from '../lib/view'
+import { phoneView } from '../lib/view'
 
 const site = await getSite()
 const { home, settings } = site.content
 const phone = phoneView(site)
-const email = emailView(site)
 const previewLinks = featuredCityLinks(site, home.featuredCityIds, 8)
 const allAreaLinks = featuredCityLinks(site, [], Infinity)
 const previewIds = new Set(previewLinks.map((l) => l.city.id))
@@ -29,6 +31,9 @@ const moreAreaLinks = allAreaLinks.filter((l) => !previewIds.has(l.city.id))
 const featured = relatedPosts(site, { postIds: home.featuredPostIds, limit: 3 })
 const hub = site.content.cities.find((c) => c.isPrimary)
 const hubDistricts = hub ? hub.districtGroups.reduce((n, g) => n + g.districts.length, 0) : 0
+const aboutLink = site.registry.has(paths.page('ueber-uns'))
+  ? { href: paths.page('ueber-uns'), label: 'Mehr über uns und unsere Arbeitsweise' }
+  : undefined
 const intermediaryNote = settings.businessModel === 'intermediary' ? settings.intermediaryDisclosure : undefined
 const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(settings, site.siteUrl, site.identity.passes)]
 ---
@@ -42,11 +47,11 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
   jsonLd={jsonLd}
 >
   <!-- Hero -->
-  <section class="blueprint relative overflow-hidden text-white" aria-labelledby="hero-title">
-    <div class="container-page grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-[1.1fr_1fr] lg:gap-16 lg:py-24">
+  <section class="blueprint blueprint-hero text-white" aria-labelledby="hero-title">
+    <div class="container-page grid items-center gap-12 pt-12 pb-20 sm:pt-16 lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:pb-24">
       <div>
         <p class="eyebrow eyebrow-light">{home.heroEyebrow ?? 'Rohr- und Kanaltechnik · Region Nürnberg'}</p>
-        <h1 id="hero-title" class="mt-4 text-[2.4rem] leading-[1.05] text-white sm:text-[3.4rem] lg:text-[3.75rem]">
+        <h1 id="hero-title" class="display mt-4 text-white">
           {home.heroTitle}
         </h1>
         <p class="mt-6 max-w-xl text-lg leading-relaxed text-white/80 sm:text-xl">{home.heroIntro}</p>
@@ -78,16 +83,18 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
           </ul>
         )}
       </div>
-      <div class="rounded-2xl border border-white/12 bg-navy-900/90 p-5 shadow-2xl shadow-navy-950/40 sm:p-7">
-        <p class="font-mono text-xs tracking-[0.2em] text-teal-300 uppercase">Hausentwässerung im Schnitt</p>
-        <p class="mt-2 text-sm text-white/70">Wo Verstopfungen typischerweise entstehen – vom Spülbecken bis zum öffentlichen Kanal.</p>
-        <DrainageDiagram class="mt-4" />
+      <div class="rounded-3xl border border-white/15 bg-navy-900/85 p-5 shadow-2xl shadow-navy-950/60 sm:p-7">
+        <p class="text-lg font-semibold text-white">Wo sitzt die Verstopfung?</p>
+        <p class="mt-1 text-sm text-white/75">Ihr Haus im Schnitt, vom Spülbecken bis zum öffentlichen Kanal.</p>
+        <DrainageDiagram class="mt-3" />
       </div>
     </div>
   </section>
 
+  <PipeDivider valve />
+
   <!-- Services -->
-  <section class="py-16 sm:py-24" aria-labelledby="services-heading">
+  <section class="pt-24 pb-16 sm:pt-32 sm:pb-24" aria-labelledby="services-heading">
     <div class="container-page">
       <div class="flex flex-wrap items-end justify-between gap-6">
         <SectionHeading id="services-heading" eyebrow="Leistungen" title={home.servicesHeading} intro={home.servicesIntro} />
@@ -98,18 +105,23 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
         )}
       </div>
       <div class="mt-10">
-        <ServicesGrid site={site} />
+        <ServicesGrid site={site} place={site.primaryCity} />
       </div>
     </div>
   </section>
 
+  <CleaningLab site={site} />
+  <PipeDivider />
+
   <WhyChooseUs site={site} />
+
+  <PipeDivider />
 
   <ProcessSteps heading={home.processHeading} intro={home.processIntro} steps={home.processSteps} note={intermediaryNote} />
 
   <ReviewsSection site={site} />
 
-  <TrustSection heading={home.trustHeading} intro={home.trustIntro} points={home.trustPoints} />
+  <TrustSection heading={home.trustHeading} intro={home.trustIntro} points={home.trustPoints} more={aboutLink} />
 
   {hub && hubDistricts > 0 && (
     <div class="border-t border-line py-12 sm:py-16">
@@ -163,37 +175,12 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
 
   <!-- Contact -->
   <section class="bg-surface py-16 sm:py-24" aria-labelledby="contact-heading">
-    <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
+    <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:items-start lg:gap-16">
       <div>
         <SectionHeading id="contact-heading" eyebrow="Kontakt" title={home.contactHeading} intro={home.contactIntro} />
-        <ul class="mt-8 space-y-4">
-          <li>
-            <a href={phone.href} class="card card-interactive flex items-center gap-4 p-5 no-underline">
-              <span class="inline-flex size-12 items-center justify-center rounded-lg bg-orange-50 text-orange-600">
-                <Icon name="phone" class="size-6" />
-              </span>
-              <span>
-                <span class="block text-sm text-muted">Telefon</span>
-                <span class:list={['text-lg font-semibold text-navy', phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
-              </span>
-            </a>
-          </li>
-          <li class="card flex items-center gap-4 p-5">
-            <span class="inline-flex size-12 items-center justify-center rounded-lg bg-teal-50 text-teal-700">
-              <Icon name="mail" class="size-6" />
-            </span>
-            <span>
-              <span class="block text-sm text-muted">E-Mail</span>
-              {email.href ? (
-                <a href={email.href} class="text-lg font-semibold">
-                  {email.display}
-                </a>
-              ) : (
-                <span class="placeholder-token text-lg">{email.display}</span>
-              )}
-            </span>
-          </li>
-        </ul>
+        {site.primaryCity && (
+          <ContactCard site={site} city={site.primaryCity} title="Lieber gleich sprechen? Rufen Sie an." button={false} class="mt-8" />
+        )}
         <BusinessModelNote site={site} class="mt-6" />
       </div>
       <ContactForm site={site} />

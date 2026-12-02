@@ -1,0 +1,54 @@
+---
+/** Shared SVG gradients for all pipe drawings (rendered once per page, referenced by id). */
+---
+
+<svg width="0" height="0" class="absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="steel-h" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--color-steel-800)"></stop>
+      <stop offset=".16" stop-color="var(--color-steel-600)"></stop>
+      <stop offset=".34" stop-color="var(--color-steel-200)"></stop>
+      <stop offset=".54" stop-color="var(--color-steel-400)"></stop>
+      <stop offset=".8" stop-color="var(--color-steel-600)"></stop>
+      <stop offset="1" stop-color="var(--color-navy-900)"></stop>
+    </linearGradient>
+    <linearGradient id="steel-v" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="var(--color-steel-800)"></stop>
+      <stop offset=".16" stop-color="var(--color-steel-600)"></stop>
+      <stop offset=".34" stop-color="var(--color-steel-200)"></stop>
+      <stop offset=".54" stop-color="var(--color-steel-400)"></stop>
+      <stop offset=".8" stop-color="var(--color-steel-600)"></stop>
+      <stop offset="1" stop-color="var(--color-navy-900)"></stop>
+    </linearGradient>
+    <linearGradient id="cavity-h" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--color-cavity)"></stop>
+      <stop offset=".5" stop-color="var(--color-navy-900)"></stop>
+      <stop offset=".72" stop-color="var(--color-steel-800)"></stop>
+      <stop offset="1" stop-color="var(--color-cavity)"></stop>
+    </linearGradient>
+    <linearGradient id="water-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--color-water-300)"></stop>
+      <stop offset=".18" stop-color="var(--color-water)"></stop>
+      <stop offset="1" stop-color="var(--color-teal-700)"></stop>
+    </linearGradient>
+    <linearGradient id="sludge-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--color-sludge-300)"></stop>
+      <stop offset=".55" stop-color="var(--color-sludge)"></stop>
+      <stop offset="1" stop-color="var(--color-sludge-700)"></stop>
+    </linearGradient>
+    <linearGradient id="cone-h" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff3c4" stop-opacity=".85"></stop>
+      <stop offset="1" stop-color="#fff3c4" stop-opacity="0"></stop>
+    </linearGradient>
+    <radialGradient id="bolt" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#fff"></stop>
+      <stop offset=".45" stop-color="var(--color-steel-400)"></stop>
+      <stop offset="1" stop-color="var(--color-steel-800)"></stop>
+    </radialGradient>
+    <pattern id="wave" width="240" height="200" patternUnits="userSpaceOnUse">
+      <path d="M0 12c40 12 80 12 120 0s80-12 120 0v188H0z" fill="var(--color-teal-700)"></path>
+      <path d="M0 20c40-12 80-12 120 0s80 12 120 0v180H0z" fill="var(--color-water)" opacity=".7"></path>
+      <path d="M0 20c40-12 80-12 120 0s80 12 120 0" fill="none" stroke="var(--color-water-300)" stroke-width="2"></path>
+    </pattern>
+  </defs>
+</svg>

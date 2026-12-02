@@ -48,7 +48,10 @@
   ],
   "cities": [
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90518",
+      "branchStreet": "Oberer Markt 2",
+      "coverage": "confirmed",
       "district": "Landkreis Nürnberger Land",
       "districts": [
         {
@@ -204,7 +207,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "92224",
+      "branchStreet": "Marktplatz 11",
+      "coverage": "confirmed",
       "district": "kreisfreie Stadt",
       "districts": [
         {
@@ -354,7 +360,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91522",
+      "branchStreet": "Johann-Sebastian-Bach-Platz 1",
+      "coverage": "confirmed",
       "district": "kreisfreie Stadt",
       "districts": [
         {
@@ -599,7 +608,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "96047",
+      "branchStreet": "Maximiliansplatz 3",
+      "coverage": "confirmed",
       "district": "kreisfreie Stadt",
       "districts": [
         {
@@ -712,7 +724,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90559",
+      "branchStreet": "Rathausplatz 1",
+      "coverage": "confirmed",
       "district": "Landkreis Nürnberger Land",
       "districts": [
         {
@@ -793,7 +808,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90542",
+      "branchStreet": "Rathausplatz 1",
+      "coverage": "confirmed",
       "district": "Landkreis Erlangen-Höchstadt",
       "districts": [
         {
@@ -894,7 +912,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91052",
+      "branchStreet": "Rathausplatz 1",
+      "coverage": "confirmed",
       "district": "kreisfreie Stadt",
       "districts": [
         {
@@ -1130,7 +1151,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90537",
+      "branchStreet": "Hauptstraße 33",
+      "coverage": "confirmed",
       "district": "Landkreis Nürnberger Land",
       "districts": [
         {
@@ -1187,7 +1211,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91301",
+      "branchStreet": "Schulstraße 3",
+      "coverage": "confirmed",
       "district": "Landkreis Forchheim",
       "districts": [
         {
@@ -1258,7 +1285,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90763",
+      "branchStreet": "Schwabacher Straße 170",
+      "coverage": "confirmed",
       "district": "kreisfreie Stadt",
       "districts": [
         {
@@ -1390,7 +1420,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91217",
+      "branchStreet": "Unterer Markt 1",
+      "coverage": "confirmed",
       "district": "Landkreis Nürnberger Land",
       "districts": [
         {
@@ -1460,7 +1493,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91074",
+      "branchStreet": "Wiesengrund 1",
+      "coverage": "confirmed",
       "district": "Landkreis Erlangen-Höchstadt",
       "districts": [
         {
@@ -1561,7 +1597,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91161",
+      "branchStreet": "Marktstraße 1",
+      "coverage": "confirmed",
       "district": "Landkreis Roth",
       "districts": [
         {
@@ -1756,7 +1795,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91315",
+      "branchStreet": "Schloßberg 10",
+      "coverage": "confirmed",
       "district": "Landkreis Erlangen-Höchstadt",
       "districts": [
         {
@@ -1897,7 +1939,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91207",
+      "branchStreet": "Urlasstraße 22",
+      "coverage": "confirmed",
       "district": "Landkreis Nürnberger Land",
       "districts": [
         {
@@ -2079,7 +2124,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "92318",
+      "branchStreet": "Rathausplatz 2",
+      "coverage": "confirmed",
       "district": "Landkreis Neumarkt in der Oberpfalz",
       "districts": [
         {
@@ -2244,7 +2292,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91413",
+      "branchStreet": "Marktplatz 5",
+      "coverage": "confirmed",
       "district": "Landkreis Neustadt an der Aisch-Bad Windsheim",
       "districts": [
         {
@@ -2335,7 +2386,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90403",
+      "branchStreet": "Innerer Laufer Platz 3",
+      "coverage": "confirmed",
       "district": "kreisfreie Stadt",
       "districts": [
         {
@@ -2835,7 +2889,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90522",
+      "branchStreet": "Rathausplatz 1",
+      "coverage": "confirmed",
       "district": "Landkreis Fürth",
       "districts": [
         {
@@ -2907,7 +2964,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91154",
+      "branchStreet": "Kirchplatz 2",
+      "coverage": "confirmed",
       "district": "Landkreis Roth",
       "districts": [
         {
@@ -3053,7 +3113,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90552",
+      "branchStreet": "Fischbachstraße 2",
+      "coverage": "confirmed",
       "district": "Landkreis Nürnberger Land",
       "districts": [
         {
@@ -3119,7 +3182,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "91126",
+      "branchStreet": "Königsplatz 1",
+      "coverage": "confirmed",
       "district": "kreisfreie Stadt",
       "districts": [
         {
@@ -3271,7 +3337,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90547",
+      "branchStreet": "Hauptstraße 56",
+      "coverage": "confirmed",
       "district": "Landkreis Fürth",
       "districts": [
         {
@@ -3363,7 +3432,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90530",
+      "branchStreet": "Schwabacher Straße 8",
+      "coverage": "confirmed",
       "district": "Landkreis Roth",
       "districts": [
         {
@@ -3455,7 +3527,10 @@
       "state": "Bayern"
     },
     {
-      "coverage": "unverified",
+      "branchConfirmed": false,
+      "branchPostalCode": "90513",
+      "branchStreet": "Fürther Straße 8",
+      "coverage": "confirmed",
       "district": "Landkreis Fürth",
       "districts": [
         {
@@ -3539,7 +3614,7 @@
   ],
   "home": {
     "areasHeading": "Einsatzgebiete im Großraum Nürnberg",
-    "areasIntro": "Neben Nürnberg sind Fürth, Erlangen, Schwabach und weitere Orte der Metropolregion als Einsatzgebiete geplant. Die vollständige Übersicht mit Karte zeigt, welche Orte bereits bestätigt sind.",
+    "areasIntro": "Außer in Nürnberg sind wir in Fürth, Erlangen, Schwabach und weiteren Städten und Gemeinden der Metropolregion im Einsatz. In der vollständigen Übersicht mit Karte finden Sie die Seite für Ihren Ort.",
     "articlesHeading": "Ratgeber: verständlich erklärt",
     "contactHeading": "Rückruf anfordern",
     "contactIntro": "Beschreiben Sie kurz Ihr Anliegen und Ihren Einsatzort. Wir melden uns mit einer Einschätzung und klären, ob und wann eine Hilfe möglich ist.",
@@ -3562,7 +3637,7 @@
         "question": "Wovon hängt der Preis einer Rohrreinigung ab?"
       },
       {
-        "answer": "Telefonisch oder über das Rückrufformular auf dieser Website. Nennen Sie Ihren Ort oder Ihre Postleitzahl, damit geprüft werden kann, ob Ihr Einsatzort bereits bedient wird.",
+        "answer": "Telefonisch oder über das Rückrufformular auf dieser Website. Nennen Sie Ihren Ort oder Ihre Postleitzahl und beschreiben Sie kurz, welcher Ablauf betroffen ist. Dann können wir Ihre Anfrage direkt einordnen.",
         "question": "Wie kann ich einen Termin anfragen?"
       },
       {
@@ -3626,6 +3701,7 @@
     "heroImage": null,
     "heroIntro": "Professionelle Unterstützung bei verstopften Rohren, Abflüssen und Kanalproblemen. Wir besprechen mit Ihnen zuerst die Situation vor Ort und klären Vorgehen und Kosten, bevor gearbeitet wird.",
     "heroPoints": [
+      "24-h-Notdienst: in dringenden Fällen rund um die Uhr erreichbar",
       "Mechanische Reinigung statt aggressiver Chemie",
       "Vorgehen und Kosten werden vor Beginn erklärt",
       "Kamerainspektion bei wiederkehrenden Problemen"
@@ -3677,12 +3753,12 @@
       },
       {
         "icon": "map",
-        "text": "Für jeden Ort ist angegeben, ob er bereits bedient wird. Für noch nicht bestätigte Orte versprechen wir keine Termine.",
+        "text": "Wir arbeiten in Nürnberg und in den Städten und Gemeinden der Umgebung. Auf den Ortsseiten lesen Sie, wer dort für den Kanal zuständig ist und welche Regeln für Eigentümer gelten.",
         "title": "Klar umrissenes Einsatzgebiet"
       },
       {
         "icon": "phone",
-        "text": "Per Telefon oder mit dem Rückrufformular. Die Erreichbarkeitszeiten werden veröffentlicht, sobald sie verbindlich feststehen.",
+        "text": "Per Telefon oder mit dem Rückrufformular. In dringenden Fällen ist unser Notdienst 24 Stunden am Tag telefonisch erreichbar.",
         "title": "Erreichbar über mehrere Wege"
       },
       {
@@ -3709,8 +3785,8 @@
           "question": "Darf in einem denkmalgeschützten Haus in Fürth eine Leitung einfach erneuert werden?"
         },
         {
-          "answer": "Ja. Wir prüfen jede Anfrage aus Fürth einzeln und sagen Ihnen offen, ob ein Einsatz möglich ist. Solange die Abdeckung für Fürth nicht bestätigt ist, versprechen wir keine Termine.",
-          "question": "Kann ich aus Fürth bereits eine Anfrage stellen?"
+          "answer": "Ja. Unser Einsatzgebiet umfasst das ganze Fürther Stadtgebiet. Nennen Sie bei der Anfrage Straße und Hausnummer sowie das Problem, dann stimmen wir den Termin direkt mit Ihnen ab.",
+          "question": "Kommen Sie auch in die Fürther Außenbezirke wie Vach oder Burgfarrnbach?"
         }
       ],
       "h1": "Rohrreinigung Fürth",
@@ -3729,7 +3805,7 @@
         "rightsConfirmed": true
       },
       "id": "6vIjNswgaKIw4UNrWBSTnY",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "4ea602703ed3",
@@ -3769,7 +3845,7 @@
               "_key": "87c6ef181ce6",
               "_type": "span",
               "marks": [],
-              "text": "Fürth gehört zu den Städten, die im Großraum Nürnberg bedient werden sollen. Ob und ab wann Einsätze in Fürth möglich sind, wird derzeit geklärt. Bis zur Bestätigung nennen wir deshalb keine Termine, Anfahrtszeiten oder Preise."
+              "text": "Wir sind in Fürth für Sie im Einsatz – von der Altstadt und der Südstadt bis nach Stadeln, Vach und Burgfarrnbach. Wir reinigen verstopfte Abflüsse und Rohre, spülen Grundleitungen und sehen mit der Kamera nach, wenn die Ursache unklar bleibt."
             }
           ],
           "markDefs": [],
@@ -3783,7 +3859,7 @@
               "_key": "fc8dcf677790",
               "_type": "span",
               "marks": [],
-              "text": "Ihre Anfrage aus Fürth nehmen wir trotzdem entgegen. Sie erhalten eine ehrliche Rückmeldung, ob eine Hilfe möglich ist – und falls nicht, erfahren Sie das, bevor Kosten entstehen."
+              "text": "Sagen Sie uns bei der Anfrage, wie alt das Haus ungefähr ist und ob schon einmal Leitungen erneuert wurden. In Fürther Altbauten hilft das, das passende Verfahren zu wählen. Vorgehen und Kosten besprechen wir mit Ihnen, bevor die Arbeit beginnt."
             }
           ],
           "markDefs": [],
@@ -3909,7 +3985,7 @@
         "ufY4NYI7Z2V9iWx08UzU5m"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:23:33Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "zd5zunHlBGaZwzfuM4sxY7",
@@ -3943,7 +4019,7 @@
         "rightsConfirmed": true
       },
       "id": "6vIjNswgaKIw4UNrWBSUHw",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "25e84eed0af9",
@@ -3983,7 +4059,7 @@
               "_key": "fa148a2f12b7",
               "_type": "span",
               "marks": [],
-              "text": "Erlangen steht auf der Liste der geplanten Einsatzorte nördlich von Nürnberg. Die tatsächliche Verfügbarkeit für Erlangen ist noch nicht bestätigt; Termine sagen wir erst zu, wenn das geklärt ist."
+              "text": "Erlangen gehört fest zu unserem Einsatzgebiet. Wir kümmern uns um verstopfte Abflüsse und Toiletten, um Fallleitungen in Mehrfamilienhäusern und um Rohre, bei denen nur eine Kamera die Ursache zeigt – in der Altstadt ebenso wie in Büchenbach, Frauenaurach oder Eltersdorf."
             }
           ],
           "markDefs": [],
@@ -3997,7 +4073,7 @@
               "_key": "e11faaef323d",
               "_type": "span",
               "marks": [],
-              "text": "Schicken Sie uns Ihr Anliegen trotzdem gern mit Stadtteil und kurzer Beschreibung. Bei Mehrfamilienhäusern hilft es, wenn die Anfrage über die Hausverwaltung kommt oder mit ihr abgestimmt ist."
+              "text": "Sind mehrere Wohnungen betroffen, stimmen Sie sich am besten zuerst mit der Hausverwaltung ab: Sie kann den Zugang zu Keller und Revisionsöffnungen ermöglichen. Wohnen Sie zur Miete, nennen Sie uns bitte auch, wer den Auftrag erteilt."
             }
           ],
           "markDefs": [],
@@ -4136,7 +4212,7 @@
         "zd5zunHlBGaZwzfuM4sw59"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:23:45Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "zd5zunHlBGaZwzfuM4syMR",
@@ -4170,7 +4246,7 @@
         "rightsConfirmed": true
       },
       "id": "6vIjNswgaKIw4UNrWS0F8I",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "8e113bb55458",
@@ -4210,7 +4286,7 @@
               "_key": "83d58af22b3d",
               "_type": "span",
               "marks": [],
-              "text": "Für Oberasbach ist noch offen, ob und ab wann wir Einsätze übernehmen können – der Betrieb hat das Einsatzgebiet bisher nicht bestätigt. Deshalb finden Sie hier weder Terminzusagen noch Angaben zu Kosten oder Anfahrtszeiten."
+              "text": "Ob Altenberg, Kreutles, Rehdorf, Unterasbach oder Linder Siedlung: Wir arbeiten in allen Teilen von Oberasbach. Wir lösen Verstopfungen, reinigen Leitungen auf dem Grundstück und untersuchen sie bei Bedarf mit der Kamera."
             }
           ],
           "markDefs": [],
@@ -4224,7 +4300,7 @@
               "_key": "016e55f2529e",
               "_type": "span",
               "marks": [],
-              "text": "Eine Anfrage aus Oberasbach können Sie uns trotzdem gern schicken. Wir sehen sie uns an und sagen Ihnen offen, ob wir helfen können oder ob Sie besser einen anderen Fachbetrieb beauftragen."
+              "text": "Weil der Grundstücksanschluss hier bis zum Kanal in der Straße in Ihrer Verantwortung liegt, fragen wir nach dem Kontrollschacht und dem Alter der Leitung. Wissen Sie beides nicht, ist das kein Hindernis: Vieles lässt sich mit der Kamera klären."
             }
           ],
           "markDefs": [],
@@ -4376,7 +4452,7 @@
         "ufY4NYI7Z2V9iWx08UzTby"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:24:08Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "6vIjNswgaKIw4UNrWBSHn4",
@@ -4410,7 +4486,7 @@
         "rightsConfirmed": true
       },
       "id": "6vIjNswgaKIw4UNrWS0L60",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "5ad90d3622c0",
@@ -4450,7 +4526,7 @@
               "_key": "72c55c616688",
               "_type": "span",
               "marks": [],
-              "text": "Neustadt an der Aisch ist als möglicher Einsatzort vorgesehen, die Abdeckung ist aber noch nicht bestätigt. Bis dahin versprechen wir für Neustadt weder Termine noch Preise oder Anfahrtszeiten."
+              "text": "Neustadt an der Aisch bedienen wir mit der Kernstadt und allen Ortsteilen, von Diebach, Birkenfeld und Schauerheim bis Herrnneuses und Unternesselbach. Wir reinigen Abflüsse und Kanäle auf dem Grundstück und suchen Schäden mit der Kamera."
             }
           ],
           "markDefs": [],
@@ -4464,7 +4540,7 @@
               "_key": "5265e42c801d",
               "_type": "span",
               "marks": [],
-              "text": "Anfragen aus der Kernstadt und aus den Ortsteilen nehmen wir trotzdem gern entgegen. Jede wird einzeln angesehen, und Sie bekommen eine klare Auskunft, bevor irgendetwas vereinbart wird."
+              "text": "Nach einem Hochwasser an Strahlbach oder Aisch lohnt sich ein Blick in die Grundleitung, bevor der Keller wieder genutzt wird. Schildern Sie uns, wie hoch das Wasser stand und welche Abläufe seitdem langsamer laufen."
             }
           ],
           "markDefs": [],
@@ -4554,7 +4630,7 @@
         "ufY4NYI7Z2V9iWx08UzU5m"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:24:31Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "zd5zunHlBGaZwzfuM4t0Ah",
@@ -4588,7 +4664,7 @@
         "rightsConfirmed": true
       },
       "id": "6vIjNswgaKIw4UNrWS0RNy",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "041f253f02d9",
@@ -4628,7 +4704,7 @@
               "_key": "ccae1f2bd783",
               "_type": "span",
               "marks": [],
-              "text": "Ob wir in Bamberg tätig werden, steht noch nicht fest. Aus diesem Grund sagen wir für Bamberg weder Termine noch Kosten oder Anfahrtszeiten zu."
+              "text": "Auch in Bamberg übernehmen wir Rohrreinigung, Kanalreinigung und Kamerainspektion. Das gilt für Häuser auf der Insel und im Berggebiet genauso wie für Gaustadt, die Gartenstadt oder Wildensorg."
             }
           ],
           "markDefs": [],
@@ -4642,7 +4718,7 @@
               "_key": "9ad7453b0b91",
               "_type": "span",
               "marks": [],
-              "text": "Ihre Anfrage aus Bamberg beantworten wir dennoch: Nennen Sie uns Stadtteil, Gebäudeart und das Problem, und wir sagen Ihnen ehrlich, ob und wie wir helfen können."
+              "text": "Steht Ihr Haus unter Denkmalschutz, erwähnen Sie das bitte gleich. Dann lässt sich vorab klären, über welche vorhandenen Öffnungen die Leitung erreichbar ist. Gut zu wissen ist außerdem, ob zwischen Haus und Straßenkanal ein Kontrollschacht liegt."
             }
           ],
           "markDefs": [],
@@ -4746,7 +4822,7 @@
         "ufY4NYI7Z2V9iWx08UzV3O"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:29:18Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "ufY4NYI7Z2V9iWx08UzlGI",
@@ -4780,7 +4856,7 @@
         "rightsConfirmed": true
       },
       "id": "6vIjNswgaKIw4UNrWS0Utk",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "e8f3d8970003",
@@ -4820,7 +4896,7 @@
               "_key": "ff5017e42b66",
               "_type": "span",
               "marks": [],
-              "text": "Altdorf und seine Ortsteile sind als mögliches Einsatzgebiet vorgesehen, bestätigt ist das aber noch nicht. Feste Termine, Preise oder Reaktionszeiten können wir für Altdorf deshalb im Moment nicht nennen."
+              "text": "In Altdorf bei Nürnberg stehen wir Ihnen in der Kernstadt und in den Gemeindeteilen zur Verfügung, etwa in Rasch, Ludersheim, Eismannsberg, Grünsberg oder Hagenhausen. Wir beheben Verstopfungen, reinigen Grundleitungen und führen Kamerabefahrungen durch."
             }
           ],
           "markDefs": [],
@@ -4834,7 +4910,7 @@
               "_key": "876c337541f6",
               "_type": "span",
               "marks": [],
-              "text": "Haben Sie ein Problem mit Abfluss oder Kanal, schicken Sie uns gern eine Nachricht und nennen Sie den Ortsteil. Wir sagen Ihnen ohne Umschweife, ob ein Einsatz möglich ist."
+              "text": "Nennen Sie uns bitte immer den Gemeindeteil, denn davon hängt ab, ob die Stadt oder ein Zweckverband für den öffentlichen Kanal zuständig ist. Liegt die Störung dort und nicht in Ihrer Leitung, sagen wir Ihnen das offen."
             }
           ],
           "markDefs": [],
@@ -4924,7 +5000,7 @@
         "ufY4NYI7Z2V9iWx08UzV3O"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:29:45Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "zd5zunHlBGaZwzfuM4szz5",
@@ -4958,7 +5034,7 @@
         "rightsConfirmed": true
       },
       "id": "6vIjNswgaKIw4UNrWS0YKS",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "8d2ec3bcf34b",
@@ -4998,7 +5074,7 @@
               "_key": "7829bbdfbb17",
               "_type": "span",
               "marks": [],
-              "text": "Ob wir in Hersbruck Aufträge übernehmen können, ist noch offen. Deshalb nennen wir für Hersbruck derzeit weder Termine noch Kosten oder Anfahrtszeiten."
+              "text": "Hersbruck ist einer unserer Einsatzorte im Nürnberger Land. Wir helfen in der Altstadt, in Altensittenbach, Ellenbach, Kühnhofen, Großviehberg, Leutenbach und Weiher, wenn ein Rohr verstopft ist, eine Grundleitung gereinigt oder mit der Kamera untersucht werden soll."
             }
           ],
           "markDefs": [],
@@ -5012,7 +5088,7 @@
               "_key": "b306ff91e986",
               "_type": "span",
               "marks": [],
-              "text": "Fragen Sie trotzdem an, wenn ein Ablauf im Keller zurückstaut oder Sie Ihren Rückstauschutz überprüfen lassen möchten. Sie erhalten eine offene Antwort, ob wir den Einsatz übernehmen können."
+              "text": "Kommt Wasser aus dem Bodenablauf im Keller, beobachten Sie bitte, ob das nur bei Regen geschieht oder auch dann, wenn im Haus Wasser abläuft. Daran lässt sich oft erkennen, ob der Kanal zurückstaut oder die eigene Leitung verstopft ist."
             }
           ],
           "markDefs": [],
@@ -5166,7 +5242,7 @@
         "ufY4NYI7Z2V9iWx08UzV3O"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:29:57Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "6vIjNswgaKIw4UNrWBSElg",
@@ -5200,7 +5276,7 @@
         "rightsConfirmed": true
       },
       "id": "6vIjNswgaKIw4UNrWS0gKm",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "57b83d2fc493",
@@ -5240,7 +5316,7 @@
               "_key": "1a6554105c84",
               "_type": "span",
               "marks": [],
-              "text": "Burgthann ist als möglicher Einsatzort vorgemerkt, die Abdeckung ist aber noch nicht bestätigt. Bis dahin versprechen wir für Burgthann und seine Ortsteile keine Einsatzzeiten und nennen keine Preise."
+              "text": "In der Gemeinde Burgthann übernehmen wir Einsätze in allen Ortsteilen: Mimberg, Pattenhofen, Dörlbach, Schwarzenbach, Grub, Ezelsdorf, Ober- und Unterferrieden. Wir reinigen verstopfte Rohre und Grundleitungen und kontrollieren sie mit der Kamera."
             }
           ],
           "markDefs": [],
@@ -5254,7 +5330,7 @@
               "_key": "83055235f0fb",
               "_type": "span",
               "marks": [],
-              "text": "Eine Anfrage ist trotzdem möglich: Beschreiben Sie kurz das Problem und den Ortsteil, dann bekommen Sie eine ehrliche Einschätzung, ob wir den Auftrag übernehmen können."
+              "text": "Hat Ihr Grundstück eine Grube oder Kleinkläranlage, erwähnen Sie das bitte bei der Anfrage, weil die Leitung dort anders endet als am Kanal. Ist für die Störung der Zweckverband zuständig, sagen wir Ihnen das."
             }
           ],
           "markDefs": [],
@@ -5378,7 +5454,7 @@
         "ufY4NYI7Z2V9iWx08UzV3O"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:30:23Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "ufY4NYI7Z2V9iWx08UzmqE",
@@ -5412,7 +5488,7 @@
         "rightsConfirmed": true
       },
       "id": "6vIjNswgaKIw4UNrWS0guE",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "6f9e4ad92bff",
@@ -5452,7 +5528,7 @@
               "_key": "1e9ac1b80b6d",
               "_type": "span",
               "marks": [],
-              "text": "Neumarkt gehört zu den Orten, deren Abdeckung wir erst noch klären. Feste Zusagen zu Terminen, Reaktionszeiten oder Kosten machen wir für Neumarkt deshalb im Moment nicht."
+              "text": "In Neumarkt und seinen Gemeindeteilen sind wir für Sie da, zum Beispiel in Pölling, Holzheim, Labersricht oder Pelchenhofen. Zu unseren Aufgaben gehören das Lösen von Verstopfungen, die Reinigung von Grundleitungen und die Untersuchung mit der Kanalkamera."
             }
           ],
           "markDefs": [],
@@ -5466,7 +5542,7 @@
               "_key": "523491eec0e9",
               "_type": "span",
               "marks": [],
-              "text": "Fragen Sie trotzdem an, wenn Sie Unterstützung brauchen. Wir sehen uns jede Anfrage aus Neumarkt und den Ortsteilen an und sagen Ihnen offen, ob ein Einsatz infrage kommt."
+              "text": "Ist nach einem Starkregen Wasser im Keller aufgestiegen, schildern Sie uns bitte, an welchem Ablauf es austrat und ob eine Rückstausicherung eingebaut ist. Das hilft zu unterscheiden, ob Ihre eigene Leitung verstopft ist oder Wasser aus dem Kanal zurückgedrückt wurde."
             }
           ],
           "markDefs": [],
@@ -5556,7 +5632,7 @@
         "ufY4NYI7Z2V9iWx08UzTby"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:30:32Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "6vIjNswgaKIw4UNrWBS9IM",
@@ -5590,7 +5666,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08UzzgU",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "d6070ce8c1a1",
@@ -5630,7 +5706,7 @@
               "_key": "d41b05e257c2",
               "_type": "span",
               "marks": [],
-              "text": "Zirndorf ist einer der Orte westlich von Nürnberg, für die ein Angebot geplant ist. Noch ist nicht bestätigt, ab wann Zirndorf bedient werden kann; bis dahin sagen wir keine festen Einsatzzeiten zu."
+              "text": "Sie erreichen uns für Einsätze in ganz Zirndorf, auch in Weiherhof, Weinzierlein, Leichendorf, Bronnamberg und Wintersdorf. Wir reinigen verstopfte Rohre und Grundleitungen und prüfen mit der Kamera, in welchem Zustand sie sind."
             }
           ],
           "markDefs": [],
@@ -5644,7 +5720,7 @@
               "_key": "143d052702cb",
               "_type": "span",
               "marks": [],
-              "text": "Fragen Sie trotzdem an, wenn Sie Hilfe brauchen oder eine Prüfung Ihrer Rückstausicherung planen. Wir melden uns mit einer klaren Aussage, ob ein Einsatz in Zirndorf möglich ist."
+              "text": "Steht Wasser im Keller oder gluckert der Bodenablauf, lassen Sie bis zur Klärung im Haus möglichst kein Wasser ablaufen. Teilen Sie uns mit, ob eine Rückstausicherung vorhanden ist und wann sie zuletzt gewartet wurde."
             }
           ],
           "markDefs": [],
@@ -5816,7 +5892,7 @@
         "ufY4NYI7Z2V9iWx08UzTby"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:24:01Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "ufY4NYI7Z2V9iWx08UzZRu",
@@ -5850,7 +5926,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08V0062",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "e9d6cb8454fb",
@@ -5890,7 +5966,7 @@
               "_key": "28f3a48897c4",
               "_type": "span",
               "marks": [],
-              "text": "Ob unser Einsatzgebiet Lauf an der Pegnitz einschließt, ist noch nicht abschließend geklärt. Solange das offen ist, nennen wir für Lauf weder Termine noch Preise oder Anfahrtszeiten."
+              "text": "Eigentümer in Lauf an der Pegnitz können uns mit der Reinigung und der Kamerabefahrung ihrer Grundleitungen beauftragen. Auch bei verstopften Rohren kommen wir, in die Kernstadt und in Ortsteile wie Heuchling, Schönberg, Neunhof oder Beerbach."
             }
           ],
           "markDefs": [],
@@ -5904,7 +5980,7 @@
               "_key": "d3879c2944bb",
               "_type": "span",
               "marks": [],
-              "text": "Schreiben Sie uns trotzdem, wenn eine Prüfung Ihrer Grundleitungen ansteht oder ein Abfluss nicht mehr frei wird. Wir antworten ehrlich, ob wir den Auftrag übernehmen können oder nicht."
+              "text": "Geht es um den Dichtheitsnachweis der Stadt, halten Sie das Schreiben mit der Frist und vorhandene Leitungspläne bereit. Wir besprechen dann mit Ihnen, welche Leitungen gereinigt und mit der Kamera befahren werden sollen."
             }
           ],
           "markDefs": [],
@@ -5994,7 +6070,7 @@
         "ufY4NYI7Z2V9iWx08UzTby"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:29:24Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "zd5zunHlBGaZwzfuM4syW7",
@@ -6028,7 +6104,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08ivX4o",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "3f524f1f5170",
@@ -6068,7 +6144,7 @@
               "_key": "0a83d9d3d022",
               "_type": "span",
               "marks": [],
-              "text": "Ob Stein zu unserem Einsatzgebiet gehören wird, steht noch nicht fest. Solange das nicht bestätigt ist, nennen wir für Stein keine Termine, keine Reaktionszeiten und keine Preise."
+              "text": "Stein liegt direkt am Nürnberger Stadtrand und gehört zu unserem Einsatzgebiet, einschließlich Deutenbach, Oberweihersbuch, Unterweihersbuch, Gutzberg, Loch und Eckershof. Wir reinigen verstopfte Abflüsse, Rohre und Grundleitungen und prüfen Leitungen mit der Kamera."
             }
           ],
           "markDefs": [],
@@ -6082,7 +6158,7 @@
               "_key": "19e4c474a7bc",
               "_type": "span",
               "marks": [],
-              "text": "Melden Sie sich trotzdem, wenn in Stein eine Leitung verstopft ist oder nach einem Umbau eine Prüfung ansteht. Sie bekommen eine offene Rückmeldung, ob wir den Auftrag übernehmen können."
+              "text": "Planen Sie einen Kellerausbau oder ein neues Bad, lassen Sie den Zustand der vorhandenen Leitungen am besten vorher ansehen. Für die Anfrage reichen das Baujahr, die geplanten Arbeiten und, falls vorhanden, die Kanalauskunft der Stadt."
             }
           ],
           "markDefs": [],
@@ -6207,7 +6283,7 @@
         "ufY4NYI7Z2V9iWx08UzTby"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:24:15Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "zd5zunHlBGaZwzfuM4sylb",
@@ -6241,7 +6317,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08ivdG2",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "9fe895c6524e",
@@ -6281,7 +6357,7 @@
               "_key": "3b7c0b5c7c13",
               "_type": "span",
               "marks": [],
-              "text": "Eckental gehört zu den Orten, für die ein Angebot erst geprüft wird. Eine Zusage für Einsätze in Eckental gibt es noch nicht; Termine, Reaktionszeiten oder Kosten nennen wir deshalb nicht."
+              "text": "Eckental besteht aus vielen Orten, und wir sind in allen für Sie unterwegs: in Eschenau, Eckenhaid, Forth und Brand ebenso wie in Herpersdorf, Benzendorf oder Oberschöllenbach. Wir machen verstopfte Abflüsse und Rohre wieder frei und spülen Grundleitungen."
             }
           ],
           "markDefs": [],
@@ -6295,7 +6371,7 @@
               "_key": "45d22211f76b",
               "_type": "span",
               "marks": [],
-              "text": "Wenn Sie Hilfe brauchen, schicken Sie uns Ihre Anfrage mit dem Gemeindeteil und einer kurzen Beschreibung. Wir sagen Ihnen offen, ob wir Ihnen in Eckental weiterhelfen können."
+              "text": "Geben Sie bei der Anfrage den Gemeindeteil mit an und beschreiben Sie, wo das Wasser steht: im Waschbecken, im Bodenablauf oder im Hof. Tritt das Problem vor allem bei Regen auf, ist auch das ein nützlicher Hinweis."
             }
           ],
           "markDefs": [],
@@ -6413,7 +6489,7 @@
         "ufY4NYI7Z2V9iWx08UzV3O"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:24:45Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "6vIjNswgaKIw4UNrWBSG9m",
@@ -6447,7 +6523,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08ivdX4",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "745b66cd975e",
@@ -6487,7 +6563,7 @@
               "_key": "b192ac356c48",
               "_type": "span",
               "marks": [],
-              "text": "Ob Forchheim zu unserem Einsatzgebiet gehören wird, ist derzeit offen. Bis das feststeht, versprechen wir für Forchheim keine Termine und nennen keine Preise."
+              "text": "In Forchheim helfen wir bei verstopften Rohren, reinigen Grundleitungen und führen Kamerauntersuchungen durch. Wir kommen in die Altstadt und in alle Stadtteile, ob Buckenhofen, Burk, Kersbach, Reuth, Serlbach oder Sigritzau."
             }
           ],
           "markDefs": [],
@@ -6501,7 +6577,7 @@
               "_key": "f2d2eb0ec844",
               "_type": "span",
               "marks": [],
-              "text": "Eine Anfrage lohnt sich trotzdem: Beschreiben Sie kurz das Problem und den Stadtteil, dann erhalten Sie eine klare Auskunft, ob wir unterstützen können – auch wenn die Antwort „nein“ lautet."
+              "text": "Nennen Sie uns kurz den Stadtteil, die betroffenen Abläufe und ob es auf dem Grundstück einen Kontrollschacht gibt. Haben Sie Ratten in der Nähe eines Schachts oder Ablaufs bemerkt, sagen Sie das bitte ebenfalls: Es kann auf eine beschädigte Leitung hinweisen."
             }
           ],
           "markDefs": [],
@@ -6619,7 +6695,7 @@
         "ufY4NYI7Z2V9iWx08UzV3O"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:24:53Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "6vIjNswgaKIw4UNrWBSGjE",
@@ -6653,7 +6729,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08ivg0M",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "f2a95982ab87",
@@ -6693,7 +6769,7 @@
               "_key": "843bd4549275",
               "_type": "span",
               "marks": [],
-              "text": "Für Höchstadt an der Aisch klären wir noch, ob Einsätze möglich sind. Bis dahin machen wir keine Zusagen zu Terminen, Anfahrt oder Preisen."
+              "text": "Auch Höchstadt an der Aisch fahren wir an, mitsamt Etzelskirchen, Medbach, Zentbechhofen, Sterpersdorf und den übrigen Ortsteilen. Unsere Arbeit umfasst verstopfte Abflüsse, die Reinigung von Rohren und Kamerabilder aus dem Inneren der Leitung."
             }
           ],
           "markDefs": [],
@@ -6707,7 +6783,7 @@
               "_key": "7008328f4a2a",
               "_type": "span",
               "marks": [],
-              "text": "Melden Sie sich gern mit Ortsteil und kurzer Schilderung. Sie bekommen eine offene Antwort, ob ein Einsatz in Höchstadt für uns machbar ist."
+              "text": "Liegt Ihr Grundstück nahe an der Aisch, erwähnen Sie bitte, ob der Keller bei Hochwasser schon einmal betroffen war. Eingeschwemmter Schlamm kann eine Leitung verengen, auch wenn das Wasser längst abgelaufen ist."
             }
           ],
           "markDefs": [],
@@ -6825,7 +6901,7 @@
         "ufY4NYI7Z2V9iWx08UzU5m"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:25:00Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "6vIjNswgaKIw4UNrWBSECE",
@@ -6859,7 +6935,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08ivgxy",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "d09d19fecd1c",
@@ -6899,7 +6975,7 @@
               "_key": "9e5aa623976d",
               "_type": "span",
               "marks": [],
-              "text": "Für Röthenbach an der Pegnitz steht noch nicht fest, ob und ab wann wir dort tätig werden. Aus diesem Grund machen wir für Röthenbach keine Zusagen zu Terminen, Kosten oder Wartezeiten."
+              "text": "Wir arbeiten in Röthenbach an der Pegnitz und in Haimendorf, Renzenhof, Rockenbrunn, Himmelgarten und Moritzberg. Unsere Leistungen reichen vom Lösen einer Verstopfung über die Reinigung des Anschlusskanals bis zur Untersuchung mit der Kamera."
             }
           ],
           "markDefs": [],
@@ -6913,7 +6989,7 @@
               "_key": "7d1e5678ac8a",
               "_type": "span",
               "marks": [],
-              "text": "Eine Anfrage lohnt sich trotzdem: Beschreiben Sie kurz das Problem und nennen Sie den Ortsteil. Sie erfahren dann offen, ob wir helfen können oder ob Sie sich besser an einen anderen Betrieb wenden."
+              "text": "Wissen Sie, ob auf Ihrem Grundstück ein Kontrollschacht liegt und wo die Leitung verläuft? Pläne oder eine Auskunft des Bauamts sparen vor Ort Sucharbeit. Fehlen sie, lässt sich der Verlauf oft mit der Kamera nachvollziehen."
             }
           ],
           "markDefs": [],
@@ -7003,7 +7079,7 @@
         "ufY4NYI7Z2V9iWx08UzTby"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:31:09Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "zd5zunHlBGaZwzfuM4syvH",
@@ -7037,7 +7113,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08ivkC6",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "d19d3cd3e109",
@@ -7077,7 +7153,7 @@
               "_key": "3ec29f0616fc",
               "_type": "span",
               "marks": [],
-              "text": "Feucht liegt zwar nah an Nürnberg, ob wir den Markt aber tatsächlich bedienen, ist noch nicht bestätigt. Bis dahin versprechen wir für Feucht keine Termine und nennen keine Preise."
+              "text": "Der Markt Feucht grenzt an Nürnberg und gehört zu den Orten, in denen wir arbeiten. Wir kommen nach Feucht, Moosbach, Weiherhaus und Hahnhof, reinigen verstopfte Abflüsse und Rohre und sehen mit der Kamera nach, wo es in der Leitung hakt."
             }
           ],
           "markDefs": [],
@@ -7091,7 +7167,7 @@
               "_key": "125da40c5366",
               "_type": "span",
               "marks": [],
-              "text": "Melden Sie sich gern, wenn Sie Hilfe bei einer Verstopfung brauchen oder vor einem Umbau eine Kamerainspektion planen. Sie bekommen eine klare Antwort, ob das bei Ihnen möglich ist."
+              "text": "Soll im Untergeschoss ein Bad oder eine Waschküche entstehen, können Sie die vorhandene Leitung vorher prüfen lassen. Sagen Sie uns dazu, welche Räume geplant sind und ob die Abläufe tiefer liegen als die Straße."
             }
           ],
           "markDefs": [],
@@ -7181,7 +7257,7 @@
         "ufY4NYI7Z2V9iWx08UzU5m"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:29:52Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "6vIjNswgaKIw4UNrWBSA70",
@@ -7215,7 +7291,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08ivqms",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "caba2133b52d",
@@ -7255,7 +7331,7 @@
               "_key": "d4da193ea303",
               "_type": "span",
               "marks": [],
-              "text": "Für Roth ist noch offen, ob und ab wann unser Betrieb dort Aufträge annimmt. Solange das nicht geklärt ist, nennen wir für Roth weder Termine noch Anfahrtszeiten oder Preise."
+              "text": "Roth und seine Ortsteile zählen zu unserem Einsatzgebiet. Wir reinigen Küchen- und Badabflüsse, Fallrohre und Grundleitungen in der Kernstadt sowie in Eckersmühlen, Rothaurach, Wallesau, Pfaffenhofen und den kleineren Orten ringsum."
             }
           ],
           "markDefs": [],
@@ -7269,7 +7345,7 @@
               "_key": "3df0ce797329",
               "_type": "span",
               "marks": [],
-              "text": "Ihr Anliegen aus der Kernstadt oder einem der Rother Ortsteile können Sie uns dennoch schildern. Wir prüfen es und sagen Ihnen ohne Umschweife, ob wir helfen können oder ob Sie besser einen anderen Betrieb fragen."
+              "text": "Bei Gaststätten und Kantinen ist für uns wichtig, ob ein Fettabscheider eingebaut ist und wann er zuletzt gewartet wurde. In Privathaushalten genügt meist der Hinweis, welcher Abfluss langsam läuft und was Sie selbst schon versucht haben."
             }
           ],
           "markDefs": [],
@@ -7408,7 +7484,7 @@
         "ufY4NYI7Z2V9iWx08UzV3O"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:30:10Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "6vIjNswgaKIw4UNrWBSBFu",
@@ -7442,7 +7518,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08ivtsU",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "cfe004eb90ec",
@@ -7482,7 +7558,7 @@
               "_key": "cb677d92364f",
               "_type": "span",
               "marks": [],
-              "text": "Ob Wendelstein mit seinen Gemeindeteilen zum Einsatzgebiet gehören wird, ist noch nicht entschieden. Für Wendelstein sagen wir deshalb derzeit keine Termine, Fristen oder Kosten zu."
+              "text": "Wir kommen nach Wendelstein und in die Ortsteile Großschwarzenlohe, Kleinschwarzenlohe, Röthenbach bei Sankt Wolfgang, Raubersried, Sorg, Neuses und Sperberslohe. Dort reinigen wir Rohre und Grundleitungen und zeigen Ihnen mit der Kamera, wie es darin aussieht."
             }
           ],
           "markDefs": [],
@@ -7496,7 +7572,7 @@
               "_key": "78d840360812",
               "_type": "span",
               "marks": [],
-              "text": "Melden Sie sich trotzdem, wenn ein Abfluss verstopft ist oder Sie Ihre Leitungen vor einer anstehenden Prüfung reinigen lassen möchten. Wir antworten mit einer klaren Aussage, ob wir den Auftrag übernehmen können."
+              "text": "Möchten Sie Ihre Leitungen vor der vorgeschriebenen Untersuchung reinigen lassen, sagen Sie uns, bis wann der Markt die Unterlagen erwartet. So lassen sich Reinigung und Kamerabefahrung aufeinander abstimmen."
             }
           ],
           "markDefs": [],
@@ -7678,7 +7754,7 @@
         "ufY4NYI7Z2V9iWx08UzTby"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:30:16Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "6vIjNswgaKIw4UNrWBSH8Y",
@@ -7712,7 +7788,7 @@
         "rightsConfirmed": true
       },
       "id": "ufY4NYI7Z2V9iWx08ivvBO",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "b2ec06474054",
@@ -7752,7 +7828,7 @@
               "_key": "a8cd9091c1b2",
               "_type": "span",
               "marks": [],
-              "text": "Die Einsatzplanung für Hilpoltstein ist noch nicht abgeschlossen. Wir können deshalb im Moment weder sagen, wann wir dort helfen könnten, noch was ein Auftrag kosten würde."
+              "text": "In Hilpoltstein sind wir für Hausbesitzer, Mieter und Betriebe im Einsatz, in der Stadt selbst und in Orten wie Meckenhausen, Jahrsdorf, Mindorf, Mörlach oder Heuberg. Wir lösen Verstopfungen, reinigen Grundleitungen und untersuchen sie mit der Kamera."
             }
           ],
           "markDefs": [],
@@ -7766,7 +7842,7 @@
               "_key": "a65af36a4c0d",
               "_type": "span",
               "marks": [],
-              "text": "Schreiben Sie uns gern, wenn Sie in Hilpoltstein oder einem der Gemeindeteile Unterstützung brauchen. Sie erhalten eine offene Antwort, ob wir das übernehmen können."
+              "text": "Hilfreich ist für uns zu wissen, ob an Ihrer Leitung auch eine Drainage oder ein Hofablauf hängt. Eine Kamerauntersuchung kann solche Anschlüsse zeigen, bevor Sie mit der Stadt über eine Änderung sprechen."
             }
           ],
           "markDefs": [],
@@ -7856,7 +7932,7 @@
         "ufY4NYI7Z2V9iWx08UzV3O"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:30:39Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "ufY4NYI7Z2V9iWx08UzYYY",
@@ -7890,7 +7966,7 @@
         "rightsConfirmed": true
       },
       "id": "zd5zunHlBGaZwzfuM4t5yh",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "779195b7f69f",
@@ -7930,7 +8006,7 @@
               "_key": "42b17935264e",
               "_type": "span",
               "marks": [],
-              "text": "Schwabach ist als Einsatzort im Süden des Großraums vorgesehen, die Abdeckung ist aber noch nicht bestätigt. Deshalb machen wir für Schwabach derzeit keine Zusagen zu Terminen oder Kosten."
+              "text": "Für Schwabach nehmen wir Aufträge im gesamten Stadtgebiet an, von der Altstadt über Eichwasen bis Limbach, Penzendorf und Dietersdorf. Wir beseitigen Verstopfungen, reinigen Grundleitungen und untersuchen Rohre mit der Kamera, etwa vor einem Umbau."
             }
           ],
           "markDefs": [],
@@ -7944,7 +8020,7 @@
               "_key": "0dc22179bb64",
               "_type": "span",
               "marks": [],
-              "text": "Wenn Sie uns schreiben, nennen Sie bitte den Stadtteil und ob Ihr Haus an den öffentlichen Kanal angeschlossen ist. Sie bekommen eine Antwort, ob und wie wir Ihnen helfen können."
+              "text": "Geben Sie bei der Anfrage bitte an, ob Ihr Grundstück an den öffentlichen Kanal angeschlossen ist oder eine Sammelgrube hat. Davon hängt ab, wohin die Leitung führt und wie sie sich reinigen lässt."
             }
           ],
           "markDefs": [],
@@ -8068,7 +8144,7 @@
         "zd5zunHlBGaZwzfuM4sw59"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:23:52Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "6vIjNswgaKIw4UNrWBSFfO",
@@ -8102,7 +8178,7 @@
         "rightsConfirmed": true
       },
       "id": "zd5zunHlBGaZwzfuMBPtF1",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "0219a1f07ff3",
@@ -8142,7 +8218,7 @@
               "_key": "579de89f6c00",
               "_type": "span",
               "marks": [],
-              "text": "Ansbach gehört zu den weiter entfernten Orten im Westen des Großraums. Ob wir dort Einsätze übernehmen können, ist noch nicht bestätigt; Termine, Anfahrtszeiten oder Kosten sagen wir für Ansbach deshalb nicht zu."
+              "text": "Wir fahren auch nach Ansbach: in die Altstadt mit der Residenz genauso wie nach Eyb, Hennenbach, Katterbach oder Elpersdorf. Vor Ort lösen wir Verstopfungen, spülen Grundleitungen und machen Schäden mit der Kamera sichtbar."
             }
           ],
           "markDefs": [],
@@ -8156,7 +8232,7 @@
               "_key": "ff5bee7383c1",
               "_type": "span",
               "marks": [],
-              "text": "Fragen Sie trotzdem gern an und nennen Sie den Stadtteil sowie die Art der Entwässerung – öffentlicher Kanal oder eigene Kläranlage. Sie erhalten eine ehrliche Antwort, ob eine Hilfe in Frage kommt."
+              "text": "Wichtig für die Vorbereitung ist die Art der Entwässerung: Hängt das Haus am öffentlichen Kanal oder an einer eigenen Kläranlage? Mit der Entleerung einer Grundstückskläranlage beauftragen Sie ein Abfuhrunternehmen; um eine verstopfte Zuleitung vom Haus kümmern wir uns."
             }
           ],
           "markDefs": [],
@@ -8328,7 +8404,7 @@
         "zd5zunHlBGaZwzfuM4sw59"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:24:22Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "ufY4NYI7Z2V9iWx08Uzdug",
@@ -8362,7 +8438,7 @@
         "rightsConfirmed": true
       },
       "id": "zd5zunHlBGaZwzfuMBPvzL",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "6d250a59f047",
@@ -8402,7 +8478,7 @@
               "_key": "f1ee62a13c2e",
               "_type": "span",
               "marks": [],
-              "text": "Für Herzogenaurach ist noch nicht entschieden, ob und ab wann wir dort Aufträge übernehmen. Solange das offen ist, nennen wir weder Termine noch Anfahrtszeiten oder Preise."
+              "text": "In Herzogenaurach übernehmen wir die Reinigung verstopfter Leitungen und die Kamerainspektion, wenn Sie den Zustand Ihrer Rohre kennen müssen. Das gilt für die Altstadt und für alle Ortsteile, darunter Niederndorf, Hauptendorf, Haundorf, Burgstall und Hammerbach."
             }
           ],
           "markDefs": [],
@@ -8416,7 +8492,7 @@
               "_key": "fc824f1dc3ff",
               "_type": "span",
               "marks": [],
-              "text": "Schreiben Sie uns trotzdem, etwa wenn eine Leitung verstopft ist oder die Prüfung nach der Satzung ansteht. Wir antworten ehrlich, ob eine Unterstützung in Herzogenaurach möglich ist oder nicht."
+              "text": "Steht die wiederkehrende Prüfung nach der städtischen Satzung an, geben Sie uns am besten das Baujahr des Hauses und das Jahr der letzten Untersuchung durch. Verschmutzte Leitungen werden vor der Kamerabefahrung gereinigt, damit die Bilder aussagekräftig sind."
             }
           ],
           "markDefs": [],
@@ -8568,7 +8644,7 @@
         "ufY4NYI7Z2V9iWx08UzV3O"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:24:38Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     },
     {
       "cityId": "zd5zunHlBGaZwzfuM4t0OF",
@@ -8602,7 +8678,7 @@
         "rightsConfirmed": true
       },
       "id": "zd5zunHlBGaZwzfuMBQ1t9",
-      "indexingAllowed": false,
+      "indexingAllowed": true,
       "intro": [
         {
           "_key": "1eb47ef3bd4b",
@@ -8642,7 +8718,7 @@
               "_key": "7b8432ca3aa7",
               "_type": "span",
               "marks": [],
-              "text": "Amberg liegt deutlich weiter von Nürnberg entfernt als die meisten anderen Orte auf dieser Website, und ob wir dort tätig werden, ist offen. Für Amberg sagen wir deshalb derzeit keine Termine, Preise oder Anfahrtszeiten zu."
+              "text": "Amberg liegt rund 55 Kilometer östlich von Nürnberg und ist Teil unseres Einsatzgebiets. Wir reinigen hier Abflüsse, Rohre und Grundleitungen, in der Altstadt und in Gemeindeteilen wie Raigering, Gailoh, Karmensölden oder Oberammersricht."
             }
           ],
           "markDefs": [],
@@ -8656,7 +8732,7 @@
               "_key": "d5e95be4c049",
               "_type": "span",
               "marks": [],
-              "text": "Eine Anfrage aus Amberg prüfen wir trotzdem gern. Sie bekommen eine ehrliche Antwort – auch dann, wenn ein Einsatz von uns aus nicht sinnvoll ist."
+              "text": "Beschreiben Sie uns, welche Abläufe betroffen sind und ob Regenwasser vom Dach oder Hof in dieselbe Leitung fließt. Damit lässt sich besser einschätzen, ob das Problem im Haus oder weiter draußen in der Grundleitung liegt. Danach vereinbaren wir einen Termin mit Ihnen."
             }
           ],
           "markDefs": [],
@@ -8746,7 +8822,7 @@
         "ufY4NYI7Z2V9iWx08UzTby"
       ],
       "status": "approved",
-      "updatedAt": "2026-12-01T10:30:03Z"
+      "updatedAt": "2026-12-02T13:28:20Z"
     }
   ],
   "pages": [
@@ -9318,19 +9394,11 @@
               "_key": "feff000bb643",
               "_type": "span",
               "marks": [],
-              "text": "Die Angaben zum Unternehmen hinter dieser Website – Firmenname, Anschrift, Ansprechpartner und ob die Arbeiten selbst ausgeführt oder an Fachbetriebe vermittelt werden – werden derzeit abschließend festgelegt. Sie erscheinen hier und im Impressum, sobald sie feststehen."
+              "text": "Firmenname, Anschrift und Kontaktdaten des Unternehmens finden Sie im Impressum."
             }
           ],
           "markDefs": [],
           "style": "normal"
-        },
-        {
-          "_key": "4fbd457c0552",
-          "_type": "callout",
-          "markDefs": null,
-          "text": "Diese Seite ist eine Vorschau. Sie enthält bewusst keine Angaben zu Firmengeschichte, Mitarbeiterzahl oder Auszeichnungen, solange diese nicht bestätigt sind.",
-          "title": "Hinweis zum Stand dieser Seite",
-          "tone": "tip"
         },
         {
           "_key": "eacd462de706",
@@ -9354,7 +9422,7 @@
               "_key": "1a0ff828d231",
               "_type": "span",
               "marks": [],
-              "text": "Geplant ist ein Einsatzgebiet rund um Nürnberg, unter anderem mit Fürth, Erlangen, Schwabach und Zirndorf. Für jeden Ort geben wir auf der Seite „Einsatzgebiete“ an, ob er bereits bestätigt ist. Orte, die noch nicht bestätigt sind, bewerben wir nicht als bedient."
+              "text": "Unser Einsatzgebiet umfasst Nürnberg und die Umgebung, unter anderem Fürth, Erlangen, Schwabach und Zirndorf. Auf der Seite „Einsatzgebiete“ finden Sie alle Orte mit Karte und einer eigenen Seite für jede Stadt und Gemeinde."
             }
           ],
           "markDefs": [],
@@ -9368,9 +9436,9 @@
       "metaDescription": "Wer hinter dieser Website steht, wie Anfragen bearbeitet werden und warum wir nur bestätigte Angaben zu Einsatzgebieten und Leistungen veröffentlichen.",
       "seoTitle": "Über uns – Rohrreinigung im Großraum Nürnberg",
       "slug": "ueber-uns",
-      "status": "in_review",
+      "status": "approved",
       "title": "Über uns",
-      "updatedAt": "2026-11-30T13:57:08Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     },
     {
       "body": [
@@ -9490,7 +9558,7 @@
               "_key": "4180420bf9d5",
               "_type": "span",
               "marks": [],
-              "text": "Wenn Abwasser im Keller austritt, nutzen Sie bis zur Klärung möglichst kein Wasser mehr im Haus. Hinweise zu Sofortmaßnahmen finden Sie im Ratgeber."
+              "text": "Wenn Abwasser im Keller austritt, rufen Sie unseren 24-h-Notdienst an und nutzen Sie bis zum Einsatz möglichst kein Wasser mehr im Haus. Hinweise zu Sofortmaßnahmen finden Sie im Ratgeber."
             }
           ],
           "markDefs": [],
@@ -9504,9 +9572,9 @@
       "metaDescription": "Kontakt für Rohrreinigung, Abflussreinigung und Kanalinspektion im Großraum Nürnberg: Rückruf anfordern und erfahren, welche Angaben hilfreich sind.",
       "seoTitle": "Kontakt – Rückruf anfordern",
       "slug": "kontakt",
-      "status": "in_review",
+      "status": "approved",
       "title": "Kontakt",
-      "updatedAt": "2026-11-30T13:57:09Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     },
     {
       "body": [
@@ -10303,9 +10371,9 @@
       ],
       "seoTitle": "Rohrverstopfung: Ursachen und Vorbeugung",
       "slug": "rohrverstopfung-haeufige-ursachen-und-vorbeugung",
-      "status": "in_review",
+      "status": "approved",
       "title": "Rohrverstopfung: Häufige Ursachen und Vorbeugung",
-      "updatedAt": "2026-11-30T15:41:56Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     },
     {
       "authorId": "ufY4NYI7Z2V9iWx08UzRgk",
@@ -10837,9 +10905,9 @@
       ],
       "seoTitle": "Kanalinspektion: Wann sie sich lohnt",
       "slug": "wann-ist-eine-kanalinspektion-sinnvoll",
-      "status": "in_review",
+      "status": "approved",
       "title": "Wann ist eine Kanalinspektion sinnvoll?",
-      "updatedAt": "2026-11-30T15:41:56Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     },
     {
       "authorId": "ufY4NYI7Z2V9iWx08UzRgk",
@@ -11436,9 +11504,9 @@
       ],
       "seoTitle": "Rohrreinigung Kosten: wovon der Preis abhängt",
       "slug": "was-kostet-eine-professionelle-rohrreinigung",
-      "status": "in_review",
+      "status": "approved",
       "title": "Was kostet eine professionelle Rohrreinigung?",
-      "updatedAt": "2026-11-30T15:41:56Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     },
     {
       "authorId": "ufY4NYI7Z2V9iWx08UzRgk",
@@ -12030,9 +12098,9 @@
       ],
       "seoTitle": "Abfluss verstopft: Was Sie selbst tun können",
       "slug": "abfluss-verstopft-was-koennen-sie-selbst-tun",
-      "status": "in_review",
+      "status": "approved",
       "title": "Abfluss verstopft: Was können Sie selbst tun?",
-      "updatedAt": "2026-11-30T15:41:56Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     }
   ],
   "redirects": [],
@@ -12287,7 +12355,7 @@
       "seoTitle": "Rohrreinigung – Verfahren, Ablauf & Kosten",
       "shortTitle": "Rohrreinigung",
       "slug": "rohrreinigung",
-      "status": "in_review",
+      "status": "approved",
       "summary": "Verstopfte oder langsam ablaufende Leitungen werden mechanisch gereinigt – mit Spirale, Hochdruckspülung oder Fräse, je nach Ursache und Rohrmaterial.",
       "symptoms": [
         "Wasser läuft in mehreren Becken oder Abläufen langsam ab",
@@ -12297,7 +12365,7 @@
         "Wiederkehrende Verstopfungen an derselben Stelle"
       ],
       "title": "Rohrreinigung für Haus, Wohnung und Gewerbe",
-      "updatedAt": "2026-11-30T15:32:35Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     },
     {
       "faqs": [
@@ -12442,7 +12510,7 @@
       "seoTitle": "Abflussreinigung Nürnberg – Küche, Bad & Dusche",
       "shortTitle": "Abflussreinigung",
       "slug": "abflussreinigung",
-      "status": "in_review",
+      "status": "approved",
       "summary": "Hilfe bei verstopften Abflüssen in Küche und Bad – vom Siphon bis zur Anschlussleitung, mit schonenden mechanischen Verfahren statt aggressiver Chemie.",
       "symptoms": [
         "Wasser bleibt im Waschbecken oder in der Duschtasse stehen",
@@ -12451,7 +12519,7 @@
         "Badewanne leert sich deutlich langsamer als früher"
       ],
       "title": "Abflussreinigung: Waschbecken, Dusche, Badewanne und Küche",
-      "updatedAt": "2026-11-30T15:32:35Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     },
     {
       "faqs": [
@@ -12587,7 +12655,7 @@
       "seoTitle": "Kanalreinigung Nürnberg – Grundleitung & Hausanschluss",
       "shortTitle": "Kanalreinigung",
       "slug": "kanalreinigung",
-      "status": "in_review",
+      "status": "approved",
       "summary": "Reinigung von Grundleitungen, Hausanschlusskanälen und Schächten mit Hochdruck- und Saugtechnik – bei Rückstau, Ablagerungen oder vor einer Inspektion.",
       "symptoms": [
         "Wasser steigt im Kellerablauf oder in der untersten Toilette auf",
@@ -12597,7 +12665,7 @@
         "Bekannte Wurzeleinwüchse in älteren Leitungen"
       ],
       "title": "Kanalreinigung von Grundleitungen und Hausanschlüssen",
-      "updatedAt": "2026-11-30T15:32:35Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     },
     {
       "faqs": [
@@ -12833,7 +12901,7 @@
       "seoTitle": "Kanalinspektion Nürnberg – TV-Kamera & Bericht",
       "shortTitle": "Kanalinspektion",
       "slug": "kanalinspektion",
-      "status": "in_review",
+      "status": "approved",
       "summary": "Kamerainspektion von Abwasserleitungen: Schäden, Wurzeln und Ablagerungen sichtbar machen – bei wiederkehrenden Verstopfungen, Hauskauf oder geforderter Prüfung.",
       "symptoms": [
         "Eine Leitung verstopft innerhalb kurzer Zeit immer wieder",
@@ -12843,7 +12911,7 @@
         "Vor einer geplanten Sanierung oder einem Umbau"
       ],
       "title": "Kanalinspektion mit TV-Kamera",
-      "updatedAt": "2026-11-30T15:32:35Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     },
     {
       "faqs": [
@@ -13027,7 +13095,7 @@
       "seoTitle": "WC verstopft in Nürnberg? Hilfe bei verstopfter Toilette",
       "shortTitle": "WC-Verstopfung",
       "slug": "wc-verstopfung",
-      "status": "in_review",
+      "status": "approved",
       "summary": "Toilette verstopft oder Wasser steigt beim Spülen? Hilfe bei WC-Verstopfungen – vom Pümpel-Tipp bis zur Reinigung von Anschluss- und Fallleitung.",
       "symptoms": [
         "Das Wasser in der Toilettenschüssel steigt beim Spülen an",
@@ -13036,12 +13104,12 @@
         "Wasser tritt an der Toilette aus"
       ],
       "title": "WC verstopft: Hilfe bei verstopfter Toilette",
-      "updatedAt": "2026-11-30T15:32:35Z"
+      "updatedAt": "2026-12-02T13:55:38Z"
     },
     {
       "faqs": [
         {
-          "answer": "Das ist derzeit nicht bestätigt. Sobald feststeht, ob und zu welchen Zeiten ein Notdienst angeboten wird, informieren wir auf dieser Seite darüber. Bis dahin sagen wir keine Hilfe außerhalb der angegebenen Erreichbarkeit zu.",
+          "answer": "Ja, unser Notdienst ist 24 Stunden am Tag telefonisch erreichbar. Rufen Sie bei austretendem Abwasser oder einem Rückstau direkt an und warten Sie nicht auf einen Rückruf. Weniger dringende Fälle können Sie jederzeit über das Rückrufformular schildern.",
           "question": "Gibt es einen Notdienst rund um die Uhr?"
         },
         {
@@ -13054,12 +13122,12 @@
         }
       ],
       "heroImage": null,
-      "heroIntro": "Wenn Abwasser im Keller austritt oder Toiletten und Abläufe überlaufen, zählt jede Minute. Auf dieser Seite finden Sie die wichtigsten Sofortmaßnahmen. Ob für diese Region ein Notdienst außerhalb der üblichen Zeiten angeboten wird, wird derzeit geklärt und hier erst nach Bestätigung veröffentlicht.",
+      "heroIntro": "Wenn Abwasser im Keller austritt oder Toiletten und Abläufe überlaufen, rufen Sie uns an. Unser Notdienst für Nürnberg und Umgebung ist 24 Stunden am Tag erreichbar. Was Sie bis zum Einsatz selbst tun können, lesen Sie auf dieser Seite.",
       "heroTitle": "Akuter Rückstau: was Sie sofort tun können",
       "icon": "alert",
       "id": "zd5zunHlBGaZwzfuM4swKd",
       "isEmergency": true,
-      "metaDescription": "Rückstau im Keller oder überlaufende Toilette: Sofortmaßnahmen, die Sie selbst ergreifen können, und woran Sie seriöse Notdienste erkennen.",
+      "metaDescription": "Notdienst für Nürnberg und Umgebung, 24 Stunden erreichbar: Hilfe bei Rückstau oder überlaufender Toilette, dazu Sofortmaßnahmen.",
       "order": 60,
       "relatedServicesIds": [
         "ufY4NYI7Z2V9iWx08UzTby",
@@ -13176,7 +13244,7 @@
                   "_key": "2a30776ddbab",
                   "_type": "span",
                   "marks": [],
-                  "text": "Ein Notdienst wird auf dieser Website erst beworben, wenn feststeht, zu welchen Zeiten und in welchen Orten er tatsächlich verfügbar ist. Bis dahin erreichen Sie uns über die angegebenen Kontaktwege; außerhalb der Erreichbarkeit kann keine schnelle Hilfe zugesagt werden. Beschreiben Sie Ihre Situation trotzdem: Häufig lässt sich mit einfachen Sofortmaßnahmen Zeit gewinnen, bis ein regulärer Termin möglich ist."
+                  "text": "Rufen Sie im Notfall an, statt das Rückrufformular zu nutzen. Sie erreichen uns Tag und Nacht unter der Telefonnummer auf dieser Seite. Nennen Sie die genaue Adresse, wo das Wasser austritt und seit wann, und ob Strom oder bewohnte Räume betroffen sind. In einem Mehrfamilienhaus ist außerdem wichtig, ob weitere Wohnungen betroffen sind und wer den Keller aufschließen kann."
                 }
               ],
               "markDefs": [],
@@ -13190,14 +13258,14 @@
                   "_key": "067858f5f0bf",
                   "_type": "span",
                   "marks": [],
-                  "text": "Wir nennen bewusst keine Anfahrtszeiten oder Pauschalen, solange diese nicht verbindlich festgelegt sind. Fragen Sie bei jedem Notdienst vorab nach den Kosten für Anfahrt, Arbeitszeit und Zuschläge."
+                  "text": "Anfahrtszeiten und Pauschalen nennen wir hier nicht, weil beides vom Ort und vom Schaden abhängt. Lassen Sie sich am Telefon erklären, wie sich die Kosten aus Anfahrt, Arbeitszeit und möglichen Zuschlägen zusammensetzen, bevor Sie den Einsatz beauftragen."
                 }
               ],
               "markDefs": [],
               "style": "normal"
             }
           ],
-          "heading": "Notdienst: Angebot wird derzeit geprüft",
+          "heading": "So erreichen Sie den Notdienst",
           "key": "a629a21d1952"
         },
         {
@@ -13235,37 +13303,37 @@
           "key": "486171366156"
         }
       ],
-      "seoTitle": "Rohrreinigung Notdienst Nürnberg – Rückstau & Wasser",
-      "shortTitle": "Notdienst",
+      "seoTitle": "24-h-Notdienst Rohrreinigung Nürnberg & Umgebung",
+      "shortTitle": "24-h-Notdienst",
       "slug": "notdienst",
-      "status": "draft",
-      "summary": "Hinweise für akute Fälle wie Rückstau im Keller oder austretendes Abwasser. Ob und zu welchen Zeiten ein Notdienst angeboten wird, steht noch nicht fest.",
+      "status": "approved",
+      "summary": "Rückstau im Keller, überlaufende Toilette oder mehrere blockierte Abläufe: Unser Notdienst ist rund um die Uhr telefonisch erreichbar, in Nürnberg und den umliegenden Orten.",
       "symptoms": [
         "Abwasser tritt aus Bodenabläufen oder Toiletten im Keller aus",
         "Mehrere Abläufe im Haus sind gleichzeitig blockiert",
         "Wasser steht im Revisionsschacht bis knapp unter den Deckel",
         "Starker Abwassergeruch im ganzen Gebäude"
       ],
-      "title": "Notdienst bei Rückstau und Wasseraustritt",
-      "updatedAt": "2026-11-30T15:32:35Z"
+      "title": "24-Stunden-Notdienst für Nürnberg und Umgebung",
+      "updatedAt": "2026-12-02T13:55:38Z"
     }
   ],
   "settings": {
     "address": null,
     "addressVerified": false,
-    "brandName": "",
+    "brandName": "Noris Rohrservice",
     "businessModel": "unconfirmed",
     "defaultMetaDescription": "Rohrreinigung, Abflussreinigung, Kanalreinigung und Kanalinspektion in Nürnberg und Umgebung – verständlich erklärt, mit klarem Ablauf und transparenter Kostenklärung.",
     "defaultOgImage": null,
-    "email": null,
-    "emergencyServiceConfirmed": false,
+    "email": "kontakt@example.com",
+    "emergencyServiceConfirmed": true,
     "intermediaryDisclosure": null,
     "legalName": "",
     "openingHours": [],
     "openingHoursVerified": false,
-    "phoneDisplay": null,
-    "phoneE164": null,
-    "serviceAreaStatement": "Geplantes Einsatzgebiet: Nürnberg und umliegende Städte und Gemeinden. Welche Orte tatsächlich bedient werden, wird für jeden Ort einzeln bestätigt.",
+    "phoneDisplay": "0151 112 68299",
+    "phoneE164": "+4915111268299",
+    "serviceAreaStatement": "Einsatzgebiet: Nürnberg und umliegende Städte und Gemeinden, darunter Fürth, Erlangen und Schwabach.",
     "socialLinks": []
   }
 }

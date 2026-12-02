@@ -1,4 +1,4 @@
-import { callout, h2, h3, p, pt, ul, type Block } from './pt'
+import { h2, h3, p, pt, ul, type Block } from './pt'
 
 export interface PageSeed {
   slug: string
@@ -33,17 +33,10 @@ export const pages: PageSeed[] = [
         'Wenn Sie anrufen oder das Rückrufformular nutzen, wird zuerst geklärt, worum es geht und ob Ihr Einsatzort im Einsatzgebiet liegt. Danach besprechen wir das voraussichtliche Vorgehen und wie die Kosten berechnet werden. Erst wenn Sie einverstanden sind, wird ein Termin vereinbart.',
       ),
       h2('Angaben zum Unternehmen'),
-      p(
-        'Die Angaben zum Unternehmen hinter dieser Website – Firmenname, Anschrift, Ansprechpartner und ob die Arbeiten selbst ausgeführt oder an Fachbetriebe vermittelt werden – werden derzeit abschließend festgelegt. Sie erscheinen hier und im Impressum, sobald sie feststehen.',
-      ),
-      callout(
-        'tip',
-        'Hinweis zum Stand dieser Seite',
-        'Diese Seite ist eine Vorschau. Sie enthält bewusst keine Angaben zu Firmengeschichte, Mitarbeiterzahl oder Auszeichnungen, solange diese nicht bestätigt sind.',
-      ),
+      p('Firmenname, Anschrift und Kontaktdaten des Unternehmens finden Sie im Impressum.'),
       h2('Einsatzgebiet'),
       p(
-        'Geplant ist ein Einsatzgebiet rund um Nürnberg, unter anderem mit Fürth, Erlangen, Schwabach und Zirndorf. Für jeden Ort geben wir auf der Seite „Einsatzgebiete“ an, ob er bereits bestätigt ist. Orte, die noch nicht bestätigt sind, bewerben wir nicht als bedient.',
+        'Unser Einsatzgebiet umfasst Nürnberg und die Umgebung, unter anderem Fürth, Erlangen, Schwabach und Zirndorf. Auf der Seite „Einsatzgebiete“ finden Sie alle Orte mit Karte und einer eigenen Seite für jede Stadt und Gemeinde.',
       ),
     ),
   },
@@ -67,7 +60,7 @@ export const pages: PageSeed[] = [
       ]),
       h2('Bei akutem Rückstau'),
       p(
-        'Wenn Abwasser im Keller austritt, nutzen Sie bis zur Klärung möglichst kein Wasser mehr im Haus. Hinweise zu Sofortmaßnahmen finden Sie im Ratgeber.',
+        'Wenn Abwasser im Keller austritt, rufen Sie unseren 24-h-Notdienst an und nutzen Sie bis zum Einsatz möglichst kein Wasser mehr im Haus. Hinweise zu Sofortmaßnahmen finden Sie im Ratgeber.',
       ),
     ),
   },

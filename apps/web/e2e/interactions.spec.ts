@@ -12,9 +12,61 @@ test.describe('interactive sections', () => {
     await expect(third).toHaveAttribute('aria-pressed', 'true')
     await expect(explanation).toContainText('mehrere Abflüsse')
     await expect(diagram.locator('[data-part="3"]')).toHaveClass(/is-active/)
+    // the blockage holds the water back: backed up before it, dry behind it
+    await expect(diagram.locator('[data-part="2"]')).toHaveAttribute('data-water-state', 'backed')
+    await expect(diagram.locator('[data-part="5"]')).toHaveAttribute('data-water-state', 'dry')
     await page.keyboard.press('Enter')
     await expect(third).toHaveAttribute('aria-pressed', 'false')
     await expect(explanation).toContainText('Wählen Sie eine Nummer')
+    await expect(diagram.locator('[data-water-state="flowing"]')).toHaveCount(5)
+  })
+
+  test('cleaning lab: cause, tool and progress work with keyboard and button', async ({ page }) => {
+    await page.goto('/')
+    const lab = page.locator('[data-lab]')
+    const range = lab.getByRole('slider', { name: 'Werkzeug durch das Rohr ziehen' })
+    await expect(lab.getByRole('heading', { level: 3 })).toHaveText(/Fett und Sand: Hochdruckspülung/)
+
+    await range.focus()
+    await page.keyboard.press('Home')
+    await expect(range).toHaveAttribute('aria-valuetext', /verstopft/)
+    await page.keyboard.press('End')
+    await expect(range).toHaveAttribute('aria-valuetext', /Rohr frei/)
+    const button = lab.getByRole('button')
+    await expect(button).toHaveText('Noch einmal verstopfen')
+
+    // another cause starts over with its own tool and links to the matching service page
+    await lab.getByRole('radio', { name: /Wurzeln und Kalk/ }).check({ force: true })
+    await expect(lab.getByRole('heading', { level: 3 })).toHaveText(/Wurzeln und Kalk: Fräse/)
+    await expect(button).toHaveText('Rohr jetzt reinigen')
+    await expect(lab.getByRole('link', { name: /Kanalinspektion mit der Kamera/ })).toHaveAttribute('href', '/leistungen/kanalinspektion/')
+
+    await button.click()
+    await expect(lab.getByRole('status')).toHaveText(/Rohr frei/, { timeout: 8000 })
+    await expect(range).toHaveValue('100')
+  })
+
+  test('the valve stops and restarts all running water', async ({ page }) => {
+    await page.goto('/')
+    const running = () =>
+      page.evaluate(
+        () => document.getAnimations().filter((a) => a.playState === 'running' && a.effect?.getTiming().iterations === Infinity).length,
+      )
+    await expect.poll(running).toBeGreaterThan(0)
+    await page.getByRole('button', { name: /Wasser abdrehen/ }).click()
+    await expect.poll(running).toBe(0)
+    await page.getByRole('button', { name: /Wasser aufdrehen/ }).click()
+    await expect.poll(running).toBeGreaterThan(0)
+  })
+
+  test('without motion preference nothing moves and the valve is not offered', async ({ browser }) => {
+    const context = await browser.newContext({ reducedMotion: 'reduce' })
+    const page = await context.newPage()
+    await page.goto('/')
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+    await expect(page.locator('[data-valve]')).toBeHidden()
+    expect(await page.evaluate(() => document.getAnimations().filter((a) => a.effect?.getTiming().iterations === Infinity).length)).toBe(0)
+    await context.close()
   })
 
   test('city page has an in-page navigation that jumps to sections', async ({ page }) => {
@@ -89,7 +141,7 @@ test.describe('new homepage sections', () => {
     await expect(section).toContainText('Hinweis zur Echtheit')
   })
 
-  test('homepage previews selected towns; the full list lives only on the area directory', async ({ page }) => {
+  test('homepage previews selected towns; the area directory shows the full list with a map', async ({ page }) => {
     await page.goto('/')
     const preview = page.locator('[data-area-preview]')
     // CMS selection in CMS order, limited to confirmed towns with a published page (fixture: Fürth, Erlangen, Zirndorf)
@@ -113,7 +165,32 @@ test.describe('new homepage sections', () => {
     const nearby = await page.locator('[data-nearby-cities] a').count()
     expect(nearby).toBeGreaterThan(0)
     expect(nearby).toBeLessThanOrEqual(6)
+    // link texts contain only the phrase, not the distance next to it
+    for (const text of await page.locator('[data-nearby-cities] a').allInnerTexts())
+      expect(text).toMatch(/^Rohrreinigung \p{Lu}[\p{L}. ]+$/u)
     await expect(page.getByRole('link', { name: /Alle Einsatzgebiete rund um Nürnberg/ })).toBeVisible()
+  })
+
+  test('footer links every published town on each page, Nürnberg first, then by population', async ({ page }) => {
+    for (const path of ['/', '/rohrreinigung-zirndorf/', '/ratgeber/']) {
+      await page.goto(path)
+      const links = page.getByRole('contentinfo').locator('[data-footer-areas] a')
+      // fixture: only confirmed towns with a published page
+      await expect(links, path).toHaveText([
+        'Rohrreinigung Nürnberg',
+        'Rohrreinigung Fürth',
+        'Rohrreinigung Erlangen',
+        'Rohrreinigung Zirndorf',
+      ])
+      expect(await links.evaluateAll((els) => els.map((e) => e.getAttribute('href')))).toEqual([
+        '/',
+        '/rohrreinigung-fuerth/',
+        '/rohrreinigung-erlangen/',
+        '/rohrreinigung-zirndorf/',
+      ])
+    }
+    // The fixture has no confirmed emergency service, so it must not be advertised anywhere.
+    await expect(page.locator('a[href="/notdienst/"]')).toHaveCount(0)
   })
 
   test('"Stadtteile im Detail" is compact: collapsed Stadtteile, search opens the matching one', async ({ page }) => {
@@ -141,6 +218,36 @@ test.describe('new homepage sections', () => {
     await expect(section.locator('[data-district]:visible')).toHaveCount(87)
     await section.getByRole('button', { name: 'Alle einklappen' }).click()
     await expect(section.locator('[data-district]:visible')).toHaveCount(0)
+  })
+
+  test('service links name the place people search for and never compete with a town page', async ({ page }) => {
+    await page.goto('/rohrreinigung-fuerth/')
+    const footer = page.getByRole('contentinfo')
+    await expect(footer.getByRole('link', { name: 'Kanalreinigung Nürnberg' })).toHaveAttribute('href', '/leistungen/kanalreinigung/')
+    await expect(footer.getByRole('link', { name: 'Rohrreinigung im Detail' })).toHaveAttribute('href', '/leistungen/rohrreinigung/')
+    const cards = page.locator('#leistungen')
+    await expect(cards.getByRole('heading', { name: 'Rohrreinigung in Fürth', exact: true })).toBeVisible()
+    await expect(cards.getByRole('link', { name: /Fürth/ })).toHaveCount(0)
+    await expect(cards.getByRole('link', { name: 'Rohrreinigung im Detail' })).toHaveAttribute('href', '/leistungen/rohrreinigung/')
+  })
+
+  test('contact card: confirmed office address with map link, otherwise the service area', async ({ page }) => {
+    await page.goto('/rohrreinigung-fuerth/')
+    const card = page.locator('#verfuegbarkeit [data-contact-card]')
+    await expect(card).toContainText('Kontakt Fürth')
+    await expect(card.getByRole('link', { name: /Jetzt anrufen/ })).toHaveAttribute('href', 'tel:+499110000000')
+    const address = card.getByRole('link', { name: /Teststraße 1, 99999 Fürth/ })
+    await expect(address).toHaveAttribute('href', /^https:\/\/www\.google\.com\/maps\/search\/\?api=1&query=Teststra/)
+    await card.getByRole('link', { name: 'Anfrage senden' }).click()
+    await expect(page).toHaveURL(/#rueckruf$/)
+    await expect(page.locator('form[data-lead-form]')).toBeInViewport()
+
+    // an unconfirmed address never reaches the live page, not even in the HTML
+    const response = await page.goto('/rohrreinigung-erlangen/')
+    expect(await response!.text()).not.toContain('Ungeprüfte Teststraße')
+    await expect(card.locator('[data-branch-address]')).toHaveCount(0)
+    await expect(card.locator('[data-service-area]')).toHaveText(/Im Einsatz in Erlangen und allen/)
+    await expect(card).not.toContainText('Vorschau')
   })
 
   test('a town page lists its own Stadtteile in the in-page navigation', async ({ page }) => {

@@ -19,7 +19,9 @@ const Heading = headingLevel
         <Heading class="text-[1.08rem] leading-snug font-semibold" style="font-stretch:100%">
           {item.question}
         </Heading>
-        <Icon name="chevron-down" class="mt-0.5 size-5 shrink-0 text-teal transition-transform group-open:rotate-180" />
+        <span class="-my-1 inline-flex size-8 shrink-0 items-center justify-center rounded-full border-2 border-line text-teal-700 transition-[transform,background-color,border-color] duration-300 group-open:rotate-180 group-open:border-water group-open:bg-water group-open:text-navy group-hover:border-water">
+          <Icon name="chevron-down" class="size-4.5" />
+        </span>
       </summary>
       <div class="space-y-3 px-5 pb-5 text-[1rem] text-ink/90 sm:px-6">
         {paragraphs(item.answer).map((p) => (

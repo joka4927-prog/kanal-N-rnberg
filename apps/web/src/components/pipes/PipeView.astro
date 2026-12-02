@@ -1,0 +1,35 @@
+---
+/** View into a clean pipe with running water (fills a FlangeFrame). Decorative. */
+const rings = [
+  { r: 150, color: 'var(--color-steel-600)' },
+  { r: 128, color: 'var(--color-navy-500)' },
+  { r: 106, color: 'var(--color-steel-800)' },
+  { r: 84, color: 'var(--color-navy)' },
+  { r: 62, color: 'var(--color-navy-900)' },
+  { r: 40, color: 'var(--color-navy-950)' },
+  { r: 20, color: 'var(--color-cavity)' },
+]
+---
+
+<svg viewBox="0 0 300 300" class="h-full w-full" aria-hidden="true" focusable="false">
+  {rings.map((ring) => (
+    <circle
+      cx="150"
+      cy="140"
+      r={ring.r + (ring.r === 150 ? 20 : 0)}
+      fill={ring.color}
+      stroke="#fff"
+      stroke-opacity=".07"
+      stroke-width="2"
+    />
+  ))}
+  <path d="M134 156Q150 162 166 156L262 240Q210 310 150 310T38 240z" fill="url(#water-v)"></path>
+  <path
+    d="M150 168l-14 120M158 168l40 110M143 168l-62 100"
+    fill="none"
+    stroke="var(--color-water-300)"
+    stroke-width="5"
+    stroke-linecap="round"
+    class="flow-dash"
+  ></path>
+</svg>

@@ -7,6 +7,7 @@ import {
   formatGermanDate,
   paths,
   readingMinutes,
+  cityLinkLabel,
   relatedPosts,
   richTextToPlain,
   serviceLinks,
@@ -40,11 +41,11 @@ const author = site.content.authors.find((a) => a.id === post.authorId)
 const authorName = author ? author.name.replace('[COMPANY_NAME]', site.brand) : `Redaktion ${site.brand}`
 const toc = tableOfContents(post.body)
 const minutes = readingMinutes(richTextToPlain(post.body))
-const services = serviceLinks(site, post.serviceIds)
+const services = serviceLinks(site, post.serviceIds, { withPlace: true })
 const cityLinks = post.cityIds.flatMap((id) => {
   const city = site.cityById.get(id)
   const href = site.cityHref(id)
-  return city && href ? [{ href, label: `Rohrreinigung ${city.name}` }] : []
+  return city && href ? [{ href, label: cityLinkLabel(city) }] : []
 })
 const related = relatedPosts(site, { serviceIds: post.serviceIds, cityIds: post.cityIds, excludeId: post.id, limit: 3 })
 const updated = post.publishedAt && post.updatedAt.slice(0, 10) > post.publishedAt.slice(0, 10)

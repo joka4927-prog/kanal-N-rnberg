@@ -123,6 +123,33 @@ export const city = defineType({
       validation: (rule) => rule.required(),
     }),
     defineField({
+      name: 'branchStreet',
+      title: 'Büro: Straße und Hausnummer',
+      type: 'string',
+      group: 'coverage',
+      description: 'Nur ein eigenes Büro des Unternehmens. Keine Rathäuser, Gewerbeämter oder fremden Anschriften.',
+    }),
+    defineField({
+      name: 'branchPostalCode',
+      title: 'Büro: Postleitzahl',
+      type: 'string',
+      group: 'coverage',
+      validation: (rule) => rule.regex(/^\d{5}$/).error('Fünfstellige PLZ.'),
+    }),
+    defineField({
+      name: 'branchConfirmed',
+      title: 'Büro bestätigt',
+      type: 'boolean',
+      group: 'coverage',
+      initialValue: false,
+      description:
+        'Nur einschalten, wenn das Unternehmen an dieser Adresse tatsächlich ein eigenes Büro hat und dort erreichbar ist. Erst dann erscheint die Adresse auf der Live-Website.',
+      validation: (rule) =>
+        rule.custom((confirmed, { document }) =>
+          confirmed && !(document?.branchStreet && document?.branchPostalCode) ? 'Zuerst Straße und Postleitzahl eintragen.' : true,
+        ),
+    }),
+    defineField({
       name: 'rolloutPhase',
       title: 'Ausbaustufe',
       type: 'number',

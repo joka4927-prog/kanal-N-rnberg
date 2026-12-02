@@ -14,9 +14,8 @@ export const siteSettings = {
   addressVerified: false,
   openingHours: [],
   openingHoursVerified: false,
-  emergencyServiceConfirmed: false,
-  serviceAreaStatement:
-    'Geplantes Einsatzgebiet: Nürnberg und umliegende Städte und Gemeinden. Welche Orte tatsächlich bedient werden, wird für jeden Ort einzeln bestätigt.',
+  emergencyServiceConfirmed: true,
+  serviceAreaStatement: 'Einsatzgebiet: Nürnberg und umliegende Städte und Gemeinden, darunter Fürth, Erlangen und Schwabach.',
   socialLinks: [],
   defaultMetaDescription:
     'Rohrreinigung, Abflussreinigung, Kanalreinigung und Kanalinspektion in Nürnberg und Umgebung – verständlich erklärt, mit klarem Ablauf und transparenter Kostenklärung.',
@@ -79,6 +78,7 @@ export function homePage(featuredPostIds: string[], featuredCityIds: string[] = 
     heroIntro:
       'Professionelle Unterstützung bei verstopften Rohren, Abflüssen und Kanalproblemen. Wir besprechen mit Ihnen zuerst die Situation vor Ort und klären Vorgehen und Kosten, bevor gearbeitet wird.',
     heroPoints: [
+      '24-h-Notdienst: in dringenden Fällen rund um die Uhr erreichbar',
       'Mechanische Reinigung statt aggressiver Chemie',
       'Vorgehen und Kosten werden vor Beginn erklärt',
       'Kamerainspektion bei wiederkehrenden Problemen',
@@ -107,12 +107,12 @@ export function homePage(featuredPostIds: string[], featuredCityIds: string[] = 
       ),
       trustPoint(
         'Klar umrissenes Einsatzgebiet',
-        'Für jeden Ort ist angegeben, ob er bereits bedient wird. Für noch nicht bestätigte Orte versprechen wir keine Termine.',
+        'Wir arbeiten in Nürnberg und in den Städten und Gemeinden der Umgebung. Auf den Ortsseiten lesen Sie, wer dort für den Kanal zuständig ist und welche Regeln für Eigentümer gelten.',
         'map',
       ),
       trustPoint(
         'Erreichbar über mehrere Wege',
-        'Per Telefon oder mit dem Rückrufformular. Die Erreichbarkeitszeiten werden veröffentlicht, sobald sie verbindlich feststehen.',
+        'Per Telefon oder mit dem Rückrufformular. In dringenden Fällen ist unser Notdienst 24 Stunden am Tag telefonisch erreichbar.',
         'phone',
       ),
       trustPoint(
@@ -143,7 +143,7 @@ export function homePage(featuredPostIds: string[], featuredCityIds: string[] = 
     ],
     areasHeading: 'Einsatzgebiete im Großraum Nürnberg',
     areasIntro:
-      'Neben Nürnberg sind Fürth, Erlangen, Schwabach und weitere Orte der Metropolregion als Einsatzgebiete geplant. Die vollständige Übersicht mit Karte zeigt, welche Orte bereits bestätigt sind.',
+      'Außer in Nürnberg sind wir in Fürth, Erlangen, Schwabach und weiteren Städten und Gemeinden der Metropolregion im Einsatz. In der vollständigen Übersicht mit Karte finden Sie die Seite für Ihren Ort.',
     articlesHeading: 'Ratgeber: verständlich erklärt',
     featuredPosts: featuredPostIds.map((id) => ({ _type: 'reference', _ref: id, _key: key() })),
     featuredCities: featuredCityIds.map((id) => ({ _type: 'reference', _ref: id, _key: key() })),
@@ -167,7 +167,7 @@ export function homePage(featuredPostIds: string[], featuredCityIds: string[] = 
       ),
       faq(
         'Wie kann ich einen Termin anfragen?',
-        'Telefonisch oder über das Rückrufformular auf dieser Website. Nennen Sie Ihren Ort oder Ihre Postleitzahl, damit geprüft werden kann, ob Ihr Einsatzort bereits bedient wird.',
+        'Telefonisch oder über das Rückrufformular auf dieser Website. Nennen Sie Ihren Ort oder Ihre Postleitzahl und beschreiben Sie kurz, welcher Ablauf betroffen ist. Dann können wir Ihre Anfrage direkt einordnen.',
       ),
       faq(
         'Welche Informationen sollte ich vor dem Anruf bereithalten?',

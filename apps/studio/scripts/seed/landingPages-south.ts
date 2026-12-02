@@ -24,10 +24,10 @@ export const landingPagesSouth: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Für Roth ist noch offen, ob und ab wann unser Betrieb dort Aufträge annimmt. Solange das nicht geklärt ist, nennen wir für Roth weder Termine noch Anfahrtszeiten oder Preise.',
+        'Roth und seine Ortsteile zählen zu unserem Einsatzgebiet. Wir reinigen Küchen- und Badabflüsse, Fallrohre und Grundleitungen in der Kernstadt sowie in Eckersmühlen, Rothaurach, Wallesau, Pfaffenhofen und den kleineren Orten ringsum.',
       ),
       p(
-        'Ihr Anliegen aus der Kernstadt oder einem der Rother Ortsteile können Sie uns dennoch schildern. Wir prüfen es und sagen Ihnen ohne Umschweife, ob wir helfen können oder ob Sie besser einen anderen Betrieb fragen.',
+        'Bei Gaststätten und Kantinen ist für uns wichtig, ob ein Fettabscheider eingebaut ist und wann er zuletzt gewartet wurde. In Privathaushalten genügt meist der Hinweis, welcher Abfluss langsam läuft und was Sie selbst schon versucht haben.',
       ),
     ),
     sections: [
@@ -99,10 +99,10 @@ export const landingPagesSouth: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Ob Wendelstein mit seinen Gemeindeteilen zum Einsatzgebiet gehören wird, ist noch nicht entschieden. Für Wendelstein sagen wir deshalb derzeit keine Termine, Fristen oder Kosten zu.',
+        'Wir kommen nach Wendelstein und in die Ortsteile Großschwarzenlohe, Kleinschwarzenlohe, Röthenbach bei Sankt Wolfgang, Raubersried, Sorg, Neuses und Sperberslohe. Dort reinigen wir Rohre und Grundleitungen und zeigen Ihnen mit der Kamera, wie es darin aussieht.',
       ),
       p(
-        'Melden Sie sich trotzdem, wenn ein Abfluss verstopft ist oder Sie Ihre Leitungen vor einer anstehenden Prüfung reinigen lassen möchten. Wir antworten mit einer klaren Aussage, ob wir den Auftrag übernehmen können.',
+        'Möchten Sie Ihre Leitungen vor der vorgeschriebenen Untersuchung reinigen lassen, sagen Sie uns, bis wann der Markt die Unterlagen erwartet. So lassen sich Reinigung und Kamerabefahrung aufeinander abstimmen.',
       ),
     ),
     sections: [
@@ -180,10 +180,10 @@ export const landingPagesSouth: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Burgthann ist als möglicher Einsatzort vorgemerkt, die Abdeckung ist aber noch nicht bestätigt. Bis dahin versprechen wir für Burgthann und seine Ortsteile keine Einsatzzeiten und nennen keine Preise.',
+        'In der Gemeinde Burgthann übernehmen wir Einsätze in allen Ortsteilen: Mimberg, Pattenhofen, Dörlbach, Schwarzenbach, Grub, Ezelsdorf, Ober- und Unterferrieden. Wir reinigen verstopfte Rohre und Grundleitungen und kontrollieren sie mit der Kamera.',
       ),
       p(
-        'Eine Anfrage ist trotzdem möglich: Beschreiben Sie kurz das Problem und den Ortsteil, dann bekommen Sie eine ehrliche Einschätzung, ob wir den Auftrag übernehmen können.',
+        'Hat Ihr Grundstück eine Grube oder Kleinkläranlage, erwähnen Sie das bitte bei der Anfrage, weil die Leitung dort anders endet als am Kanal. Ist für die Störung der Zweckverband zuständig, sagen wir Ihnen das.',
       ),
     ),
     sections: [
@@ -264,10 +264,10 @@ export const landingPagesSouth: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Neumarkt gehört zu den Orten, deren Abdeckung wir erst noch klären. Feste Zusagen zu Terminen, Reaktionszeiten oder Kosten machen wir für Neumarkt deshalb im Moment nicht.',
+        'In Neumarkt und seinen Gemeindeteilen sind wir für Sie da, zum Beispiel in Pölling, Holzheim, Labersricht oder Pelchenhofen. Zu unseren Aufgaben gehören das Lösen von Verstopfungen, die Reinigung von Grundleitungen und die Untersuchung mit der Kanalkamera.',
       ),
       p(
-        'Fragen Sie trotzdem an, wenn Sie Unterstützung brauchen. Wir sehen uns jede Anfrage aus Neumarkt und den Ortsteilen an und sagen Ihnen offen, ob ein Einsatz infrage kommt.',
+        'Ist nach einem Starkregen Wasser im Keller aufgestiegen, schildern Sie uns bitte, an welchem Ablauf es austrat und ob eine Rückstausicherung eingebaut ist. Das hilft zu unterscheiden, ob Ihre eigene Leitung verstopft ist oder Wasser aus dem Kanal zurückgedrückt wurde.',
       ),
     ),
     sections: [
@@ -335,10 +335,10 @@ export const landingPagesSouth: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Die Einsatzplanung für Hilpoltstein ist noch nicht abgeschlossen. Wir können deshalb im Moment weder sagen, wann wir dort helfen könnten, noch was ein Auftrag kosten würde.',
+        'In Hilpoltstein sind wir für Hausbesitzer, Mieter und Betriebe im Einsatz, in der Stadt selbst und in Orten wie Meckenhausen, Jahrsdorf, Mindorf, Mörlach oder Heuberg. Wir lösen Verstopfungen, reinigen Grundleitungen und untersuchen sie mit der Kamera.',
       ),
       p(
-        'Schreiben Sie uns gern, wenn Sie in Hilpoltstein oder einem der Gemeindeteile Unterstützung brauchen. Sie erhalten eine offene Antwort, ob wir das übernehmen können.',
+        'Hilfreich ist für uns zu wissen, ob an Ihrer Leitung auch eine Drainage oder ein Hofablauf hängt. Eine Kamerauntersuchung kann solche Anschlüsse zeigen, bevor Sie mit der Stadt über eine Änderung sprechen.',
       ),
     ),
     sections: [

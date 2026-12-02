@@ -35,6 +35,38 @@ export function decodeEntities(value: string): string {
     .replace(/&gt;/g, '>')
 }
 
+export interface Anchor {
+  href: string
+  /** Link text as a search engine reads it: aria-label, text content or image alt. */
+  text: string
+}
+
+/** Link texts that say nothing about the target. */
+const GENERIC_LINK_TEXT =
+  /^(?:hier|hier klicken|klicken|link|mehr|mehr erfahren|mehr lesen|weiter|weiterlesen|öffnen|ansehen|details|zur seite)$/i
+
+function linkText(openingTag: string, inner: string): string {
+  const label = attr(openingTag, 'aria-label')
+  if (label) return decodeEntities(label).trim()
+  const alts = (inner.match(/<img\b[^>]*>/gi) ?? []).map((img) => attr(img, 'alt') ?? '')
+  const text = inner
+    .replace(/<svg\b[^>]*aria-hidden="true"[\s\S]*?<\/svg>/gi, '')
+    .replace(/<[^>]+>/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+  return decodeEntities(text || alts.join(' ').trim())
+}
+
+/** "Rohrreinigung in Fürth" and "Rohrreinigung Fürth" are the same search phrase. */
+export function linkPhrase(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .split(' ')
+    .filter((word) => word && !['in', 'im', 'für'].includes(word))
+    .join(' ')
+}
+
 export interface PageFacts {
   title?: string
   description?: string
@@ -42,6 +74,7 @@ export interface PageFacts {
   robots?: string
   h1Count: number
   links: string[]
+  anchors: Anchor[]
   jsonLd: string[]
   imagesWithoutAlt: number
 }
@@ -50,6 +83,10 @@ export function extractFacts(html: string): PageFacts {
   const title = /<title>([^<]*)<\/title>/i.exec(html)?.[1]
   const canonicalTag = (html.match(/<link\b[^>]*>/gi) ?? []).find((t) => attr(t, 'rel') === 'canonical')
   const links = (html.match(/<a\b[^>]*>/gi) ?? []).map((t) => attr(t, 'href')).filter((h): h is string => Boolean(h))
+  const anchors = [...html.matchAll(/(<a\b[^>]*>)([\s\S]*?)<\/a>/gi)].flatMap(([, tag = '', inner = '']) => {
+    const href = attr(tag, 'href')
+    return href ? [{ href: decodeEntities(href), text: linkText(tag, inner) }] : []
+  })
   const jsonLd = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)].map((m) => m[1] ?? '')
   const images = html.match(/<img\b[^>]*>/gi) ?? []
   return {
@@ -59,6 +96,7 @@ export function extractFacts(html: string): PageFacts {
     robots: metaContent(html, 'name', 'robots'),
     h1Count: (html.match(/<h1\b/gi) ?? []).length,
     links,
+    anchors,
     jsonLd,
     imagesWithoutAlt: images.filter((t) => !/\balt\s*=/.test(t)).length,
   }
@@ -82,6 +120,8 @@ export function checkOutput(input: CheckInput): OutputIssue[] {
   const sitemap = new Set(input.sitemap)
   const titles = new Map<string, string>()
   const descriptions = new Map<string, string>()
+  /** Search phrase of a link text → the one URL it may point to. */
+  const phrases = new Map<string, string>()
   const origin = input.siteUrl.replace(/\/+$/, '')
 
   for (const page of input.pages) {
@@ -131,6 +171,17 @@ export function checkOutput(input: CheckInput): OutputIssue[] {
       if (!target) continue
       const resolves = pagePaths.has(target) || input.assets.has(target) || input.redirectSources.includes(target)
       if (!resolves) add(`broken internal link: ${href}`)
+    }
+
+    for (const { href, text } of facts.anchors) {
+      if (!text) add(`link without text: ${href}`)
+      else if (GENERIC_LINK_TEXT.test(text)) add(`link text "${text}" does not describe ${href}`)
+      if (!href.startsWith('/') || href.startsWith('//')) continue
+      const target = href.split(/[?#]/)[0] ?? ''
+      const phrase = linkPhrase(text)
+      const other = phrases.get(phrase)
+      if (phrase && other && other !== target) add(`link text "${text}" points to ${target}, elsewhere to ${other}`)
+      else if (phrase) phrases.set(phrase, target)
     }
   }
 

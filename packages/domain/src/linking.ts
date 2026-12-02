@@ -1,5 +1,5 @@
 import { distanceKm, groupCitiesByRegion, selectNearbyCities } from './geography'
-import type { BlogPost, City, CityLandingPage, Region } from './model'
+import type { BlogPost, City, CityLandingPage, Region, Service } from './model'
 import { normalizePath, paths } from './routing'
 import type { SiteModel } from './site'
 
@@ -19,9 +19,47 @@ export interface NearbyCityLink extends InternalLink {
   distanceKm?: number
 }
 
+/** "Rohrreinigung {Ort}" is the search phrase of the homepage (Nürnberg) and the town pages – and of no other URL. */
+const PLACE_KEYWORD = 'Rohrreinigung'
+
 /** Anchor text for a city link: names the service and the place. */
 export function cityLinkLabel(city: City): string {
-  return `Rohrreinigung ${city.name}`
+  return `${PLACE_KEYWORD} ${city.name}`
+}
+
+/** Anchor text for a service page without a place. */
+export function serviceDetailLabel(service: Service): string {
+  return `${service.shortTitle} im Detail`
+}
+
+/**
+ * Anchor text for a service page the way people search for it: "Kanalreinigung Nürnberg".
+ * The general page about "Rohrreinigung" never gets a place, otherwise it would compete
+ * with the homepage for "Rohrreinigung Nürnberg".
+ */
+export function serviceKeywordLabel(model: SiteModel, service: Service): string {
+  const place = model.primaryCity?.name
+  return place && service.shortTitle !== PLACE_KEYWORD ? `${service.shortTitle} ${place}` : serviceDetailLabel(service)
+}
+
+export interface ServiceCardText {
+  heading: string
+  /** true: the heading is the link; false: `linkText` below the text is the link. */
+  headingIsLink: boolean
+  linkText: string
+}
+
+/**
+ * Service cards name the place in the heading, but the heading is only a link where it
+ * describes the target. On a town page the service pages are not about that town, so the
+ * link says "Kanalreinigung im Detail" and the place phrase stays with the town page.
+ */
+export function serviceCardText(service: Service, place?: City): ServiceCardText {
+  return {
+    heading: place ? `${service.shortTitle} in ${place.name}` : service.shortTitle,
+    headingIsLink: !place || (place.isPrimary && service.shortTitle !== PLACE_KEYWORD),
+    linkText: serviceDetailLabel(service),
+  }
 }
 
 /** Cities that may be linked from a page: generated and (in production) confirmed as served. */
@@ -80,7 +118,7 @@ export function featuredCityLinks(model: SiteModel, featuredIds: readonly string
 export function serviceLinks(
   model: SiteModel,
   serviceIds: readonly string[],
-  options: { fallbackToAll?: boolean; excludeId?: string } = {},
+  options: { fallbackToAll?: boolean; excludeId?: string; withPlace?: boolean } = {},
 ): InternalLink[] {
   const resolved = serviceIds
     .filter((id) => id !== options.excludeId)
@@ -90,8 +128,15 @@ export function serviceLinks(
   const unique = [...new Map(list.map((s) => [s.id, s])).values()]
   return unique.flatMap((service) => {
     const href = model.serviceHref(service.id)
-    return href ? [{ href, label: service.shortTitle, description: service.summary }] : []
+    const label = options.withPlace ? serviceKeywordLabel(model, service) : service.shortTitle
+    return href ? [{ href, label, description: service.summary }] : []
   })
+}
+
+/** Prominent link to the emergency page – only after the business confirmed the service, in every environment. */
+export function emergencyLink(model: SiteModel): InternalLink | undefined {
+  if (!model.content.settings.emergencyServiceConfirmed || !model.emergencyService) return undefined
+  return serviceLinks(model, [model.emergencyService.id])[0]
 }
 
 export interface RelatedPostsQuery {

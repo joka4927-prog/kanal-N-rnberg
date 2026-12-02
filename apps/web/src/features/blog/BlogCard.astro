@@ -17,7 +17,7 @@ const image = post.heroImage && (post.heroImage.rightsConfirmed || site.env !== 
 ---
 
 <article
-  class="card card-interactive group relative flex h-full flex-col overflow-hidden transition-transform duration-200 hover:-translate-y-1 focus-within:border-teal"
+  class="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-(--shadow-card) transition-[transform,box-shadow] duration-300 hover:-translate-y-1.5 hover:shadow-(--shadow-lift)"
   data-category={category?.slug}
 >
   {image ? (
@@ -31,7 +31,7 @@ const image = post.heroImage && (post.heroImage.rightsConfirmed || site.env !== 
         alt={image.alt}
         loading="lazy"
         decoding="async"
-        class="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
+        class="aspect-[16/9] w-full object-cover transition-transform duration-700 group-hover:scale-[1.07]"
       />
     </div>
   ) : (
@@ -39,7 +39,7 @@ const image = post.heroImage && (post.heroImage.rightsConfirmed || site.env !== 
       <span class="font-mono text-xs tracking-[0.2em] text-teal-300 uppercase">{category?.title ?? 'Ratgeber'}</span>
     </div>
   )}
-  <div class="flex flex-1 flex-col p-6">
+  <div class="flex flex-1 flex-col p-6 pb-8">
     {category && <p class="eyebrow">{category.title}</p>}
     <Heading class="mt-2 text-xl leading-snug">
       <a href={href} class="text-navy no-underline after:absolute after:inset-0 hover:text-navy">
@@ -61,4 +61,5 @@ const image = post.heroImage && (post.heroImage.rightsConfirmed || site.env !== 
     </p>
     {image?.credit && <p class="mt-3 text-[0.72rem] leading-snug text-muted">{image.credit}</p>}
   </div>
+  <span class="water-edge" aria-hidden="true"></span>
 </article>

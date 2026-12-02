@@ -4,17 +4,20 @@ import {
   breadcrumbs,
   buildMetaDescription,
   cityLinkLabel,
+  linkableSurroundingCities,
   relatedPosts,
   serviceJsonLd,
   serviceLinks,
   type Service,
   type SiteModel,
 } from '@nsp/domain'
+import PipeDivider from '../pipes/PipeDivider.astro'
 import RichText from '../content/RichText.astro'
 import FAQAccordion from '../ui/FAQAccordion.astro'
 import Icon from '../ui/Icon.astro'
 import InPageNav from '../ui/InPageNav.astro'
 import RelatedArticles from '../../features/blog/RelatedArticles.astro'
+import ServiceScene from '../../features/services/ServiceScene.astro'
 import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import { phoneView } from '../../lib/view'
@@ -30,9 +33,11 @@ interface Props {
 const { site, service, path } = Astro.props
 const phone = phoneView(site)
 const crumbs = breadcrumbs(site, path)
-const related = serviceLinks(site, service.relatedServiceIds, { excludeId: service.id })
+const related = serviceLinks(site, service.relatedServiceIds, { excludeId: service.id, withPlace: true })
 const posts = relatedPosts(site, { serviceIds: [service.id], limit: 3 })
-const cityLinks = site.cityPages.slice(0, 12).map(({ city }) => ({ href: site.cityHref(city.id) as string, label: cityLinkLabel(city) }))
+const cityLinks = linkableSurroundingCities(site)
+  .slice(0, 12)
+  .map((city) => ({ href: site.cityHref(city.id) as string, label: cityLinkLabel(city) }))
 const pending = service.isEmergency && !site.content.settings.emergencyServiceConfirmed
 const areaServed = site.content.cities.filter((c) => c.isPrimary || site.cityHref(c.id))
 const pageNav = [
@@ -55,14 +60,14 @@ const jsonLd = [
   jsonLd={jsonLd}
   status={service.status}
 >
-  <section class="blueprint text-white" aria-labelledby="service-title">
-    <div class="container-page grid gap-10 py-12 sm:py-16 lg:grid-cols-[1.4fr_1fr] lg:gap-14 lg:py-20">
+  <section class="blueprint blueprint-hero text-white" aria-labelledby="service-title">
+    <div class="container-page grid gap-10 pt-10 pb-20 sm:pt-12 lg:grid-cols-[1.4fr_1fr] lg:gap-14 lg:pb-24">
       <div>
         <Breadcrumbs items={crumbs} tone="dark" />
         <p class="eyebrow eyebrow-light mt-8 inline-flex items-center gap-2">
           <Icon name={service.icon} class="size-4" /> {service.isEmergency ? 'Notdienst' : 'Leistung'}
         </p>
-        <h1 id="service-title" class="mt-3 text-[2.2rem] leading-[1.08] text-white sm:text-[3rem]">
+        <h1 id="service-title" class="display display-long mt-3 text-white">
           {service.title}
         </h1>
         <p class="mt-5 max-w-2xl text-lg leading-relaxed text-white/80">{service.heroIntro}</p>
@@ -85,11 +90,10 @@ const jsonLd = [
         </div>
       </div>
       {service.symptoms.length > 0 && (
-        <div class="self-start rounded-2xl border border-white/12 bg-navy-900/90 p-6">
-          <h2 class="text-lg text-white" style="font-stretch:100%">
-            Typische Anlässe
-          </h2>
-          <ul class="mt-4 space-y-3">
+        <div class="group self-start overflow-hidden rounded-3xl border border-white/15 bg-navy-900/90 shadow-2xl shadow-navy-950/60">
+          <ServiceScene icon={service.isEmergency ? 'alert' : service.icon} class="aspect-[360/156]" />
+          <h2 class="px-6 pt-6 text-xl text-white">Typische Anlässe</h2>
+          <ul class="mt-4 space-y-3 px-6 pb-7">
             {service.symptoms.map((symptom) => (
               <li class="flex items-start gap-3 text-white/85">
                 <span class="mt-0.5 inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-orange/20 text-orange">
@@ -103,6 +107,8 @@ const jsonLd = [
       )}
     </div>
   </section>
+  <PipeDivider valve />
+  <div class="h-7 bg-surface"></div>
   <InPageNav items={pageNav} />
 
   <div class="container-page grid gap-14 py-14 sm:py-20 lg:grid-cols-[1.6fr_1fr] lg:gap-16">

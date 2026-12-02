@@ -8,6 +8,7 @@
  * - Fürth, Erlangen and Zirndorf approved, confirmed and indexable
  * - every other city page is reset to "in_review" and every other city to "unverified" → must NOT be routed
  *   (the scenario is independent of what the editors have approved in the live dataset)
+ * - office addresses: Fürth confirmed (shown), Erlangen unconfirmed (must stay hidden), all others none
  * - one blog post kept "in_review" → must NOT be routed
  * - the emergency service stays unconfirmed → /notdienst/ must NOT exist
  * - one CMS redirect (old URL scheme → city page) to prove the _redirects pipeline
@@ -60,8 +61,13 @@ export function applyScenario(input: unknown): Snapshot {
   }
   data.home = { ...data.home, status: 'approved' }
   for (const region of data.regions) region.status = 'approved'
-  for (const city of data.cities)
+  for (const city of data.cities) {
     city.coverage = (SCENARIO.confirmedCities as readonly string[]).includes(city.slug as string) ? 'confirmed' : 'unverified'
+    const branch = { fuerth: 'Teststraße 1', erlangen: 'Ungeprüfte Teststraße 2' }[city.slug as string]
+    city.branchStreet = branch ?? null
+    city.branchPostalCode = branch ? '99999' : null
+    city.branchConfirmed = city.slug === 'fuerth'
+  }
   for (const service of data.services) if (!service.isEmergency) service.status = 'approved'
 
   const approvedIds = new Set(SCENARIO.approvedCities.map((slug) => cityIdBySlug.get(slug)))

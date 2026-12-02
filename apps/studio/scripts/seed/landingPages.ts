@@ -42,10 +42,10 @@ const corePages: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Fürth gehört zu den Städten, die im Großraum Nürnberg bedient werden sollen. Ob und ab wann Einsätze in Fürth möglich sind, wird derzeit geklärt. Bis zur Bestätigung nennen wir deshalb keine Termine, Anfahrtszeiten oder Preise.',
+        'Wir sind in Fürth für Sie im Einsatz – von der Altstadt und der Südstadt bis nach Stadeln, Vach und Burgfarrnbach. Wir reinigen verstopfte Abflüsse und Rohre, spülen Grundleitungen und sehen mit der Kamera nach, wenn die Ursache unklar bleibt.',
       ),
       p(
-        'Ihre Anfrage aus Fürth nehmen wir trotzdem entgegen. Sie erhalten eine ehrliche Rückmeldung, ob eine Hilfe möglich ist – und falls nicht, erfahren Sie das, bevor Kosten entstehen.',
+        'Sagen Sie uns bei der Anfrage, wie alt das Haus ungefähr ist und ob schon einmal Leitungen erneuert wurden. In Fürther Altbauten hilft das, das passende Verfahren zu wählen. Vorgehen und Kosten besprechen wir mit Ihnen, bevor die Arbeit beginnt.',
       ),
     ),
     sections: [
@@ -88,8 +88,8 @@ const corePages: LandingPageSeed[] = [
         'Bauliche Eingriffe an einem Baudenkmal sind in der Regel erlaubnispflichtig. Klären Sie das vorab mit der Unteren Denkmalschutzbehörde der Stadt Fürth. Reinigung und Kamerainspektion sind davon normalerweise nicht betroffen, weil dabei nichts verändert wird.',
       ),
       faq(
-        'Kann ich aus Fürth bereits eine Anfrage stellen?',
-        'Ja. Wir prüfen jede Anfrage aus Fürth einzeln und sagen Ihnen offen, ob ein Einsatz möglich ist. Solange die Abdeckung für Fürth nicht bestätigt ist, versprechen wir keine Termine.',
+        'Kommen Sie auch in die Fürther Außenbezirke wie Vach oder Burgfarrnbach?',
+        'Ja. Unser Einsatzgebiet umfasst das ganze Fürther Stadtgebiet. Nennen Sie bei der Anfrage Straße und Hausnummer sowie das Problem, dann stimmen wir den Termin direkt mit Ihnen ab.',
       ),
     ],
     serviceSlugs: ['rohrreinigung', 'kanalinspektion', 'kanalreinigung', 'abflussreinigung'],
@@ -122,10 +122,10 @@ const corePages: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Erlangen steht auf der Liste der geplanten Einsatzorte nördlich von Nürnberg. Die tatsächliche Verfügbarkeit für Erlangen ist noch nicht bestätigt; Termine sagen wir erst zu, wenn das geklärt ist.',
+        'Erlangen gehört fest zu unserem Einsatzgebiet. Wir kümmern uns um verstopfte Abflüsse und Toiletten, um Fallleitungen in Mehrfamilienhäusern und um Rohre, bei denen nur eine Kamera die Ursache zeigt – in der Altstadt ebenso wie in Büchenbach, Frauenaurach oder Eltersdorf.',
       ),
       p(
-        'Schicken Sie uns Ihr Anliegen trotzdem gern mit Stadtteil und kurzer Beschreibung. Bei Mehrfamilienhäusern hilft es, wenn die Anfrage über die Hausverwaltung kommt oder mit ihr abgestimmt ist.',
+        'Sind mehrere Wohnungen betroffen, stimmen Sie sich am besten zuerst mit der Hausverwaltung ab: Sie kann den Zugang zu Keller und Revisionsöffnungen ermöglichen. Wohnen Sie zur Miete, nennen Sie uns bitte auch, wer den Auftrag erteilt.',
       ),
     ),
     sections: [
@@ -196,10 +196,10 @@ const corePages: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Schwabach ist als Einsatzort im Süden des Großraums vorgesehen, die Abdeckung ist aber noch nicht bestätigt. Deshalb machen wir für Schwabach derzeit keine Zusagen zu Terminen oder Kosten.',
+        'Für Schwabach nehmen wir Aufträge im gesamten Stadtgebiet an, von der Altstadt über Eichwasen bis Limbach, Penzendorf und Dietersdorf. Wir beseitigen Verstopfungen, reinigen Grundleitungen und untersuchen Rohre mit der Kamera, etwa vor einem Umbau.',
       ),
       p(
-        'Wenn Sie uns schreiben, nennen Sie bitte den Stadtteil und ob Ihr Haus an den öffentlichen Kanal angeschlossen ist. Sie bekommen eine Antwort, ob und wie wir Ihnen helfen können.',
+        'Geben Sie bei der Anfrage bitte an, ob Ihr Grundstück an den öffentlichen Kanal angeschlossen ist oder eine Sammelgrube hat. Davon hängt ab, wohin die Leitung führt und wie sie sich reinigen lässt.',
       ),
     ),
     sections: [
@@ -275,10 +275,10 @@ const corePages: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Zirndorf ist einer der Orte westlich von Nürnberg, für die ein Angebot geplant ist. Noch ist nicht bestätigt, ab wann Zirndorf bedient werden kann; bis dahin sagen wir keine festen Einsatzzeiten zu.',
+        'Sie erreichen uns für Einsätze in ganz Zirndorf, auch in Weiherhof, Weinzierlein, Leichendorf, Bronnamberg und Wintersdorf. Wir reinigen verstopfte Rohre und Grundleitungen und prüfen mit der Kamera, in welchem Zustand sie sind.',
       ),
       p(
-        'Fragen Sie trotzdem an, wenn Sie Hilfe brauchen oder eine Prüfung Ihrer Rückstausicherung planen. Wir melden uns mit einer klaren Aussage, ob ein Einsatz in Zirndorf möglich ist.',
+        'Steht Wasser im Keller oder gluckert der Bodenablauf, lassen Sie bis zur Klärung im Haus möglichst kein Wasser ablaufen. Teilen Sie uns mit, ob eine Rückstausicherung vorhanden ist und wann sie zuletzt gewartet wurde.',
       ),
     ),
     sections: [

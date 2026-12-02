@@ -1,0 +1,176 @@
+---
+/**
+ * Small cutaway drawing per service. Each scene shows the problem at rest and the
+ * solution while its card is hovered or focused (CSS in styles/pipes.css).
+ * Decorative: the card text carries the information. Chosen by the CMS icon.
+ */
+interface Props {
+  icon: string
+  class?: string
+}
+const { icon, class: className } = Astro.props
+const scene = ['drain', 'sewer', 'camera', 'toilet', 'alert'].includes(icon) ? icon : 'pipe'
+const casing = [
+  { width: 30, color: 'var(--color-steel-800)' },
+  { width: 26, color: 'var(--color-steel-400)' },
+  { width: 20, color: 'var(--color-steel-200)' },
+  { width: 17, color: 'var(--color-navy-950)' },
+]
+const trap = 'M176 52V82a25 25 0 0 0 50 0v-6a16 16 0 0 1 16-16H380'
+const outlet = 'M196 98c8 26 22 34 54 34H380'
+---
+
+<div class:list={['scene blueprint', className]} aria-hidden="true" data-scene="card">
+  <svg viewBox="0 0 360 156" class="block h-full w-full" preserveAspectRatio="xMidYMid slice" focusable="false">
+    {['pipe', 'sewer', 'camera'].includes(scene) && (
+      <g>
+        <rect x="-10" y="30" width="380" height="96" fill="url(#cavity-h)" />
+        <rect x="-10" y="20" width="380" height="14" fill="url(#steel-h)" />
+        <rect x="-10" y="122" width="380" height="14" fill="url(#steel-h)" />
+      </g>
+    )}
+
+    {scene === 'pipe' && (
+      <>
+        <path class="s-in" d="M-10 92c40-7 80 7 120 0s80-7 120 0 80 7 140 0v30H-10z" fill="url(#water-v)" />
+        <g class="s-out" fill="none" stroke-linecap="round">
+          <path
+            d="M236 36c-14 22 30 26 8 46s18 22 0 38M252 36c20 20-22 34 4 50s-20 18-4 34M270 36c-26 24 14 30-8 46s24 22 8 38M286 36c10 24-34 30-12 50s-16 16-2 34"
+            stroke="var(--color-sludge-700)"
+            stroke-width="6"
+          />
+          <path
+            d="M244 36c18 26-20 34 6 52s-10 16 2 32M278 36c-18 20 22 36-2 52s10 14-4 32M262 36c8 30-18 40 2 58"
+            stroke="var(--color-sludge)"
+            stroke-width="3"
+          />
+        </g>
+        <g class="s-move" style="--dx: 118px">
+          <line x1="-150" y1="78" x2="150" y2="78" stroke="var(--color-steel-600)" stroke-width="9" />
+          <line x1="-150" y1="78" x2="150" y2="78" stroke="var(--color-steel-200)" stroke-width="17" stroke-dasharray="3 4" />
+          <path
+            d="M148 78c8-22 14-22 18 0s12 24 18 0 12-22 18 0"
+            fill="none"
+            stroke="var(--color-orange)"
+            stroke-width="6"
+            stroke-linecap="round"
+          />
+        </g>
+      </>
+    )}
+
+    {scene === 'drain' && (
+      <>
+        {casing.map((c) => (
+          <path d={trap} fill="none" stroke={c.color} stroke-width={c.width} />
+        ))}
+        <path d={trap} fill="none" stroke="var(--color-teal)" stroke-width="12" />
+        <path d={trap} fill="none" stroke="var(--color-water-300)" stroke-width="5" stroke-linecap="round" class="flow-dash s-in" />
+        <path class="s-out" d="M165 54c7-5 16-5 22 0l-2 28c-5 4-13 4-18 0z" fill="url(#sludge-v)" />
+        <path d="M92 16h168l-6 22a16 16 0 0 1-15 12H113a16 16 0 0 1-15-12z" fill="var(--color-navy-900)" />
+        <path class="s-drain" d="M96 24h160l-4 14a14 14 0 0 1-13 10H113a14 14 0 0 1-13-10z" fill="url(#water-v)" />
+        <path
+          d="M84 16h184M92 16l6 22a16 16 0 0 0 15 12h126a16 16 0 0 0 15-12l6-22"
+          fill="none"
+          stroke="var(--color-steel-200)"
+          stroke-width="4"
+          stroke-linecap="round"
+        />
+        <rect x="294" y="42" width="11" height="36" rx="2" fill="url(#steel-h)" />
+      </>
+    )}
+
+    {scene === 'sewer' && (
+      <>
+        <path d="M-10 100c50-5 90 5 140 0s100-4 240 0v22H-10z" fill="url(#water-v)" />
+        <path
+          class="s-out"
+          d="M168 122c8-22 22-30 40-26s22-18 44-14 26 16 48 8 40 2 70-4v36zM196 34c10 14 30 18 46 10s40 12 60 4 40 0 68-2V34z"
+          fill="url(#sludge-v)"
+        />
+        <g class="s-move" style="--dx: 150px">
+          <rect x="-190" y="71" width="310" height="14" fill="url(#steel-h)" />
+          <path class="s-in" d="M118 74L46 36l20-2zM118 82L46 122h22z" fill="var(--color-water-300)" />
+          <path class="s-in" d="M116 76L56 56l8-8zM116 80l-60 20 8 8z" fill="#fff" />
+          <path d="M112 66h24l22 8v8l-22 8h-24z" fill="var(--color-orange)" />
+          <path d="M112 66h24l22 8h-46z" fill="#fff" opacity=".3" />
+        </g>
+      </>
+    )}
+
+    {scene === 'camera' && (
+      <>
+        <path
+          d="M262 34c-6 14 8 20 0 34s10 18 2 30M280 34c4 12-12 22-4 36M264 56c10 4 14 2 20 10"
+          fill="none"
+          stroke="var(--color-sludge)"
+          stroke-width="5"
+          stroke-linecap="round"
+        />
+        <g class="s-move" style="--dx: 84px">
+          <path d="M122 72l150-36v88L122 88z" fill="url(#cone-h)" />
+          <path d="M-190 84C-90 60-40 92 44 82" fill="none" stroke="var(--color-orange)" stroke-width="5" />
+          <rect x="40" y="62" width="62" height="36" rx="9" fill="url(#steel-h)" />
+          <rect x="96" y="66" width="28" height="28" rx="8" fill="var(--color-navy-950)" stroke="var(--color-steel-200)" stroke-width="3" />
+          <circle cx="112" cy="80" r="7" fill="var(--color-water-300)" />
+          <circle cx="54" cy="107" r="13" fill="var(--color-navy-950)" stroke="var(--color-steel-400)" stroke-width="4" />
+          <circle cx="90" cy="107" r="13" fill="var(--color-navy-950)" stroke="var(--color-steel-400)" stroke-width="4" />
+        </g>
+        <path
+          class="s-in"
+          d="M240 54V42h12M296 42h12v12M308 94v12h-12M252 106h-12V94"
+          fill="none"
+          stroke="var(--color-orange)"
+          stroke-width="4"
+        />
+      </>
+    )}
+
+    {scene === 'toilet' && (
+      <>
+        {casing.map((c) => (
+          <path d={outlet} fill="none" stroke={c.color} stroke-width={c.width} />
+        ))}
+        <path d={outlet} fill="none" stroke="var(--color-teal)" stroke-width="12" class="s-in" />
+        <path d={outlet} fill="none" stroke="var(--color-water-300)" stroke-width="5" stroke-linecap="round" class="flow-dash s-in" />
+        <g class="s-out">
+          <circle cx="226" cy="127" r="8" fill="var(--color-sludge)" />
+          <circle cx="238" cy="132" r="8" fill="var(--color-sludge-300)" />
+          <circle cx="250" cy="131" r="7" fill="var(--color-sludge-700)" />
+        </g>
+        <rect x="84" y="10" width="42" height="66" rx="6" fill="#fff" />
+        <rect x="80" y="6" width="50" height="9" rx="4" fill="var(--color-steel-200)" />
+        <path d="M112 60h122c0 26-18 42-40 46v34h-58v-30c-14-6-24-24-24-50z" fill="#fff" />
+        <path d="M120 68h106c-3 18-16 30-34 32h-36c-20-2-33-14-36-32z" fill="var(--color-steel-800)" />
+        <path class="s-drain" d="M120 68h106c-3 18-16 30-34 32h-36c-20-2-33-14-36-32z" fill="url(#water-v)" />
+        <path d="M106 60h134" stroke="#fff" stroke-width="8" stroke-linecap="round" />
+      </>
+    )}
+
+    {scene === 'alert' && (
+      <>
+        <rect x="-10" y="112" width="380" height="30" fill="url(#steel-h)" />
+        <rect x="84" y="104" width="24" height="46" rx="3" fill="url(#steel-v)" />
+        <rect x="190" y="104" width="11" height="46" rx="2" fill="url(#steel-h)" />
+        <rect x="204" y="104" width="11" height="46" rx="2" fill="url(#steel-h)" />
+        <path
+          class="s-out"
+          d="M201 102l-12-24M203 100V72M205 102l12-26M207 104l22-16M199 104l-22-14"
+          stroke="var(--color-water-300)"
+          stroke-width="4"
+          stroke-linecap="round"
+        />
+        <circle cx="96" cy="78" r="58" fill="url(#steel-v)" />
+        <circle cx="96" cy="78" r="48" fill="#fff" />
+        <path d="M62 99a40 40 0 0 1 6-50" fill="none" stroke="var(--color-teal)" stroke-width="9" />
+        <path d="M68 49a40 40 0 0 1 40-9" fill="none" stroke="var(--color-water)" stroke-width="9" />
+        <path d="M108 40a40 40 0 0 1 22 59" fill="none" stroke="var(--color-danger)" stroke-width="9" />
+        <path class="s-needle" d="M91 84L96 42l5 42z" fill="var(--color-navy)" />
+        <circle cx="96" cy="78" r="7" fill="var(--color-navy)" />
+        <text x="240" y="64" fill="#fff" font-size="46" font-weight="700" letter-spacing="-1.5">
+          24 h
+        </text>
+      </>
+    )}
+  </svg>
+</div>

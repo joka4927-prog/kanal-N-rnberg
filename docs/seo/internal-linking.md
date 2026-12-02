@@ -8,12 +8,14 @@ Internal links are generated from **structured relationships** and resolved agai
 |---|---|---|
 | `NearbyCities` | `nearbyCityLinks(site, page, city)` | See algorithm below. Anchor text: „Rohrreinigung {Ort}“; shows distance as „ca. N km Luftlinie“. |
 | `RegionDirectory` | `regionDirectory(site)` | Groups cities by region. Generated pages become links; places without a page are plain text („Seite folgt“ / „in Planung“). Production lists only confirmed places (plus Nürnberg) in approved regions. |
-| `ServicesGrid` / related services | `serviceLinks(site, ids, { fallbackToAll, excludeId })` | Published services only, de-duplicated. City pages title the cards with the place („Kanalinspektion in Fürth“). |
+| `ServicesGrid` | `serviceCardText(service, place)` | Card headings name the place („Kanalinspektion in Fürth“). On town pages the heading is plain text and the link says „Kanalinspektion im Detail“, because the target is not about the town. On the homepage the heading is the link, except for „Rohrreinigung in Nürnberg“ (the homepage itself is the page for that phrase). |
+| Footer, related services, articles | `serviceLinks(site, ids, { fallbackToAll, excludeId, withPlace: true })` | Published services only, de-duplicated. Anchor text: „Kanalreinigung Nürnberg“; the general Rohrreinigung page is „Rohrreinigung im Detail“. |
 | `RelatedArticles` | `relatedPosts(site, { postIds, serviceIds, cityIds, excludeId, limit })` | Editorial picks first, then posts sharing a service or city, then newest. Never the current post. Default 3. |
 | `Breadcrumbs` | `breadcrumbs(site, path)` | Built from URL ancestors that exist in the registry. The last crumb is the current page without a link. Also emitted as `BreadcrumbList`. |
 | Header navigation | `primaryNavigation(site)` | Shows Leistungen, Einsatzgebiete, Ratgeber, Über uns and Kontakt only if the section exists in the build |
 | Rich-text links | `InternalLink.astro` | An `internalLink` annotation stores a document reference. The link renders only if `registry.byDocumentId()` finds a generated route; otherwise the text renders without a link, so there is no broken link. |
-| Footer | registry lookups | Up to 8 city pages, published services, company and legal pages |
+| Footer | `linkableSurroundingCities(site)`, registry lookups | Nürnberg plus all published places by population (link text „Rohrreinigung {Ort}“), published services, company and legal pages |
+| Header, town pages (emergency) | `emergencyLink(site)` | Link to `/notdienst/`, only when `emergencyServiceConfirmed` is set and the page exists |
 
 ## Nearby-city algorithm (`selectNearbyCities`)
 
@@ -41,6 +43,20 @@ Example clusters used for editorial relations (organisational, not administrativ
 
 City pages also link to up to six further published places **in the same region** that are not already nearby links, plus the directory (`/einsatzgebiete/`).
 
+## One search phrase, one URL
+
+Checked against Google autocomplete (2026-12-02): people search „{Leistung} {Ort}“.
+
+| Search phrase | URL | Links that use it |
+|---|---|---|
+| Rohrreinigung Nürnberg | `/` | footer, directory, nearby towns |
+| Rohrreinigung {Ort} | `/rohrreinigung-{ort}/` | footer, homepage cards, directory, nearby towns, map |
+| Abflussreinigung / Kanalreinigung / Kanalinspektion / WC-Verstopfung Nürnberg | `/leistungen/{service}/` | footer, homepage cards, related services, articles |
+| Rohrreinigung Nürnberg Notdienst | `/notdienst/` | header, footer, town pages |
+| Rohrreinigung Kosten / Preise, Abfluss verstopft was tun | `/ratgeber/…/` | homepage, service, town and article pages |
+
+No page yet: „Dichtheitsprüfung (Kanal) Nürnberg“. Build it only if the owner offers the service.
+
 ## Validation
 
 | Check | Where |
@@ -48,6 +64,7 @@ City pages also link to up to six further published places **in the same region*
 | Every generated link points to a registry route | By construction (all helpers read the registry) and unit tests in `packages/domain/test/domain.test.ts` ("internal linking" suite) |
 | No link to unconfirmed, unpublished or own page | Unit tests ("does not link to unconfirmed or unpublished cities", "never links a page to itself") |
 | No broken internal `href` in built HTML (including rich text, footer, breadcrumbs) | `pnpm check:output`. It parses every page, resolves every internal `href` against the generated files, and fails the CI job on any miss. |
+| No empty or generic link text; one phrase never points to two URLs („Rohrreinigung in Fürth“ = „Rohrreinigung Fürth“) | `pnpm check:output` (`linkPhrase` in `apps/web/scripts/output-checks.ts`) |
 | Nearby-city links work end to end | Playwright E2E ("nearby-city links work") |
 
 ## Anchor-text guidelines for editors

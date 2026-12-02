@@ -19,7 +19,7 @@ test('9 · mobile navigation is usable', async ({ page }) => {
   await toggle.click()
   await menu.getByRole('link', { name: 'Einsatzgebiete' }).click()
   await expect(page).toHaveURL('/einsatzgebiete/')
-  await expect(page.locator('h1')).toHaveText('Rohrreinigung in Nürnberg und Umgebung')
+  await expect(page.locator('h1')).toHaveText('Einsatzgebiete: Rohrreinigung rund um Nürnberg')
 })
 
 test('mobile call bar and no horizontal overflow', { tag: '@smoke' }, async ({ page }) => {

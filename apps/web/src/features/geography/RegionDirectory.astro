@@ -67,7 +67,7 @@ const searchText = (entry: DirectoryGroup['entries'][number]) =>
           <Icon name="map" class="size-4 text-teal" />
           {group.heading}
         </Heading>
-        <List class:list={['mt-3', ranked ? 'gap-x-8 sm:columns-2 lg:columns-3 xl:columns-2' : 'space-y-0.5']}>
+        <List class:list={['mt-3', ranked ? 'gap-x-10 md:columns-2 xl:columns-1' : 'space-y-0.5']}>
           {group.entries.map((entry, index) => (
             <li
               class:list={[ranked && 'break-inside-avoid']}
@@ -76,13 +76,12 @@ const searchText = (entry: DirectoryGroup['entries'][number]) =>
               data-city-id={entry.city.id}
             >
               {entry.href ? (
-                <a
-                  href={entry.href}
-                  class="group flex min-h-11 items-center justify-between gap-3 rounded-md px-2 font-medium text-navy no-underline hover:bg-teal-50"
-                >
+                <div class="group relative flex min-h-11 items-center justify-between gap-3 rounded-md px-2 font-medium hover:bg-teal-50">
                   <span class="flex items-baseline gap-2">
                     {ranked && <span class="w-6 shrink-0 text-right text-sm font-normal text-muted tabular-nums">{index + 1}.</span>}
-                    <span>{entry.label}</span>
+                    <a href={entry.href} class="text-navy no-underline after:absolute after:inset-0">
+                      {entry.label}
+                    </a>
                   </span>
                   <span class="flex shrink-0 items-center gap-2">
                     {ranked && entry.city.population && (
@@ -90,7 +89,7 @@ const searchText = (entry: DirectoryGroup['entries'][number]) =>
                     )}
                     <Icon name="arrow-right" class="size-4 text-teal transition-transform group-hover:translate-x-0.5" />
                   </span>
-                </a>
+                </div>
               ) : (
                 <span class="flex min-h-11 items-center justify-between gap-3 px-2 text-muted">
                   <span class="flex items-baseline gap-2">

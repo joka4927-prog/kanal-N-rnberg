@@ -26,6 +26,12 @@ export interface MapLayout {
 }
 
 const LABEL_GAP = 19
+/** Average glyph width relative to the font size (bold IBM Plex Sans), used to estimate label widths. */
+const GLYPH_WIDTH = 0.56
+
+export function labelFontSize(point: MapPoint): number {
+  return point.state === 'primary' || point.highlighted ? 18 : 15
+}
 
 /** Pushes labels on one side apart vertically so they never overlap. */
 function spread(labels: MapLabel[], height: number): MapLabel[] {
@@ -51,11 +57,14 @@ export function layoutMap(
   const width = options.width ?? 640
   const height = options.height ?? 560
   const located = entries.filter((e): e is typeof e & { city: City & { location: GeoPoint } } => Boolean(e.city.location))
+  // The side padding leaves room for labels; flat maps need a smaller one at the top and bottom or no drawing area remains.
+  const padding = options.padding ?? 150
   const project = projectToViewBox(
     located.map((e) => e.city.location),
     width,
     height,
-    options.padding ?? 150,
+    padding,
+    Math.min(padding, height / 4),
   )
   const points: MapPoint[] = located.map((e) => ({
     city: e.city,
@@ -69,7 +78,9 @@ export function layoutMap(
   const left: MapLabel[] = []
   const right: MapLabel[] = []
   for (const point of points) {
-    const onLeft = point.x < centerX - 1
+    const textWidth = point.city.name.length * labelFontSize(point) * GLYPH_WIDTH
+    // Long names near the right edge move to the other side of their dot instead of being cut off.
+    const onLeft = point.x < centerX - 1 || point.x + 10 + textWidth > width
     const label: MapLabel = { point, x: point.x + (onLeft ? -10 : 10), y: point.y + 4, anchor: onLeft ? 'end' : 'start' }
     ;(onLeft ? left : right).push(label)
   }

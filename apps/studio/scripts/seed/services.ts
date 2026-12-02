@@ -385,14 +385,14 @@ export const services: ServiceSeed[] = [
   },
   {
     slug: 'notdienst',
-    title: 'Notdienst bei Rückstau und Wasseraustritt',
-    shortTitle: 'Notdienst',
+    title: '24-Stunden-Notdienst für Nürnberg und Umgebung',
+    shortTitle: '24-h-Notdienst',
     summary:
-      'Hinweise für akute Fälle wie Rückstau im Keller oder austretendes Abwasser. Ob und zu welchen Zeiten ein Notdienst angeboten wird, steht noch nicht fest.',
+      'Rückstau im Keller, überlaufende Toilette oder mehrere blockierte Abläufe: Unser Notdienst ist rund um die Uhr telefonisch erreichbar, in Nürnberg und den umliegenden Orten.',
     icon: 'alert',
     heroTitle: 'Akuter Rückstau: was Sie sofort tun können',
     heroIntro:
-      'Wenn Abwasser im Keller austritt oder Toiletten und Abläufe überlaufen, zählt jede Minute. Auf dieser Seite finden Sie die wichtigsten Sofortmaßnahmen. Ob für diese Region ein Notdienst außerhalb der üblichen Zeiten angeboten wird, wird derzeit geklärt und hier erst nach Bestätigung veröffentlicht.',
+      'Wenn Abwasser im Keller austritt oder Toiletten und Abläufe überlaufen, rufen Sie uns an. Unser Notdienst für Nürnberg und Umgebung ist 24 Stunden am Tag erreichbar. Was Sie bis zum Einsatz selbst tun können, lesen Sie auf dieser Seite.',
     symptoms: [
       'Abwasser tritt aus Bodenabläufen oder Toiletten im Keller aus',
       'Mehrere Abläufe im Haus sind gleichzeitig blockiert',
@@ -414,12 +414,12 @@ export const services: ServiceSeed[] = [
         ),
       ),
       section(
-        'Notdienst: Angebot wird derzeit geprüft',
+        'So erreichen Sie den Notdienst',
         p(
-          'Ein Notdienst wird auf dieser Website erst beworben, wenn feststeht, zu welchen Zeiten und in welchen Orten er tatsächlich verfügbar ist. Bis dahin erreichen Sie uns über die angegebenen Kontaktwege; außerhalb der Erreichbarkeit kann keine schnelle Hilfe zugesagt werden. Beschreiben Sie Ihre Situation trotzdem: Häufig lässt sich mit einfachen Sofortmaßnahmen Zeit gewinnen, bis ein regulärer Termin möglich ist.',
+          'Rufen Sie im Notfall an, statt das Rückrufformular zu nutzen. Sie erreichen uns Tag und Nacht unter der Telefonnummer auf dieser Seite. Nennen Sie die genaue Adresse, wo das Wasser austritt und seit wann, und ob Strom oder bewohnte Räume betroffen sind. In einem Mehrfamilienhaus ist außerdem wichtig, ob weitere Wohnungen betroffen sind und wer den Keller aufschließen kann.',
         ),
         p(
-          'Wir nennen bewusst keine Anfahrtszeiten oder Pauschalen, solange diese nicht verbindlich festgelegt sind. Fragen Sie bei jedem Notdienst vorab nach den Kosten für Anfahrt, Arbeitszeit und Zuschläge.',
+          'Anfahrtszeiten und Pauschalen nennen wir hier nicht, weil beides vom Ort und vom Schaden abhängt. Lassen Sie sich am Telefon erklären, wie sich die Kosten aus Anfahrt, Arbeitszeit und möglichen Zuschlägen zusammensetzen, bevor Sie den Einsatz beauftragen.',
         ),
       ),
       section(
@@ -435,7 +435,7 @@ export const services: ServiceSeed[] = [
     faqs: [
       faq(
         'Gibt es einen Notdienst rund um die Uhr?',
-        'Das ist derzeit nicht bestätigt. Sobald feststeht, ob und zu welchen Zeiten ein Notdienst angeboten wird, informieren wir auf dieser Seite darüber. Bis dahin sagen wir keine Hilfe außerhalb der angegebenen Erreichbarkeit zu.',
+        'Ja, unser Notdienst ist 24 Stunden am Tag telefonisch erreichbar. Rufen Sie bei austretendem Abwasser oder einem Rückstau direkt an und warten Sie nicht auf einen Rückruf. Weniger dringende Fälle können Sie jederzeit über das Rückrufformular schildern.',
       ),
       faq(
         'Was ist eine Rückstauklappe?',
@@ -449,9 +449,9 @@ export const services: ServiceSeed[] = [
     related: ['rohrreinigung', 'kanalreinigung'],
     isEmergency: true,
     order: 60,
-    seoTitle: 'Rohrreinigung Notdienst Nürnberg – Rückstau & Wasser',
+    seoTitle: '24-h-Notdienst Rohrreinigung Nürnberg & Umgebung',
     metaDescription:
-      'Rückstau im Keller oder überlaufende Toilette: Sofortmaßnahmen, die Sie selbst ergreifen können, und woran Sie seriöse Notdienste erkennen.',
-    status: 'draft',
+      'Notdienst für Nürnberg und Umgebung, 24 Stunden erreichbar: Hilfe bei Rückstau oder überlaufender Toilette, dazu Sofortmaßnahmen.',
+    status: 'in_review',
   },
 ]

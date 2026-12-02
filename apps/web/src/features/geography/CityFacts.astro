@@ -1,0 +1,46 @@
+---
+import { distanceKm, type City, type CityLandingPage, type SiteModel } from '@nsp/domain'
+import RegionMap from './RegionMap.astro'
+
+/** Map and key facts of a town: the town, Nürnberg and the town's neighbours. */
+interface Props {
+  site: SiteModel
+  page: CityLandingPage
+  city: City
+  class?: string
+}
+const { site, page, city, class: className } = Astro.props
+const region = site.content.regions.find((r) => r.id === city.regionId)
+const primary = site.primaryCity
+const toPrimary = primary?.location && city.location ? Math.round(distanceKm(primary.location, city.location)) : undefined
+
+const neighbourIds = new Set([city.id, ...(primary ? [primary.id] : []), ...city.nearbyCityIds, ...page.nearbyCityIds])
+const mapEntries = site.content.cities
+  .filter((c) => neighbourIds.has(c.id))
+  .map((c) => ({
+    city: c,
+    href: site.cityHref(c.id),
+    state: c.isPrimary ? ('primary' as const) : site.cityHref(c.id) ? ('page' as const) : ('planned' as const),
+  }))
+
+const facts = [
+  city.district ? { label: 'Kreis', value: city.district } : undefined,
+  region ? { label: 'Region', value: region.name } : undefined,
+  toPrimary && primary ? { label: `Entfernung ${primary.name}`, value: `ca. ${toPrimary} km Luftlinie` } : undefined,
+  city.postalCodesVerified && city.postalCodes.length > 0 ? { label: 'Postleitzahlen', value: city.postalCodes.join(', ') } : undefined,
+].filter((f): f is { label: string; value: string } => Boolean(f))
+---
+
+<div class:list={['overflow-hidden rounded-2xl border border-line bg-surface shadow-(--shadow-card)', className]}>
+  <div class="border-b border-line bg-canvas p-4">
+    <RegionMap entries={mapEntries} highlightId={city.id} height={300} />
+  </div>
+  <dl class="flex flex-wrap gap-x-10 gap-y-3 p-5 text-[0.95rem] sm:px-6">
+    {facts.map((fact) => (
+      <div>
+        <dt class="text-sm text-muted">{fact.label}</dt>
+        <dd class="font-medium text-navy">{fact.value}</dd>
+      </div>
+    ))}
+  </dl>
+</div>

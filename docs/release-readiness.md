@@ -90,7 +90,9 @@ Package totals: lead-api 98.8 %, contracts 97.5 %, publish-hook 97.1 %, web 98.0
 | Business model (own work vs. intermediary) | not confirmed |
 | Impressum, Datenschutz | not final / not legally reviewed |
 | Homepage approval | in review |
-| Service areas | all 24 towns „nicht bestätigt“ – town pages are approved texts but not indexable until each town is confirmed in Studio |
+| Service areas | **done 2026-12-02** – the owner confirmed all 25 places. All 24 town pages pass the live rules. The older „nicht bestätigt“ / „geplant“ texts were rewritten the same day |
+| Service pages (6), Ratgeber posts (4), „Über uns“, „Kontakt“ | **done 2026-12-02** – approved by the owner. (The first version of this report did not list them; without approved services all 24 town pages would have been excluded.) |
+| Notdienst | **done 2026-12-02** – 24-hour service confirmed and page approved by the owner |
 
 ## GitHub preparation
 

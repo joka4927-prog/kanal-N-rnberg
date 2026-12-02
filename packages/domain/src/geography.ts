@@ -111,6 +111,7 @@ export function projectToViewBox(
   width: number,
   height: number,
   padding: number,
+  paddingY: number = padding,
 ): (p: GeoPoint) => { x: number; y: number } {
   if (points.length === 0) return () => ({ x: width / 2, y: height / 2 })
   const lats = points.map((p) => p.lat)
@@ -122,7 +123,7 @@ export function projectToViewBox(
   const midLat = ((minLat + maxLat) / 2) * (Math.PI / 180)
   const spanX = Math.max((maxLng - minLng) * Math.cos(midLat), 1e-6)
   const spanY = Math.max(maxLat - minLat, 1e-6)
-  const scale = Math.min((width - 2 * padding) / spanX, (height - 2 * padding) / spanY)
+  const scale = Math.min((width - 2 * padding) / spanX, (height - 2 * paddingY) / spanY)
   const offsetX = (width - spanX * scale) / 2
   const offsetY = (height - spanY * scale) / 2
   return (p) => ({

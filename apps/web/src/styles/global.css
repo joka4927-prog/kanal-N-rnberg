@@ -1,10 +1,12 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/ibm-plex-sans/wdth.css';
+@import './pipes.css';
 
 /*
  * Design tokens. Components use these utilities (bg-navy, text-ink, border-line …),
  * never raw hex values. Contrast-checked pairs:
- *   ink/white 14.9:1 · muted/white 5.0:1 · teal/white 4.8:1 · navy on orange 5.2:1 · white/navy 14.5:1
+ *   ink/white 14.9:1 · muted/white 5.0:1 · teal/white 4.8:1 · navy on orange 5.2:1 · white/navy 14.5:1 ·
+ *   navy on water 6:1 (button fill on hover)
  */
 @theme {
   --font-sans: 'IBM Plex Sans Variable', 'IBM Plex Sans', ui-sans-serif, system-ui, 'Segoe UI', Roboto, sans-serif;
@@ -18,6 +20,16 @@
   --color-teal-700: #066a71;
   --color-teal-300: #7cc6cb;
   --color-teal-50: #e7f4f5;
+  --color-water: #2fb9c6;
+  --color-water-300: #8fe3ea;
+  --color-steel-200: #d3dfe8;
+  --color-steel-400: #8ba3b6;
+  --color-steel-600: #47657e;
+  --color-steel-800: #1d3a54;
+  --color-cavity: #04101b;
+  --color-sludge-300: #d9b45f;
+  --color-sludge: #a87c43;
+  --color-sludge-700: #6b4b2f;
   --color-orange: #f97332;
   --color-orange-600: #ea6420;
   --color-orange-50: #fff1e9;
@@ -106,20 +118,38 @@
 
   /* Buttons: min 44px touch target */
   .btn {
-    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-2.5 text-base font-semibold no-underline transition-colors duration-150;
+    @apply relative isolate inline-flex min-h-11 items-center justify-center gap-2 overflow-hidden rounded-lg px-5 py-2.5 text-base font-semibold no-underline transition-colors duration-200;
     font-stretch: 100%;
   }
+  /* Hover: water rises inside the button */
+  .btn::before {
+    content: '';
+    position: absolute;
+    top: calc(100% + 1.25rem);
+    left: -25%;
+    z-index: -1;
+    width: 150%;
+    height: 320%;
+    border-radius: 38%;
+    background: var(--btn-water, var(--color-water));
+    transform: rotate(-5deg);
+    transition: transform 0.55s var(--ease-flow);
+  }
+  .btn:hover::before {
+    transform: translateY(-78%) rotate(0deg);
+  }
   .btn-primary {
-    @apply bg-orange text-navy hover:bg-orange-600 hover:text-navy;
+    @apply bg-orange text-navy hover:text-navy;
   }
   .btn-secondary {
-    @apply border border-navy bg-surface text-navy hover:bg-navy hover:text-white;
+    @apply border border-navy bg-surface text-navy hover:border-water hover:text-navy;
   }
   .btn-ghost-light {
-    @apply border border-white/40 text-white hover:border-white hover:bg-white/10 hover:text-white;
+    @apply border border-white/40 text-white hover:border-water hover:text-navy;
   }
   .btn-teal {
-    @apply bg-teal text-white hover:bg-teal-700 hover:text-white;
+    --btn-water: var(--color-navy);
+    @apply bg-teal text-white hover:text-white;
   }
 
   .card {
@@ -144,6 +174,32 @@
       96px 96px,
       24px 24px,
       24px 24px;
+  }
+
+  /* Dark hero: blueprint grid with light falling in from the upper right */
+  .blueprint-hero {
+    position: relative;
+    overflow: hidden;
+  }
+  .blueprint-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(48rem 34rem at 82% 8%, rgb(47 185 198 / 0.26), transparent 70%),
+      radial-gradient(40rem 30rem at 0% 100%, rgb(8 26 43 / 0.9), transparent 70%);
+    pointer-events: none;
+  }
+  .blueprint-hero > * {
+    position: relative;
+  }
+  .display {
+    @apply text-[2.6rem] leading-[0.98] sm:text-[3.8rem] lg:text-[4.6rem];
+    font-weight: 700;
+    letter-spacing: -0.025em;
+  }
+  .display-long {
+    @apply text-[2.2rem] leading-[1.02] sm:text-[3rem] lg:text-[3.4rem];
   }
 
   /* Long-form text (Portable Text) */
@@ -182,6 +238,13 @@
   }
   .prose-content strong {
     @apply font-semibold text-navy;
+  }
+  .prose-dark,
+  .prose-dark strong {
+    @apply text-white/85;
+  }
+  .prose-dark a {
+    @apply text-water-300 hover:text-white;
   }
 }
 
@@ -239,9 +302,32 @@
 [data-diagram] [data-marker] {
   transition: opacity 0.2s ease;
 }
-[data-diagram][data-active] [data-part]:not(.is-active),
 [data-diagram][data-active] [data-marker]:not(.is-active) {
-  opacity: 0.28;
+  opacity: 0.35;
+}
+/* What a blockage does to the water (states set by lib/pipes.ts) */
+[data-diagram] [data-water-state='backed'] .flow-body {
+  stroke: var(--color-sludge);
+}
+[data-diagram] [data-water-state='backed'] .flow-dash,
+[data-diagram] [data-water-state='dry'] :is(.flow-dash, .flow-body) {
+  opacity: 0;
+}
+[data-plug] {
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+[data-plug].is-active {
+  opacity: 1;
+}
+[data-backwater] {
+  transform: scaleY(0);
+  transform-box: fill-box;
+  transform-origin: bottom;
+  transition: transform 1.2s var(--ease-flow);
+}
+[data-diagram]:is([data-active='3'], [data-active='4'], [data-active='5']) [data-backwater] {
+  transform: none;
 }
 [data-diagram] [data-marker] circle {
   transform-box: fill-box;

@@ -77,6 +77,8 @@ erDiagram
 
 A city may exist without a landing page; it then appears in preview directories as „in Planung“ and nowhere in production unless its coverage is confirmed.
 
+City can store the company's own office: `branchStreet`, `branchPostalCode` and `branchConfirmed`. `branchAddress(city, env)` returns it in production only when confirmed; preview shows unconfirmed addresses too. Never enter town halls or other people's addresses.
+
 City also stores `population`, `populationAsOf` and `populationSource` (Bayerisches Landesamt für Statistik); the homepage cards and the area directory sort by population and show the reference date. Town photos live on the landing page (`heroImage`, Wikimedia Commons with credit and licence).
 
 **Editorial approval vs. service coverage.** A city page's `status` is editorial approval of its text; `city.coverage` is the business confirmation that the place is actually served. They are set independently. A page becomes an indexable production page only with `status = approved`, `city.coverage = confirmed`, passing quality checks (incl. SEO title/description) and `indexingAllowed = true`.

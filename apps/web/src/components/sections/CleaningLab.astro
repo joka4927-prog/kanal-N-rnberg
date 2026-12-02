@@ -1,0 +1,357 @@
+---
+import type { SiteModel } from '@nsp/domain'
+import { cleaningStatus } from '../../lib/pipes'
+import Icon from '../ui/Icon.astro'
+import SectionHeading from '../ui/SectionHeading.astro'
+
+/**
+ * "Blick ins Rohr": visitors choose a cause and pull the matching tool through a
+ * blocked pipe (range input, so it works with mouse, touch and keyboard).
+ * Own schematic drawing, labelled as such. Causes and methods match the service
+ * texts (Spirale / Hochdruckspülung / Fräse). Without JavaScript the pipe is shown
+ * half cleaned. Look: styles/pipes.css, rules: lib/pipes.ts.
+ */
+interface Props {
+  site: SiteModel
+}
+const { site } = Astro.props
+const START = 34
+const primary = site.primaryCity?.name ?? 'Nürnberg'
+
+const causes = [
+  {
+    key: 'haare',
+    cause: 'Haare und Seife',
+    tool: 'Spirale',
+    place: 'Typisch für Dusche und Waschbecken',
+    text: 'Eine rotierende Stahlspirale löst den Pfropfen aus Haaren und Seifenresten. Sie eignet sich für die kleineren Leitungen in Küche und Bad.',
+    slug: 'abflussreinigung',
+    link: 'Abflussreinigung in Küche und Bad',
+  },
+  {
+    key: 'fett',
+    cause: 'Fett und Sand',
+    tool: 'Hochdruckspülung',
+    place: 'Typisch für Küchen- und Grundleitungen',
+    text: 'Die Düse zieht sich mit Wasserdruck durch das Rohr und spült Fett, Sand und Schlamm zurück zum Schacht. So wird die ganze Rohrwand sauber, nicht nur ein Durchgang.',
+    slug: 'kanalreinigung',
+    link: 'Kanalreinigung mit Hochdruck',
+  },
+  {
+    key: 'wurzeln',
+    cause: 'Wurzeln und Kalk',
+    tool: 'Fräse',
+    place: 'Typisch für ältere Grundleitungen',
+    text: 'Ein Fräskopf trägt eingewachsene Wurzeln und harte Krusten ab. Weil Wurzeln durch undichte Muffen kommen, zeigt danach die Kamera, ob das Rohr repariert werden sollte.',
+    slug: 'kanalinspektion',
+    link: 'Kanalinspektion mit der Kamera',
+  },
+].map((item) => {
+  const service = site.services.find((s) => s.slug === item.slug)
+  return { ...item, href: service ? site.serviceHref(service.id) : undefined }
+})
+
+// Deterministic "random" numbers so every build draws the same deposits.
+let seed = 7
+const rnd = (min: number, max: number) => {
+  seed = (seed * 16807) % 2147483647
+  return Math.round((min + (seed / 2147483647) * (max - min)) * 10) / 10
+}
+const W = 320 // tile width; cavity height is 180
+const strands = Array.from({ length: 44 }, (_, i) => {
+  const x = rnd(0, W)
+  const y = rnd(20, 160)
+  return {
+    d: `M${x} ${y}c${rnd(-60, 60)} ${rnd(-70, 70)} ${rnd(20, 90)} ${rnd(-60, 60)} ${rnd(10, 80)} ${rnd(-40, 40)}s${rnd(-50, 60)} ${rnd(-40, 40)} ${rnd(-10, 60)} ${rnd(-30, 30)}`,
+    color: i % 3 === 0 ? 'var(--color-sludge)' : 'var(--color-sludge-700)',
+    width: i % 4 === 0 ? 4.5 : 2.5,
+  }
+})
+const foam = Array.from({ length: 16 }, () => ({ x: rnd(0, W), y: rnd(0, 1) > 0.5 ? rnd(2, 26) : rnd(150, 178), r: rnd(8, 22) }))
+const grit = Array.from({ length: 30 }, () => ({ x: rnd(0, W), y: rnd(150, 176), r: rnd(1.2, 3.2) }))
+const tiles = Array.from({ length: 8 }, (_, i) => i * W)
+---
+
+<section
+  class="lab overflow-hidden bg-navy-950 pt-16 pb-16 text-white sm:pt-24 sm:pb-20"
+  aria-labelledby="lab-heading"
+  data-lab
+  style={`--pos:${START}`}
+>
+  <div class="container-page">
+    <SectionHeading
+      id="lab-heading"
+      eyebrow="Blick ins Rohr"
+      title={`Verstopftes Rohr in ${primary}? So wird es wieder frei`}
+      intro="Wählen Sie die Ursache und ziehen Sie das passende Werkzeug durch das Rohr."
+      tone="dark"
+    />
+    <fieldset class="mt-9">
+      <legend class="sr-only">Ursache der Verstopfung</legend>
+      <div class="grid gap-3 sm:grid-cols-3">
+        {causes.map((item, index) => (
+          <label class="group relative flex cursor-pointer items-center justify-between gap-4 rounded-xl border border-white/20 bg-white/5 px-5 py-4 transition-colors hover:border-water has-checked:border-orange has-checked:bg-white has-checked:text-navy has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-orange">
+            <input type="radio" name="lab-cause" value={item.key} checked={index === 1} class="sr-only" />
+            <span>
+              <span class="block text-lg leading-snug font-semibold">{item.cause}</span>
+              <span class="block text-sm opacity-80">löst die {item.tool}</span>
+            </span>
+            <span
+              class="size-4 shrink-0 rounded-full border-2 border-current group-has-checked:border-[5px] group-has-checked:border-orange"
+              aria-hidden="true"
+            />
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="lab__stage mt-10" data-scene="loop">
+    <div class="lab__pipe" aria-hidden="true">
+      <div class="lab__water">
+        <span>
+          <svg width="100%" height="100%" focusable="false">
+            <rect width="100%" height="100%" fill="url(#wave)"></rect>
+          </svg>
+        </span>
+      </div>
+      <div class="lab__deposits">
+        <svg width="0" height="0" class="absolute" style="display:block">
+          <defs>
+            <g id="lab-haare">
+              {foam.map((f) => (
+                <circle cx={f.x} cy={f.y} r={f.r} fill="var(--color-steel-400)" opacity=".28" />
+              ))}
+              {strands.map((s) => (
+                <path d={s.d} fill="none" stroke={s.color} stroke-width={s.width} stroke-linecap="round" />
+              ))}
+            </g>
+            <g id="lab-fett">
+              <path
+                d="M0 112C22 112 30 78 58 78s34 26 62 26 34-48 66-48 32 46 62 46 30-24 46-10 20 20 26 20v68H0zM0 44c22 0 26 22 52 22s30-26 58-26 30 34 60 34 32-40 62-40 30 26 52 26 24-16 36-16V0H0z"
+                fill="url(#sludge-v)"
+              />
+              <path
+                d="M30 92c8-8 18-10 28-10M160 70c8-8 16-10 26-10M262 92c10-6 18-6 28 2"
+                fill="none"
+                stroke="#fff3c4"
+                stroke-opacity=".6"
+                stroke-width="4"
+                stroke-linecap="round"
+              />
+              {grit.map((g) => (
+                <circle cx={g.x} cy={g.y} r={g.r} fill="var(--color-sludge-700)" />
+              ))}
+            </g>
+            <g id="lab-wurzeln">
+              <path
+                d="M0 14l22 6 18-8 26 12 22-10 30 8 20-10 34 12 24-8 26 8 20-12 34 10 44-8V0H0zM0 164l26-8 24 8 30-12 26 10 24-8 34 10 22-12 36 10 30-8 26 8 42 2v16H0z"
+                fill="var(--color-steel-200)"
+                opacity=".75"
+              />
+              <g fill="none" stroke-linecap="round">
+                <path
+                  d="M60 0c6 40 40 44 70 60s60 4 96 30 50 20 94 22M88 46c0 34-20 52-12 88s30 24 34 46M180 78c10 24-8 46 18 66s30 20 34 36"
+                  stroke="var(--color-sludge)"
+                  stroke-width="10"
+                />
+                <path
+                  d="M230 0c-8 30 20 40 14 62s-34 22-40 48 10 30 4 52M0 112c30 4 40-14 66-8s24 30 56 26M150 66c14-18 40-10 52-28"
+                  stroke="var(--color-sludge-700)"
+                  stroke-width="6"
+                />
+                <path
+                  d="M104 58c10 16 4 34 24 44M128 62c20 2 24 24 46 22M226 90c4 24 28 26 30 48M84 110c-20 6-28 22-46 20M246 50c18 4 30 0 44 14M206 132c-18 4-24 20-42 22M98 150c16 2 22 12 40 8M280 110c0 20 14 24 20 40"
+                  stroke="var(--color-sludge-300)"
+                  stroke-width="3"
+                />
+              </g>
+            </g>
+          </defs>
+        </svg>
+        {causes.map((item) => (
+          <svg data-cause={item.key} width={W * tiles.length} height="180" class="absolute top-0 left-0 max-w-none">
+            {tiles.map((x) => (
+              <use href={`#lab-${item.key}`} x={x} />
+            ))}
+          </svg>
+        ))}
+      </div>
+      <div class="lab__tool">
+        <span class="lab__cable"></span>
+        <svg data-cause="haare" class="lab__head" viewBox="0 0 180 180">
+          <path
+            d="M50 90c5-34 18-34 24 0s18 34 24 0 18-40 26 0 16 44 26 4"
+            fill="none"
+            stroke="var(--color-steel-800)"
+            stroke-width="17"
+            stroke-linecap="round"
+          />
+          <path
+            d="M50 90c5-34 18-34 24 0s18 34 24 0 18-40 26 0 16 44 26 4"
+            fill="none"
+            stroke="var(--color-steel-200)"
+            stroke-width="10"
+            stroke-linecap="round"
+          />
+          <path d="M150 94c4-16-4-28-14-26" fill="none" stroke="var(--color-orange)" stroke-width="10" stroke-linecap="round" />
+        </svg>
+        <svg data-cause="fett" class="lab__head" viewBox="0 0 180 180">
+          <g class="lab__jet">
+            <path d="M92 74L-4 4l34-4zM92 106L-4 176l34 4z" fill="var(--color-water-300)" opacity=".85" />
+            <path d="M90 78L2 46l8-16zM90 102L2 134l8 16z" fill="#fff" opacity=".8" />
+          </g>
+          <path d="M84 66h36l34 16v16l-34 16H84z" fill="var(--color-orange)" />
+          <path d="M84 66h36l34 16H84z" fill="#fff" opacity=".35" />
+          <rect x="54" y="74" width="32" height="32" rx="4" fill="url(#steel-h)" />
+          <circle cx="98" cy="76" r="4" fill="var(--color-navy)" />
+          <circle cx="98" cy="104" r="4" fill="var(--color-navy)" />
+        </svg>
+        <svg data-cause="wurzeln" class="lab__head" viewBox="0 0 180 180">
+          <defs>
+            <clipPath id="lab-drum">
+              <rect x="84" y="28" width="62" height="124" rx="18"></rect>
+            </clipPath>
+          </defs>
+          <rect x="50" y="72" width="38" height="36" rx="4" fill="url(#steel-h)" />
+          <rect x="84" y="28" width="62" height="124" rx="18" fill="url(#steel-h)" />
+          <g clip-path="url(#lab-drum)">
+            <g class="lab__spin">
+              {Array.from({ length: 8 }, (_, i) => (
+                <path d={`M78 ${i * 24 - 12}l74 14v9l-74-14z`} fill="var(--color-orange)" />
+              ))}
+            </g>
+          </g>
+          <path
+            d="M146 40l16 8-16 8zM146 64l18 8-18 8zM146 88l18 8-18 8zM146 112l16 8-16 8z"
+            fill="var(--color-steel-200)"
+            stroke="var(--color-steel-800)"
+            stroke-width="2"
+          />
+        </svg>
+      </div>
+      <span class="lab__joints"></span>
+    </div>
+    <input
+      type="range"
+      class="lab__range"
+      min="0"
+      max="100"
+      step="1"
+      value={START}
+      aria-label="Werkzeug durch das Rohr ziehen"
+      aria-valuetext={cleaningStatus(START).text}
+      data-lab-range
+    />
+    <div class="lab__handle" aria-hidden="true">
+      <span>
+        <svg
+          viewBox="0 0 24 24"
+          class="size-7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m8 7-5 5 5 5M16 7l5 5-5 5M3 12h18"></path>
+        </svg>
+      </span>
+    </div>
+  </div>
+
+  <div class="container-page mt-6 grid gap-8 lg:grid-cols-[1fr_auto] lg:items-start lg:gap-16">
+    <div class="lg:min-h-40">
+      {causes.map((item) => (
+        <div data-cause={item.key}>
+          <h3 class="text-2xl text-white">
+            {item.cause}: {item.tool}
+          </h3>
+          <p class="mt-1 font-semibold text-water-300">{item.place}</p>
+          <p class="mt-3 max-w-2xl text-white/80">{item.text}</p>
+          {item.href && (
+            <a href={item.href} class="mt-4 inline-flex items-center gap-1.5 font-semibold text-white hover:text-water-300">
+              {item.link} <Icon name="arrow-right" class="size-4" />
+            </a>
+          )}
+        </div>
+      ))}
+    </div>
+    <div class="lg:w-72 lg:text-right">
+      <p class="min-h-14 text-lg leading-snug font-semibold" data-lab-text>
+        {cleaningStatus(START).text}
+      </p>
+      <p class="sr-only" role="status" data-lab-live></p>
+      <button type="button" class="btn btn-primary mt-3 hidden in-[.js]:inline-flex" data-lab-auto>
+        Rohr jetzt reinigen
+      </button>
+      <p class="mt-4 text-sm text-white/60">Schematische Darstellung, kein Foto.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { autoCleanPosition, cleaningStatus } from '../../lib/pipes'
+
+  const DURATION = 3600
+
+  document.querySelectorAll<HTMLElement>('[data-lab]').forEach((lab) => {
+    const range = lab.querySelector<HTMLInputElement>('[data-lab-range]')
+    const text = lab.querySelector<HTMLElement>('[data-lab-text]')
+    const live = lab.querySelector<HTMLElement>('[data-lab-live]')
+    const auto = lab.querySelector<HTMLButtonElement>('[data-lab-auto]')
+    if (!range || !text || !live || !auto) return
+    let frame = 0
+    let idle = 0
+
+    const render = (position: number) => {
+      const status = cleaningStatus(position)
+      lab.style.setProperty('--pos', String(position))
+      range.value = String(Math.round(position))
+      range.setAttribute('aria-valuetext', status.text)
+      text.textContent = status.text
+      auto.textContent = status.state === 'free' ? 'Noch einmal verstopfen' : 'Rohr jetzt reinigen'
+      // the tool works only while it moves
+      lab.toggleAttribute('data-running', status.state === 'running')
+      clearTimeout(idle)
+      idle = window.setTimeout(() => lab.removeAttribute('data-running'), 350)
+    }
+    const stop = () => cancelAnimationFrame(frame)
+
+    range.addEventListener('input', () => {
+      stop()
+      live.textContent = ''
+      render(Number(range.value))
+    })
+    lab.querySelectorAll<HTMLInputElement>('[name="lab-cause"]').forEach((radio) =>
+      radio.addEventListener('change', () => {
+        stop()
+        live.textContent = ''
+        render(Number(range.defaultValue))
+      }),
+    )
+    auto.addEventListener('click', () => {
+      stop()
+      if (cleaningStatus(Number(range.value)).state === 'free') {
+        render(0)
+        live.textContent = cleaningStatus(0).text
+        return
+      }
+      const start = Number(range.value)
+      const finish = () => {
+        render(100)
+        live.textContent = cleaningStatus(100).text
+      }
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return finish()
+      let began = 0
+      const step = (now: number) => {
+        began ||= now
+        const position = autoCleanPosition(start, now - began, DURATION)
+        if (position >= 100) return finish()
+        render(position)
+        frame = requestAnimationFrame(step)
+      }
+      frame = requestAnimationFrame(step)
+    })
+  })
+</script>

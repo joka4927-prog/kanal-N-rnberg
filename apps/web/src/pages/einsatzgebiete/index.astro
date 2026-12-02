@@ -1,11 +1,11 @@
 ---
 import { breadcrumbJsonLd, breadcrumbs, formatGermanDate, paths, populationDirectory } from '@nsp/domain'
+import PageHero from '../../components/sections/PageHero.astro'
 import CtaBand from '../../components/sections/CtaBand.astro'
 import Icon from '../../components/ui/Icon.astro'
 import MapConsent from '../../features/geography/MapConsent.astro'
 import RegionDirectory from '../../features/geography/RegionDirectory.astro'
 import RegionMap from '../../features/geography/RegionMap.astro'
-import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
 import { getSite } from '../../infrastructure/content'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import { mapEntriesFromDirectory } from '../../lib/mapLayout'
@@ -26,25 +26,17 @@ const populationDates = [...new Set(cities.flatMap((c) => (c.population ? [c.pop
   description="Rohrreinigung in Nürnberg und Umgebung: Übersicht der Orte mit eigener Seite, z. B. Fürth, Erlangen, Schwabach und Zirndorf – mit Hinweisen zur Verfügbarkeit."
   jsonLd={[breadcrumbJsonLd(crumbs, site.siteUrl, path)]}
 >
-  <section class="border-b border-line bg-surface" aria-labelledby="areas-title">
-    <div class="container-page py-10 sm:py-14">
-      <Breadcrumbs items={crumbs} />
-      <p class="eyebrow mt-8">Einsatzgebiete</p>
-      <h1 id="areas-title" class="mt-3 text-[2.3rem] sm:text-[3rem]">
-        Rohrreinigung in Nürnberg und Umgebung
-      </h1>
-      <p class="lead mt-5 max-w-3xl">
-        Nürnberg ist der Ausgangspunkt. Für die umliegenden Städte und Gemeinden gibt es eigene Seiten, sobald die Versorgung vor Ort
-        bestätigt ist – mit Informationen zum jeweiligen Ort statt austauschbarer Texte.
-      </p>
-      <dl class="mt-8 flex flex-wrap gap-x-10 gap-y-4">
-        <div>
-          <dt class="text-sm text-muted">Orte mit eigener Seite</dt>
-          <dd class="text-2xl font-semibold text-navy">{pages}</dd>
-        </div>
-      </dl>
-    </div>
-  </section>
+  <PageHero
+    id="areas-title"
+    crumbs={crumbs}
+    title="Einsatzgebiete: Rohrreinigung rund um Nürnberg"
+    lead="Wir sind in Nürnberg und in den umliegenden Städten und Gemeinden im Einsatz. Auf den Ortsseiten lesen Sie, wer vor Ort für den Kanal zuständig ist, welche Regeln für Eigentümer gelten und wie Sie uns erreichen."
+  >
+    <p slot="lens" class="blueprint flex h-full flex-col items-center justify-center text-white">
+      <span class="text-7xl leading-none font-bold">{pages}</span>
+      <span class="mt-2 text-lg font-semibold">{pages === 1 ? 'Ort' : 'Orte'}</span>
+    </p>
+  </PageHero>
 
   <section class="py-14 sm:py-20" aria-labelledby="directory-heading">
     <div class="container-page grid gap-12 xl:grid-cols-[1.25fr_1fr] xl:gap-16">

@@ -1,5 +1,5 @@
 ---
-import type { Service, SiteModel } from '@nsp/domain'
+import { serviceCardText, type City, type Service, type SiteModel } from '@nsp/domain'
 import ServiceCard from './ServiceCard.astro'
 
 /**
@@ -9,31 +9,34 @@ import ServiceCard from './ServiceCard.astro'
 interface Props {
   site: SiteModel
   services?: Service[]
-  /** Place name for headings on location pages, e.g. "in Fürth". */
-  placeSuffix?: string
+  /** Place named in the card headings (homepage: Nürnberg, town pages: the town). */
+  place?: City
   includeEmergency?: boolean
   headingLevel?: 'h2' | 'h3'
 }
-const { site, services = site.services, placeSuffix, includeEmergency = true, headingLevel = 'h3' } = Astro.props
+const { site, services = site.services, place, includeEmergency = true, headingLevel = 'h3' } = Astro.props
 const emergency = includeEmergency ? site.emergencyService : undefined
+const cardText = (service: Service) => {
+  const { heading, headingIsLink, linkText } = serviceCardText(service, place)
+  return { title: heading, headingIsLink, linkText }
+}
 const emergencyPending = site.env !== 'production' && !site.content.settings.emergencyServiceConfirmed
 ---
 
-<div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-reveal-group>
-  {services.map((service, index) => (
+<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-reveal-group>
+  {services.map((service) => (
     <ServiceCard
       href={site.serviceHref(service.id) as string}
-      title={placeSuffix ? `${service.shortTitle} ${placeSuffix}` : service.shortTitle}
+      {...cardText(service)}
       summary={service.summary}
       icon={service.icon}
-      index={index}
       headingLevel={headingLevel}
     />
   ))}
   {emergency && (
     <ServiceCard
       href={site.serviceHref(emergency.id) as string}
-      title={placeSuffix ? `${emergency.shortTitle} ${placeSuffix}` : emergency.shortTitle}
+      {...cardText(emergency)}
       summary={emergency.summary}
       icon="alert"
       variant="emergency"

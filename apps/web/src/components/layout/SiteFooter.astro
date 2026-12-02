@@ -1,5 +1,6 @@
 ---
-import { paths, serviceLinks, type SiteModel } from '@nsp/domain'
+import { cityLinkLabel, linkableSurroundingCities, paths, serviceLinks, type SiteModel } from '@nsp/domain'
+import PipeDivider from '../pipes/PipeDivider.astro'
 import Icon from '../ui/Icon.astro'
 import Logo from '../ui/Logo.astro'
 import { CURRENT_YEAR, emailView, phoneView } from '../../lib/view'
@@ -13,9 +14,14 @@ const phone = phoneView(site)
 const email = emailView(site)
 const services = serviceLinks(
   site,
-  site.services.map((s) => s.id),
+  [...site.services, ...(site.emergencyService ? [site.emergencyService] : [])].map((s) => s.id),
+  { withPlace: true },
 )
-const emergencyHref = site.emergencyService ? site.serviceHref(site.emergencyService.id) : undefined
+// Nürnberg first, then every published town by population (owner decision 2026-12-02)
+const areaLinks = [
+  ...(site.primaryCity ? [{ href: paths.home(), label: cityLinkLabel(site.primaryCity) }] : []),
+  ...linkableSurroundingCities(site).map((city) => ({ href: site.cityHref(city.id) as string, label: cityLinkLabel(city) })),
+]
 const companyLinks = [
   { href: paths.page('ueber-uns'), label: 'Über uns' },
   { href: paths.page('kontakt'), label: 'Kontakt' },
@@ -28,13 +34,23 @@ const legalLinks = [
 const owner = settings.legalName || site.brand
 ---
 
-<footer class="bg-navy-950 text-white/75" aria-labelledby="footer-heading">
+<div class="sewer-surface bg-canvas" data-scene="once" aria-hidden="true">
+  <span>
+    <svg width="100%" height="100%" focusable="false">
+      <rect width="100%" height="100%" fill="url(#wave)"></rect>
+    </svg>
+  </span>
+</div>
+<footer class="relative bg-navy-950 pt-4 text-white/75" aria-labelledby="footer-heading">
+  <div class="absolute inset-x-0 -top-3.5">
+    <PipeDivider />
+  </div>
   <h2 id="footer-heading" class="sr-only">
     Seitenfuß
   </h2>
-  <div class="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-12">
+  <div class="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr] lg:gap-12">
     <div class="space-y-5">
-      <a href="/" class="inline-block no-underline">
+      <a href="/" class="group inline-block no-underline">
         <Logo brand={site.brand} variant="light" />
         <span class="sr-only"> – zur Startseite</span>
       </a>
@@ -80,31 +96,6 @@ const owner = settings.legalName || site.brand
             </a>
           </li>
         ))}
-        {emergencyHref && (
-          <li>
-            <a href={emergencyHref} class="text-white/75 no-underline hover:text-white hover:underline">
-              Notdienst
-            </a>
-          </li>
-        )}
-      </ul>
-    </nav>
-
-    <nav aria-label="Einsatzgebiete">
-      <h3 class="mb-4 text-sm font-semibold tracking-[0.12em] text-white uppercase" style="font-stretch:100%">
-        Einsatzgebiete
-      </h3>
-      <ul class="space-y-2.5 text-sm">
-        <li>
-          <a href="/" class="text-white/75 no-underline hover:text-white hover:underline">
-            Rohrreinigung Nürnberg
-          </a>
-        </li>
-        <li>
-          <a href={paths.areas()} class="inline-flex items-center gap-1 font-medium text-teal-300 no-underline hover:text-white">
-            Alle Einsatzgebiete <Icon name="arrow-right" class="size-4" />
-          </a>
-        </li>
       </ul>
     </nav>
 
@@ -123,6 +114,28 @@ const owner = settings.legalName || site.brand
       </ul>
     </nav>
   </div>
+
+  <nav aria-label="Einsatzgebiete" class="border-t border-white/10">
+    <div class="container-page py-10">
+      <div class="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+        <h3 class="text-sm font-semibold tracking-[0.12em] text-white uppercase" style="font-stretch:100%">
+          Einsatzgebiete
+        </h3>
+        <a href={paths.areas()} class="inline-flex items-center gap-1 text-sm font-medium text-teal-300 no-underline hover:text-white">
+          Alle Einsatzgebiete mit Karte <Icon name="arrow-right" class="size-4" />
+        </a>
+      </div>
+      <ul class="grid grid-cols-2 gap-x-6 text-sm sm:grid-cols-3 lg:grid-cols-4" data-footer-areas>
+        {areaLinks.map((link) => (
+          <li>
+            <a href={link.href} class="block py-1.5 text-white/75 no-underline hover:text-white hover:underline">
+              {link.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </nav>
 
   <div class="border-t border-white/10">
     <div class="container-page flex flex-col gap-4 py-6 text-sm sm:flex-row sm:items-center sm:justify-between">

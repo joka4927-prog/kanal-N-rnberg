@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import type { City } from '@nsp/domain'
-import { checkOutput, extractFacts } from '../scripts/output-checks'
+import { checkOutput, extractFacts, linkPhrase } from '../scripts/output-checks'
 import { validateLeadForm } from '../src/features/leads/validate'
 import { tableOfContents } from '../src/lib/headings'
 import { layoutMap } from '../src/lib/mapLayout'
+import { autoCleanPosition, cleaningStatus, LAB_FREE_FROM, waterState, type DrainSection } from '../src/lib/pipes'
 
 describe('lead form validation (client)', () => {
   const valid = {
@@ -84,6 +85,38 @@ describe('schematic map layout', () => {
     for (let i = 1; i < left.length; i++) expect(left[i]! - left[i - 1]!).toBeGreaterThanOrEqual(19)
     expect(map.rings.map((r) => r.km)).toEqual([10, 20, 40])
   })
+
+  it('moves a long name to the left of its dot when it would run over the right edge', () => {
+    const nuernberg = { city: city('nuernberg', 49.4521, 11.0767, true), state: 'primary' as const }
+    const anchor = (name: string) =>
+      layoutMap([nuernberg, { city: city(name, 49.28, 11.46), state: 'page' as const }], { height: 300, highlightId: name }).labels.find(
+        (l) => l.point.city.id === name,
+      )!.anchor
+    expect(anchor('Neumarkt in der Oberpfalz')).toBe('end')
+    expect(anchor('Feucht')).toBe('start')
+  })
+
+  it.each([300, 420, 560])('draws places at separate, geographically correct positions on a map %i px high', (height) => {
+    const entries = [
+      { city: city('nuernberg', 49.4521, 11.0767, true), state: 'primary' as const },
+      { city: city('erlangen', 49.596, 11.004), state: 'page' as const },
+      { city: city('fuerth', 49.4771, 10.9887), state: 'page' as const },
+      { city: city('stein', 49.416, 11.015), state: 'page' as const },
+    ]
+    const map = layoutMap(entries, { height, highlightId: 'fuerth' })
+    const at = (id: string) => map.points.find((p) => p.city.id === id)!
+    // North is up, west is left
+    expect(at('erlangen').y).toBeLessThan(at('fuerth').y)
+    expect(at('fuerth').y).toBeLessThan(at('nuernberg').y)
+    expect(at('nuernberg').y).toBeLessThan(at('stein').y)
+    expect(at('fuerth').x).toBeLessThan(at('nuernberg').x)
+    // The places use the available height instead of collapsing into one spot
+    expect(at('stein').y - at('erlangen').y).toBeGreaterThanOrEqual(height / 3)
+    for (const point of map.points) {
+      expect(point.y).toBeGreaterThanOrEqual(0)
+      expect(point.y).toBeLessThanOrEqual(height)
+    }
+  })
 })
 
 describe('output checks', () => {
@@ -119,5 +152,99 @@ describe('output checks', () => {
       ]),
     )
     expect(messages.some((m) => m.includes('/alt/'))).toBe(false)
+  })
+
+  it('reads link texts the way a search engine does', () => {
+    const texts = extractFacts(
+      page(
+        '/a/',
+        [
+          '<a href="/1/">\n  Rohr &amp; Kanal <svg aria-hidden="true"><title>Pfeil</title></svg></a>',
+          '<a href="/2/" aria-label="Zur Startseite">x</a>',
+          '<a href="/3/"><img src="a.jpg" alt="Rathaus in Fürth"></a>',
+          '<a href="/4/"><svg aria-hidden="true"><path d="M0 0"/></svg></a>',
+          '<a>ohne Ziel</a>',
+        ].join(''),
+      ),
+    ).anchors
+    expect(texts).toEqual([
+      { href: '/1/', text: 'Rohr & Kanal' },
+      { href: '/2/', text: 'Zur Startseite' },
+      { href: '/3/', text: 'Rathaus in Fürth' },
+      { href: '/4/', text: '' },
+    ])
+  })
+
+  it('treats "in {Ort}" and "{Ort}" as the same search phrase', () => {
+    expect(linkPhrase('Rohrreinigung in Fürth')).toBe(linkPhrase('Rohrreinigung  Fürth'))
+    expect(linkPhrase('Rohrreinigung Fürth')).not.toBe(linkPhrase('Kanalreinigung Fürth'))
+    expect(linkPhrase('24-h-Notdienst für Roth')).toBe('24 h notdienst roth')
+  })
+
+  it('reports empty, generic and competing link texts', () => {
+    const run = (a: string, b: string) =>
+      checkOutput({
+        siteUrl: 'https://x.de',
+        sitemap: ['/a/', '/b/'],
+        redirectSources: [],
+        assets: new Set(),
+        pages: [
+          { path: '/a/', html: page('/a/', `<h1>A</h1>${a}`) },
+          { path: '/b/', html: page('/b/', `<h1>B</h1>${b}`) },
+        ],
+      }).map((i) => `${i.path} ${i.message}`)
+
+    expect(run('<a href="/b/"></a>', '')).toEqual(['/a/ link without text: /b/'])
+    expect(run('<a href="/b/">Mehr erfahren</a>', '')).toEqual(['/a/ link text "Mehr erfahren" does not describe /b/'])
+    // one search phrase, two URLs – also when the links are on different pages
+    expect(run('<a href="/a/">Rohrreinigung Fürth</a>', '<a href="/b/">Rohrreinigung in Fürth</a>')).toEqual([
+      '/b/ link text "Rohrreinigung in Fürth" points to /b/, elsewhere to /a/',
+    ])
+    // fine: same target (with and without fragment), in-page, phone and external links
+    expect(
+      run(
+        '<a href="/b/">Rohrreinigung Fürth</a><a href="#kontakt">Kontakt</a><a href="tel:+49911">Anrufen</a>',
+        '<a href="/b/#kosten">Rohrreinigung in Fürth</a><a href="/a/">Kontakt</a><a href="https://a.de/">Anrufen</a><a href="//b.de/">Kontakt</a>',
+      ),
+    ).toEqual([])
+  })
+})
+
+describe('interactive pipe drawings', () => {
+  const states = (blocked?: DrainSection) => ([1, 2, 3, 4, 5] as const).map((section) => waterState(section, blocked))
+
+  it('lets the water flow everywhere without a blockage', () => {
+    expect(states()).toEqual(['flowing', 'flowing', 'flowing', 'flowing', 'flowing'])
+  })
+
+  it('backs up only the kitchen branch when the kitchen drain is blocked', () => {
+    expect(states(1)).toEqual(['backed', 'flowing', 'flowing', 'flowing', 'flowing'])
+  })
+
+  it('backs water up before the blockage and leaves the pipe behind it dry', () => {
+    expect(states(2)).toEqual(['backed', 'backed', 'dry', 'dry', 'dry'])
+    expect(states(3)).toEqual(['backed', 'backed', 'backed', 'dry', 'dry'])
+    expect(states(5)).toEqual(['backed', 'backed', 'backed', 'backed', 'backed'])
+  })
+
+  it('describes the cleaning progress', () => {
+    expect(cleaningStatus(0)).toMatchObject({ state: 'blocked', text: expect.stringContaining('verstopft') })
+    expect(cleaningStatus(4).state).toBe('blocked')
+    expect(cleaningStatus(5)).toMatchObject({ state: 'running', text: expect.stringContaining('5 %') })
+    expect(cleaningStatus(41.6).text).toContain('42 %')
+    expect(cleaningStatus(LAB_FREE_FROM - 1).state).toBe('running')
+    expect(cleaningStatus(LAB_FREE_FROM)).toMatchObject({ state: 'free', text: expect.stringContaining('frei') })
+    expect(cleaningStatus(100).state).toBe('free')
+  })
+
+  it('moves the automatic run smoothly from the start to the end', () => {
+    expect(autoCleanPosition(34, 0, 1000)).toBe(34)
+    expect(autoCleanPosition(34, -20, 1000)).toBe(34)
+    expect(autoCleanPosition(20, 500, 1000)).toBeCloseTo(60)
+    expect(autoCleanPosition(0, 250, 1000)).toBeCloseTo(12.5)
+    expect(autoCleanPosition(0, 750, 1000)).toBeCloseTo(87.5)
+    expect(autoCleanPosition(34, 1000, 1000)).toBe(100)
+    expect(autoCleanPosition(34, 5000, 1000)).toBe(100)
+    expect(autoCleanPosition(34, 1, 0)).toBe(100)
   })
 })

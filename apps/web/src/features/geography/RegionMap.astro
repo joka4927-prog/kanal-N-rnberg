@@ -1,6 +1,6 @@
 ---
-import type { City } from '@nsp/domain'
-import { layoutMap, type MapPoint } from '../../lib/mapLayout'
+import { cityLinkLabel, type City } from '@nsp/domain'
+import { labelFontSize, layoutMap, type MapPoint } from '../../lib/mapLayout'
 
 /**
  * Schematic region map drawn from city coordinates (no third-party tiles).
@@ -54,7 +54,7 @@ const center = map.center
     return point.href ? (
       <a href={point.href} tabindex="-1">
         <circle cx={point.x} cy={point.y} r={r} fill={fill} stroke={stroke} stroke-width="2" data-city-dot={point.city.id}>
-          <title>{point.city.name}</title>
+          <title>{cityLinkLabel(point.city)}</title>
         </circle>
       </a>
     ) : (
@@ -70,7 +70,7 @@ const center = map.center
         x={label.x}
         y={label.y}
         text-anchor={label.anchor}
-        font-size={strong ? 18 : 15}
+        font-size={labelFontSize(label.point)}
         font-weight={strong ? 700 : label.point.href ? 600 : 400}
         fill={label.point.state === 'planned' ? '#586878' : '#102B46'}
         paint-order="stroke"

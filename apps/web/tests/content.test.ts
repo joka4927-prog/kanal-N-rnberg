@@ -153,6 +153,18 @@ describe('district and population mapping', () => {
     expect(withFirstCity({ districts: null }).districtGroups).toEqual([])
   })
 
+  it('maps an office address only when it is complete, unconfirmed by default', () => {
+    expect(withFirstCity({ branchStreet: 'Teststraße 1', branchPostalCode: null }).branch).toBeUndefined()
+    expect(withFirstCity({ branchStreet: null, branchPostalCode: '90762' }).branch).toBeUndefined()
+    expect(withFirstCity({ branchStreet: 'Teststraße 1', branchPostalCode: '90762', branchConfirmed: null }).branch).toEqual({
+      street: 'Teststraße 1',
+      postalCode: '90762',
+      confirmed: false,
+    })
+    expect(withFirstCity({ branchStreet: 'Teststraße 1', branchPostalCode: '90762', branchConfirmed: true }).branch?.confirmed).toBe(true)
+    expect(() => withFirstCity({ branchStreet: 'Teststraße 1', branchPostalCode: '9076' })).toThrow(ContentValidationError)
+  })
+
   it('rejects impossible population values', () => {
     expect(() => withFirstCity({ population: -5, populationAsOf: '2025-12-31' })).toThrow(ContentValidationError)
     expect(() => withFirstCity({ population: 12.5, populationAsOf: '2025-12-31' })).toThrow(ContentValidationError)

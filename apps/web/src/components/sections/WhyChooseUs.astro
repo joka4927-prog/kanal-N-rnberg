@@ -1,5 +1,5 @@
 ---
-import { cityLinkLabel, regionDirectory, type SiteModel } from '@nsp/domain'
+import { cityLinkLabel, linkableSurroundingCities, regionDirectory, type SiteModel } from '@nsp/domain'
 import RegionMap from '../../features/geography/RegionMap.astro'
 import { mapEntriesFromDirectory } from '../../lib/mapLayout'
 import Icon from '../ui/Icon.astro'
@@ -19,14 +19,17 @@ const { site } = Astro.props
 const { featuresHeading, featuresIntro, featureRows } = site.content.home
 const preview = site.env !== 'production'
 const directory = regionDirectory(site)
-const cityLinks = site.cityPages.slice(0, 6).map(({ city }) => ({ href: site.cityHref(city.id) as string, label: cityLinkLabel(city) }))
+// Largest towns first; the small map shows only as many places as it can label legibly.
+const largest = linkableSurroundingCities(site)
+const cityLinks = largest.slice(0, 6).map((city) => ({ href: site.cityHref(city.id) as string, label: cityLinkLabel(city) }))
+const mapIds = new Set(largest.slice(0, 12).map((city) => city.id))
+const mapEntries = mapEntriesFromDirectory(directory).filter((entry) => entry.state === 'primary' || mapIds.has(entry.city.id))
 ---
 
 {featureRows.length > 0 && (
-  <section class="bg-surface py-16 sm:py-24" aria-labelledby="why-heading">
+  <section class="bg-surface py-20 sm:py-28" aria-labelledby="why-heading">
     <div class="container-page">
-      <div class="flex flex-col gap-3">
-        <span class="h-0.5 w-10 bg-navy" aria-hidden="true" />
+      <div>
         <SectionHeading id="why-heading" title={featuresHeading || 'Warum Eigentümer in Nürnberg auf uns setzen'} intro={featuresIntro} />
       </div>
 
@@ -53,7 +56,7 @@ const cityLinks = site.cityPages.slice(0, 6).map(({ city }) => ({ href: site.cit
                   </div>
                 ) : row.visual === 'region' ? (
                   <div class="rounded-2xl border border-line bg-canvas p-4 shadow-(--shadow-card) sm:p-6">
-                    <RegionMap entries={mapEntriesFromDirectory(directory)} height={420} />
+                    <RegionMap entries={mapEntries} height={420} />
                   </div>
                 ) : (
                   <div class="shadow-(--shadow-card) transition-transform duration-300 group-hover:-translate-y-1">
@@ -68,8 +71,7 @@ const cityLinks = site.cityPages.slice(0, 6).map(({ city }) => ({ href: site.cit
                 )}
               </div>
               <div class:list={[reversed && 'md:order-1']}>
-                <span class="block h-0.5 w-10 bg-navy" aria-hidden="true" />
-                <h3 class="mt-4 text-[1.6rem] leading-tight sm:text-[1.9rem]">{row.title}</h3>
+                <h3 class="text-[1.6rem] leading-tight sm:text-[1.9rem]">{row.title}</h3>
                 <p class="mt-4 text-lg leading-relaxed text-muted">{row.text}</p>
                 {row.points.length > 0 && (
                   <ul class="mt-6 space-y-3">

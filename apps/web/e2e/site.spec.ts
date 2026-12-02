@@ -25,7 +25,7 @@ test.describe('homepage and navigation', () => {
     const nav = page.getByRole('navigation', { name: 'Hauptnavigation' })
     for (const [label, path, heading] of [
       ['Leistungen', '/leistungen/', /Rohr-, Abfluss- und Kanalreinigung/],
-      ['Einsatzgebiete', '/einsatzgebiete/', /Rohrreinigung in Nürnberg und Umgebung/],
+      ['Einsatzgebiete', '/einsatzgebiete/', /^\s*Einsatzgebiete: Rohrreinigung rund um Nürnberg/],
       ['Ratgeber', '/ratgeber/', /Ratgeber/],
       ['Kontakt', '/kontakt/', /.+/],
     ] as const) {

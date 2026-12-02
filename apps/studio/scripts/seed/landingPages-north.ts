@@ -23,10 +23,10 @@ export const landingPagesNorth: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Für Herzogenaurach ist noch nicht entschieden, ob und ab wann wir dort Aufträge übernehmen. Solange das offen ist, nennen wir weder Termine noch Anfahrtszeiten oder Preise.',
+        'In Herzogenaurach übernehmen wir die Reinigung verstopfter Leitungen und die Kamerainspektion, wenn Sie den Zustand Ihrer Rohre kennen müssen. Das gilt für die Altstadt und für alle Ortsteile, darunter Niederndorf, Hauptendorf, Haundorf, Burgstall und Hammerbach.',
       ),
       p(
-        'Schreiben Sie uns trotzdem, etwa wenn eine Leitung verstopft ist oder die Prüfung nach der Satzung ansteht. Wir antworten ehrlich, ob eine Unterstützung in Herzogenaurach möglich ist oder nicht.',
+        'Steht die wiederkehrende Prüfung nach der städtischen Satzung an, geben Sie uns am besten das Baujahr des Hauses und das Jahr der letzten Untersuchung durch. Verschmutzte Leitungen werden vor der Kamerabefahrung gereinigt, damit die Bilder aussagekräftig sind.',
       ),
     ),
     sections: [
@@ -104,10 +104,10 @@ export const landingPagesNorth: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Eckental gehört zu den Orten, für die ein Angebot erst geprüft wird. Eine Zusage für Einsätze in Eckental gibt es noch nicht; Termine, Reaktionszeiten oder Kosten nennen wir deshalb nicht.',
+        'Eckental besteht aus vielen Orten, und wir sind in allen für Sie unterwegs: in Eschenau, Eckenhaid, Forth und Brand ebenso wie in Herpersdorf, Benzendorf oder Oberschöllenbach. Wir machen verstopfte Abflüsse und Rohre wieder frei und spülen Grundleitungen.',
       ),
       p(
-        'Wenn Sie Hilfe brauchen, schicken Sie uns Ihre Anfrage mit dem Gemeindeteil und einer kurzen Beschreibung. Wir sagen Ihnen offen, ob wir Ihnen in Eckental weiterhelfen können.',
+        'Geben Sie bei der Anfrage den Gemeindeteil mit an und beschreiben Sie, wo das Wasser steht: im Waschbecken, im Bodenablauf oder im Hof. Tritt das Problem vor allem bei Regen auf, ist auch das ein nützlicher Hinweis.',
       ),
     ),
     sections: [
@@ -184,10 +184,10 @@ export const landingPagesNorth: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Ob Forchheim zu unserem Einsatzgebiet gehören wird, ist derzeit offen. Bis das feststeht, versprechen wir für Forchheim keine Termine und nennen keine Preise.',
+        'In Forchheim helfen wir bei verstopften Rohren, reinigen Grundleitungen und führen Kamerauntersuchungen durch. Wir kommen in die Altstadt und in alle Stadtteile, ob Buckenhofen, Burk, Kersbach, Reuth, Serlbach oder Sigritzau.',
       ),
       p(
-        'Eine Anfrage lohnt sich trotzdem: Beschreiben Sie kurz das Problem und den Stadtteil, dann erhalten Sie eine klare Auskunft, ob wir unterstützen können – auch wenn die Antwort „nein“ lautet.',
+        'Nennen Sie uns kurz den Stadtteil, die betroffenen Abläufe und ob es auf dem Grundstück einen Kontrollschacht gibt. Haben Sie Ratten in der Nähe eines Schachts oder Ablaufs bemerkt, sagen Sie das bitte ebenfalls: Es kann auf eine beschädigte Leitung hinweisen.',
       ),
     ),
     sections: [
@@ -262,10 +262,10 @@ export const landingPagesNorth: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Für Höchstadt an der Aisch klären wir noch, ob Einsätze möglich sind. Bis dahin machen wir keine Zusagen zu Terminen, Anfahrt oder Preisen.',
+        'Auch Höchstadt an der Aisch fahren wir an, mitsamt Etzelskirchen, Medbach, Zentbechhofen, Sterpersdorf und den übrigen Ortsteilen. Unsere Arbeit umfasst verstopfte Abflüsse, die Reinigung von Rohren und Kamerabilder aus dem Inneren der Leitung.',
       ),
       p(
-        'Melden Sie sich gern mit Ortsteil und kurzer Schilderung. Sie bekommen eine offene Antwort, ob ein Einsatz in Höchstadt für uns machbar ist.',
+        'Liegt Ihr Grundstück nahe an der Aisch, erwähnen Sie bitte, ob der Keller bei Hochwasser schon einmal betroffen war. Eingeschwemmter Schlamm kann eine Leitung verengen, auch wenn das Wasser längst abgelaufen ist.',
       ),
     ),
     sections: [
@@ -339,10 +339,10 @@ export const landingPagesNorth: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Ob wir in Bamberg tätig werden, steht noch nicht fest. Aus diesem Grund sagen wir für Bamberg weder Termine noch Kosten oder Anfahrtszeiten zu.',
+        'Auch in Bamberg übernehmen wir Rohrreinigung, Kanalreinigung und Kamerainspektion. Das gilt für Häuser auf der Insel und im Berggebiet genauso wie für Gaustadt, die Gartenstadt oder Wildensorg.',
       ),
       p(
-        'Ihre Anfrage aus Bamberg beantworten wir dennoch: Nennen Sie uns Stadtteil, Gebäudeart und das Problem, und wir sagen Ihnen ehrlich, ob und wie wir helfen können.',
+        'Steht Ihr Haus unter Denkmalschutz, erwähnen Sie das bitte gleich. Dann lässt sich vorab klären, über welche vorhandenen Öffnungen die Leitung erreichbar ist. Gut zu wissen ist außerdem, ob zwischen Haus und Straßenkanal ein Kontrollschacht liegt.',
       ),
     ),
     sections: [

@@ -1,6 +1,7 @@
 ---
 import { breadcrumbJsonLd, breadcrumbs, paths } from '@nsp/domain'
 import CtaBand from '../../components/sections/CtaBand.astro'
+import PipeDivider from '../../components/pipes/PipeDivider.astro'
 import DrainageDiagram from '../../components/sections/DrainageDiagram.astro'
 import ProcessSteps from '../../components/sections/ProcessSteps.astro'
 import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
@@ -21,12 +22,11 @@ const home = site.content.home
   description="Rohrreinigung, Abflussreinigung, Kanalreinigung, Kanalinspektion und WC-Verstopfungen in Nürnberg und Umgebung: Verfahren und Ablauf verständlich erklärt."
   jsonLd={[breadcrumbJsonLd(crumbs, site.siteUrl, path)]}
 >
-  <section class="blueprint text-white" aria-labelledby="services-title">
-    <div class="container-page grid items-center gap-10 py-12 sm:py-16 lg:grid-cols-[1.2fr_1fr] lg:gap-16">
+  <section class="blueprint blueprint-hero text-white" aria-labelledby="services-title">
+    <div class="container-page grid items-center gap-10 pt-10 pb-16 sm:pt-12 lg:grid-cols-[1.2fr_1fr] lg:gap-16 lg:pb-20">
       <div>
         <Breadcrumbs items={crumbs} tone="dark" />
-        <p class="eyebrow eyebrow-light mt-8">Leistungen</p>
-        <h1 id="services-title" class="mt-3 text-[2.3rem] text-white sm:text-[3rem]">
+        <h1 id="services-title" class="display display-long mt-7 text-white">
           Rohr-, Abfluss- und Kanalreinigung
         </h1>
         <p class="mt-5 max-w-2xl text-lg text-white/80">
@@ -39,7 +39,8 @@ const home = site.content.home
       </div>
     </div>
   </section>
-  <section class="py-14 sm:py-20" aria-label="Leistungsübersicht">
+  <PipeDivider valve />
+  <section class="pt-20 pb-14 sm:pt-24 sm:pb-20" aria-label="Leistungsübersicht">
     <div class="container-page">
       <ServicesGrid site={site} headingLevel="h2" />
     </div>

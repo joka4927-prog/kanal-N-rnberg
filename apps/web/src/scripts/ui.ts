@@ -3,6 +3,7 @@
  * - scroll reveal for [data-reveal] and children of [data-reveal-group]
  * - header shadow once the page is scrolled
  * - back-to-top button
+ * - water animations: run only while their [data-scene] is in view; the valve stops them
  * Everything degrades gracefully: without this script all content is visible.
  */
 
@@ -64,5 +65,39 @@ function setupHeader() {
   })
 }
 
+function setupWater() {
+  const scenes = document.querySelectorAll<HTMLElement>('[data-scene]')
+  if ('IntersectionObserver' in window) {
+    // Touch screens have no hover: service drawings play while they are well in view.
+    const touch = window.matchMedia('(hover: none)').matches
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const scene = entry.target as HTMLElement
+          scene.classList.toggle('is-inview', entry.isIntersecting)
+          if (touch && scene.dataset.scene === 'card') scene.classList.toggle('is-playing', entry.intersectionRatio > 0.9)
+        }
+      },
+      { threshold: [0, 0.95] },
+    )
+    scenes.forEach((scene) => observer.observe(scene))
+  }
+
+  const root = document.documentElement
+  const valves = document.querySelectorAll<HTMLButtonElement>('[data-valve]')
+  valves.forEach((valve) =>
+    valve.addEventListener('click', () => {
+      const off = root.dataset.water !== 'off'
+      if (off) root.dataset.water = 'off'
+      else delete root.dataset.water
+      valves.forEach((v) => {
+        const label = v.querySelector('[data-valve-label]')
+        if (label) label.textContent = off ? 'Wasser aufdrehen' : 'Wasser abdrehen'
+      })
+    }),
+  )
+}
+
 setupReveal()
 setupHeader()
+setupWater()

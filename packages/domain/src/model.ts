@@ -102,6 +102,15 @@ export interface City {
   districtsStatistical: boolean
   /** Official population with its reference date; shown only when both are known. */
   population?: { count: number; asOf: string }
+  /** The company's own office in this place. Use branchAddress() to display it. */
+  branch?: CityBranch
+}
+
+export interface CityBranch {
+  street: string
+  postalCode: string
+  /** The business confirmed that this is its own office (never a town hall or a letter box of someone else). */
+  confirmed: boolean
 }
 
 export type DistrictLabel = 'Stadtteile' | 'Ortsteile' | 'Gemeindeteile'

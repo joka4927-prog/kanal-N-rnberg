@@ -1,0 +1,23 @@
+---
+/** Round pipe opening with a bolted flange; the slot is what you see through it. */
+interface Props {
+  class?: string
+}
+const { class: className } = Astro.props
+const bolts = Array.from({ length: 12 }, (_, i) => i * 30)
+---
+
+<div class:list={['flange', className]}>
+  <svg viewBox="0 0 400 400" class="flange__bolts" aria-hidden="true" focusable="false">
+    <circle cx="200" cy="200" r="174" fill="none" stroke="var(--color-navy-900)" stroke-opacity=".35" stroke-width="1.5"></circle>
+    {bolts.map((angle) => (
+      <g transform={`rotate(${angle} 200 200)`}>
+        <circle cx="200" cy="27" r="13" fill="var(--color-navy-900)" opacity=".45" />
+        <path d="M200 16l9.5 5.5v11L200 38l-9.5-5.5v-11z" fill="url(#bolt)" />
+      </g>
+    ))}
+  </svg>
+  <div class="flange__lens">
+    <slot />
+  </div>
+</div>

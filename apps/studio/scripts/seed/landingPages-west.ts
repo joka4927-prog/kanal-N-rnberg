@@ -23,10 +23,10 @@ export const landingPagesWest: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Für Oberasbach ist noch offen, ob und ab wann wir Einsätze übernehmen können – der Betrieb hat das Einsatzgebiet bisher nicht bestätigt. Deshalb finden Sie hier weder Terminzusagen noch Angaben zu Kosten oder Anfahrtszeiten.',
+        'Ob Altenberg, Kreutles, Rehdorf, Unterasbach oder Linder Siedlung: Wir arbeiten in allen Teilen von Oberasbach. Wir lösen Verstopfungen, reinigen Leitungen auf dem Grundstück und untersuchen sie bei Bedarf mit der Kamera.',
       ),
       p(
-        'Eine Anfrage aus Oberasbach können Sie uns trotzdem gern schicken. Wir sehen sie uns an und sagen Ihnen offen, ob wir helfen können oder ob Sie besser einen anderen Fachbetrieb beauftragen.',
+        'Weil der Grundstücksanschluss hier bis zum Kanal in der Straße in Ihrer Verantwortung liegt, fragen wir nach dem Kontrollschacht und dem Alter der Leitung. Wissen Sie beides nicht, ist das kein Hindernis: Vieles lässt sich mit der Kamera klären.',
       ),
     ),
     sections: [
@@ -109,10 +109,10 @@ export const landingPagesWest: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Ob Stein zu unserem Einsatzgebiet gehören wird, steht noch nicht fest. Solange das nicht bestätigt ist, nennen wir für Stein keine Termine, keine Reaktionszeiten und keine Preise.',
+        'Stein liegt direkt am Nürnberger Stadtrand und gehört zu unserem Einsatzgebiet, einschließlich Deutenbach, Oberweihersbuch, Unterweihersbuch, Gutzberg, Loch und Eckershof. Wir reinigen verstopfte Abflüsse, Rohre und Grundleitungen und prüfen Leitungen mit der Kamera.',
       ),
       p(
-        'Melden Sie sich trotzdem, wenn in Stein eine Leitung verstopft ist oder nach einem Umbau eine Prüfung ansteht. Sie bekommen eine offene Rückmeldung, ob wir den Auftrag übernehmen können.',
+        'Planen Sie einen Kellerausbau oder ein neues Bad, lassen Sie den Zustand der vorhandenen Leitungen am besten vorher ansehen. Für die Anfrage reichen das Baujahr, die geplanten Arbeiten und, falls vorhanden, die Kanalauskunft der Stadt.',
       ),
     ),
     sections: [
@@ -195,10 +195,10 @@ export const landingPagesWest: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Ansbach gehört zu den weiter entfernten Orten im Westen des Großraums. Ob wir dort Einsätze übernehmen können, ist noch nicht bestätigt; Termine, Anfahrtszeiten oder Kosten sagen wir für Ansbach deshalb nicht zu.',
+        'Wir fahren auch nach Ansbach: in die Altstadt mit der Residenz genauso wie nach Eyb, Hennenbach, Katterbach oder Elpersdorf. Vor Ort lösen wir Verstopfungen, spülen Grundleitungen und machen Schäden mit der Kamera sichtbar.',
       ),
       p(
-        'Fragen Sie trotzdem gern an und nennen Sie den Stadtteil sowie die Art der Entwässerung – öffentlicher Kanal oder eigene Kläranlage. Sie erhalten eine ehrliche Antwort, ob eine Hilfe in Frage kommt.',
+        'Wichtig für die Vorbereitung ist die Art der Entwässerung: Hängt das Haus am öffentlichen Kanal oder an einer eigenen Kläranlage? Mit der Entleerung einer Grundstückskläranlage beauftragen Sie ein Abfuhrunternehmen; um eine verstopfte Zuleitung vom Haus kümmern wir uns.',
       ),
     ),
     sections: [
@@ -283,10 +283,10 @@ export const landingPagesWest: LandingPageSeed[] = [
     ),
     localServiceInfo: pt(
       p(
-        'Neustadt an der Aisch ist als möglicher Einsatzort vorgesehen, die Abdeckung ist aber noch nicht bestätigt. Bis dahin versprechen wir für Neustadt weder Termine noch Preise oder Anfahrtszeiten.',
+        'Neustadt an der Aisch bedienen wir mit der Kernstadt und allen Ortsteilen, von Diebach, Birkenfeld und Schauerheim bis Herrnneuses und Unternesselbach. Wir reinigen Abflüsse und Kanäle auf dem Grundstück und suchen Schäden mit der Kamera.',
       ),
       p(
-        'Anfragen aus der Kernstadt und aus den Ortsteilen nehmen wir trotzdem gern entgegen. Jede wird einzeln angesehen, und Sie bekommen eine klare Auskunft, bevor irgendetwas vereinbart wird.',
+        'Nach einem Hochwasser an Strahlbach oder Aisch lohnt sich ein Blick in die Grundleitung, bevor der Keller wieder genutzt wird. Schildern Sie uns, wie hoch das Wasser stand und welche Abläufe seitdem langsamer laufen.',
       ),
     ),
     sections: [

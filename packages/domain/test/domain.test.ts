@@ -6,11 +6,13 @@ import {
   RouteConflictError,
   LEGACY_REDIRECTS,
   RouteRegistry,
+  branchAddress,
   breadcrumbs,
   buildMetaDescription,
   buildPageTitle,
   buildSite,
   canonicalUrl,
+  emergencyLink,
   distanceKm,
   featuredCityLinks,
   findNearDuplicates,
@@ -36,6 +38,8 @@ import {
   robotsTxt,
   selectNearbyCities,
   serializeJsonLd,
+  serviceCardText,
+  serviceKeywordLabel,
   serviceLinks,
   shingles,
   sitemapXml,
@@ -505,6 +509,59 @@ describe('internal linking', () => {
       { href: '/leistungen/rohrreinigung/', label: 'rohrreinigung', description: 'Kurzbeschreibung rohrreinigung' },
     ])
     expect(serviceLinks(site, [], { fallbackToAll: true })).toHaveLength(1)
+  })
+
+  it('shows an office address in production only after the business confirmed it', () => {
+    const branch = { street: 'Teststraße 1', postalCode: '90762' }
+    const open = city('fuerth', 'Fürth', { branch: { ...branch, confirmed: false } })
+    const confirmed = city('fuerth', 'Fürth', { branch: { ...branch, confirmed: true } })
+    expect(branchAddress(open, 'production')).toBeUndefined()
+    expect(branchAddress(confirmed, 'production')).toEqual({ ...branch, confirmed: true })
+    expect(branchAddress(open, 'preview')).toEqual({ ...branch, confirmed: false })
+    expect(branchAddress(open, 'development')).toEqual({ ...branch, confirmed: false })
+    for (const env of ['production', 'preview'] as const) expect(branchAddress(city('roth', 'Roth'), env)).toBeUndefined()
+  })
+
+  describe('link texts: one search phrase, one URL', () => {
+    const base = site.services[0]!
+    const pipe = { ...base, shortTitle: 'Rohrreinigung' }
+    const sewer = { ...base, shortTitle: 'Kanalreinigung' }
+    const nuernberg = city('nuernberg', 'Nürnberg', { isPrimary: true })
+    const fuerth = city('fuerth', 'Fürth')
+
+    it('names the place in service links, except for the phrase of the homepage and the town pages', () => {
+      const model = { ...site, primaryCity: nuernberg }
+      expect(serviceKeywordLabel(model, sewer)).toBe('Kanalreinigung Nürnberg')
+      expect(serviceKeywordLabel(model, pipe)).toBe('Rohrreinigung im Detail')
+      expect(serviceKeywordLabel({ ...site, primaryCity: undefined }, sewer)).toBe('Kanalreinigung im Detail')
+      expect(serviceLinks(model, [base.id], { withPlace: true })[0]!.label).toBe(`${base.shortTitle} Nürnberg`)
+      expect(serviceLinks(model, [base.id])[0]!.label).toBe(base.shortTitle)
+    })
+
+    it('links the card heading only where it describes the service page', () => {
+      expect(serviceCardText(sewer)).toEqual({ heading: 'Kanalreinigung', headingIsLink: true, linkText: 'Kanalreinigung im Detail' })
+      expect(serviceCardText(sewer, nuernberg)).toMatchObject({ heading: 'Kanalreinigung in Nürnberg', headingIsLink: true })
+      expect(serviceCardText(pipe, nuernberg)).toMatchObject({ heading: 'Rohrreinigung in Nürnberg', headingIsLink: false })
+      // town pages: the service pages are not about the town
+      expect(serviceCardText(sewer, fuerth)).toMatchObject({ heading: 'Kanalreinigung in Fürth', headingIsLink: false })
+    })
+  })
+
+  it('offers the prominent emergency link only once the business confirmed the service', () => {
+    const confirmed = content({ settings: settings({ emergencyServiceConfirmed: true }) })
+    const build = (c: ReturnType<typeof content>, env: 'production' | 'preview') => buildSite(c, { env, siteUrl: SITE, now: NOW })
+    expect(emergencyLink(build(confirmed, 'production'))).toEqual({
+      href: '/notdienst/',
+      label: 'notdienst',
+      description: 'Kurzbeschreibung notdienst',
+    })
+    // The preview already renders the page for review, but must not advertise an unconfirmed service.
+    const preview = build(content(), 'preview')
+    expect(preview.emergencyService?.id).toBe('svc-notdienst')
+    expect(emergencyLink(preview)).toBeUndefined()
+    // Confirmed, but no emergency page exists
+    const withoutPage = { ...confirmed, services: confirmed.services.filter((s) => !s.isEmergency) }
+    expect(emergencyLink(build(withoutPage, 'production'))).toBeUndefined()
   })
 
   it('selects related posts: editorial, then matching, then newest', () => {

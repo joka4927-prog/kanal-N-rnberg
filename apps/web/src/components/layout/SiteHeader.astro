@@ -1,5 +1,5 @@
 ---
-import { primaryNavigation, type SiteModel } from '@nsp/domain'
+import { emergencyLink, primaryNavigation, type SiteModel } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
 import Logo from '../ui/Logo.astro'
 import { phoneView } from '../../lib/view'
@@ -11,6 +11,7 @@ interface Props {
 const { site, currentPath } = Astro.props
 const nav = primaryNavigation(site)
 const phone = phoneView(site)
+const emergency = emergencyLink(site)
 const isActive = (href: string) => currentPath === href || (href !== '/' && currentPath.startsWith(href))
 ---
 
@@ -18,10 +19,16 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
   Zum Inhalt springen
 </a>
 
-<div class="hidden bg-navy-950 text-sm text-white/80 md:block">
+<div class="relative z-30 hidden bg-navy-950 text-sm text-white/80 md:block">
   <div class="container-page flex h-10 items-center justify-between gap-6">
     <p class="truncate">Rohr-, Abfluss- und Kanalreinigung für Nürnberg und Umgebung</p>
     <div class="flex shrink-0 items-center gap-5">
+      {emergency && (
+        <a href={emergency.href} class="inline-flex items-center gap-1.5 font-semibold text-white no-underline hover:text-orange">
+          <Icon name="alert" class="size-4 text-orange" />
+          {emergency.label}
+        </a>
+      )}
       <a href={phone.href} class="inline-flex items-center gap-1.5 text-white no-underline hover:text-orange">
         <Icon name="phone" class="size-4" />
         <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
@@ -31,8 +38,11 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
 </div>
 
 <header class="sticky top-0 z-50 border-b border-line bg-surface" data-site-header>
+  <div class="scroll-pipe" aria-hidden="true">
+    <span></span>
+  </div>
   <div class="container-page flex h-[4.5rem] items-center justify-between gap-6">
-    <a href="/" class="shrink-0 no-underline">
+    <a href="/" class="group shrink-0 no-underline">
       <Logo brand={site.brand} />
       <span class="sr-only"> – zur Startseite</span>
     </a>
@@ -45,10 +55,11 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
               href={item.href}
               aria-current={currentPath === item.href ? 'page' : undefined}
               class:list={[
-                'relative block rounded-md px-3.5 py-2 text-[0.98rem] font-medium no-underline transition-colors',
+                'relative block px-3.5 py-2 text-[0.98rem] font-medium no-underline transition-colors',
+                'after:absolute after:inset-x-3.5 after:bottom-0.5 after:h-1 after:origin-left after:rounded-full after:transition-transform after:duration-300',
                 isActive(item.href)
-                  ? 'text-navy after:absolute after:inset-x-3.5 after:-bottom-[1.05rem] after:h-0.5 after:bg-orange'
-                  : 'text-ink/80 hover:bg-canvas hover:text-navy',
+                  ? 'text-navy after:bg-orange'
+                  : 'text-ink/80 after:scale-x-0 after:bg-water hover:text-navy hover:after:scale-x-100',
               ]}
             >
               {item.label}
