@@ -3723,375 +3723,9 @@
       "Kamerainspektion bei wiederkehrenden Problemen"
     ],
     "heroTitle": "Rohrreinigung in Nürnberg und Umgebung",
-    "localSections": [
-      {
-        "body": [
-          {
-            "_key": "ac5b536d5c50",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "bb9b47fe5693",
-                "_type": "span",
-                "marks": [],
-                "text": "Bei Starkregen steht Wasser im Keller"
-              }
-            ],
-            "markDefs": [],
-            "style": "h3"
-          },
-          {
-            "_key": "344d7a2fac2d",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "0f278446db37",
-                "_type": "span",
-                "marks": [],
-                "text": "Im gemeinsamen Kanal steigt der Wasserstand, sobald es kräftig regnet. In den Siedlungen rund um die Gartenstadt kommt es laut SUN immer wieder zu Rückstau, der Umbau des Netzes ist bis 2037 geplant. Drückt Wasser aus dem Bodenablauf, lassen Sie im ganzen Haus nichts mehr laufen. Gegen Rückstau hilft keine Spirale, sondern ein Rückstauverschluss oder eine Hebeanlage. Läuft das Wasser Stunden nach dem Regen noch immer nicht ab, ist wahrscheinlich die eigene Leitung verstopft."
-              }
-            ],
-            "markDefs": [],
-            "style": "normal"
-          },
-          {
-            "_key": "a6bf5b692afd",
-            "_type": "imageWithRights",
-            "alt": "Mehrstöckige Wohnhäuser aus der Gründerzeit an der Hallerstraße im Nürnberger Stadtteil St. Johannis",
-            "asset": {
-              "_id": "image-465e019d22ec32a3b7670b2053d8327a368deb51-1920x1440-jpg",
-              "height": 1440,
-              "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAcFBgj/xAAhEAABBAIBBQEAAAAAAAAAAAABAAIDBAURIQYHFTFBwf/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAdEQABBAIDAAAAAAAAAAAAAAABAAMRFAISBFFS/9oADAMBAAIRAxEAPwCuY6a1kLtaCMsiDpNHR9piMp+OsthsvYdgEOH6kzisvNjrVecOa90bwSNHlTmZ7jTWbTgaw0Rrgo2XtpBlIOOzrBTrgqh0TS3RB+hCzjY6+ykViQV7M0UZOwwO4CFotZeVGqO1/9k=",
-              "url": "https://cdn.sanity.io/images/ooyooxhm/production/465e019d22ec32a3b7670b2053d8327a368deb51-1920x1440.jpg",
-              "width": 1920
-            },
-            "credit": "Foto: Demidow · Lizenz: CC BY-SA 3.0 · Quelle: Wikimedia Commons",
-            "crop": null,
-            "hotspot": null,
-            "markDefs": null,
-            "rightsConfirmed": true
-          },
-          {
-            "_key": "12ce511e6a40",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "d2c08e243e8b",
-                "_type": "span",
-                "marks": [],
-                "text": "Im Mietshaus kommt das Wasser der Nachbarn hoch"
-              }
-            ],
-            "markDefs": [],
-            "style": "h3"
-          },
-          {
-            "_key": "3323dd6bf98f",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "41baa10a40ab",
-                "_type": "span",
-                "marks": [],
-                "text": "Gluckert es unten in der Spüle, wenn oben jemand duscht, ist das gemeinsame Fallrohr oder die Grundleitung zu. Bitten Sie alle Parteien, das Wasser abzustellen, und informieren Sie die Hausverwaltung. Oft steckt Fett dahinter, denn es lagert sich vor allem in den Rohren im Haus ab. Wischen Sie Pfannen mit Küchenpapier aus und werfen Sie es in den Restmüll."
-              }
-            ],
-            "markDefs": [],
-            "style": "normal"
-          },
-          {
-            "_key": "3d190d6b0de2",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "902866b97594",
-                "_type": "span",
-                "marks": [],
-                "text": "Kaum gereinigt, schon wieder zu"
-              }
-            ],
-            "markDefs": [],
-            "style": "h3"
-          },
-          {
-            "_key": "680165881109",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "592b77d42fa7",
-                "_type": "span",
-                "marks": [],
-                "text": "Dann liegt es meist am Rohr selbst: ein Versatz, eine Scherbe, eingewachsene Wurzeln. Nach der Reinigung sehen wir mit der Kamera nach und sagen Ihnen, ob eine Reparatur nötig ist."
-              }
-            ],
-            "markDefs": [],
-            "style": "normal"
-          },
-          {
-            "_key": "d85046ccfc10",
-            "_type": "callout",
-            "markDefs": null,
-            "text": "Stadtteil und ungefähres Baujahr, betroffene Stockwerke, ob es gerade regnet und ob es im Keller eine Reinigungsöffnung oder draußen einen Revisionsschacht gibt.",
-            "title": "Das hilft uns am Telefon",
-            "tone": "tip"
-          },
-          {
-            "_key": "ba6658791255",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "b12a03ebaa59",
-                "_type": "span",
-                "marks": [],
-                "text": "Quellen: "
-              },
-              {
-                "_key": "ec1235c90e99",
-                "_type": "span",
-                "marks": [
-                  "5c3e9a67a2d1"
-                ],
-                "text": "SUN: Kanalsanierung Siedlungen Süd"
-              },
-              {
-                "_key": "40087aa88989",
-                "_type": "span",
-                "marks": [],
-                "text": ", "
-              },
-              {
-                "_key": "81ce85fc9fa0",
-                "_type": "span",
-                "marks": [
-                  "e0cfa7410075"
-                ],
-                "text": "SUN: Schutz vor Rückstau, Starkregen und Hochwasser"
-              },
-              {
-                "_key": "2feb9e1c2430",
-                "_type": "span",
-                "marks": [],
-                "text": ", "
-              },
-              {
-                "_key": "c3fe42b09625",
-                "_type": "span",
-                "marks": [
-                  "7519b91218a8"
-                ],
-                "text": "SUN: Welche Stoffe gehören nicht ins Abwasser?"
-              }
-            ],
-            "markDefs": [
-              {
-                "_key": "5c3e9a67a2d1",
-                "_type": "link",
-                "href": "https://www.nuernberg.de/internet/sun/siedlungensued.html"
-              },
-              {
-                "_key": "e0cfa7410075",
-                "_type": "link",
-                "href": "https://www.nuernberg.de/internet/sun/grundstuecksentwaesserung_rueckstau.html"
-              },
-              {
-                "_key": "7519b91218a8",
-                "_type": "link",
-                "href": "https://www.nuernberg.de/imperia/md/sun/dokumente/sun/info_stoffe.pdf"
-              }
-            ],
-            "style": "source"
-          }
-        ],
-        "heading": "Abfluss oder Kanal verstopft: drei typische Fälle in Nürnberg",
-        "key": "94394e4e5da4"
-      },
-      {
-        "body": [
-          {
-            "_key": "e4e1dba83525",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "816ff3f723a2",
-                "_type": "span",
-                "marks": [],
-                "text": "1854 starben bei einer Cholera-Epidemie in Nürnberg rund 300 Menschen. Zwanzig Jahre später verlegte die Stadt die ersten Kanäle aus Betonrohren. 1912 war nahezu das ganze damalige Stadtgebiet erschlossen, das Netz maß rund 280 Kilometer."
-              }
-            ],
-            "markDefs": [],
-            "style": "normal"
-          },
-          {
-            "_key": "8464d06522d4",
-            "_type": "imageWithRights",
-            "alt": "Vergitterter, parabelförmiger Auslass des Nördlichen Hauptsammlers am Süßheimweg in Nürnberg-Schniegling, eingefasst von Betonwänden und Büschen",
-            "asset": {
-              "_id": "image-142329bb250ebf3e5d28fa7e66b94d7c825b997c-1920x1330-jpg",
-              "height": 1330,
-              "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBgf/xAAjEAACAQMEAQUAAAAAAAAAAAABAwIABBEFBhIhIhQxMkFx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQME/8QAGhEAAgIDAAAAAAAAAAAAAAAAAAECEQMSE//aAAwDAQACEQMRAD8A4hZeYEpSkI+35T2nt9Qls0TIK58RE/dVVaOoIC1kgZz3VjbW3E82nl8Z5xWK4pUxWOxTStvXF1aBrFyMyTnvFFbYxKvCJ6FFS1Dkj//Z",
-              "url": "https://cdn.sanity.io/images/ooyooxhm/production/142329bb250ebf3e5d28fa7e66b94d7c825b997c-1920x1330.jpg",
-              "width": 1920
-            },
-            "credit": "Foto: Janericloebe · Lizenz: CC BY 3.0 · Quelle: Wikimedia Commons",
-            "crop": null,
-            "hotspot": null,
-            "markDefs": null,
-            "rightsConfirmed": true
-          },
-          {
-            "_key": "5cb0c6d2a801",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "1d78c846227d",
-                "_type": "span",
-                "marks": [],
-                "text": "Sauber war das Abwasser damit noch nicht. Am Süßheimweg in Schniegling sieht man den alten Sturmauslass: Bis 1931 floss hier alles aus dem Norden der Stadt ungereinigt in die Pegnitz. Dann ging das heutige Klärwerk 1 in Betrieb. Im Süden arbeitete schon seit 1913 die erste Großkläranlage Bayerns, heute Klärwerk 2."
-              }
-            ],
-            "markDefs": [],
-            "style": "normal"
-          },
-          {
-            "_key": "c2b9c8a91500",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "a6ee9dee2c4c",
-                "_type": "span",
-                "marks": [],
-                "text": "Nach dem Krieg kamen mit den neuen Wohngebieten viele Kilometer dazu. Ende 2025 waren es 1.474. Rund 90 Prozent der Stadt werden im Mischsystem entwässert: Regen und Schmutzwasser teilen sich einen Kanal."
-              }
-            ],
-            "markDefs": [],
-            "style": "normal"
-          },
-          {
-            "_key": "b893572bd874",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "c22a1194b55a",
-                "_type": "span",
-                "marks": [],
-                "text": "Wie alt sind die Kanäle unter der Stadt?"
-              }
-            ],
-            "markDefs": [],
-            "style": "h3"
-          },
-          {
-            "_key": "fd7c04dc72f7",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "9a5cb12d3734",
-                "_type": "span",
-                "marks": [],
-                "text": "Gut 14 Prozent sind über 100 Jahre alt, rund 41 Prozent über 60 (Jahresbericht 2025 der Stadtentwässerung SUN). In der Breiten Gasse wurde 2025 ein Kanal von 1881 ersetzt. Daran hingen zahlreiche Hausanschlüsse, manche längst stillgelegt. In Neunhof dauert die Erneuerung der Kanäle aus den 1960er Jahren voraussichtlich bis 2034."
-              }
-            ],
-            "markDefs": [],
-            "style": "normal"
-          },
-          {
-            "_key": "35aacdb4675a",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "4c0f25b0116a",
-                "_type": "span",
-                "marks": [],
-                "text": "Und die Leitung unter Ihrem Haus?"
-              }
-            ],
-            "markDefs": [],
-            "style": "h3"
-          },
-          {
-            "_key": "d0967c133b25",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "a0642fe256b2",
-                "_type": "span",
-                "marks": [],
-                "text": "Die öffentlichen Kanäle lässt SUN laufend mit der Kamera oder zu Fuß prüfen. Ihre eigene Leitung prüft niemand von sich aus. In Nürnberg gehört dem Eigentümer alles bis zum Anstich am Straßenkanal, auch das Stück unter der Fahrbahn. Wurde die Grundleitung nie erneuert, ist sie so alt wie das Haus. Vor einer Bad- oder Kellersanierung sollte deshalb eine Kamera hindurch. Sie zeigt, ob Muffen dicht sind, Wurzeln einwachsen oder Rohre versetzt liegen."
-              }
-            ],
-            "markDefs": [],
-            "style": "normal"
-          },
-          {
-            "_key": "0a52674ff555",
-            "_type": "block",
-            "children": [
-              {
-                "_key": "39b57dc7b6d5",
-                "_type": "span",
-                "marks": [],
-                "text": "Quellen: "
-              },
-              {
-                "_key": "2b4296519f6d",
-                "_type": "span",
-                "marks": [
-                  "4d3d3335f315"
-                ],
-                "text": "Stadtentwässerung und Umweltanalytik Nürnberg (SUN): Jahresbericht 2025"
-              },
-              {
-                "_key": "62d358ea6f04",
-                "_type": "span",
-                "marks": [],
-                "text": ", "
-              },
-              {
-                "_key": "5e7901c83a6b",
-                "_type": "span",
-                "marks": [
-                  "7bfbb8e876be"
-                ],
-                "text": "SUN: Zeittafel zur Geschichte der Nürnberger Stadtentwässerung"
-              },
-              {
-                "_key": "cea6b0ea216e",
-                "_type": "span",
-                "marks": [],
-                "text": ", "
-              },
-              {
-                "_key": "e27509049c9a",
-                "_type": "span",
-                "marks": [
-                  "8ce8ea698d1d"
-                ],
-                "text": "SUN: 150 Jahre Stadtentwässerung"
-              }
-            ],
-            "markDefs": [
-              {
-                "_key": "4d3d3335f315",
-                "_type": "link",
-                "href": "https://www.nuernberg.de/imperia/md/sun/dokumente/sun/jahresbericht_sun_2025.pdf"
-              },
-              {
-                "_key": "7bfbb8e876be",
-                "_type": "link",
-                "href": "https://www.nuernberg.de/internet/sun/museum_zeittafel.html"
-              },
-              {
-                "_key": "8ce8ea698d1d",
-                "_type": "link",
-                "href": "https://www.nuernberg.de/internet/sun/150_jahre.html"
-              }
-            ],
-            "style": "source"
-          }
-        ],
-        "heading": "Die Nürnberger Kanalisation: von 1874 bis heute",
-        "key": "c883d107839c"
-      }
+    "localPostIds": [
+      "EfHTF06Y5sLKOd2f2Z68Z9",
+      "EfHTF06Y5sLKOd2f2Z68j9"
     ],
     "metaDescription": "Abfluss, WC oder Kanal verstopft in Nürnberg? Wir helfen mit Spirale, Hochdruck und Kamera, 24 h erreichbar. Kosten besprechen wir vorab.",
     "processHeading": "Ablauf in vier Schritten",
@@ -19250,6 +18884,1170 @@
     }
   ],
   "posts": [
+    {
+      "authorId": "ufY4NYI7Z2V9iWx08UzRgk",
+      "body": [
+        {
+          "_key": "13f1132003f7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3ec7dc16dfac",
+              "_type": "span",
+              "marks": [],
+              "text": "Das Wasser läuft nicht ab, und Sie wissen nicht, warum? Meist verrät schon der Zeitpunkt die Ursache. Vergleichen Sie Ihre Situation mit diesen drei Fällen. Danach wissen Sie, was Sie sofort tun können und welche unserer Leistungen das Problem löst."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "bc760e716032",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1b16532d07ea",
+              "_type": "span",
+              "marks": [],
+              "text": "Fall 1: Bei Starkregen steht Wasser im Keller"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "d92503d55f17",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f5b7c9f9e66a",
+              "_type": "span",
+              "marks": [],
+              "text": "Rund 90 Prozent der Stadt werden im Mischsystem entwässert: Regen und Schmutzwasser teilen sich einen Kanal. Regnet es kräftig, steigt dort der Wasserstand. In den Siedlungen rund um die Gartenstadt kommt es laut Stadtentwässerung (SUN) immer wieder zu Rückstau, der Umbau des Netzes ist bis 2037 geplant."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "7cb589b3bb89",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e1aa9e328388",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Das können Sie tun:"
+            },
+            {
+              "_key": "86bcae85ac09",
+              "_type": "span",
+              "marks": [],
+              "text": " Lassen Sie im ganzen Haus kein Wasser mehr laufen. Betreten Sie einen überfluteten Keller nicht, solange dort Strom anliegt."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "c0248a08f38b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2662b80e33c9",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "So helfen wir:"
+            },
+            {
+              "_key": "1149ed148bdd",
+              "_type": "span",
+              "marks": [],
+              "text": " Läuft das Wasser Stunden nach dem Regen noch immer nicht ab, ist wahrscheinlich Ihre eigene Leitung verstopft. Mit der "
+            },
+            {
+              "_key": "ccfdf9bf156a",
+              "_type": "span",
+              "marks": [
+                "3b4f59b9bdf0"
+              ],
+              "text": "Kanalreinigung"
+            },
+            {
+              "_key": "861ebb2969d2",
+              "_type": "span",
+              "marks": [],
+              "text": " spülen wir sie frei. Drückt der Straßenkanal zurück, schützt auf Dauer nur ein Rückstauverschluss oder eine Hebeanlage. Was davon zu Ihrem Haus passt, lesen Sie unter "
+            },
+            {
+              "_key": "011710797eab",
+              "_type": "span",
+              "marks": [
+                "0a7705b55851"
+              ],
+              "text": "Wasser kommt aus dem Abfluss hoch"
+            },
+            {
+              "_key": "6bf3f522b608",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "3b4f59b9bdf0",
+              "_type": "internalLink",
+              "reference": {
+                "_ref": "ufY4NYI7Z2V9iWx08UzV3O",
+                "_type": "reference"
+              },
+              "targetId": "ufY4NYI7Z2V9iWx08UzV3O"
+            },
+            {
+              "_key": "0a7705b55851",
+              "_type": "internalLink",
+              "reference": {
+                "_ref": "j1auX4nfUflbQX2RXWSP6e",
+                "_type": "reference"
+              },
+              "targetId": "j1auX4nfUflbQX2RXWSP6e"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "30215f17501c",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8a1d012937b4",
+              "_type": "span",
+              "marks": [],
+              "text": "Fall 2: Im Mietshaus kommt das Wasser der Nachbarn hoch"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "a51cc7d2f25d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a52069059273",
+              "_type": "span",
+              "marks": [],
+              "text": "Gluckert es unten in der Spüle, wenn oben jemand duscht, ist das gemeinsame Fallrohr oder die Grundleitung zu. Oft steckt Fett dahinter. Es lagert sich laut SUN vor allem in den Rohren im Haus ab."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "61a1756380ec",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "156d80195586",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Das können Sie tun:"
+            },
+            {
+              "_key": "c00b4d5c74b2",
+              "_type": "span",
+              "marks": [],
+              "text": " Bitten Sie alle Parteien, das Wasser abzustellen, und informieren Sie die Hausverwaltung. Damit es nicht wieder passiert, wischen Sie Pfannen mit Küchenpapier aus und werfen es in den Restmüll."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "46f4f9b65d01",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "be1f77a75b39",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "So helfen wir:"
+            },
+            {
+              "_key": "31676e3bf5a4",
+              "_type": "span",
+              "marks": [],
+              "text": " Bei der "
+            },
+            {
+              "_key": "f27271c5daec",
+              "_type": "span",
+              "marks": [
+                "50469b6dc799"
+              ],
+              "text": "Rohrreinigung"
+            },
+            {
+              "_key": "0a5f57efb75f",
+              "_type": "span",
+              "marks": [],
+              "text": " gehen wir über eine Reinigungsöffnung in das gemeinsame Rohr und lösen das Hindernis mit Spirale oder Hochdruck. Wer die Kosten trägt, erklärt der Beitrag "
+            },
+            {
+              "_key": "bf6ceed047fc",
+              "_type": "span",
+              "marks": [
+                "2ddef69de2a4"
+              ],
+              "text": "Wer zahlt: Mieter, Vermieter oder Versicherung?"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "50469b6dc799",
+              "_type": "internalLink",
+              "reference": {
+                "_ref": "ufY4NYI7Z2V9iWx08UzTby",
+                "_type": "reference"
+              },
+              "targetId": "ufY4NYI7Z2V9iWx08UzTby"
+            },
+            {
+              "_key": "2ddef69de2a4",
+              "_type": "internalLink",
+              "reference": {
+                "_ref": "j1auX4nfUflbQX2RXWSN3a",
+                "_type": "reference"
+              },
+              "targetId": "j1auX4nfUflbQX2RXWSN3a"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "49ed6321c4f4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b54faa6691e2",
+              "_type": "span",
+              "marks": [],
+              "text": "Fall 3: Kaum gereinigt, schon wieder zu"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "eaa98f6a5354",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d4158f1a7422",
+              "_type": "span",
+              "marks": [],
+              "text": "Dann liegt es meist am Rohr selbst: ein Versatz, eine Scherbe oder eingewachsene Wurzeln. An solchen Stellen bleibt Papier hängen, bis nichts mehr durchpasst."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "df2687d92466",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "88e1ad7086e4",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Das können Sie tun:"
+            },
+            {
+              "_key": "7b043431b219",
+              "_type": "span",
+              "marks": [],
+              "text": " Notieren Sie, wann und wo es zuletzt verstopft war. Das hilft, die Stelle einzugrenzen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "38c04a052ba3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "dda03f5a7a34",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "So helfen wir:"
+            },
+            {
+              "_key": "644be292bd3e",
+              "_type": "span",
+              "marks": [],
+              "text": " Wir reinigen die Leitung und sehen danach mit der Kamera nach. Die "
+            },
+            {
+              "_key": "841a98e3aba9",
+              "_type": "span",
+              "marks": [
+                "eb5c213d8a84"
+              ],
+              "text": "Kanalinspektion"
+            },
+            {
+              "_key": "64e10105309f",
+              "_type": "span",
+              "marks": [],
+              "text": " zeigt, wo der Schaden sitzt und ob eine Reparatur nötig ist. Mehr dazu steht im Beitrag "
+            },
+            {
+              "_key": "9b19f55196ee",
+              "_type": "span",
+              "marks": [
+                "a1235e7710bb"
+              ],
+              "text": "Wurzeln im Abwasserrohr"
+            },
+            {
+              "_key": "ed4416509f3e",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "eb5c213d8a84",
+              "_type": "internalLink",
+              "reference": {
+                "_ref": "zd5zunHlBGaZwzfuM4sw59",
+                "_type": "reference"
+              },
+              "targetId": "zd5zunHlBGaZwzfuM4sw59"
+            },
+            {
+              "_key": "a1235e7710bb",
+              "_type": "internalLink",
+              "reference": {
+                "_ref": "j1auX4nfUflbQX2RXWSPQC",
+                "_type": "reference"
+              },
+              "targetId": "j1auX4nfUflbQX2RXWSPQC"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "5fb59e277677",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "fc16b881620d",
+              "_type": "span",
+              "marks": [],
+              "text": "Ihre Leitung oder der städtische Kanal?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "d01027547565",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f689ab1405e6",
+              "_type": "span",
+              "marks": [],
+              "text": "In Nürnberg gehört dem Eigentümer alles bis zum Anstich am Straßenkanal, auch das Stück unter der Fahrbahn. Steht das Wasser nur in Ihrem Haus und die Straße ist trocken, sind wir die richtige Adresse."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "8b021a9c6ef3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "398624a754b2",
+              "_type": "span",
+              "marks": [],
+              "text": "Kommt Abwasser aus einem Schacht auf der Straße, rufen Sie den Kanalbetrieb der Stadt an: während der Dienstzeit 0911 231-4537, in Notfällen außerhalb der Dienstzeit 0911 231-3030 (Stand Dezember 2026)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "31afa24456f6",
+          "_type": "callout",
+          "markDefs": null,
+          "text": "Stadtteil und ungefähres Baujahr, betroffene Stockwerke, ob es gerade regnet und ob es im Keller eine Reinigungsöffnung oder draußen einen Revisionsschacht gibt.",
+          "title": "Das hilft uns am Telefon",
+          "tone": "tip"
+        },
+        {
+          "_key": "2813a174a39d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a7f8889d6865",
+              "_type": "span",
+              "marks": [],
+              "text": "Quellen: "
+            },
+            {
+              "_key": "4e825613427c",
+              "_type": "span",
+              "marks": [
+                "3e6faef1e27d"
+              ],
+              "text": "SUN: Jahresbericht 2025"
+            },
+            {
+              "_key": "c122aadde3fe",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "6a09fcf0b2b1",
+              "_type": "span",
+              "marks": [
+                "457a1db87d4f"
+              ],
+              "text": "SUN: Kanalsanierung Siedlungen Süd"
+            },
+            {
+              "_key": "ed5d5abf66ce",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "f2c5edffdbe6",
+              "_type": "span",
+              "marks": [
+                "b4b60e2dcebd"
+              ],
+              "text": "SUN: Schutz vor Rückstau, Starkregen und Hochwasser"
+            },
+            {
+              "_key": "a6f3a939117b",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "73619235690a",
+              "_type": "span",
+              "marks": [
+                "948f8636096a"
+              ],
+              "text": "SUN: Welche Stoffe gehören nicht ins Abwasser?"
+            },
+            {
+              "_key": "72fb8aae9d0b",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "5463803c324c",
+              "_type": "span",
+              "marks": [
+                "75650c7fbdf6"
+              ],
+              "text": "SUN: Grundlagen der Grundstücksentwässerung"
+            },
+            {
+              "_key": "f7c443eec760",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "d12847ca4eff",
+              "_type": "span",
+              "marks": [
+                "e069142702a5"
+              ],
+              "text": "SUN: Kanalisation in Nürnberg"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "3e6faef1e27d",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/imperia/md/sun/dokumente/sun/jahresbericht_sun_2025.pdf"
+            },
+            {
+              "_key": "457a1db87d4f",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/siedlungensued.html"
+            },
+            {
+              "_key": "b4b60e2dcebd",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/grundstuecksentwaesserung_rueckstau.html"
+            },
+            {
+              "_key": "948f8636096a",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/imperia/md/sun/dokumente/sun/info_stoffe.pdf"
+            },
+            {
+              "_key": "75650c7fbdf6",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/grundstuecksentwaesserung_grundlage.html"
+            },
+            {
+              "_key": "e069142702a5",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/kanalisation.html"
+            }
+          ],
+          "style": "source"
+        }
+      ],
+      "categoryId": "6vIjNswgaKIw4UNrWBS0YS",
+      "excerpt": "Wasser im Keller bei Starkregen, das Wasser der Nachbarn in der Spüle oder ein Rohr, das ständig wieder zu ist: So erkennen Sie, welcher Fall zu Ihnen passt und was wir für Sie tun.",
+      "heroImage": {
+        "alt": "Mehrstöckige Wohnhäuser aus der Gründerzeit an der Hallerstraße im Nürnberger Stadtteil St. Johannis",
+        "asset": {
+          "_id": "image-465e019d22ec32a3b7670b2053d8327a368deb51-1920x1440-jpg",
+          "height": 1440,
+          "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAPABQDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAcFBgj/xAAhEAABBAIBBQEAAAAAAAAAAAABAAIDBAURIQYHFTFBwf/EABcBAAMBAAAAAAAAAAAAAAAAAAECAwT/xAAdEQABBAIDAAAAAAAAAAAAAAABAAMRFAISBFFS/9oADAMBAAIRAxEAPwCuY6a1kLtaCMsiDpNHR9piMp+OsthsvYdgEOH6kzisvNjrVecOa90bwSNHlTmZ7jTWbTgaw0Rrgo2XtpBlIOOzrBTrgqh0TS3RB+hCzjY6+ykViQV7M0UZOwwO4CFotZeVGqO1/9k=",
+          "url": "https://cdn.sanity.io/images/ooyooxhm/production/465e019d22ec32a3b7670b2053d8327a368deb51-1920x1440.jpg",
+          "width": 1920
+        },
+        "credit": "Foto: Demidow · Lizenz: CC BY-SA 3.0 · Quelle: Wikimedia Commons",
+        "crop": null,
+        "hotspot": null,
+        "rightsConfirmed": true
+      },
+      "id": "EfHTF06Y5sLKOd2f2Z68Z9",
+      "metaDescription": "Rückstau bei Starkregen, verstopftes Fallrohr oder Wurzeln im Rohr: drei typische Fälle aus Nürnberg, woran Sie sie erkennen und wie wir helfen.",
+      "publishedAt": "2026-12-03T09:10:00Z",
+      "relatedCitiesIds": [
+        "6vIjNswgaKIw4UNrWBS7Ko"
+      ],
+      "relatedServicesIds": [
+        "ufY4NYI7Z2V9iWx08UzTby",
+        "ufY4NYI7Z2V9iWx08UzV3O",
+        "zd5zunHlBGaZwzfuM4sw59"
+      ],
+      "seoTitle": "Kanal verstopft in Nürnberg? Drei typische Fälle",
+      "slug": "abfluss-kanal-verstopft-nuernberg",
+      "status": "in_review",
+      "title": "Abfluss oder Kanal verstopft: drei typische Fälle in Nürnberg",
+      "updatedAt": "2026-12-03T13:18:24Z"
+    },
+    {
+      "authorId": "ufY4NYI7Z2V9iWx08UzRgk",
+      "body": [
+        {
+          "_key": "36f18403806b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3e525c68af6c",
+              "_type": "span",
+              "marks": [],
+              "text": "Unter Nürnberg liegt ein Netz, das niemand sieht und jeder täglich benutzt. Seine Geschichte erklärt, warum manche Leitungen seit Generationen halten und andere bei jedem Starkregen an ihre Grenze kommen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "564386e9a3b2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "74fb37b08081",
+              "_type": "span",
+              "marks": [],
+              "text": "Der Anfang: Cholera, Beton und 280 Kilometer Kanal"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "87e533d65e39",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "0f55742a1057",
+              "_type": "span",
+              "marks": [],
+              "text": "1854 starben bei einer Cholera-Epidemie in Nürnberg rund 300 Menschen. Zwanzig Jahre später verlegte die Stadt die ersten Kanäle aus Betonrohren. 1912 war nahezu das ganze damalige Stadtgebiet erschlossen, das Netz maß rund 280 Kilometer."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "db4a6a4690a4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "17249a13a169",
+              "_type": "span",
+              "marks": [],
+              "text": "Zwei Klärwerke für die Pegnitz"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "facfd002d5b7",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "cb9511f93c78",
+              "_type": "span",
+              "marks": [],
+              "text": "Sauber war das Abwasser damit noch nicht. Am Süßheimweg in Schniegling sieht man den alten Sturmauslass: Bis 1931 floss hier alles aus dem Norden der Stadt ungereinigt in die Pegnitz. Dann ging das heutige Klärwerk 1 in Betrieb. Im Süden arbeitete schon seit 1913 die erste Großkläranlage Bayerns, heute Klärwerk 2."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3c31cb5887c3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1532897c91a8",
+              "_type": "span",
+              "marks": [],
+              "text": "Neue Wohngebiete, neues Netz"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "faa5d0a05b43",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "14284a2bad68",
+              "_type": "span",
+              "marks": [],
+              "text": "Ab 1949 baute die Stadt wieder Kanäle. Wohngebiete und Gewerbe ließen das Netz bis in die 1970er Jahre stark wachsen. Ende 2025 war es 1.474 Kilometer lang. Rund 90 Prozent der Stadt werden im Mischsystem entwässert: Regen und Schmutzwasser teilen sich einen Kanal. Deshalb kann es bei Starkregen im Keller nass werden, obwohl Ihr eigenes Rohr frei ist."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "d8c5269e4e7a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c57ebc48becc",
+              "_type": "span",
+              "marks": [],
+              "text": "Wie alt sind die Kanäle unter der Stadt?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "62a4c0077967",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "504ceab73a76",
+              "_type": "span",
+              "marks": [],
+              "text": "Gut 14 Prozent sind über 100 Jahre alt, rund 41 Prozent über 60 (Jahresbericht 2025 der Stadtentwässerung SUN). Erneuert wird Stück für Stück:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "673eac1aaf8f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "cbd2092d2866",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Breite Gasse:"
+            },
+            {
+              "_key": "086381947a64",
+              "_type": "span",
+              "marks": [],
+              "text": " 2025 wurde hier ein Kanal von 1881 ersetzt. Daran hingen zahlreiche Hausanschlüsse, manche längst stillgelegt."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3c0c4087f111",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "836dcda73f1b",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Neunhof:"
+            },
+            {
+              "_key": "441654af66b2",
+              "_type": "span",
+              "marks": [],
+              "text": " Das Netz stammt aus den 1960er Jahren. Die Erneuerung dauert voraussichtlich bis 2034."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b6754548673b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c6bcca66a56e",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Siedlungen rund um die Gartenstadt:"
+            },
+            {
+              "_key": "4b962d2d45c5",
+              "_type": "span",
+              "marks": [],
+              "text": " Der Umbau gegen Rückstau soll 2037 abgeschlossen sein."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6d7eb222ef1e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5741552626f5",
+              "_type": "span",
+              "marks": [],
+              "text": "Und die Leitung unter Ihrem Haus?"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "e2f0754424ad",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f9dc9d8cfd77",
+              "_type": "span",
+              "marks": [],
+              "text": "Die öffentlichen Kanäle lässt SUN laufend mit der Kamera oder zu Fuß prüfen. Ihre eigene Leitung prüft niemand von sich aus. In Nürnberg gehört dem Eigentümer alles bis zum Anstich am Straßenkanal, auch das Stück unter der Fahrbahn. Wurde die Grundleitung nie erneuert, ist sie so alt wie das Haus."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "10a8c064f668",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4ba6f7badad5",
+              "_type": "span",
+              "marks": [],
+              "text": "So helfen wir Ihnen"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "993f0a96b5d3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6821e3f0f092",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Vor einer Bad- oder Kellersanierung:"
+            },
+            {
+              "_key": "2709ac00b6f8",
+              "_type": "span",
+              "marks": [],
+              "text": " Die "
+            },
+            {
+              "_key": "347308d6d4fd",
+              "_type": "span",
+              "marks": [
+                "9f648bf77ed9"
+              ],
+              "text": "Kanalinspektion"
+            },
+            {
+              "_key": "1f3c40cce6e7",
+              "_type": "span",
+              "marks": [],
+              "text": " zeigt, ob Muffen dicht sind, Wurzeln einwachsen oder Rohre versetzt liegen. So reißen Sie den neuen Boden nicht wieder auf."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "_key": "9f648bf77ed9",
+              "_type": "internalLink",
+              "reference": {
+                "_ref": "zd5zunHlBGaZwzfuM4sw59",
+                "_type": "reference"
+              },
+              "targetId": "zd5zunHlBGaZwzfuM4sw59"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "66245b00012b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5a74f775c969",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Wenn es langsam abläuft:"
+            },
+            {
+              "_key": "cc50144d47d8",
+              "_type": "span",
+              "marks": [],
+              "text": " Mit der "
+            },
+            {
+              "_key": "68d48afab092",
+              "_type": "span",
+              "marks": [
+                "e23b46effc19"
+              ],
+              "text": "Kanalreinigung"
+            },
+            {
+              "_key": "5401137b3c5a",
+              "_type": "span",
+              "marks": [],
+              "text": " spülen wir Fett, Sand und Ablagerungen aus der Grundleitung."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "_key": "e23b46effc19",
+              "_type": "internalLink",
+              "reference": {
+                "_ref": "ufY4NYI7Z2V9iWx08UzV3O",
+                "_type": "reference"
+              },
+              "targetId": "ufY4NYI7Z2V9iWx08UzV3O"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "fe236d44f153",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3c1a8ad57394",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Wenn die Prüfung ansteht:"
+            },
+            {
+              "_key": "3ca13854fad5",
+              "_type": "span",
+              "marks": [],
+              "text": " In Nürnberg müssen private Leitungen im Erdreich alle 25 Jahre geprüft werden, im Wasserschutzgebiet alle zehn. Was dazugehört, steht im Beitrag zur "
+            },
+            {
+              "_key": "304e725a2b97",
+              "_type": "span",
+              "marks": [
+                "a57db1df506d"
+              ],
+              "text": "Dichtheitsprüfung"
+            },
+            {
+              "_key": "73a183f1eb96",
+              "_type": "span",
+              "marks": [],
+              "text": "."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [
+            {
+              "_key": "a57db1df506d",
+              "_type": "internalLink",
+              "reference": {
+                "_ref": "j1auX4nfUflbQX2RXWSPjk",
+                "_type": "reference"
+              },
+              "targetId": "j1auX4nfUflbQX2RXWSPjk"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "552e3279091c",
+          "_type": "callout",
+          "markDefs": null,
+          "text": "Entwässerungspläne können Sie bei der Stadtentwässerung anfordern. Haben Sie einen, halten Sie ihn bereit, wenn Sie uns anrufen. Dann wissen wir schon vorher, wo die Leitung verläuft.",
+          "title": "Plan vom eigenen Grundstück",
+          "tone": "tip"
+        },
+        {
+          "_key": "849c17bcb828",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3a96b52cdf49",
+              "_type": "span",
+              "marks": [],
+              "text": "Quellen: "
+            },
+            {
+              "_key": "db3ddbd693ba",
+              "_type": "span",
+              "marks": [
+                "a2f877cbeb6a"
+              ],
+              "text": "SUN: Jahresbericht 2025"
+            },
+            {
+              "_key": "beb81bb69efd",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "f70a1eb11ebf",
+              "_type": "span",
+              "marks": [
+                "34fdf89e6a25"
+              ],
+              "text": "SUN: Zeittafel zur Geschichte der Stadtentwässerung"
+            },
+            {
+              "_key": "023177c5014f",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "0e9c8eb8a4c7",
+              "_type": "span",
+              "marks": [
+                "959765f50258"
+              ],
+              "text": "SUN: 150 Jahre Stadtentwässerung"
+            },
+            {
+              "_key": "fd8c4add86c9",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "32a183c92030",
+              "_type": "span",
+              "marks": [
+                "04e4f01b299f"
+              ],
+              "text": "SUN: Klärwerke"
+            },
+            {
+              "_key": "267e74805ec8",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "36bdc773b568",
+              "_type": "span",
+              "marks": [
+                "228c3473d21e"
+              ],
+              "text": "SUN: Entwicklung der Kanalisation"
+            },
+            {
+              "_key": "20875620cbc6",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "c36b91271afd",
+              "_type": "span",
+              "marks": [
+                "a81c437dddce"
+              ],
+              "text": "SUN: Gebietssanierung in Neunhof"
+            },
+            {
+              "_key": "bb75f2667c85",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "e3afb8035949",
+              "_type": "span",
+              "marks": [
+                "a07f6a96b7bd"
+              ],
+              "text": "SUN: Kanalsanierung Siedlungen Süd"
+            },
+            {
+              "_key": "f8a7e6eaf2de",
+              "_type": "span",
+              "marks": [],
+              "text": ", "
+            },
+            {
+              "_key": "ffb237025e2b",
+              "_type": "span",
+              "marks": [
+                "9f6b64fe3101"
+              ],
+              "text": "SUN: Wiederkehrende Überprüfung"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "a2f877cbeb6a",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/imperia/md/sun/dokumente/sun/jahresbericht_sun_2025.pdf"
+            },
+            {
+              "_key": "34fdf89e6a25",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/museum_zeittafel.html"
+            },
+            {
+              "_key": "959765f50258",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/150_jahre.html"
+            },
+            {
+              "_key": "04e4f01b299f",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/klaerwerke.html"
+            },
+            {
+              "_key": "228c3473d21e",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/museum_kanalisation.html"
+            },
+            {
+              "_key": "a81c437dddce",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/neunhof.html"
+            },
+            {
+              "_key": "a07f6a96b7bd",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/siedlungensued.html"
+            },
+            {
+              "_key": "9f6b64fe3101",
+              "_type": "link",
+              "href": "https://www.nuernberg.de/internet/sun/grundstuecksentwaesserung_wuep.html"
+            }
+          ],
+          "style": "source"
+        }
+      ],
+      "categoryId": "6vIjNswgaKIw4UNrWBS1Cy",
+      "excerpt": "1874 verlegte Nürnberg die ersten Kanäle aus Betonrohren, heute ist das Netz 1.474 Kilometer lang. Wie es gewachsen ist, wie alt die Kanäle sind und was das für die Leitung unter Ihrem Haus heißt.",
+      "heroImage": {
+        "alt": "Vergitterter, parabelförmiger Auslass des Nördlichen Hauptsammlers am Süßheimweg in Nürnberg-Schniegling, eingefasst von Betonwänden und Büschen",
+        "asset": {
+          "_id": "image-142329bb250ebf3e5d28fa7e66b94d7c825b997c-1920x1330-jpg",
+          "height": 1330,
+          "lqip": "data:image/jpeg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAOABQDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFBgf/xAAjEAACAQMEAQUAAAAAAAAAAAABAwIABBEFBhIhIhQxMkFx/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQME/8QAGhEAAgIDAAAAAAAAAAAAAAAAAAECEQMSE//aAAwDAQACEQMRAD8A4hZeYEpSkI+35T2nt9Qls0TIK58RE/dVVaOoIC1kgZz3VjbW3E82nl8Z5xWK4pUxWOxTStvXF1aBrFyMyTnvFFbYxKvCJ6FFS1Dkj//Z",
+          "url": "https://cdn.sanity.io/images/ooyooxhm/production/142329bb250ebf3e5d28fa7e66b94d7c825b997c-1920x1330.jpg",
+          "width": 1920
+        },
+        "credit": "Foto: Janericloebe · Lizenz: CC BY 3.0 · Quelle: Wikimedia Commons",
+        "crop": null,
+        "hotspot": null,
+        "rightsConfirmed": true
+      },
+      "id": "EfHTF06Y5sLKOd2f2Z68j9",
+      "metaDescription": "Kanalisation in Nürnberg: von den ersten Betonrohren 1874 bis zu 1.474 Kilometern heute. Wie alt die Kanäle sind und was das für Ihr Haus heißt.",
+      "publishedAt": "2026-12-03T09:00:00Z",
+      "relatedCitiesIds": [
+        "6vIjNswgaKIw4UNrWBS7Ko"
+      ],
+      "relatedServicesIds": [
+        "zd5zunHlBGaZwzfuM4sw59",
+        "ufY4NYI7Z2V9iWx08UzV3O"
+      ],
+      "seoTitle": "Kanalisation Nürnberg: Geschichte, Alter und Netz",
+      "slug": "nuernberger-kanalisation-geschichte",
+      "status": "in_review",
+      "title": "Die Nürnberger Kanalisation: von 1874 bis heute",
+      "updatedAt": "2026-12-03T13:18:26Z"
+    },
     {
       "authorId": "ufY4NYI7Z2V9iWx08UzRgk",
       "body": [

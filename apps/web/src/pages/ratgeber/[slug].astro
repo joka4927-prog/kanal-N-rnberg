@@ -14,6 +14,7 @@ import {
   type BlogPost,
 } from '@nsp/domain'
 import RichText from '../../components/content/RichText.astro'
+import ContactCard from '../../components/sections/ContactCard.astro'
 import CtaBand from '../../components/sections/CtaBand.astro'
 import Icon from '../../components/ui/Icon.astro'
 import RelatedArticles from '../../features/blog/RelatedArticles.astro'
@@ -124,30 +125,24 @@ const jsonLd = [
       </figure>
     )}
 
-    <div class="container-page grid gap-10 py-12 sm:py-16 lg:grid-cols-[1fr_17rem] lg:gap-16">
+    <div class="container-page grid gap-12 py-12 sm:py-16 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-14">
       <div class="min-w-0">
-        <div class="mb-10 lg:hidden">
+        <div class="mb-10 max-w-(--container-prose)">
           <TableOfContents entries={toc} />
         </div>
         <RichText value={post.body} />
-        {author?.bio && (
-          <div class="mt-12 max-w-(--container-prose) rounded-(--radius-card) border border-line bg-surface p-5 text-[0.95rem]">
-            <p class="font-semibold text-navy">Über die Redaktion</p>
-            <p class="mt-1 text-muted">{author.bio}</p>
-          </div>
-        )}
-      </div>
-      <aside class="hidden space-y-6 lg:sticky lg:top-28 lg:block lg:self-start">
-        <TableOfContents entries={toc} />
-        {services.length > 0 && (
-          <nav class="card p-5" aria-labelledby="post-services-heading">
-            <p id="post-services-heading" class="eyebrow">
+        {(services.length > 0 || cityLinks.length > 0) && (
+          <nav class="card mt-12 max-w-(--container-prose) p-5" aria-labelledby="post-links-heading">
+            <p id="post-links-heading" class="eyebrow">
               Passende Leistungen
             </p>
-            <ul class="mt-3 space-y-2">
-              {services.map((link) => (
+            <ul class="mt-3 flex flex-wrap gap-2">
+              {[...services, ...cityLinks].map((link) => (
                 <li>
-                  <a href={link.href} class="font-medium">
+                  <a
+                    href={link.href}
+                    class="inline-flex rounded-full bg-teal-50 px-3 py-1.5 text-sm font-medium text-teal-700 no-underline"
+                  >
                     {link.label}
                   </a>
                 </li>
@@ -155,24 +150,27 @@ const jsonLd = [
             </ul>
           </nav>
         )}
-      </aside>
-    </div>
-
-    {(services.length > 0 || cityLinks.length > 0) && (
-      <div class="container-page pb-6 lg:hidden">
-        <nav class="card p-5" aria-label="Weiterführende Seiten">
-          <ul class="flex flex-wrap gap-2">
-            {[...services, ...cityLinks].map((link) => (
-              <li>
-                <a href={link.href} class="inline-flex rounded-full bg-teal-50 px-3 py-1.5 text-sm font-medium text-teal-700 no-underline">
-                  {link.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        {author?.bio && (
+          <div class="mt-12 max-w-(--container-prose) rounded-(--radius-card) border border-line bg-surface p-5 text-[0.95rem]">
+            <p class="font-semibold text-navy">Über die Redaktion</p>
+            <p class="mt-1 text-muted">{author.bio}</p>
+          </div>
+        )}
       </div>
-    )}
+      {site.primaryCity && (
+        <aside aria-label="Kontakt">
+          {/* stays in view while reading, as long as the window is tall enough for the whole card */}
+          <ContactCard
+            site={site}
+            city={site.primaryCity}
+            title="Brauchen Sie Hilfe? Rufen Sie uns an."
+            requestHref="/kontakt/#rueckruf"
+            headingLevel="h2"
+            class="lg:[@media(min-height:44rem)]:sticky lg:[@media(min-height:44rem)]:top-24"
+          />
+        </aside>
+      )}
+    </div>
   </article>
 
   {related.length > 0 && (

@@ -1,4 +1,4 @@
-import { faq, key, type Block } from './pt'
+import { faq, key, ref, type Block } from './pt'
 import { townAdditions } from './townResearch'
 
 /**
@@ -37,7 +37,7 @@ export const FEATURED_CITY_SLUGS = [
   'herzogenaurach',
 ]
 
-export function homePage(featuredPostIds: string[], featuredCityIds: string[] = []) {
+export function homePage(featuredPostIds: string[], featuredCityIds: string[] = [], localPostIds: string[] = []) {
   const local = townAdditions('nuernberg')
   return {
     _id: 'homePage',
@@ -177,7 +177,7 @@ export function homePage(featuredPostIds: string[], featuredCityIds: string[] = 
       ),
       ...(local?.faqs ?? []),
     ],
-    localSections: [...(local?.problems ?? []), ...(local?.history ?? [])],
+    localPosts: localPostIds.map((id) => ref(id)),
     contactHeading: 'Rückruf anfordern',
     contactIntro:
       'Beschreiben Sie kurz Ihr Anliegen und Ihren Einsatzort. Wir melden uns mit einer Einschätzung und klären, ob und wann eine Hilfe möglich ist.',

@@ -15,6 +15,7 @@
 import { getCliClient } from 'sanity/cli'
 import articlePhotos from './seed/articlePhotos.json' with { type: 'json' }
 import { author, categories, posts } from './seed/blog'
+import { LOCAL_POST_SLUGS } from './seed/blog-nuernberg'
 import { cityMediaBySlug } from './seed/cityMedia'
 import { importCityMedia } from './seed/cityMediaImport'
 import { districtsBySlug } from './seed/districts'
@@ -254,7 +255,8 @@ async function main() {
   ].map((slug) => need(postIds, slug, 'Beitrag'))
   const homeExists = await client.fetch<number>('count(*[_id == "homePage"])')
   const featuredCities = FEATURED_CITY_SLUGS.map((slug) => need(cityIds, slug, 'Ort'))
-  if (!homeExists || UPDATE) await client.createOrReplace(await uploadPhotos(client, homePage(featured, featuredCities)))
+  const localPosts = LOCAL_POST_SLUGS.map((slug) => need(postIds, slug, 'Beitrag'))
+  if (!homeExists || UPDATE) await client.createOrReplace(homePage(featured, featuredCities, localPosts))
 
   console.log(`Fertig: ${stats.created} angelegt, ${stats.updated} aktualisiert, ${stats.skipped} übersprungen.`)
 }

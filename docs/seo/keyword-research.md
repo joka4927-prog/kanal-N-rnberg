@@ -14,6 +14,7 @@
 |---|---|---|
 | Service + place | rohrreinigung {ort}, kanalreinigung {ort}, abflussreinigung {ort}, rohrreinigung notdienst {ort}, kanalinspektion {ort} | `/` (Nürnberg), `/rohrreinigung-{ort}/` |
 | Near me | rohrreinigung in der nähe, rohrreinigung in meiner nähe, kanalreinigung in der nähe, … notdienst in der nähe jetzt geöffnet, wer hilft bei rohrverstopfung | `/ratgeber/serioese-rohrreinigung-in-der-naehe-finden/` (our services, places and process); then `/` and the town pages |
+| Sewer blocked in Nürnberg, history | kanalisation nürnberg (suggested by Google), kanal verstopft + city (assumed) | `/ratgeber/abfluss-kanal-verstopft-nuernberg/`, `/ratgeber/nuernberger-kanalisation-geschichte/` (linked from the homepage, which keeps „Rohrreinigung Nürnberg“) |
 | Cost | rohrreinigung kosten (pro stunde, pro meter, notdienst), was kostet eine kanalreinigung | `/ratgeber/was-kostet-eine-professionelle-rohrreinigung/`, cost block on every page (no prices until the business confirms them) |
 | Who pays | rohrverstopfung wer zahlt, mieter oder vermieter, eigentümergemeinschaft, versicherung, steuerlich absetzbar, umlegbar | `/ratgeber/rohrreinigung-wer-zahlt-mieter-oder-vermieter/` |
 | Drain blocked | abfluss verstopft was tun, hausmittel, nichts hilft, spirale kommt nicht durch, rohrreiniger hilft nicht | `/ratgeber/abfluss-verstopft-was-koennen-sie-selbst-tun/` |
@@ -39,7 +40,7 @@ What content cannot replace: real reviews, a named owner, certificates, own phot
 
 ## Town content (2026-12-03)
 
-Every town page and the homepage have two researched sections: the local sewer network (history, age, renewal) and typical local drain problems, plus three local questions. Data: `apps/studio/scripts/seed/townResearch.json`.
+Every town page has two researched sections: the local sewer network (history, age, renewal) and typical local drain problems, plus three local questions. For Nürnberg these two topics are articles (`/ratgeber/nuernberger-kanalisation-geschichte/`, `/ratgeber/abfluss-kanal-verstopft-nuernberg/`), linked from the homepage. Data: `apps/studio/scripts/seed/townResearch.json`.
 
 - Each fact is stored with a verbatim quote and URL. A script re-opened every source and checked that the quote is there.
 - Figures carry their date. Fault numbers, water hardness and construction dates should be checked once a year.

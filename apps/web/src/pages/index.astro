@@ -3,12 +3,12 @@ import { buildMetaDescription, featuredCityLinks, organizationJsonLd, paths, rel
 import BusinessModelNote from '../components/sections/BusinessModelNote.astro'
 import ContactCard from '../components/sections/ContactCard.astro'
 import CleaningLab from '../components/sections/CleaningLab.astro'
+import CtaBand from '../components/sections/CtaBand.astro'
 import DrainageDiagram from '../components/sections/DrainageDiagram.astro'
 import LocalStories from '../components/sections/LocalStories.astro'
 import ProcessSteps from '../components/sections/ProcessSteps.astro'
 import ReviewsSection from '../components/sections/ReviewsSection.astro'
 import WhyChooseUs from '../components/sections/WhyChooseUs.astro'
-import TrustSection from '../components/sections/TrustSection.astro'
 import FAQAccordion from '../components/ui/FAQAccordion.astro'
 import Icon from '../components/ui/Icon.astro'
 import SectionHeading from '../components/ui/SectionHeading.astro'
@@ -29,6 +29,7 @@ const allAreaLinks = featuredCityLinks(site, [], Infinity)
 const previewIds = new Set(previewLinks.map((l) => l.city.id))
 const moreAreaLinks = allAreaLinks.filter((l) => !previewIds.has(l.city.id))
 const featured = relatedPosts(site, { postIds: home.featuredPostIds, limit: 3 })
+const localPosts = home.localPostIds.flatMap((id) => site.postById.get(id) ?? [])
 const hub = site.content.cities.find((c) => c.isPrimary)
 const hubDistricts = hub ? hub.districtGroups.reduce((n, g) => n + g.districts.length, 0) : 0
 const aboutLink = site.registry.has(paths.page('ueber-uns'))
@@ -108,24 +109,28 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
     </div>
   </section>
 
-  <CleaningLab site={site} />
-
-  <WhyChooseUs site={site} />
-
+  {/* Order = the visitor's questions: what happens, can I trust them, do they come to me; reading matter after that. */}
   <ProcessSteps heading={home.processHeading} intro={home.processIntro} steps={home.processSteps} note={intermediaryNote} />
 
   <ReviewsSection site={site} />
 
-  <TrustSection heading={home.trustHeading} intro={home.trustIntro} points={home.trustPoints} more={aboutLink} />
+  <WhyChooseUs site={site} more={aboutLink} />
 
-  {home.localSections.length > 0 && (
-    <section class="py-16 sm:py-24" aria-label="Nürnberg vor Ort" id="nuernberg-vor-ort">
-      <div class="container-page">
-        <p class="eyebrow mb-6">Nürnberg vor Ort</p>
-        <LocalStories site={site} sections={home.localSections} />
-      </div>
-    </section>
-  )}
+  <CtaBand
+    site={site}
+    heading="Rohr oder Abfluss verstopft? Wir helfen Ihnen weiter."
+    text="Rufen Sie an oder fordern Sie einen Rückruf an. Vorgehen und Kosten besprechen wir, bevor gearbeitet wird."
+    requestHref="#rueckruf"
+  />
+
+  <AreaPreview
+    site={site}
+    links={previewLinks}
+    more={moreAreaLinks}
+    total={allAreaLinks.length}
+    heading={home.areasHeading}
+    intro={home.areasIntro}
+  />
 
   {hub && hubDistricts > 0 && (
     <div class="border-t border-line py-12 sm:py-16">
@@ -141,14 +146,16 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
     </div>
   )}
 
-  <AreaPreview
-    site={site}
-    links={previewLinks}
-    more={moreAreaLinks}
-    total={allAreaLinks.length}
-    heading={home.areasHeading}
-    intro={home.areasIntro}
-  />
+  <CleaningLab site={site} />
+
+  {localPosts.length > 0 && (
+    <section class="py-16 sm:py-24" aria-label="Nürnberg vor Ort" id="nuernberg-vor-ort">
+      <div class="container-page">
+        <p class="eyebrow mb-6">Nürnberg vor Ort</p>
+        <LocalStories site={site} posts={localPosts} />
+      </div>
+    </section>
+  )}
 
   {featured.length > 0 && (
     <section class="bg-surface py-16 sm:py-24">

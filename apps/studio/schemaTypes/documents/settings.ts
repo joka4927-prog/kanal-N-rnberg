@@ -214,7 +214,8 @@ export const homePage = defineType({
       title: 'Arbeitsweise – Punkte',
       type: 'array',
       group: 'sections',
-      description: 'Nur nachprüfbare Aussagen. Keine erfundenen Zertifikate, Bewertungen oder Jahreszahlen.',
+      description:
+        'Der Abschnitt „Arbeitsweise“ wird zurzeit nicht auf der Startseite gezeigt (Entscheidung vom 03.12.2026); die Texte bleiben gespeichert. Nur nachprüfbare Aussagen, keine erfundenen Zertifikate, Bewertungen oder Jahreszahlen.',
       of: [{ type: 'trustPoint' }],
     }),
     defineField({ name: 'featuresHeading', title: 'Warum-Abschnitt – Überschrift', type: 'string', group: 'sections' }),
@@ -258,14 +259,14 @@ export const homePage = defineType({
       validation: (rule) => rule.max(9).unique(),
     }),
     defineField({
-      name: 'localSections',
-      title: 'Nürnberg vor Ort – Abschnitte',
+      name: 'localPosts',
+      title: 'Nürnberg vor Ort – Beiträge',
       type: 'array',
       group: 'sections',
       description:
-        'Örtliche Informationen zu Nürnberg (Kanalnetz, typische Probleme), wie die Abschnitte einer Ortsseite. Jede örtliche Aussage braucht eine verlinkte Quelle.',
-      of: [{ type: 'contentSection' }],
-      validation: (rule) => rule.max(3),
+        'Zwei Ratgeber-Beiträge über Nürnberg. Die Startseite zeigt sie als große Karten mit Foto, Titel und Kurzfassung; der ganze Text steht auf der Seite des Beitrags.',
+      of: [{ type: 'reference', to: [{ type: 'blogPost' }] }],
+      validation: (rule) => rule.max(2).unique(),
     }),
     defineField({ name: 'articlesHeading', title: 'Ratgeber – Überschrift', type: 'string', group: 'sections' }),
     defineField({

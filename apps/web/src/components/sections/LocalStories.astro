@@ -1,74 +1,51 @@
 ---
-import type { ContentSection, SiteModel } from '@nsp/domain'
-import RichText from '../content/RichText.astro'
+import type { BlogPost, SiteModel } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
 
-/**
- * Local background as two simple cards (homepage): photo, heading, opening paragraph,
- * the rest behind „Weiterlesen“. The full text is in the HTML, also without JavaScript.
- */
+/** Local articles as two large cards (homepage): photo, title, short text. The whole card leads to the article. */
 interface Props {
   site: SiteModel
-  sections: ContentSection[]
+  posts: BlogPost[]
 }
-const { site, sections } = Astro.props
-interface Photo {
-  _type: string
-  alt?: string
-  credit?: string
-  rightsConfirmed?: boolean
-  asset?: { url: string }
-}
-const stories = sections.map((section) => {
-  const photo = section.body.find((b) => b._type === 'imageWithRights') as Photo | undefined
-  const text = section.body.filter((b) => b._type !== 'imageWithRights')
-  // opening = everything up to and including the first paragraph
-  const opening = text.findIndex((b) => b._type === 'block' && b.style === 'normal') + 1
-  return {
-    ...section,
-    photo: photo?.asset?.url && photo.alt && (photo.rightsConfirmed || site.env !== 'production') ? photo : undefined,
-    opening: text.slice(0, opening),
-    rest: text.slice(opening),
-  }
-})
+const { site, posts } = Astro.props
+const stories = posts.map((post) => ({
+  post,
+  href: site.postHref(post.id) as string,
+  photo: post.heroImage && (post.heroImage.rightsConfirmed || site.env !== 'production') ? post.heroImage : undefined,
+}))
 ---
 
-<div class="grid items-start gap-6 lg:grid-cols-2">
-  {stories.map((story) => (
+<div class="grid gap-6 lg:grid-cols-2">
+  {stories.map(({ post, href, photo }) => (
     <article
-      class="overflow-hidden rounded-3xl border border-line bg-surface"
-      aria-labelledby={`vor-ort-${story.key}`}
+      class="group relative flex flex-col overflow-hidden rounded-3xl border border-line bg-surface transition-shadow duration-300 hover:shadow-(--shadow-lift)"
       data-local-story
       data-reveal
     >
-      {story.photo && (
+      {photo && (
         <img
-          src={`${story.photo.asset!.url}?w=960&h=480&fit=crop&auto=format`}
-          srcset={[480, 720, 960, 1280].map((w) => `${story.photo!.asset!.url}?w=${w}&h=${w / 2}&fit=crop&auto=format ${w}w`).join(', ')}
+          src={`${photo.url}&w=960&h=480&fit=crop`}
+          srcset={[480, 720, 960, 1280].map((w) => `${photo.url}&w=${w}&h=${w / 2}&fit=crop ${w}w`).join(', ')}
           sizes="(min-width: 1024px) 36rem, 100vw"
           width="960"
           height="480"
-          alt={story.photo.alt}
+          alt={photo.alt}
           loading="lazy"
           decoding="async"
           class="aspect-[2/1] w-full object-cover"
         />
       )}
-      <div class="p-6 sm:p-8">
-        {story.photo?.credit && <p class="mb-4 text-xs text-muted">{story.photo.credit}</p>}
-        <h2 id={`vor-ort-${story.key}`} class="text-[1.6rem]">
-          {story.heading}
+      <div class="flex flex-1 flex-col items-start p-6 sm:p-8">
+        <h2 class="text-[1.6rem]">
+          <a href={href} class="text-navy no-underline after:absolute after:inset-0 hover:text-navy">
+            {post.title}
+          </a>
         </h2>
-        <RichText value={story.opening} class="prose-content mt-4 [&>h3]:mt-0" />
-        {story.rest.length > 0 && (
-          <details class="group mt-5">
-            <summary class="btn btn-secondary cursor-pointer list-none group-open:hidden [&::-webkit-details-marker]:hidden">
-              Weiterlesen <Icon name="chevron-down" class="size-4" />
-              <span class="sr-only">: {story.heading}</span>
-            </summary>
-            <RichText value={story.rest} />
-          </details>
-        )}
+        <p class="mt-4 mb-6 text-muted">{post.excerpt}</p>
+        <span class="btn btn-secondary pointer-events-none mt-auto group-hover:border-teal" aria-hidden="true">
+          Weiterlesen <Icon name="arrow-right" class="size-4" />
+        </span>
+        {photo?.credit && <p class="mt-5 text-xs text-muted">{photo.credit}</p>}
       </div>
     </article>
   ))}

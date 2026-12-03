@@ -1,6 +1,6 @@
 # Deployment Guide
 
-> **Nothing described here has been executed yet.** No Cloudflare resources, GitHub repository, Sanity webhook, D1 database, KV namespace, Turnstile widget or Resend domain exists. The GitHub workflows have never run. Do not consider the deployment functional until every step below has been carried out and tested.
+> **State (2026-12-03):** only the preview exists: Worker `nsp-web-preview` on the workers.dev address of the owner's Cloudflare account (address not listed here because this repository is public; `noindex`, contact form inactive), uploaded by hand as described in section 3. GitHub runs the quality gate on every push to `main`; its deploy job is switched off. **Not set up yet:** production Worker, domain, lead API (D1, Turnstile, Resend), publish hook (KV) and Sanity webhook. Do not consider those parts functional until their steps have been carried out and tested. A new `workers.dev` address answers with a TLS error for the first minutes until its certificate exists.
 
 All commands are Windows PowerShell, run from the repository root.
 
@@ -199,7 +199,7 @@ Status codes:
 
 - [ ] **Firmendaten:** brand, legal name, phone (E.164), e-mail, business model (and the intermediary disclosure if applicable), opening hours verified, address verified if shown.
 - [ ] **Impressum and Datenschutz:** placeholders replaced, legal review done (`Rechtlich geprüft`), approved. Data-processing agreements with Cloudflare and Resend concluded. Turnstile consent question decided.
-- [ ] **Startseite** reviewed: trust points and process texts match what the business really does. Status approved.
+- [ ] **Startseite** reviewed: the „Warum …“ and process texts match what the business really does. Status approved.
 - [ ] **Coverage:** confirmed per city; city pages reviewed against [publishing-quality](../seo/publishing-quality.md); `reviewNotes` resolved; `indexingAllowed` set.
 - [ ] **Emergency service:** confirmed or left unpublished.
 - [ ] **Services and posts:** reviewed and approved.

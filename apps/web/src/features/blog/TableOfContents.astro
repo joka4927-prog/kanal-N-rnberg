@@ -12,9 +12,9 @@ const { entries } = Astro.props
     <p id="toc-heading" class="eyebrow">
       Inhalt
     </p>
-    <ol class="mt-3 space-y-1.5 text-[0.95rem]">
+    <ol class="mt-3 gap-x-8 space-y-1.5 text-[0.95rem] sm:columns-2">
       {entries.map((entry) => (
-        <li class:list={[entry.level === 3 && 'pl-4']}>
+        <li class:list={['break-inside-avoid', entry.level === 3 && 'pl-4']}>
           <a href={`#${entry.id}`} class="text-ink/85 no-underline hover:text-teal-700 hover:underline">
             {entry.text}
           </a>

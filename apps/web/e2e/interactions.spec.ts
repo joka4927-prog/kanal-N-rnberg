@@ -171,17 +171,82 @@ test.describe('new homepage sections', () => {
     await expect(last).toBeInViewport()
   })
 
-  test('Nürnberg background: the full text is in the page and opens on demand', async ({ page }) => {
+  test('homepage order: help first, then trust, places and reading matter; the request closes the page', async ({ page }) => {
+    await page.goto('/')
+    const order = [
+      'services',
+      'ablauf',
+      'reviews',
+      'why',
+      'umgebung',
+      'stadtteile',
+      'lab',
+      'nuernberg-vor-ort',
+      'articles',
+      'faq',
+      'contact',
+    ]
+    const found = await page.locator('main').evaluate((main) => {
+      const at = (selector: string) => main.querySelector(selector)?.getBoundingClientRect().top ?? null
+      return {
+        services: at('#services-heading'),
+        ablauf: at('#ablauf'),
+        reviews: at('[data-reviews]'),
+        why: at('#why-heading'),
+        umgebung: at('[data-area-preview]'),
+        stadtteile: at('#stadtteile'),
+        lab: at('[data-lab]'),
+        'nuernberg-vor-ort': at('#nuernberg-vor-ort'),
+        articles: at('#articles-heading'),
+        faq: at('#faq-heading'),
+        contact: at('#contact-heading'),
+      }
+    })
+    expect(Object.entries(found).filter(([, top]) => top === null)).toEqual([])
+    expect(
+      Object.entries(found)
+        .sort((a, b) => a[1]! - b[1]!)
+        .map(([name]) => name),
+    ).toEqual(order)
+    // the call band in the middle jumps to the form on the same page
+    await page
+      .getByRole('region', { name: /Wir helfen Ihnen weiter/ })
+      .getByRole('link', { name: 'Rückruf anfordern' })
+      .click()
+    await expect(page).toHaveURL(/\/#rueckruf$/)
+    await expect(page.locator('#rueckruf')).toBeInViewport()
+  })
+
+  test('Nürnberg stories: each card leads to its own article with sources', async ({ page }) => {
     await page.goto('/')
     const stories = page.locator('[data-local-story]')
     await expect(stories).toHaveCount(2)
     const history = stories.filter({ hasText: 'Die Nürnberger Kanalisation' })
     await expect(history.getByRole('img')).toHaveAttribute('alt', /Nürnberg/)
-    const source = history.getByRole('link', { name: /Jahresbericht 2025/ })
-    await expect(source).toBeHidden()
-    await history.getByText('Weiterlesen').click()
-    await expect(source).toBeVisible()
-    await expect(source).toHaveAttribute('href', /^https:\/\/www\.nuernberg\.de\//)
+    // the whole card is clickable, also the button below the text
+    const position = await history.getByText('Weiterlesen').evaluate((button) => {
+      const [inner, card] = [button.getBoundingClientRect(), button.closest('article')!.getBoundingClientRect()]
+      return { x: inner.x - card.x + inner.width / 2, y: inner.y - card.y + inner.height / 2 }
+    })
+    await history.click({ position })
+    await expect(page).toHaveURL(/\/ratgeber\/nuernberger-kanalisation-geschichte\/$/)
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Die Nürnberger Kanalisation: von 1874 bis heute')
+    await expect(page.getByRole('link', { name: /Jahresbericht 2025/ })).toHaveAttribute('href', /^https:\/\/www\.nuernberg\.de\//)
+  })
+
+  test('articles show the contact card at the side: phone, request, place and e-mail', async ({ page }) => {
+    await page.goto('/ratgeber/abfluss-kanal-verstopft-nuernberg/')
+    const card = page.getByRole('complementary', { name: 'Kontakt' }).locator('[data-contact-card]')
+    await expect(card.getByRole('link', { name: /Jetzt anrufen/ })).toHaveAttribute('href', /^tel:\+49/)
+    await expect(card.locator('[data-service-area]')).toContainText('Nürnberg')
+    await expect(card.getByRole('link', { name: /@/ })).toHaveAttribute('href', /^mailto:/)
+    // it stays in view while reading
+    await page.getByRole('heading', { name: /^Fall 3/ }).scrollIntoViewIfNeeded()
+    await expect(card.getByRole('link', { name: /Jetzt anrufen/ })).toBeInViewport()
+    // articles have no form of their own, so the button opens the one on the contact page
+    await card.getByRole('link', { name: 'Anfrage senden' }).click()
+    await expect(page).toHaveURL(/\/kontakt\/#rueckruf$/)
+    await expect(page.locator('#rueckruf')).toBeInViewport()
   })
 
   test('homepage previews selected towns; the area directory shows the full list with a map', async ({ page }) => {

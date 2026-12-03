@@ -27,7 +27,7 @@ Not planned (scaled-content / doorway risk): pages per district, pages per servi
   - the town's Stadt-/Ortsteile;
   - questions people from that town actually ask.
 - **Service information first.** Local history, architecture or rivers only when they help someone with a drain problem (e.g. flood risk → backflow protection). A town page must be useful even without its keyword.
-- **Local research** (owner asked for it 2026-12-03): every town page and the homepage carry two researched sections – typical local drain problems (first) and the local sewer network (last) – plus three local questions. Data with one verbatim quote and URL per fact: `apps/studio/scripts/seed/townResearch.json`; visible sources below each section (text style „Quellenangabe“). Figures carry their date. Once a year re-check fault numbers, water hardness, inspection intervals and building dates. Keyword map, method and limits: `docs/seo/keyword-research.md`.
+- **Local research** (owner asked for it 2026-12-03): every town page carries two researched sections – typical local drain problems (first) and the local sewer network (last) – plus three local questions. For Nürnberg the two topics are articles of their own (`seed/blog-nuernberg.ts`), the homepage has the questions and links the articles. Data with one verbatim quote and URL per fact: `apps/studio/scripts/seed/townResearch.json`; visible sources below each section (text style „Quellenangabe“). Figures carry their date. Once a year re-check fault numbers, water hardness, inspection intervals and building dates. Keyword map, method and limits: `docs/seo/keyword-research.md`.
 - **Never change only the town name.** Copied pages with a swapped town name are what Google calls doorway/scaled content; in practice they are filtered out of results and do not rank.
 - Every local fact has a source in the page's `reviewNotes` (official sites first; Wikipedia marked „prüfen“). No source → leave it out.
 - **Helpful and positive:** texts use the search phrase, name the problem, present our service as the solution with a link, and show what happens next. No page, article or question warns about dishonest companies or tells readers to test or compare providers (owner, 2026-12-03; all existing passages were rewritten the same day).
@@ -56,6 +56,26 @@ Not planned (scaled-content / doorway risk): pages per district, pages per servi
 - **One search phrase, one URL** (owner 2026-12-02: all links optimised for Google). „Rohrreinigung {Ort}“ links only to the homepage (Nürnberg) or that town page; other services are linked as „{Leistung} Nürnberg“; on town pages the card heading names the town as plain text and the link says „{Leistung} im Detail“. Use `cityLinkLabel`, `serviceKeywordLabel`, `serviceCardText`. Only the phrase is inside the `<a>` (no distances, numbers). `pnpm check:output` fails on empty, generic („Mehr erfahren“) and competing link texts.
 - In production only confirmed, published towns are linked anywhere.
 
+## Homepage order (owner, 2026-12-03)
+
+The order follows the visitor's questions: can you help, what happens, can I trust you, do you come to me. Reading matter comes after that, the request closes the page. Tested in `e2e/interactions.spec.ts`; change it only when the owner says so.
+
+1. Hero with phone number
+2. Leistungen
+3. Ablauf in vier Schritten
+4. Kundenstimmen (live only with real, verified reviews)
+5. Warum Eigentümer auf uns setzen, with the link to „Über uns“
+6. Call band (`CtaBand`, jumps to the form on the same page)
+7. Einsatzgebiete
+8. Stadtteile im Detail
+9. Blick ins Rohr
+10. Nürnberg vor Ort
+11. Ratgeber
+12. Häufige Fragen
+13. Kontakt and form
+
+„So arbeiten wir“ was removed because it repeated „Ablauf“ and „Warum …“. Its texts stay in the CMS (`trustHeading`, `trustIntro`, `trustPoints`) but are not shown.
+
 ## Districts (Stadt-/Ortsteile)
 
 - Separate `district` documents (kind: stadtteil / ortsteil / gemeindeteil / statistischer_bezirk). Statistical lists are labelled as statistical (names ≠ everyday neighbourhood names).
@@ -67,9 +87,9 @@ Not planned (scaled-content / doorway risk): pages per district, pages per servi
 - Pipes appear only as flat explanatory drawings: house cross-section (a blockage backs the water up), „Blick ins Rohr“ (pull spiral / jet / cutter through the pipe), service drawings (play on hover, on touch screens when in view). Schematic and labelled as such; methods match the service texts. Fills: `components/pipes/PipeDefs.astro`, look: `styles/pipes.css`, rules: `lib/pipes.ts` (unit tested).
 - Motion that starts by itself ends within five seconds (WCAG 2.2.2), so no pause button is needed; it goes on only while the visitor points at or uses the drawing. Everything must be complete without JavaScript and calm with `prefers-reduced-motion`.
 - Reviews (`ReviewsSection`) stay simple: heading, rating in one line, plain white cards in one row with arrows. No pipes or gauge there (owner, 2026-12-03). All shown reviews are in the row (the average is calculated from them); example cards keep their „Beispiel“ label and stay preview-only.
-- Long local background on the homepage (`homePage.localSections`, `LocalStories`) = two cards with photo, opening paragraph and „Weiterlesen“. Do not make the homepage longer than necessary.
+- Local background on the homepage (`homePage.localPosts`, `LocalStories`) = two large cards with photo, title and short text; each leads to its own article (owner, 2026-12-03). Do not repeat the article text on the homepage and do not make it longer than necessary.
 - No pipe or scroll indicator along the left edge (owner, 2026-12-02). Phones and tablets keep the thin line under the header.
-- `ContactCard` (phone, request, address, e-mail on a schematic map) is the contact block for one place: town pages, homepage and Kontakt (Nürnberg).
+- `ContactCard` (phone, request, address, e-mail on a schematic map) is the contact block for one place: town pages, homepage and Kontakt (Nürnberg), and beside every Ratgeber article (Nürnberg; stays in view while reading, on phones below the text – owner, 2026-12-03).
 - Do not use `content-visibility` on page sections: it saves layout time but the „Rückruf anfordern“ jump then misses the form (measured 2026-12-02).
 
 ## Images
@@ -118,7 +138,7 @@ Only the **testing** rules of the owner's CRM workflow apply here – not its ar
 
 - Service area: the owner confirmed all 25 places on 2026-12-02 (`coverage = confirmed`, `indexingAllowed` on all 24 town pages). The service texts („Wir sind in … im Einsatz“) were rewritten the same day; they cover each municipality with all its Ortsteile and promise no prices, arrival times or branches.
 - Notdienst: the owner confirmed a 24-hour emergency service on 2026-12-02 (`emergencyServiceConfirmed`). The site promises 24-hour phone availability only – no arrival times, no prices. Link it through `emergencyLink()`.
-- New content of 2026-12-03 waits for the owner's approval (`in_review`): all 24 town pages (new sections, titles, questions), the self-help article (new section „Nichts hilft“) and 6 new Ratgeber posts.
+- New content of 2026-12-03 waits for the owner's approval (`in_review`): all 24 town pages (new sections, titles, questions), the self-help article (new section „Nichts hilft“) and 8 new Ratgeber posts (two of them the Nürnberg articles linked from the homepage).
 - Service page „Abwasserrohre erneuern und verlegen“ (`abwasserrohre-erneuern`, `in_review`): approve only after the owner confirms the entry in the Handwerksrolle. Laying and repairing pipes belongs to the licensed Installateur trade; a pure „Rohr- und Kanalreiniger“ may only clean and inspect. Until then it is not offered in the request form and not linked from town pages.
 - Official Dichtheitsprüfungen: Nürnberg and Wendelstein expect proof of qualification (Güteschutz Kanalbau group I, VDRK, DWA-KI-Pass). The owner must say whether the business has it.
 - Approvals: the owner approved the 6 service pages, 4 Ratgeber posts, „Über uns“ and „Kontakt“ on 2026-12-02. Four of them were reworded on 2026-12-03 and are `in_review` again: the services Rohrreinigung and Notdienst, the cost article, „Über uns“. Still open: homepage, Impressum, Datenschutz. Town pages need at least one approved service (`services_missing`), so judge „ready for live“ with production rules, never in preview.

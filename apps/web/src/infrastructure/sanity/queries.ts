@@ -41,7 +41,7 @@ export const SITE_CONTENT_QUERY = defineQuery(/* groq */ `{
     featuresHeading, featuresIntro, featureRows[]{ title, text, points, visual, "image": image${IMAGE} }, reviewsHeading,
     processHeading, processIntro, processSteps[]{ title, text },
     areasHeading, areasIntro, articlesHeading, "featuredPostIds": coalesce(featuredPosts[]._ref, []),
-    "featuredCityIds": coalesce(featuredCities[]._ref, []), "localSections": localSections${SECTIONS},
+    "featuredCityIds": coalesce(featuredCities[]._ref, []), "localPostIds": coalesce(localPosts[]._ref, []),
     faqHeading, "faqs": faqs${FAQS}, contactHeading, contactIntro, status
   },
   "regions": *[_type == "region" && defined(slug.current)] | order(order asc){

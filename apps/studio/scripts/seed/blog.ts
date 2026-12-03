@@ -1,5 +1,6 @@
 import { postsFromResearch } from './blog-2'
 import { dichtheitspruefung } from './blog-dichtheit'
+import { postsNuernberg } from './blog-nuernberg'
 import { callout, h2, h3, ol, p, pt, ul, type Block } from './pt'
 
 export const author = {
@@ -393,5 +394,6 @@ export const posts: PostSeed[] = [
     ),
   },
   ...postsFromResearch,
+  ...postsNuernberg,
   dichtheitspruefung,
 ]

@@ -1,5 +1,5 @@
 ---
-import { cityLinkLabel, linkableSurroundingCities, regionDirectory, type SiteModel } from '@nsp/domain'
+import { cityLinkLabel, linkableSurroundingCities, regionDirectory, type InternalLink, type SiteModel } from '@nsp/domain'
 import RegionMap from '../../features/geography/RegionMap.astro'
 import { mapEntriesFromDirectory } from '../../lib/mapLayout'
 import Icon from '../ui/Icon.astro'
@@ -14,8 +14,10 @@ import FeatureIllustration from './FeatureIllustration.astro'
  */
 interface Props {
   site: SiteModel
+  /** Link below the rows, e.g. to „Über uns“. */
+  more?: InternalLink
 }
-const { site } = Astro.props
+const { site, more } = Astro.props
 const { featuresHeading, featuresIntro, featureRows } = site.content.home
 const preview = site.env !== 'production'
 const directory = regionDirectory(site)
@@ -104,6 +106,11 @@ const mapEntries = mapEntriesFromDirectory(directory).filter((entry) => entry.st
           )
         })}
       </div>
+      {more && (
+        <a href={more.href} class="mt-14 inline-flex items-center gap-1.5 font-semibold">
+          {more.label} <Icon name="arrow-right" class="size-4" />
+        </a>
+      )}
     </div>
   </section>
 )}

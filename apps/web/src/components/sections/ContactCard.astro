@@ -14,6 +14,8 @@ interface Props {
   title?: string
   /** Button to the callback form; switch it off where the form is right next to the card. */
   button?: boolean
+  /** Pages without their own form pass the form on the contact page. */
+  requestHref?: string
   headingLevel?: 'h2' | 'h3'
   class?: string
 }
@@ -22,6 +24,7 @@ const {
   city,
   title = 'Anliegen kurz schildern – wir melden uns.',
   button = true,
+  requestHref = '#rueckruf',
   headingLevel = 'h3',
   class: className,
 } = Astro.props
@@ -100,7 +103,7 @@ const chip = 'inline-flex size-11 shrink-0 items-center justify-center rounded-f
       </li>
       {button && (
         <li>
-          <a href="#rueckruf" class="btn btn-teal min-h-13 w-full rounded-2xl text-[1.05rem]">
+          <a href={requestHref} class="btn btn-teal min-h-13 w-full rounded-2xl text-[1.05rem]">
             Anfrage senden <Icon name="arrow-right" class="size-5" />
           </a>
         </li>

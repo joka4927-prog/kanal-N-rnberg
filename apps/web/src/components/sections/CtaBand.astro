@@ -8,8 +8,10 @@ interface Props {
   site: SiteModel
   heading: string
   text?: string
+  /** Pages with their own form pass `#rueckruf`. */
+  requestHref?: string
 }
-const { site, heading, text } = Astro.props
+const { site, heading, text, requestHref = '/kontakt/#rueckruf' } = Astro.props
 const phone = phoneView(site)
 ---
 
@@ -25,7 +27,7 @@ const phone = phoneView(site)
           <Icon name="phone" class="size-5" />
           {phone.isPlaceholder ? 'Jetzt anrufen' : phone.display}
         </a>
-        <a href="/kontakt/#rueckruf" class="btn btn-ghost-light">
+        <a href={requestHref} class="btn btn-ghost-light">
           <Icon name="callback" class="size-5" />
           Rückruf anfordern
         </a>

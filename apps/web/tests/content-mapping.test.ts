@@ -374,7 +374,7 @@ describe('homepage', () => {
         faqs: null,
         featuredPostIds: null,
         featuredCityIds: null,
-        localSections: null,
+        localPostIds: null,
       })
     })
     expect(content.home).toMatchObject({
@@ -385,7 +385,7 @@ describe('homepage', () => {
       faqs: [],
       featuredPostIds: [],
       featuredCityIds: [],
-      localSections: [],
+      localPostIds: [],
     })
   })
 
