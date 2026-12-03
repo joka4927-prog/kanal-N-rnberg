@@ -11,7 +11,6 @@ import {
 } from '@nsp/domain'
 import RichText from '../components/content/RichText.astro'
 import BusinessModelNote from '../components/sections/BusinessModelNote.astro'
-import PipeView from '../components/pipes/PipeView.astro'
 import ContactCard from '../components/sections/ContactCard.astro'
 import CtaBand from '../components/sections/CtaBand.astro'
 import PageHero from '../components/sections/PageHero.astro'
@@ -83,18 +82,11 @@ const directory = page?.kind === 'contact' ? regionDirectory(site) : []
           Prüfung wird der Live-Build abgebrochen.
         </p>
       )}
-      {page.kind === 'contact' ? (
-        <a
-          slot="lens"
-          href={phone.href}
-          class="flex h-full flex-col items-center justify-center bg-orange text-center font-semibold text-navy no-underline hover:text-navy"
-        >
-          <Icon name="phone" class="size-12" />
-          <span class="mt-2 block">Jetzt anrufen</span>{' '}
-          <span class:list={['block text-lg leading-tight font-bold', phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
+      {page.kind === 'contact' && (
+        <a href={phone.href} class="btn btn-primary mt-8 px-6 text-[1.05rem]">
+          <Icon name="phone" class="size-5" />
+          <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
         </a>
-      ) : (
-        <PipeView slot="lens" />
       )}
     </PageHero>
 

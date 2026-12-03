@@ -9,7 +9,7 @@ interface Props {
   class?: string
 }
 const { icon, class: className } = Astro.props
-const scene = ['drain', 'sewer', 'camera', 'toilet', 'alert'].includes(icon) ? icon : 'pipe'
+const scene = ['drain', 'sewer', 'camera', 'toilet', 'alert', 'wrench'].includes(icon) ? icon : 'pipe'
 const casing = [
   { width: 30, color: 'var(--color-steel-800)' },
   { width: 26, color: 'var(--color-steel-400)' },
@@ -22,7 +22,7 @@ const outlet = 'M196 98c8 26 22 34 54 34H380'
 
 <div class:list={['scene blueprint', className]} aria-hidden="true" data-scene="card">
   <svg viewBox="0 0 360 156" class="block h-full w-full" preserveAspectRatio="xMidYMid slice" focusable="false">
-    {['pipe', 'sewer', 'camera'].includes(scene) && (
+    {['pipe', 'sewer', 'camera', 'wrench'].includes(scene) && (
       <g>
         <rect x="-10" y="30" width="380" height="96" fill="url(#cavity-h)" />
         <rect x="-10" y="20" width="380" height="14" fill="url(#steel-h)" />
@@ -144,6 +144,29 @@ const outlet = 'M196 98c8 26 22 34 54 34H380'
         <path d="M120 68h106c-3 18-16 30-34 32h-36c-20-2-33-14-36-32z" fill="var(--color-steel-800)" />
         <path class="s-drain" d="M120 68h106c-3 18-16 30-34 32h-36c-20-2-33-14-36-32z" fill="url(#water-v)" />
         <path d="M106 60h134" stroke="#fff" stroke-width="8" stroke-linecap="round" />
+      </>
+    )}
+
+    {scene === 'wrench' && (
+      <>
+        {/* a cracked pipe gets a new one inside */}
+        <path
+          d="M196 20l8 8-6 6M262 20l-7 7 8 7M232 136l-8-7 7-7M288 136l6-8-7-6"
+          fill="none"
+          stroke="var(--color-navy-950)"
+          stroke-width="4"
+          stroke-linejoin="round"
+        />
+        <g class="s-out" fill="var(--color-water-300)">
+          <path d="M228 138c5 7 7 9 7 12a7 7 0 0 1-14 0c0-3 2-5 7-12zM291 138c4 6 6 8 6 11a6 6 0 0 1-12 0c0-3 2-5 6-11z" />
+        </g>
+        <path class="s-in" d="M-10 92c40-7 80 7 120 0s80-7 120 0 80 7 140 0v30H-10z" fill="url(#water-v)" />
+        <g class="s-move" style="--dx: 220px">
+          <rect x="-260" y="36" width="400" height="11" rx="3" fill="var(--color-teal)" />
+          <rect x="-260" y="109" width="400" height="11" rx="3" fill="var(--color-teal)" />
+          <rect x="-260" y="39" width="400" height="3" fill="var(--color-water-300)" />
+          <ellipse cx="140" cy="78" rx="13" ry="42" fill="none" stroke="var(--color-orange)" stroke-width="7" />
+        </g>
       </>
     )}
 

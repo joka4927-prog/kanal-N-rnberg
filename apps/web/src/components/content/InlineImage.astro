@@ -15,12 +15,12 @@ const show = node.asset?.url && node.alt && (node.rightsConfirmed || site.env !=
 const url = node.asset?.url ?? ''
 const width = node.asset?.width ?? 1600
 const height = node.asset?.height ?? 900
-// Portrait photos are shown narrower so they do not dominate the text column.
-const portrait = height > width
+// Portrait and nearly square photos are shown narrower so they do not dominate the text column.
+const portrait = height > width * 0.85
 ---
 
 {show && (
-  <figure class:list={[portrait && 'mx-auto max-w-sm']}>
+  <figure class:list={[portrait && 'max-w-sm']}>
     <img
       src={`${url}?w=1200&auto=format`}
       srcset={`${url}?w=480&auto=format 480w, ${url}?w=640&auto=format 640w, ${url}?w=960&auto=format 960w, ${url}?w=1200&auto=format 1200w`}

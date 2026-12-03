@@ -1,9 +1,8 @@
 ---
 import type { ProcessStep } from '@nsp/domain'
-import ValveWheel from '../pipes/ValveWheel.astro'
 import SectionHeading from '../ui/SectionHeading.astro'
 
-/** Steps sit like valves on one pipe that fills with water while scrolling. */
+/** Numbered steps on one line that fills while scrolling. */
 interface Props {
   heading: string
   intro?: string
@@ -25,18 +24,15 @@ const { heading, intro, steps, note, id = 'ablauf' } = Astro.props
         </div>
         <ol class="relative grid gap-6 xl:grid-cols-4" data-reveal-group>
           {steps.map((step, index) => (
-            <li class="group relative pl-20 xl:pt-20 xl:pl-0">
+            <li class="group relative pl-16 xl:pt-18 xl:pl-0">
               <span
-                class="absolute top-4 left-0 inline-flex size-14 items-center justify-center rounded-full bg-navy-950 text-orange xl:top-0 xl:left-6"
+                class="absolute top-5 left-0 inline-flex size-11 items-center justify-center rounded-full bg-orange text-lg font-bold text-navy ring-8 ring-navy xl:top-0 xl:left-6"
                 aria-hidden="true"
               >
-                <ValveWheel class="process-wheel size-12" />
+                {index + 1}
               </span>
               <div class="h-full rounded-2xl border border-white/15 bg-navy-900 p-6 transition-[border-color,transform] duration-300 group-hover:-translate-y-1 group-hover:border-water">
-                <h3 class="text-[1.35rem] text-white">
-                  <span class="mr-1.5 text-orange">{index + 1}.</span>
-                  {step.title}
-                </h3>
+                <h3 class="text-[1.35rem] text-white">{step.title}</h3>
                 <p class="mt-2.5 text-[0.98rem] text-white/80">{step.text}</p>
               </div>
             </li>

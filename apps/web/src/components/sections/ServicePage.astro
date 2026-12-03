@@ -11,7 +11,6 @@ import {
   type Service,
   type SiteModel,
 } from '@nsp/domain'
-import PipeDivider from '../pipes/PipeDivider.astro'
 import RichText from '../content/RichText.astro'
 import FAQAccordion from '../ui/FAQAccordion.astro'
 import Icon from '../ui/Icon.astro'
@@ -107,8 +106,6 @@ const jsonLd = [
       )}
     </div>
   </section>
-  <PipeDivider valve />
-  <div class="h-7 bg-surface"></div>
   <InPageNav items={pageNav} />
 
   <div class="container-page grid gap-14 py-14 sm:py-20 lg:grid-cols-[1.6fr_1fr] lg:gap-16">

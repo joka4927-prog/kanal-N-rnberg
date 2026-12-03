@@ -3,7 +3,7 @@
  * - scroll reveal for [data-reveal] and children of [data-reveal-group]
  * - header shadow once the page is scrolled
  * - back-to-top button
- * - water animations: run only while their [data-scene] is in view; the valve stops them
+ * - water animations: start when their [data-scene] comes into view
  * Everything degrades gracefully: without this script all content is visible.
  */
 
@@ -82,20 +82,6 @@ function setupWater() {
     )
     scenes.forEach((scene) => observer.observe(scene))
   }
-
-  const root = document.documentElement
-  const valves = document.querySelectorAll<HTMLButtonElement>('[data-valve]')
-  valves.forEach((valve) =>
-    valve.addEventListener('click', () => {
-      const off = root.dataset.water !== 'off'
-      if (off) root.dataset.water = 'off'
-      else delete root.dataset.water
-      valves.forEach((v) => {
-        const label = v.querySelector('[data-valve-label]')
-        if (label) label.textContent = off ? 'Wasser aufdrehen' : 'Wasser abdrehen'
-      })
-    }),
-  )
 }
 
 setupReveal()

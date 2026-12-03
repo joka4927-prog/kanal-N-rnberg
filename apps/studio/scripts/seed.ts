@@ -13,6 +13,7 @@
  * Never put form submissions or other personal data into this dataset – it is public.
  */
 import { getCliClient } from 'sanity/cli'
+import articlePhotos from './seed/articlePhotos.json' with { type: 'json' }
 import { author, categories, posts } from './seed/blog'
 import { cityMediaBySlug } from './seed/cityMedia'
 import { importCityMedia } from './seed/cityMediaImport'
@@ -20,9 +21,11 @@ import { districtsBySlug } from './seed/districts'
 import { cities, regions } from './seed/geography'
 import { landingPages } from './seed/landingPages'
 import { pages } from './seed/pages'
-import { ref, singleRef } from './seed/pt'
+import { photo, uploadPhotos } from './seed/photos'
+import { ref, resolveInternalLinks, singleRef } from './seed/pt'
 import { services } from './seed/services'
 import { FEATURED_CITY_SLUGS, homePage, siteSettings } from './seed/settings'
+import { townAdditions } from './seed/townResearch'
 
 const client = getCliClient({ apiVersion: '2025-02-19' })
 const UPDATE = process.env.SEED_UPDATE === '1'
@@ -53,6 +56,10 @@ function need(map: Map<string, string>, slug: string, what: string): string {
   return id
 }
 
+/** Texts with links to other documents or photos are written once all targets exist (`finish`). */
+const deferred = (value: unknown) => /"(intern:|_photo")/.test(JSON.stringify(value ?? null))
+const later = <T>(value: T[]): T[] => (deferred(value) ? [] : value)
+
 async function main() {
   console.log(`Seeding ${client.config().projectId}/${client.config().dataset}${UPDATE ? ' (update mode)' : ''} …`)
 
@@ -66,7 +73,7 @@ async function main() {
   const serviceIds = new Map<string, string>()
   for (const s of services) {
     const { slug, related: _related, ...fields } = s
-    serviceIds.set(slug, await bySlug('service', slug, fields))
+    serviceIds.set(slug, await bySlug('service', slug, { ...fields, sections: later(fields.sections) }))
   }
   for (const s of services) {
     const id = need(serviceIds, s.slug, 'Leistung')
@@ -153,7 +160,7 @@ async function main() {
         excerpt: post.excerpt,
         category: singleRef(need(categoryIds, post.categorySlug, 'Kategorie')),
         author: singleRef(authorId),
-        body: post.body,
+        body: later(post.body),
         relatedServices: post.serviceSlugs.map((slug) => ref(need(serviceIds, slug, 'Leistung'))),
         relatedCities: post.citySlugs.map((slug) => ref(need(cityIds, slug, 'Ort'))),
         seoTitle: post.seoTitle,
@@ -163,10 +170,28 @@ async function main() {
       }),
     )
 
+  const pageIds = new Map<string, string>()
+  const target = (path: string) => {
+    const [type, slug] = path.split('/') as [string, string]
+    if (type === 'service') return need(serviceIds, slug, 'Leistung')
+    return type === 'city' ? need(pageIds, slug, 'Ortsseite') : need(postIds, slug, 'Beitrag')
+  }
+  const finish = async (id: string, field: string, value: unknown[]) => {
+    if (!deferred(value)) return
+    const doc = await client.getDocument<Record<string, unknown[] | undefined>>(id)
+    if (!UPDATE && (doc?.[field]?.length ?? 0) > 0) return
+    await client
+      .patch(id)
+      .set({ [field]: await uploadPhotos(client, resolveInternalLinks(value, target)) })
+      .commit()
+  }
+
   // City landing pages (matched by city reference)
   for (const lp of landingPages) {
     const cityId = need(cityIds, lp.citySlug, 'Ort')
-    await upsert(
+    const extra = townAdditions(lp.citySlug)
+    const sections = [...(extra?.problems ?? []), ...lp.sections, ...(extra?.history ?? [])]
+    const pageId = await upsert(
       'cityLandingPage',
       'city._ref == $cityId',
       { cityId },
@@ -177,16 +202,29 @@ async function main() {
         metaDescription: lp.metaDescription,
         intro: lp.intro,
         localServiceInfo: lp.localServiceInfo,
-        sections: lp.sections,
-        faqs: lp.faqs,
+        sections: later(sections),
+        faqs: [...lp.faqs, ...(extra?.faqs ?? [])],
         services: lp.serviceSlugs.map((slug) => ref(need(serviceIds, slug, 'Leistung'))),
         relatedPosts: lp.postSlugs.map((slug) => ref(need(postIds, slug, 'Beitrag'))),
         nearbyCities: lp.nearbySlugs.map((slug) => ref(need(cityIds, slug, 'Ort'))),
         status: lp.status,
         indexingAllowed: false,
-        reviewNotes: lp.reviewNotes,
+        reviewNotes: [lp.reviewNotes, extra?.reviewNotes].filter(Boolean).join('\n\n'),
       },
     )
+    pageIds.set(lp.citySlug, pageId)
+    await finish(pageId, 'sections', sections)
+  }
+  for (const s of services) await finish(need(serviceIds, s.slug, 'Leistung'), 'sections', s.sections)
+  for (const post of posts) {
+    const id = need(postIds, post.slug, 'Beitrag')
+    await finish(id, 'body', post.body)
+    const heroPhoto = articlePhotos[post.slug as keyof typeof articlePhotos]
+    if (heroPhoto && (UPDATE || !(await client.fetch<boolean>('defined(*[_id == $id][0].heroImage.asset)', { id }))))
+      await client
+        .patch(id)
+        .set({ heroImage: await uploadPhotos(client, photo(heroPhoto)) })
+        .commit()
   }
 
   // Town photos (Wikimedia Commons, credited) and official population; existing values are kept
@@ -211,12 +249,12 @@ async function main() {
   if (!settingsExists || UPDATE) await client.createOrReplace(siteSettings)
   const featured = [
     'abfluss-verstopft-was-koennen-sie-selbst-tun',
+    'rohrreinigung-wer-zahlt-mieter-oder-vermieter',
     'was-kostet-eine-professionelle-rohrreinigung',
-    'wann-ist-eine-kanalinspektion-sinnvoll',
   ].map((slug) => need(postIds, slug, 'Beitrag'))
   const homeExists = await client.fetch<number>('count(*[_id == "homePage"])')
   const featuredCities = FEATURED_CITY_SLUGS.map((slug) => need(cityIds, slug, 'Ort'))
-  if (!homeExists || UPDATE) await client.createOrReplace(homePage(featured, featuredCities))
+  if (!homeExists || UPDATE) await client.createOrReplace(await uploadPhotos(client, homePage(featured, featuredCities)))
 
   console.log(`Fertig: ${stats.created} angelegt, ${stats.updated} aktualisiert, ${stats.skipped} übersprungen.`)
 }

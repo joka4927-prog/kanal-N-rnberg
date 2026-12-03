@@ -1,7 +1,6 @@
 ---
 import { breadcrumbJsonLd, breadcrumbs, paths } from '@nsp/domain'
 import CtaBand from '../../components/sections/CtaBand.astro'
-import PipeDivider from '../../components/pipes/PipeDivider.astro'
 import DrainageDiagram from '../../components/sections/DrainageDiagram.astro'
 import ProcessSteps from '../../components/sections/ProcessSteps.astro'
 import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
@@ -39,8 +38,7 @@ const home = site.content.home
       </div>
     </div>
   </section>
-  <PipeDivider valve />
-  <section class="pt-20 pb-14 sm:pt-24 sm:pb-20" aria-label="Leistungsübersicht">
+  <section class="py-14 sm:py-20" aria-label="Leistungsübersicht">
     <div class="container-page">
       <ServicesGrid site={site} headingLevel="h2" />
     </div>

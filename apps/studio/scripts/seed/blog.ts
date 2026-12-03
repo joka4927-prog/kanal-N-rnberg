@@ -1,3 +1,5 @@
+import { postsFromResearch } from './blog-2'
+import { dichtheitspruefung } from './blog-dichtheit'
 import { callout, h2, h3, ol, p, pt, ul, type Block } from './pt'
 
 export const author = {
@@ -29,6 +31,25 @@ export const categories = [
     order: 50,
   },
 ]
+
+/** Added 2026-12-03: „abfluss verstopft nichts hilft“ and „spirale hilft nicht“ are frequent searches. */
+export const nothingHelps = (): Block[] =>
+  pt(
+    h2('Nichts hilft: Warum Saugglocke, Spirale und Reiniger scheitern'),
+    p(
+      'Wenn Sie alles versucht haben und das Wasser trotzdem steht, liegt es selten an Ihnen. Meist sitzt der Pfropfen an einer Stelle, die Hausmittel nicht erreichen.',
+    ),
+    ul([
+      '**Die Saugglocke baut keinen Druck auf:** Der Überlauf ist offen, oder die Luft entweicht über einen zweiten Abfluss. Das ist bei Doppelspülen und bei Bad und Dusche an einer Leitung typisch. Verschließen Sie alle Öffnungen und versuchen Sie es noch einmal.',
+      '**Die Spirale stößt an und kommt nicht weiter:** Sie steckt in einem engen Bogen oder an einem Abzweig. Drehen hilft manchmal, Drücken nie.',
+      '**Die Spirale geht durch, aber es läuft trotzdem nicht:** Sie hat nur ein Loch in den Pfropfen gestochen. Bei Fett schließt es sich schnell wieder. Die ganze Rohrwand wird erst mit Wasserdruck sauber.',
+      '**Siphon frei, Rohr trotzdem zu:** Die Verstopfung liegt in der Wand oder in der Leitung, die mehrere Abflüsse gemeinsam nutzen.',
+      '**Der Rohrreiniger wirkt nicht:** Er steht über dem Pfropfen und kommt nicht an ihn heran. Gegen Kalk, Urinstein, Feuchttücher und Wurzeln richtet er nichts aus. Füllen Sie nicht nach.',
+    ]),
+    p(
+      'Notieren Sie, was Sie ausprobiert haben und wie weit die Spirale gekommen ist. Mit dieser Angabe kann eine Fachkraft das Werkzeug passend wählen.',
+    ),
+  )
 
 export interface PostSeed {
   slug: string
@@ -101,6 +122,7 @@ export const posts: PostSeed[] = [
       p(
         'Natron und Essig sind ein beliebter Tipp. Die sprudelnde Reaktion sieht eindrucksvoll aus, hat aber nur begrenzte Wirkung: Bei leichten Gerüchen oder beginnenden Ablagerungen kann sie helfen, einen festen Pfropfen aus Haaren oder Fett löst sie in aller Regel nicht. Ähnliches gilt für Spülmittel mit heißem Wasser, das in Küchenleitungen frische Fettreste etwas lösen kann.',
       ),
+      ...nothingHelps(),
       h2('Wann Sie eine Fachfirma rufen sollten'),
       p('Spätestens in diesen Situationen sind weitere eigene Versuche nicht mehr sinnvoll:'),
       ol([
@@ -126,17 +148,17 @@ export const posts: PostSeed[] = [
     slug: 'was-kostet-eine-professionelle-rohrreinigung',
     title: 'Was kostet eine professionelle Rohrreinigung?',
     excerpt:
-      'Feste Preise für eine Rohrreinigung gibt es kaum – zu unterschiedlich sind die Einsätze. Welche Faktoren die Kosten bestimmen und wie Sie ein seriöses Angebot erkennen.',
+      'Was eine Rohrreinigung kostet, hängt davon ab, wo es klemmt und welche Technik nötig ist. So setzt sich der Preis zusammen, und so finden wir die Leistung, die zu Ihrem Problem passt.',
     categorySlug: 'kosten-und-verfahren',
     publishedAt: '2026-11-11T08:00:00Z',
     serviceSlugs: ['rohrreinigung', 'kanalreinigung', 'kanalinspektion'],
     citySlugs: [],
     seoTitle: 'Rohrreinigung Kosten: wovon der Preis abhängt',
     metaDescription:
-      'Was kostet eine Rohrreinigung? Die wichtigsten Kostenfaktoren, typische Positionen auf der Rechnung und woran Sie unseriöse Angebote erkennen.',
+      'Was kostet eine Rohrreinigung? Wovon der Preis abhängt, was auf der Rechnung steht und welche Leistung zu Ihrem Problem passt.',
     body: pt(
       p(
-        'Wer mit einem verstopften Abfluss oder Rückstau im Keller kämpft, möchte vor allem eines wissen: Was wird das kosten? Eine pauschale Antwort ist ehrlicherweise kaum möglich. Eine verstopfte Waschtischleitung und eine verwurzelte Grundleitung unter einem Mehrfamilienhaus sind völlig unterschiedliche Aufgaben. In diesem Beitrag nennen wir deshalb keine Preise, sondern erklären, wovon die Kosten abhängen – damit Sie Angebote einordnen und gezielt nachfragen können.',
+        'Wer mit einem verstopften Abfluss oder Rückstau im Keller kämpft, möchte vor allem eines wissen: Was wird das kosten? Eine pauschale Antwort ist ehrlicherweise kaum möglich. Eine verstopfte Waschtischleitung und eine verwurzelte Grundleitung unter einem Mehrfamilienhaus sind völlig unterschiedliche Aufgaben. In diesem Beitrag nennen wir deshalb keine Preise, sondern erklären, wovon die Kosten abhängen und welche unserer Leistungen zu welchem Problem passt. Was es in Ihrem Fall kostet, besprechen wir mit Ihnen, bevor wir anfangen.',
       ),
       h2('Die wichtigsten Kostenfaktoren'),
       h3('Art und Lage der Verstopfung'),
@@ -145,7 +167,7 @@ export const posts: PostSeed[] = [
       ),
       h3('Eingesetzte Technik'),
       p(
-        'Eine Handspirale verursacht andere Kosten als eine Hochdruckspülung mit einem Spülfahrzeug oder eine Kamerainspektion mit Bericht. Seriöse Betriebe erklären vorab, welche Technik sie für nötig halten und warum. Fragen Sie nach, wenn Ihnen der Einsatz großer Geräte bei einem kleinen Problem überdimensioniert erscheint.',
+        'Eine Handspirale verursacht andere Kosten als eine Hochdruckspülung mit einem Spülfahrzeug oder eine Kamerainspektion mit Bericht. Wir wählen die Technik nach der Leitung und der Ursache aus und erklären Ihnen vorab, warum. Für ein einzelnes verstopftes Becken reicht oft schon die Spirale.',
       ),
       h3('Arbeitszeit und Zugänglichkeit'),
       p(
@@ -179,23 +201,23 @@ export const posts: PostSeed[] = [
         'Material und Ersatzteile',
       ]),
       p(
-        'Fehlen solche Angaben und steht auf der Rechnung nur ein Gesamtbetrag, haben Sie das Recht nachzufragen. Eine nachvollziehbare Aufstellung ist ein gutes Zeichen für einen seriösen Betrieb.',
+        'Auch auf unserer Rechnung stehen die Positionen einzeln. So sehen Sie, wofür Sie bezahlen, und können die Aufstellung an Vermieter, Hausverwaltung oder Versicherung weitergeben.',
       ),
-      h2('Woran Sie unseriöse Angebote erkennen'),
+      h2('Welche Leistung zu Ihrem Problem passt'),
       p(
-        'Verbraucherzentralen warnen seit Jahren vor Rohrreinigungsfirmen, die in Notsituationen überhöhte Preise verlangen. Typisch sind Werbeanzeigen mit vermeintlich örtlichen Telefonnummern, hinter denen überregionale Vermittler stehen, sowie Rechnungen, die direkt an der Haustür in bar bezahlt werden sollen.',
+        'Bezahlen sollen Sie nur die Arbeit, die Ihr Problem löst. Deshalb fragen wir zuerst, was bei Ihnen passiert. Danach schlagen wir die passende Leistung vor, vom kleinsten Aufwand bis zum größten:',
       ),
       ul([
-        'Es gibt kein vollständiges Impressum mit Anschrift.',
-        'Am Telefon werden keine Angaben zu Kosten gemacht.',
-        'Sie sollen vor Beginn einen Auftrag ohne Leistungsbeschreibung unterschreiben.',
-        'Es wird sofortige Barzahlung verlangt, eine Rechnung später ist angeblich nicht möglich.',
-        'Während des Einsatzes werden ständig neue, teure Zusatzarbeiten als dringend dargestellt.',
+        '**Ein einzelnes Becken läuft schlecht ab:** Hier genügt meist eine [Abflussreinigung](intern:service/abflussreinigung). Die Strecke ist kurz und gut erreichbar.',
+        '**Das WC ist zu:** Eine [WC-Verstopfung](intern:service/wc-verstopfung) lösen wir in den meisten Fällen, ohne die Toilette auszubauen.',
+        '**Bad und Küche stauen sich zugleich:** Dann liegt das Hindernis in der gemeinsamen Leitung. Für die [Rohrreinigung](intern:service/rohrreinigung) hilft eine zugängliche Revisionsöffnung im Keller, denn sie spart Arbeitszeit.',
+        '**Im Keller oder im Schacht steht Wasser:** Die [Kanalreinigung](intern:service/kanalreinigung) spült die lange Leitung unter Haus und Grundstück mit Hochdruck frei.',
+        '**Die Verstopfung kommt ständig wieder:** Eine [Kanalinspektion](intern:service/kanalinspektion) zeigt den Grund. Sie ist ein zusätzlicher Posten, kann Ihnen aber weitere Reinigungen an derselben Stelle ersparen.',
       ]),
       callout(
         'tip',
-        'Vor dem Einsatz nachfragen',
-        'Fragen Sie schon am Telefon nach Anfahrtskosten, Abrechnung der Arbeitszeit und möglichen Zuschlägen. Lassen Sie sich vor Ort erklären, welche Arbeiten geplant sind, bevor Sie zustimmen.',
+        'So schätzen wir den Aufwand am Telefon ein',
+        'Sagen Sie uns, welche Abläufe betroffen sind, in welchem Stockwerk sie liegen und ob es eine Revisionsöffnung oder einen Schacht gibt. Wir erklären Ihnen dann, wie sich Anfahrt, Arbeitszeit und mögliche Zuschläge zusammensetzen. Gearbeitet wird erst, wenn Sie einverstanden sind.',
       ),
       h2('Wer trägt die Kosten?'),
       p(
@@ -221,7 +243,7 @@ export const posts: PostSeed[] = [
     citySlugs: [],
     seoTitle: 'Kanalinspektion: Wann sie sich lohnt',
     metaDescription:
-      'Wann ist eine Kanalinspektion sinnvoll? Typische Anlässe, Ablauf der Kamerauntersuchung und Prüfpflichten für private Abwasserleitungen in Bayern.',
+      'Wann ist eine Kanalinspektion sinnvoll? Typische Anlässe, Ablauf der Kamerauntersuchung und Prüfpflichten für Abwasserleitungen in Bayern.',
     body: pt(
       p(
         'Abwasserleitungen arbeiten im Verborgenen. Solange alles abläuft, denkt kaum jemand an sie. Erst wenn Verstopfungen immer wiederkehren, sich Feuchtigkeit im Keller zeigt oder ein Hauskauf ansteht, stellt sich die Frage nach ihrem Zustand. Die Antwort liefert eine Kanalinspektion: Eine spezielle Kamera fährt durch die Leitung und macht sichtbar, was von außen verborgen bleibt.',
@@ -370,4 +392,6 @@ export const posts: PostSeed[] = [
       ),
     ),
   },
+  ...postsFromResearch,
+  dichtheitspruefung,
 ]

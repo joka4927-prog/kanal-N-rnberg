@@ -1,6 +1,8 @@
 /**
  * Minimal Portable Text builders for seed content.
- * `p('Text mit **fett** markiertem Teil')` supports **bold** spans.
+ * Inline markup: `**fett**`, `[Text](https://…)`, `[Text](/pfad/)` and links to other
+ * documents `[Text](intern:service/rohrreinigung)` or `intern:post/…`. The latter hold
+ * a placeholder id until `resolveInternalLinks` runs with the ids Sanity assigned.
  */
 import { randomUUID } from 'node:crypto'
 
@@ -8,22 +10,52 @@ export type Block = Record<string, unknown>
 
 export const key = (): string => randomUUID().replace(/-/g, '').slice(0, 12)
 
-function spans(text: string): Block[] {
-  return text
-    .split(/(\*\*[^*]+\*\*)/g)
+const INTERNAL = 'intern:'
+
+function inline(text: string): { children: Block[]; markDefs: Block[] } {
+  const markDefs: Block[] = []
+  const span = (value: string, marks: string[] = []): Block => ({ _type: 'span', _key: key(), text: value, marks })
+  const children = text
+    .split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^\s)]+\))/g)
     .filter((part) => part.length > 0)
-    .map((part) =>
-      part.startsWith('**') && part.endsWith('**')
-        ? { _type: 'span', _key: key(), text: part.slice(2, -2), marks: ['strong'] }
-        : { _type: 'span', _key: key(), text: part, marks: [] },
-    )
+    .map((part) => {
+      const link = /^\[([^\]]+)\]\(([^\s)]+)\)$/.exec(part)
+      const target = link?.[2]
+      if (link?.[1] && target) {
+        const _key = key()
+        markDefs.push(
+          target.startsWith(INTERNAL)
+            ? { _type: 'internalLink', _key, reference: { _type: 'reference', _ref: target } }
+            : { _type: 'link', _key, href: target },
+        )
+        return span(link[1], [_key])
+      }
+      return part.startsWith('**') && part.endsWith('**') ? span(part.slice(2, -2), ['strong']) : span(part)
+    })
+  return { children, markDefs }
+}
+
+/** Replaces the placeholder ids of internal links; `lookup` gets e.g. "service/rohrreinigung". */
+export function resolveInternalLinks<T>(value: T, lookup: (target: string) => string): T {
+  if (Array.isArray(value)) return value.map((v: unknown) => resolveInternalLinks(v, lookup)) as T
+  if (!value || typeof value !== 'object') return value
+  return Object.fromEntries(
+    Object.entries(value).map(([name, v]: [string, unknown]) => [
+      name,
+      name === '_ref' && typeof v === 'string' && v.startsWith(INTERNAL)
+        ? lookup(v.slice(INTERNAL.length))
+        : resolveInternalLinks(v, lookup),
+    ]),
+  ) as T
 }
 
 function block(style: string, text: string, extra: Block = {}): Block {
-  return { _type: 'block', _key: key(), style, markDefs: [], children: spans(text), ...extra }
+  return { _type: 'block', _key: key(), style, ...inline(text), ...extra }
 }
 
 export const p = (text: string): Block => block('normal', text)
+/** Small line with the sources of a section. */
+export const source = (text: string): Block => block('source', text)
 export const h2 = (text: string): Block => block('h2', text)
 export const h3 = (text: string): Block => block('h3', text)
 

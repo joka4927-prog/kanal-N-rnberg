@@ -1,10 +1,10 @@
 ---
 import { buildMetaDescription, featuredCityLinks, organizationJsonLd, paths, relatedPosts, websiteJsonLd } from '@nsp/domain'
-import PipeDivider from '../components/pipes/PipeDivider.astro'
 import BusinessModelNote from '../components/sections/BusinessModelNote.astro'
 import ContactCard from '../components/sections/ContactCard.astro'
 import CleaningLab from '../components/sections/CleaningLab.astro'
 import DrainageDiagram from '../components/sections/DrainageDiagram.astro'
+import LocalStories from '../components/sections/LocalStories.astro'
 import ProcessSteps from '../components/sections/ProcessSteps.astro'
 import ReviewsSection from '../components/sections/ReviewsSection.astro'
 import WhyChooseUs from '../components/sections/WhyChooseUs.astro'
@@ -91,10 +91,8 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
     </div>
   </section>
 
-  <PipeDivider valve />
-
   <!-- Services -->
-  <section class="pt-24 pb-16 sm:pt-32 sm:pb-24" aria-labelledby="services-heading">
+  <section class="py-16 sm:py-24" aria-labelledby="services-heading">
     <div class="container-page">
       <div class="flex flex-wrap items-end justify-between gap-6">
         <SectionHeading id="services-heading" eyebrow="Leistungen" title={home.servicesHeading} intro={home.servicesIntro} />
@@ -111,17 +109,23 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
   </section>
 
   <CleaningLab site={site} />
-  <PipeDivider />
 
   <WhyChooseUs site={site} />
-
-  <PipeDivider />
 
   <ProcessSteps heading={home.processHeading} intro={home.processIntro} steps={home.processSteps} note={intermediaryNote} />
 
   <ReviewsSection site={site} />
 
   <TrustSection heading={home.trustHeading} intro={home.trustIntro} points={home.trustPoints} more={aboutLink} />
+
+  {home.localSections.length > 0 && (
+    <section class="py-16 sm:py-24" aria-label="Nürnberg vor Ort" id="nuernberg-vor-ort">
+      <div class="container-page">
+        <p class="eyebrow mb-6">Nürnberg vor Ort</p>
+        <LocalStories site={site} sections={home.localSections} />
+      </div>
+    </section>
+  )}
 
   {hub && hubDistricts > 0 && (
     <div class="border-t border-line py-12 sm:py-16">

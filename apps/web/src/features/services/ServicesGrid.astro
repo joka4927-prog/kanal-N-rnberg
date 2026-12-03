@@ -20,6 +20,9 @@ const cardText = (service: Service) => {
   const { heading, headingIsLink, linkText } = serviceCardText(service, place)
   return { title: heading, headingIsLink, linkText }
 }
+// A last card on its own spans the row instead of leaving a gap (2 columns from sm, 3 from lg).
+const total = services.length + 1
+const lastCard = [total % 2 === 1 && 'sm:col-span-2', total % 3 === 1 ? 'lg:col-span-3' : 'lg:col-span-1'].filter(Boolean).join(' ')
 const emergencyPending = site.env !== 'production' && !site.content.settings.emergencyServiceConfirmed
 ---
 
@@ -40,6 +43,8 @@ const emergencyPending = site.env !== 'production' && !site.content.settings.eme
       summary={emergency.summary}
       icon="alert"
       variant="emergency"
+      class={lastCard}
+      wide={total % 3 === 1}
       headingLevel={headingLevel}
       badge={emergencyPending ? 'Verfügbarkeit wird geprüft' : undefined}
     />

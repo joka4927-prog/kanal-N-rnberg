@@ -1,29 +1,19 @@
 /* ---------------------------------------------------------------------------
- * "Rohr" design layer: steel pipes, flanges, flowing water, valves.
+ * Pipe drawings and water motion. Look: flat, modern, simple (owner, 2026-12-03:
+ * no metal pipes, flanges or valves as page decoration).
  * Rules:
  *  - every motif has a complete static state (no JS, reduced motion, print);
- *  - endless motion only runs inside [data-scene].is-inview and can be stopped
- *    with the valve button (WCAG 2.2.2); everything else is hover/scroll driven;
+ *  - motion that starts by itself ends within five seconds (WCAG 2.2.2); it goes on
+ *    only while the visitor points at or uses the drawing;
  *  - hover effects animate transform/opacity only.
  * ------------------------------------------------------------------------- */
 :root {
-  --pipe-stops:
-    var(--color-steel-800) 0%, var(--color-steel-600) 14%, var(--color-steel-200) 33%, var(--color-steel-400) 52%,
-    var(--color-steel-600) 78%, var(--color-navy-900) 100%;
-  --pipe-h: linear-gradient(180deg, var(--pipe-stops));
-  --pipe-v: linear-gradient(90deg, var(--pipe-stops));
-  --cavity-h: linear-gradient(
-    180deg,
-    var(--color-cavity) 0%,
-    var(--color-navy-900) 45%,
-    var(--color-steel-800) 70%,
-    var(--color-cavity) 100%
-  );
+  --pipe-h: linear-gradient(180deg, var(--color-steel-200) 38%, var(--color-steel-400) 38%);
   --ease-flow: cubic-bezier(0.22, 0.8, 0.24, 1);
 }
 
-/* Scroll progress on phones and tablets: water runs through a thin pipe under the
-   header. Pure CSS, decorative; not shown on large screens (owner decision). */
+/* Scroll progress on phones and tablets: a thin line under the header. Pure CSS,
+   decorative; not shown on large screens (owner decision). */
 .scroll-pipe {
   display: none;
 }
@@ -33,15 +23,14 @@
       display: block;
       position: absolute;
       inset: 100% 0 auto;
-      height: 5px;
+      height: 3px;
       overflow: hidden;
-      background: var(--pipe-h);
       pointer-events: none;
     }
     .scroll-pipe > span {
       position: absolute;
-      inset: 1px 0;
-      background: linear-gradient(180deg, var(--color-water-300), var(--color-water));
+      inset: 0;
+      background: var(--color-water);
       transform-origin: left;
       animation: grow-x linear both;
       animation-timeline: scroll(root);
@@ -59,75 +48,21 @@
   }
 }
 
-/* Section joint: a steel main with flanges and a glass section */
-.pipe-divider {
-  position: relative;
-  z-index: 10;
-  height: 30px;
-  margin-block: -15px;
-  background: var(--pipe-h);
-  box-shadow: 0 14px 22px -12px rgb(8 26 43 / 0.5);
-}
-.pipe-divider::before {
-  content: '';
-  position: absolute;
-  inset: -6px 0;
-  z-index: 1;
-  background: var(--pipe-h);
-  mask: repeating-linear-gradient(
-    90deg,
-    transparent 0 19rem,
-    #000 19rem calc(19rem + 13px),
-    transparent calc(19rem + 13px) calc(19rem + 16px),
-    #000 calc(19rem + 16px) calc(19rem + 29px)
-  );
-}
-.pipe-glass {
-  position: absolute;
-  inset-block: 7px;
-  overflow: hidden;
-  border-radius: 8px;
-  background: var(--cavity-h);
-  box-shadow:
-    0 0 0 2px var(--color-steel-800),
-    inset 0 2px 3px rgb(0 0 0 / 0.6);
-}
-.pipe-glass > span {
-  position: absolute;
-  inset: 0 0 0 -64px;
-  background: repeating-linear-gradient(
-    90deg,
-    var(--color-water) 0 12px,
-    var(--color-water-300) 24px 28px,
-    var(--color-water) 40px 46px,
-    var(--color-teal) 56px,
-    var(--color-water) 64px
-  );
-}
-
-/* Water */
+/* Water in the drawings: runs for a few seconds when it comes into view, and again
+   while the visitor points at the drawing or uses it */
 .flow-dash {
   stroke-dasharray: 9 15;
 }
 .flow-dash,
-.flow-body,
-.pipe-glass > span {
+.flow-body {
   transition: opacity 0.6s ease;
 }
 @media (prefers-reduced-motion: no-preference) {
-  .is-inview .pipe-glass > span {
-    animation: glass-flow 1.1s linear infinite;
-  }
-  .is-inview[data-scene='once'] .pipe-glass > span {
-    animation-iteration-count: 4;
-  }
   .is-inview .flow-dash {
-    animation: dash-flow 0.95s linear infinite;
+    animation: dash-flow 0.95s linear 5;
   }
-}
-@keyframes glass-flow {
-  to {
-    transform: translateX(64px);
+  [data-diagram]:is(:hover, :focus-within) .flow-dash {
+    animation-iteration-count: infinite;
   }
 }
 @keyframes dash-flow {
@@ -135,157 +70,33 @@
     stroke-dashoffset: -24;
   }
 }
-[data-water='off'] :is(.flow-dash, .flow-body, .pipe-glass > span) {
-  opacity: 0;
-  animation-play-state: paused;
-}
 
-/* Valve: turns the water (= all running animations) off and on */
-.valve {
-  display: none;
-}
-.js .valve {
-  position: absolute;
-  top: 50%;
-  right: max(1.25rem, calc((100vw - var(--container-content)) / 2 + 2rem));
-  z-index: 11;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  min-height: 3rem;
-  padding: 0 1rem 0 0.35rem;
-  border: 2px solid var(--color-steel-800);
-  border-radius: 999px;
-  background: var(--color-surface);
-  color: var(--color-navy);
-  font-size: 0.875rem;
-  font-weight: 600;
-  cursor: pointer;
-  transform: translateY(-50%);
-  box-shadow: var(--shadow-lift);
-}
-.valve svg {
-  width: 2.35rem;
-  height: 2.35rem;
-  color: var(--color-orange);
-  transition: transform 0.9s var(--ease-flow);
-}
-.valve:hover svg {
-  transform: rotate(40deg);
-}
-[data-water='off'] .valve svg {
-  transform: rotate(270deg);
-}
-@media (prefers-reduced-motion: reduce) {
-  .js .valve {
-    display: none;
-  }
-}
-
-/* Flange frame: round pipe opening with bolts, used for town photos */
-.flange {
-  position: relative;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: conic-gradient(
-    from 200deg,
-    var(--color-steel-600),
-    var(--color-steel-200) 12%,
-    var(--color-steel-400) 24%,
-    var(--color-steel-800) 42%,
-    var(--color-steel-400) 56%,
-    var(--color-steel-200) 66%,
-    var(--color-steel-600) 80%,
-    var(--color-steel-800) 92%,
-    var(--color-steel-600)
-  );
-  box-shadow:
-    0 40px 70px -30px rgb(0 0 0 / 0.75),
-    inset 0 0 0 2px rgb(255 255 255 / 0.18);
-}
-.flange__bolts {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-.flange__lens {
-  position: absolute;
-  inset: 13%;
-  overflow: hidden;
-  border-radius: 50%;
-  background: var(--color-navy-950);
-  box-shadow: 0 0 0 5px var(--color-navy-900);
-}
-.flange__lens > img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.flange__lens::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  box-shadow:
-    inset 0 16px 34px rgb(4 16 27 / 0.75),
-    inset 0 -8px 22px rgb(4 16 27 / 0.4);
-}
-@media (prefers-reduced-motion: no-preference) {
-  .flange__bolts {
-    animation: tighten 1.5s var(--ease-flow) both;
-  }
-  .flange__lens > img {
-    transition: transform 0.9s var(--ease-flow);
-  }
-  .flange:hover .flange__lens > img {
-    transform: scale(1.06);
-  }
-}
-@keyframes tighten {
-  from {
-    transform: rotate(-60deg);
-  }
-}
-
-/* Process line: pipe that fills while the steps scroll by */
+/* Process line: fills while the steps scroll by */
 .process-line {
   position: absolute;
-  inset: 1.5rem auto 1.5rem 1.125rem;
-  width: 20px;
-  border-radius: 10px;
-  background: var(--pipe-v);
+  inset: 2rem auto 2rem calc(1.375rem - 1px);
+  width: 2px;
+  background: rgb(255 255 255 / 0.2);
 }
 .process-line > span {
   position: absolute;
-  inset: 5px;
-  overflow: hidden;
-  border-radius: 6px;
-  background: var(--color-navy-950);
+  inset: 0;
 }
 .process-line > span::after {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, var(--color-water-300), var(--color-water));
+  background: var(--color-water);
   transform-origin: 0 0;
 }
 @media (min-width: 80rem) {
   .process-line {
-    inset: 1rem 0 auto;
+    inset: calc(1.375rem - 1px) 0 auto;
     width: auto;
-    height: 22px;
-    background: var(--pipe-h);
+    height: 2px;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .js [data-reveal] .process-wheel {
-    transform: rotate(-220deg);
-    transition: transform 1.3s var(--ease-flow) calc(var(--reveal-index, 0) * 180ms + 150ms);
-  }
-  .js [data-reveal].is-revealed .process-wheel {
-    transform: none;
-  }
   @supports (animation-timeline: view()) {
     .process-track {
       view-timeline: --process block;
@@ -304,19 +115,18 @@
   }
 }
 
-/* Water line that fills along the lower edge of a card on hover */
+/* Line that fills along the lower edge of a card on hover */
 .water-edge {
   position: absolute;
   inset: auto 0 0;
-  height: 6px;
+  height: 3px;
   overflow: hidden;
-  background: var(--pipe-h);
 }
 .water-edge::after {
   content: '';
   position: absolute;
-  inset: 1px 0;
-  background: linear-gradient(90deg, var(--color-water), var(--color-water-300));
+  inset: 0;
+  background: var(--color-water);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.6s var(--ease-flow);
@@ -390,7 +200,7 @@
   position: relative;
   height: 244px;
   overflow: hidden;
-  background: var(--cavity-h);
+  background: var(--color-navy-900);
 }
 /* cut pipe walls */
 .lab__pipe::before,
@@ -401,29 +211,12 @@
   z-index: 4;
   height: 32px;
   background: var(--pipe-h);
-  box-shadow: 0 0 14px rgb(0 0 0 / 0.55);
 }
 .lab__pipe::before {
   top: 0;
 }
 .lab__pipe::after {
   bottom: 0;
-}
-.lab__joints {
-  position: absolute;
-  inset: 0;
-  z-index: 5;
-  background:
-    var(--pipe-h) top / 100% 42px no-repeat,
-    var(--pipe-h) bottom / 100% 42px no-repeat;
-  mask: repeating-linear-gradient(
-    90deg,
-    transparent 0 22rem,
-    #000 22rem calc(22rem + 15px),
-    transparent calc(22rem + 15px) calc(22rem + 19px),
-    #000 calc(22rem + 19px) calc(22rem + 34px)
-  );
-  pointer-events: none;
 }
 .lab__deposits {
   position: absolute;
@@ -471,7 +264,7 @@
   width: 2600px;
   height: 14px;
   margin-top: -7px;
-  background: repeating-linear-gradient(105deg, rgb(4 16 27 / 0.65) 0 3px, transparent 3px 9px), var(--pipe-h);
+  background: repeating-linear-gradient(105deg, var(--color-steel-600) 0 3px, var(--color-steel-200) 3px 9px);
 }
 .lab__head {
   position: absolute;
@@ -553,11 +346,11 @@ html:not(.js) :is(.lab__range, .lab__handle) {
     animation: lab-shake 0.16s linear infinite;
   }
   .is-inview .lab__water > span {
-    animation: wave-run 4s linear infinite;
+    animation: wave-run 4s linear 1;
   }
-}
-[data-water='off'] .lab__water > span {
-  animation-play-state: paused;
+  .lab[data-running] .lab__water > span {
+    animation-iteration-count: infinite;
+  }
 }
 @keyframes lab-spin {
   to {
@@ -611,24 +404,7 @@ html:not(.js) :is(.lab__range, .lab__handle) {
   }
 }
 
-/* Footer: the page drains into the public sewer */
-.sewer-surface {
-  position: relative;
-  height: 56px;
-  overflow: hidden;
-}
-.sewer-surface > span {
-  position: absolute;
-  inset: 0 0 0 -240px;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .is-inview.sewer-surface > span {
-    animation: wave-run 4.5s ease-out 1;
-  }
-}
-
 @media print {
-  .pipe-divider,
   .scroll-pipe {
     display: none !important;
   }

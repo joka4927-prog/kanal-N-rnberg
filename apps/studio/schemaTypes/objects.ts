@@ -137,6 +137,7 @@ export const richText = defineType({
         { title: 'Überschrift H2', value: 'h2' },
         { title: 'Überschrift H3', value: 'h3' },
         { title: 'Überschrift H4', value: 'h4' },
+        { title: 'Quellenangabe (klein)', value: 'source' },
       ],
       lists: [
         { title: 'Aufzählung', value: 'bullet' },
@@ -164,14 +165,15 @@ export const richText = defineType({
           }),
           defineArrayMember({
             name: 'link',
-            title: 'Externer Link',
+            title: 'Link',
             type: 'object',
             fields: [
               defineField({
                 name: 'href',
                 title: 'URL',
                 type: 'url',
-                validation: (rule) => rule.required().uri({ scheme: ['https', 'mailto', 'tel'] }),
+                description: 'Vollständige Adresse (https://…) oder ein Pfad dieser Website, z. B. /einsatzgebiete/.',
+                validation: (rule) => rule.required().uri({ scheme: ['https', 'mailto', 'tel'], allowRelative: true }),
               }),
             ],
           }),

@@ -6,6 +6,7 @@ import ExternalLink from './ExternalLink.astro'
 import Heading from './Heading.astro'
 import InlineImage from './InlineImage.astro'
 import InternalLink from './InternalLink.astro'
+import SourceLine from './SourceLine.astro'
 
 interface Props {
   value: RichTextValue
@@ -14,7 +15,7 @@ interface Props {
 const { value, class: className = 'prose-content' } = Astro.props
 const components = {
   type: { imageWithRights: InlineImage, callout: Callout },
-  block: { h2: Heading, h3: Heading, h4: Heading },
+  block: { h2: Heading, h3: Heading, h4: Heading, source: SourceLine },
   mark: { internalLink: InternalLink, link: ExternalLink },
 }
 ---

@@ -55,6 +55,7 @@ export function home(): HomePage {
     articlesHeading: '',
     featuredPostIds: [],
     featuredCityIds: [],
+    localSections: [],
     faqHeading: '',
     faqs: [],
     contactHeading: '',

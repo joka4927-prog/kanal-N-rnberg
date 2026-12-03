@@ -29,9 +29,9 @@ const corePages: LandingPageSeed[] = [
   {
     citySlug: 'fuerth',
     h1: 'Rohrreinigung Fürth',
-    seoTitle: 'Rohrreinigung Fürth – Abfluss, Kanal & Kamera',
+    seoTitle: 'Rohrreinigung Fürth – 24-h-Notdienst, Abfluss & Kanal',
     metaDescription:
-      'Rohrreinigung in Fürth: Hilfe bei verstopftem Abfluss oder Kanal, Hinweise zu Altbau-Leitungen und wer für den öffentlichen Kanal zuständig ist.',
+      'Abfluss oder Kanal verstopft in Fürth? Hilfe für Altbau und Siedlung, 24 h erreichbar. Mit Störungsnummer, Prüfpflicht und Wasserhärte je Stadtteil.',
     intro: pt(
       p(
         'Fürth grenzt unmittelbar an Nürnberg und hat doch einen ganz eigenen Gebäudebestand: Weil die Stadt im Zweiten Weltkrieg deutlich weniger zerstört wurde als ihre Nachbarstadt, prägen bis heute viele Häuser aus der Gründerzeit und dem frühen 20. Jahrhundert das Stadtbild. Für Eigentümer und Hausverwaltungen bedeutet das häufig Abwasserleitungen, die deutlich älter sind als Bad und Küche darüber.',
@@ -93,7 +93,11 @@ const corePages: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['rohrreinigung', 'kanalinspektion', 'kanalreinigung', 'abflussreinigung'],
-    postSlugs: ['wann-ist-eine-kanalinspektion-sinnvoll', 'rohrverstopfung-haeufige-ursachen-und-vorbeugung'],
+    postSlugs: [
+      'dichtheitspruefung-abwasserleitung-fristen-nuernberg',
+      'abfluss-gluckert-oder-stinkt',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: ['zirndorf', 'oberasbach', 'stein', 'nuernberg', 'erlangen'],
     status: 'in_review',
     reviewNotes: [
@@ -109,9 +113,9 @@ const corePages: LandingPageSeed[] = [
   {
     citySlug: 'erlangen',
     h1: 'Rohrreinigung Erlangen',
-    seoTitle: 'Rohrreinigung Erlangen – Abfluss & Kanal',
+    seoTitle: 'Rohrreinigung Erlangen – Notdienst, Abfluss & Kanal',
     metaDescription:
-      'Rohrreinigung in Erlangen: Hilfe bei verstopften Leitungen für Mieter, Eigentümer und Hausverwaltungen – und welche Rolle der EBE spielt.',
+      'Abfluss oder Küchenstrang verstopft in Erlangen? 24 h erreichbar. Dazu: wer für die Leitung unter der Straße zahlt und wo es alte Pläne gibt.',
     intro: pt(
       p(
         'Erlangen ist Universitätsstadt, und das prägt auch die Gebäude: Neben der barocken Neustadt, die ab 1686 als Planstadt für hugenottische Glaubensflüchtlinge angelegt wurde, gibt es viele Mehrfamilienhäuser, Wohnanlagen und Wohnheime. Wo sich viele Haushalte eine Fallleitung teilen, betrifft eine Verstopfung schnell mehrere Wohnungen auf einmal.',
@@ -149,7 +153,7 @@ const corePages: LandingPageSeed[] = [
           'Das öffentliche Kanalnetz in Erlangen betreibt der Entwässerungsbetrieb der Stadt Erlangen, kurz EBE – ein Eigenbetrieb der Stadt. Er ist auch der richtige Ansprechpartner, wenn Sie wissen möchten, wo der Kanal vor Ihrem Haus verläuft: Das Kanalkataster für das Stadtgebiet ist beim EBE erhältlich.',
         ),
         p(
-          'Anschlüsse an das öffentliche Netz und Fragen zur Grundstücksentwässerung laufen ebenfalls über den EBE. Für alles, was auf dem Grundstück liegt – von der Hausleitung bis zum Kontrollschacht –, sind Eigentümerinnen und Eigentümer verantwortlich. Bei Bauarbeiten am Haus lohnt ein Blick auf einen Hinweis der Stadt: Baumaterialien wie Sand oder Zementreste sollten so gelagert werden, dass sie nicht in die Kanalisation gespült werden.',
+          'Anschlüsse an das öffentliche Netz und Fragen zur Grundstücksentwässerung laufen ebenfalls über den EBE. Um alles, was auf dem Grundstück liegt, und um den Grundstücksanschluss bis zum öffentlichen Kanal kümmern sich laut Entwässerungssatzung die Eigentümerinnen und Eigentümer. Bei Bauarbeiten am Haus lohnt ein Blick auf einen Hinweis der Stadt: Baumaterialien wie Sand oder Zementreste sollten so gelagert werden, dass sie nicht in die Kanalisation gespült werden.',
         ),
       ),
     ],
@@ -168,7 +172,11 @@ const corePages: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['abflussreinigung', 'wc-verstopfung', 'rohrreinigung', 'kanalinspektion'],
-    postSlugs: ['abfluss-verstopft-was-koennen-sie-selbst-tun'],
+    postSlugs: [
+      'rohrreinigung-wer-zahlt-mieter-oder-vermieter',
+      'abfluss-gluckert-oder-stinkt',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -183,9 +191,9 @@ const corePages: LandingPageSeed[] = [
   {
     citySlug: 'schwabach',
     h1: 'Rohrreinigung Schwabach',
-    seoTitle: 'Rohrreinigung Schwabach – Abfluss & Kanal',
+    seoTitle: 'Rohrreinigung Schwabach – Notdienst & Kanalprüfung',
     metaDescription:
-      'Rohrreinigung in Schwabach: Hilfe bei verstopften Leitungen, Dichtheitsnachweis beim Bauen und Hinweise für Grundstücke mit Sammelgrube.',
+      'Abfluss, WC oder Kanal verstopft in Schwabach? 24 h erreichbar. Dazu: Bäder im Altbau, hartes Wasser und die Leitungsprüfung alle 20 Jahre.',
     intro: pt(
       p(
         'Schwabach liegt südlich von Nürnberg und ist seit 1972 kreisfreie Stadt. Bekannt als Goldschlägerstadt, verbindet sie eine historische Innenstadt rund um den Marktplatz mit insgesamt 15 Stadtteilen, von dicht bebauten Wohngebieten bis zu Ortsteilen mit dörflichem Charakter. Entsprechend unterschiedlich sind die Abwassersituationen, auf die man bei einer Rohrreinigung in Schwabach trifft.',
@@ -246,7 +254,11 @@ const corePages: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['rohrreinigung', 'kanalreinigung', 'kanalinspektion'],
-    postSlugs: ['wann-ist-eine-kanalinspektion-sinnvoll'],
+    postSlugs: [
+      'dichtheitspruefung-abwasserleitung-fristen-nuernberg',
+      'wann-ist-eine-kanalinspektion-sinnvoll',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -262,9 +274,9 @@ const corePages: LandingPageSeed[] = [
   {
     citySlug: 'zirndorf',
     h1: 'Rohrreinigung Zirndorf',
-    seoTitle: 'Rohrreinigung Zirndorf – Abfluss & Kanal',
+    seoTitle: 'Rohrreinigung Zirndorf – WC, Abfluss & Kanal, 24 h',
     metaDescription:
-      'Rohrreinigung in Zirndorf: Hilfe bei verstopftem Abfluss, Rückstauschutz für den Keller und wer für den öffentlichen Kanal zuständig ist.',
+      'WC, Dusche oder Kanal verstopft in Zirndorf? 24 h erreichbar. Dazu: Tipps bei hartem Wasser, Fristen für die Prüfung und der Blick in den Schacht.',
     intro: pt(
       p(
         'Zirndorf liegt im Landkreis Fürth, zwischen Fürth, Oberasbach und Stein, westlich von Nürnberg. Durch Leichendorf und die Kernstadt fließt die Bibert, die auf ihrem letzten Abschnitt die Grenze zu Oberasbach bildet. Zum Stadtgebiet gehören neben Zirndorf selbst Ortsteile wie Weiherhof, Weinzierlein, Leichendorf und Anwanden.',
@@ -311,7 +323,7 @@ const corePages: LandingPageSeed[] = [
           'Träger der Abwasserbeseitigung ist in Bayern die Gemeinde. Bei Fragen zum Kanal in Ihrer Straße oder zur Entwässerungssatzung ist deshalb die Stadtverwaltung Zirndorf die erste Anlaufstelle. Nach Angaben des BayernPortals betreut die Stadtentwässerung Fürth neben dem Fürther Stadtgebiet auch Nachbargemeinden, darunter Zirndorf.',
         ),
         p(
-          'Für alle Leitungen auf Ihrem eigenen Grundstück – vom Kellerablauf bis zum Anschluss an den öffentlichen Kanal, soweit die Satzung ihn dem Grundstück zuordnet – sind Sie als Eigentümer verantwortlich. Genau dort setzen Rohrreinigung und Inspektion an. Halten Sie bei einer Anfrage nach Möglichkeit bereit, ob es auf Ihrem Grundstück einen Kontrollschacht gibt und wo er liegt.',
+          'Für alle Leitungen auf Ihrem Grundstück und für den Anschluss bis zum Hauptkanal in der Straße sind Sie als Eigentümer verantwortlich. Laut Satzung gehören die Grundstücksanschlüsse in Zirndorf nicht zur städtischen Anlage. Genau dort setzen Rohrreinigung und Inspektion an. Halten Sie bei einer Anfrage nach Möglichkeit bereit, ob es auf Ihrem Grundstück einen Kontrollschacht gibt und wo er liegt.',
         ),
       ),
     ],
@@ -330,7 +342,11 @@ const corePages: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['kanalinspektion', 'kanalreinigung', 'rohrreinigung'],
-    postSlugs: ['rohrverstopfung-haeufige-ursachen-und-vorbeugung'],
+    postSlugs: [
+      'dichtheitspruefung-abwasserleitung-fristen-nuernberg',
+      'abfluss-verstopft-was-koennen-sie-selbst-tun',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [

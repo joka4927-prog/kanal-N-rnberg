@@ -5,6 +5,7 @@ import { validateLeadForm } from '../src/features/leads/validate'
 import { tableOfContents } from '../src/lib/headings'
 import { layoutMap } from '../src/lib/mapLayout'
 import { autoCleanPosition, cleaningStatus, LAB_FREE_FROM, waterState, type DrainSection } from '../src/lib/pipes'
+import { railState } from '../src/lib/rail'
 
 describe('lead form validation (client)', () => {
   const valid = {
@@ -246,5 +247,26 @@ describe('interactive pipe drawings', () => {
     expect(autoCleanPosition(34, 1000, 1000)).toBe(100)
     expect(autoCleanPosition(34, 5000, 1000)).toBe(100)
     expect(autoCleanPosition(34, 1, 0)).toBe(100)
+  })
+})
+
+describe('row of cards with arrows', () => {
+  it('knows where the arrows end', () => {
+    expect(railState(0, 800, 2000)).toEqual({ scrollable: true, atStart: true, atEnd: false })
+    expect(railState(600, 800, 2000)).toEqual({ scrollable: true, atStart: false, atEnd: false })
+    expect(railState(1200, 800, 2000)).toEqual({ scrollable: true, atStart: false, atEnd: true })
+  })
+
+  it('accepts fractional positions at both ends', () => {
+    expect(railState(2, 800, 2000).atStart).toBe(true)
+    expect(railState(3, 800, 2000).atStart).toBe(false)
+    expect(railState(1198, 800, 2000).atEnd).toBe(true)
+    expect(railState(1197, 800, 2000).atEnd).toBe(false)
+  })
+
+  it('needs no arrows when everything fits', () => {
+    expect(railState(0, 800, 800)).toEqual({ scrollable: false, atStart: true, atEnd: true })
+    expect(railState(0, 800, 802).scrollable).toBe(false)
+    expect(railState(0, 800, 803).scrollable).toBe(true)
   })
 })

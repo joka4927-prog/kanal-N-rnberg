@@ -1,11 +1,12 @@
 import { callout, faq, p, section, ul, type Block } from './pt'
+import { rohrerneuerung } from './service-rohrerneuerung'
 
 export interface ServiceSeed {
   slug: string
   title: string
   shortTitle: string
   summary: string
-  icon: 'pipe' | 'drain' | 'sewer' | 'camera' | 'toilet' | 'alert'
+  icon: 'pipe' | 'drain' | 'sewer' | 'camera' | 'toilet' | 'alert' | 'wrench'
   heroTitle: string
   heroIntro: string
   symptoms: string[]
@@ -41,7 +42,7 @@ export const services: ServiceSeed[] = [
       section(
         'Welche Verfahren bei der Rohrreinigung eingesetzt werden',
         p(
-          'Für die Reinigung von Hausleitungen gibt es drei bewährte mechanische Verfahren. Welches davon passt, hängt vom Durchmesser der Leitung, vom Rohrmaterial und von der Art der Ablagerung ab. Eine seriöse Fachkraft erklärt vor Beginn, womit sie arbeiten möchte und warum.',
+          'Für die Reinigung von Hausleitungen gibt es drei bewährte mechanische Verfahren. Welches davon passt, hängt vom Durchmesser der Leitung, vom Rohrmaterial und von der Art der Ablagerung ab. Wir erklären Ihnen vor Beginn, womit wir arbeiten und warum.',
         ),
         ul([
           '**Rohrreinigungsspirale:** Eine rotierende Stahlspirale löst Pfropfen aus Haaren, Seifenresten oder Papier. Sie eignet sich für kleinere Leitungen in Küche und Bad.',
@@ -419,16 +420,20 @@ export const services: ServiceSeed[] = [
           'Rufen Sie im Notfall an, statt das Rückrufformular zu nutzen. Sie erreichen uns Tag und Nacht unter der Telefonnummer auf dieser Seite. Nennen Sie die genaue Adresse, wo das Wasser austritt und seit wann, und ob Strom oder bewohnte Räume betroffen sind. In einem Mehrfamilienhaus ist außerdem wichtig, ob weitere Wohnungen betroffen sind und wer den Keller aufschließen kann.',
         ),
         p(
-          'Anfahrtszeiten und Pauschalen nennen wir hier nicht, weil beides vom Ort und vom Schaden abhängt. Lassen Sie sich am Telefon erklären, wie sich die Kosten aus Anfahrt, Arbeitszeit und möglichen Zuschlägen zusammensetzen, bevor Sie den Einsatz beauftragen.',
+          'Anfahrtszeiten und Pauschalen nennen wir hier nicht, weil beides vom Ort und vom Schaden abhängt. Am Telefon erklären wir Ihnen, wie sich die Kosten aus Anfahrt, Arbeitszeit und möglichen Zuschlägen zusammensetzen, bevor Sie den Einsatz beauftragen.',
         ),
       ),
       section(
-        'Woran Sie unseriöse Notdienst-Angebote erkennen',
+        'Was unser Notdienst für Sie erledigt',
+        p('Zuerst muss das Wasser wieder abfließen. Was wir dafür tun, hängt davon ab, wo es sich staut:'),
+        ul([
+          '**Die Toilette läuft über:** Wir beseitigen die [WC-Verstopfung](intern:service/wc-verstopfung) und schauen, ob die Leitung dahinter frei ist.',
+          '**Mehrere Abläufe stehen still:** Bei der [Rohrreinigung](intern:service/rohrreinigung) arbeiten wir uns mit Spirale oder Hochdruck bis zum Hindernis vor, auch in der Fallleitung eines Mehrfamilienhauses.',
+          '**Abwasser kommt im Keller hoch:** Sitzt die Verstopfung in Ihrer Grundleitung, machen wir sie mit der [Kanalreinigung](intern:service/kanalreinigung) wieder durchgängig.',
+          '**Der Straßenkanal ist voll:** Dann hilft eine Reinigung im Haus nicht. Wir sagen Ihnen das offen und besprechen, wie Sie den Keller so lange schützen.',
+        ]),
         p(
-          'Verbraucherzentralen warnen regelmäßig vor Rohrreinigungsfirmen, die mit vermeintlich lokalen Telefonnummern werben und vor Ort überhöhte Preise verlangen. Achten Sie auf ein Impressum mit vollständiger Anschrift, lassen Sie sich die Kosten vor Beginn nennen und unterschreiben Sie keine Blanko-Aufträge.',
-        ),
-        p(
-          'Bezahlen Sie möglichst nicht in bar an der Haustür, sondern auf Rechnung. Eine seriöse Firma erklärt, welche Arbeiten nötig sind, und beginnt erst nach Ihrer Zustimmung. Handwerksbetriebe sind in der Handwerksrolle eingetragen; die zuständige Handwerkskammer kann Auskunft geben, ob ein Betrieb dort geführt wird.',
+          'Vor Beginn erfahren Sie, welche Arbeiten nötig sind und wie wir abrechnen. Wir legen erst los, wenn Sie zustimmen. Auf der Rechnung stehen die Arbeiten einzeln, das hilft Ihnen auch bei der Versicherung. Ist die Ursache danach noch unklar, zeigt eine [Kanalinspektion](intern:service/kanalinspektion), ob im Rohr ein Schaden steckt.',
         ),
       ),
     ],
@@ -454,4 +459,5 @@ export const services: ServiceSeed[] = [
       'Notdienst für Nürnberg und Umgebung, 24 Stunden erreichbar: Hilfe bei Rückstau oder überlaufender Toilette, dazu Sofortmaßnahmen.',
     status: 'in_review',
   },
+  rohrerneuerung,
 ]

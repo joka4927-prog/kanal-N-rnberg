@@ -1,4 +1,5 @@
 import { faq, key, type Block } from './pt'
+import { townAdditions } from './townResearch'
 
 /**
  * Business identity stays EMPTY on purpose: brand, legal name, phone, e-mail,
@@ -37,6 +38,7 @@ export const FEATURED_CITY_SLUGS = [
 ]
 
 export function homePage(featuredPostIds: string[], featuredCityIds: string[] = []) {
+  const local = townAdditions('nuernberg')
   return {
     _id: 'homePage',
     _type: 'homePage',
@@ -70,9 +72,9 @@ export function homePage(featuredPostIds: string[], featuredCityIds: string[] = 
       },
     ],
     reviewsHeading: 'Was Kundinnen und Kunden aus Nürnberg sagen',
-    seoTitle: 'Rohrreinigung Nürnberg – Abfluss, Kanal & Kamera',
+    seoTitle: 'Rohrreinigung Nürnberg – 24-h-Notdienst, Abfluss & Kanal',
     metaDescription:
-      'Rohrreinigung in Nürnberg und Umgebung: Hilfe bei verstopften Rohren, Abflüssen und Kanälen, Kamerainspektion und klare Absprachen.',
+      'Abfluss, WC oder Kanal verstopft in Nürnberg? Wir helfen mit Spirale, Hochdruck und Kamera, 24 h erreichbar. Kosten besprechen wir vorab.',
     heroEyebrow: 'Rohr- und Kanalreinigung im Großraum Nürnberg',
     heroTitle: 'Rohrreinigung in Nürnberg und Umgebung',
     heroIntro:
@@ -173,7 +175,9 @@ export function homePage(featuredPostIds: string[], featuredCityIds: string[] = 
         'Welche Informationen sollte ich vor dem Anruf bereithalten?',
         'Hilfreich sind die Adresse des Einsatzortes, welche Abläufe betroffen sind, seit wann das Problem besteht, ob bereits Wasser ausgetreten ist und ob Sie chemische Reiniger verwendet haben. Wenn bekannt, auch die Lage von Revisionsöffnungen oder einem Kontrollschacht.',
       ),
+      ...(local?.faqs ?? []),
     ],
+    localSections: [...(local?.problems ?? []), ...(local?.history ?? [])],
     contactHeading: 'Rückruf anfordern',
     contactIntro:
       'Beschreiben Sie kurz Ihr Anliegen und Ihren Einsatzort. Wir melden uns mit einer Einschätzung und klären, ob und wann eine Hilfe möglich ist.',

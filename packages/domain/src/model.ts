@@ -305,6 +305,8 @@ export interface HomePage {
   featuredPostIds: string[]
   /** Surrounding places previewed on the homepage ("Nürnberg und Umgebung"), editorial order. */
   featuredCityIds: string[]
+  /** Local sections about Nürnberg (sewer network, typical problems), like the sections of a town page. */
+  localSections: ContentSection[]
   faqHeading: string
   faqs: FaqItem[]
   contactHeading: string

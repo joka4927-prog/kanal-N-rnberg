@@ -1,7 +1,6 @@
 ---
 import { breadcrumbJsonLd, breadcrumbs, paths } from '@nsp/domain'
 import BlogCard from '../../features/blog/BlogCard.astro'
-import PipeView from '../../components/pipes/PipeView.astro'
 import PageHero from '../../components/sections/PageHero.astro'
 import { getSite } from '../../infrastructure/content'
 import BaseLayout from '../../layouts/BaseLayout.astro'
@@ -31,9 +30,7 @@ const categories = site.content.categories.filter((c) => usedCategories.has(c.id
     crumbs={crumbs}
     title="Ratgeber rund um Abfluss, Rohr und Kanal"
     lead="Was Sie bei einer Verstopfung selbst tun können, wann Fachleute nötig sind und wie Sie Problemen vorbeugen."
-  >
-    <PipeView slot="lens" />
-  </PageHero>
+  />
 
   <section class="py-12 sm:py-16" aria-label="Beiträge">
     <div class="container-page">

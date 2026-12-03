@@ -13,7 +13,7 @@ export const landingPagesEast: LandingPageSeed[] = [
     h1: 'Rohrreinigung Lauf an der Pegnitz',
     seoTitle: 'Rohrreinigung Lauf an der Pegnitz – Kanal & Dichtheit',
     metaDescription:
-      'Rohrreinigung in Lauf an der Pegnitz: was der städtische Dichtheitsnachweis verlangt, wie eine Kamerabefahrung hilft und wo Ihre Leitung endet.',
+      'Abfluss verstopft oder Dichtheitsnachweis fällig in Lauf an der Pegnitz? Reinigung und Kamera, 24 h erreichbar. So lesen Sie den Befund.',
     intro: pt(
       p(
         'Lauf an der Pegnitz ist Sitz des Landratsamts Nürnberger Land. Die Pegnitz durchfließt die Stadt von Ost nach West, und auf einer Insel im Fluss steht das Wenzelschloss. Zum Stadtgebiet gehören neben der Kernstadt zahlreiche Ortsteile, etwa Bullach oder Simmelberg. Das öffentliche Kanalnetz betreibt die Stadt selbst.',
@@ -65,7 +65,11 @@ export const landingPagesEast: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['kanalinspektion', 'kanalreinigung', 'rohrreinigung'],
-    postSlugs: ['wann-ist-eine-kanalinspektion-sinnvoll'],
+    postSlugs: [
+      'dichtheitspruefung-abwasserleitung-fristen-nuernberg',
+      'wurzeln-im-abwasserrohr',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -83,9 +87,9 @@ export const landingPagesEast: LandingPageSeed[] = [
   {
     citySlug: 'roethenbach-an-der-pegnitz',
     h1: 'Rohrreinigung Röthenbach an der Pegnitz',
-    seoTitle: 'Rohrreinigung Röthenbach an der Pegnitz',
+    seoTitle: 'Rohrreinigung Röthenbach an der Pegnitz – Notdienst',
     metaDescription:
-      'Rohrreinigung Röthenbach an der Pegnitz: wem der Anschlusskanal gehört und wer bei der Stadt für Kanal und Kläranlage zuständig ist.',
+      'Abfluss oder Fallrohr verstopft in Röthenbach an der Pegnitz? 24 h erreichbar. So finden Sie heraus, ob Wohnung, Haus oder Kanal betroffen ist.',
     intro: pt(
       p(
         'Röthenbach an der Pegnitz liegt am linken Ufer der Pegnitz zwischen Nürnberg und Lauf. Die Stadt ist stark von Industrie geprägt, deren Anfänge auf die Fabrik von Conrad Conradty im 19. Jahrhundert zurückgehen; die zwischen 1892 und 1914 gebaute Conradty-Siedlung gilt als Denkmal der Industriegeschichte. Zum Stadtgebiet gehören außerdem Ortsteile wie Haimendorf, Renzenhof, Rockenbrunn und Moritzberg.',
@@ -137,7 +141,11 @@ export const landingPagesEast: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['kanalreinigung', 'kanalinspektion', 'rohrreinigung'],
-    postSlugs: ['rohrverstopfung-haeufige-ursachen-und-vorbeugung'],
+    postSlugs: [
+      'rohrreinigung-wer-zahlt-mieter-oder-vermieter',
+      'abfluss-gluckert-oder-stinkt',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -154,9 +162,9 @@ export const landingPagesEast: LandingPageSeed[] = [
   {
     citySlug: 'altdorf-bei-nuernberg',
     h1: 'Rohrreinigung Altdorf bei Nürnberg',
-    seoTitle: 'Rohrreinigung Altdorf bei Nürnberg – Kanalanschluss',
+    seoTitle: 'Rohrreinigung Altdorf bei Nürnberg – 24-h-Notdienst',
     metaDescription:
-      'Rohrreinigung in Altdorf bei Nürnberg: Stadt oder Zweckverband, Regeln für den Kanalanschluss und wann eine Kamerabefahrung nötig wird.',
+      'Abfluss verstopft in Altdorf bei Nürnberg? 24 h erreichbar. Regen oder Verstopfung? So erkennen Sie den Unterschied. Mit Notfallnummer.',
     intro: pt(
       p(
         'Altdorf bei Nürnberg liegt rund 25 Kilometer südöstlich von Nürnberg im Landkreis Nürnberger Land. Geprägt hat die Stadt ihre Vergangenheit als Hochschulort: Ab 1575 bestand hier eine Hohe Schule, die später Universitätsrang erhielt und 1809 aufgelöst wurde. Am Marktplatz stehen bis heute zwei Stadttore, und zur Stadt gehören 25 Gemeindeteile, darunter Rasch, Ludersheim, Eismannsberg und Grünsberg.',
@@ -208,7 +216,11 @@ export const landingPagesEast: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['kanalinspektion', 'rohrreinigung', 'kanalreinigung'],
-    postSlugs: ['wann-ist-eine-kanalinspektion-sinnvoll'],
+    postSlugs: [
+      'wasser-kommt-aus-dem-abfluss-hoch-rueckstau',
+      'serioese-rohrreinigung-in-der-naehe-finden',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -225,9 +237,9 @@ export const landingPagesEast: LandingPageSeed[] = [
   {
     citySlug: 'feucht',
     h1: 'Rohrreinigung Feucht',
-    seoTitle: 'Rohrreinigung Feucht – Kanalanschluss & Keller',
+    seoTitle: 'Rohrreinigung Feucht – Abfluss, WC & Kanal, 24 h',
     metaDescription:
-      'Rohrreinigung in Feucht: wem Anschlusskanal und Kanalanstich gehören, was der Markt saniert und welche Kellerumbauten genehmigt werden.',
+      'Abfluss oder WC verstopft in Feucht? 24 h erreichbar. Dazu: Rückstau bei Kanalsanierung, Störungsnummern und wer in der Mietwohnung zahlt.',
     intro: pt(
       p(
         'Der Markt Feucht grenzt direkt an den südöstlichen Stadtrand von Nürnberg und ist rundum vom Reichswald umgeben. Durch den Ort fließt der Gauchsbach, am westlichen Rand verläuft die A9. Zum Gemeindegebiet gehören neben Feucht selbst Moosbach, Weiherhaus, Hahnhof und die Gauchsmühle.',
@@ -279,7 +291,11 @@ export const landingPagesEast: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['rohrreinigung', 'kanalinspektion', 'abflussreinigung'],
-    postSlugs: ['abfluss-verstopft-was-koennen-sie-selbst-tun'],
+    postSlugs: [
+      'rohrreinigung-wer-zahlt-mieter-oder-vermieter',
+      'abfluss-verstopft-was-koennen-sie-selbst-tun',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -297,9 +313,9 @@ export const landingPagesEast: LandingPageSeed[] = [
   {
     citySlug: 'hersbruck',
     h1: 'Rohrreinigung Hersbruck',
-    seoTitle: 'Rohrreinigung Hersbruck – Rückstau & Kanal',
+    seoTitle: 'Rohrreinigung Hersbruck – 24-h-Notdienst & Kanal',
     metaDescription:
-      'Rohrreinigung in Hersbruck: Keller und Abläufe gegen Rückstau sichern, was die Stadtwerke genehmigen und welche Rolle die Pegnitz spielt.',
+      'Abfluss oder Kanal verstopft in Hersbruck? 24 h erreichbar. Dazu: Grundwasser im Schacht, Ratten am Abfluss, Kontakt der Stadtwerke.',
     intro: pt(
       p(
         'Hersbruck liegt an der Pegnitz im Osten des Landkreises Nürnberger Land. Den Kern bildet die Altstadt mit dem Rathaus und drei historischen Tortürmen – Nürnberger Tor, Spitaltor und Wassertor. Zur Stadt gehören außerdem Ortsteile wie Altensittenbach, wo der Sittenbach in die Pegnitz mündet, Ellenbach, Kühnhofen und Großviehberg.',
@@ -357,7 +373,7 @@ export const landingPagesEast: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['rohrreinigung', 'kanalinspektion', 'kanalreinigung'],
-    postSlugs: ['rohrverstopfung-haeufige-ursachen-und-vorbeugung'],
+    postSlugs: ['wurzeln-im-abwasserrohr', 'wasser-kommt-aus-dem-abfluss-hoch-rueckstau', 'was-kostet-eine-professionelle-rohrreinigung'],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -374,9 +390,9 @@ export const landingPagesEast: LandingPageSeed[] = [
   {
     citySlug: 'amberg',
     h1: 'Rohrreinigung Amberg',
-    seoTitle: 'Rohrreinigung Amberg – Kanal, Regenwasser & Abfluss',
+    seoTitle: 'Rohrreinigung Amberg – 24-h-Notdienst & Kanalreinigung',
     metaDescription:
-      'Rohrreinigung in Amberg: wer Kanal und Kläranlage betreibt, wie Regenwasser von Dach und Hof zählt und welche Prüfpflicht für Eigentümer gilt.',
+      'Abfluss oder Kanal verstopft in Amberg? 24 h erreichbar. Dazu: alte Kanäle in der Altstadt, Fett statt Kalk und wen Sie bei der Stadt anrufen.',
     intro: pt(
       p(
         'Amberg ist kreisfreie Stadt in der Oberpfalz und liegt an der Vils, rund 55 Kilometer östlich von Nürnberg. Die Altstadt ist von einer weitgehend erhaltenen Ringmauer umgeben; über die Vils führt die Stadtbrille, ein Torbau, dessen Bögen sich im Wasser zu zwei Kreisen ergänzen. Zum Stadtgebiet gehören 23 Gemeindeteile, darunter Raigering, Gailoh, Karmensölden und Oberammersricht.',
@@ -428,7 +444,11 @@ export const landingPagesEast: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['abflussreinigung', 'kanalreinigung', 'rohrreinigung'],
-    postSlugs: ['rohrverstopfung-haeufige-ursachen-und-vorbeugung'],
+    postSlugs: [
+      'rohrverstopfung-haeufige-ursachen-und-vorbeugung',
+      'dichtheitspruefung-abwasserleitung-fristen-nuernberg',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [

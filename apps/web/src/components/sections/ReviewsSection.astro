@@ -1,9 +1,12 @@
 ---
 import { formatGermanDate, initials, summarizeReviews, type ReviewCustomerType, type SiteModel } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
+import SectionHeading from '../ui/SectionHeading.astro'
+import Stars from '../ui/Stars.astro'
 
 /**
- * Customer reviews ("Was Kundinnen und Kunden aus Nürnberg sagen").
+ * Customer reviews ("Was Kundinnen und Kunden aus Nürnberg sagen"): plain cards in one
+ * row (owner: keep it simple). Without JavaScript the row scrolls; the arrows are an extra.
  *
  * - Production: only real reviews from the CMS (verified + consented, see
  *   domain/reviews.ts); the summary is calculated from them. Without reviews the
@@ -17,10 +20,8 @@ import Icon from '../ui/Icon.astro'
 interface Props {
   site: SiteModel
   heading?: string
-  /** Number of reviews shown before "Weitere Bewertungen anzeigen". */
-  initial?: number
 }
-const { site, heading, initial = 6 } = Astro.props
+const { site, heading } = Astro.props
 
 interface CardView {
   id: string
@@ -103,116 +104,128 @@ const summary = isExample
   : summarizeReviews(site.reviews)
 const title = heading || site.content.home.reviewsHeading || 'Was Kundinnen und Kunden aus Nürnberg sagen'
 const decimal = new Intl.NumberFormat('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
-const stars = (value: number) => Array.from({ length: 5 }, (_, i) => (value >= i + 0.75 ? 'full' : value >= i + 0.25 ? 'half' : 'empty'))
 ---
 
 {cards.length > 0 && summary.average !== undefined && (
   <section class="py-16 sm:py-24" aria-labelledby="reviews-heading" data-reviews data-reviews-example={isExample ? '' : undefined}>
     <div class="container-page">
-      <h2 id="reviews-heading" class="text-[1.9rem] sm:text-[2.35rem]" data-reveal>
-        {title}
-      </h2>
-
-      <div class="mt-8 grid gap-5 lg:grid-cols-[minmax(15rem,20rem)_1fr]">
-        <div class="flex flex-col justify-center rounded-2xl bg-teal px-8 py-10 text-white lg:py-16" data-reveal>
-          <p class="text-6xl leading-none font-semibold sm:text-7xl" style="font-stretch:87.5%">
-            {decimal.format(summary.average)}
-          </p>
-          <p class="mt-4 flex gap-1 text-orange" role="img" aria-label={`${decimal.format(summary.average)} von 5 Sternen`}>
-            {stars(summary.average).map((kind) => (
-              <svg viewBox="0 0 24 24" class="size-5" aria-hidden="true">
-                <path
-                  d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5-4.9-4.6 6.6-.8z"
-                  fill={kind === 'empty' ? 'none' : 'currentColor'}
-                  fill-opacity={kind === 'half' ? 0.5 : 1}
-                  stroke="currentColor"
-                  stroke-width="1.2"
-                />
-              </svg>
-            ))}
-          </p>
-          <p class="mt-3 flex items-center gap-2 text-sm font-medium text-white/90">
-            <span class="size-2 rounded-full bg-orange" aria-hidden="true" />
-            {isExample
-              ? `Beispiel · ${summary.count} Mustertexte`
-              : `${summary.count} ${summary.count === 1 ? 'geprüfte Kundenbewertung' : 'geprüfte Kundenbewertungen'}`}
+      <div class="flex flex-wrap items-end justify-between gap-x-10 gap-y-6">
+        <div>
+          <SectionHeading id="reviews-heading" eyebrow="Kundenstimmen" title={title} />
+          <p class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-muted">
+            <Stars value={summary.average} />
+            <strong class="font-semibold text-navy">{decimal.format(summary.average)} von 5 Sternen</strong>
+            <span>
+              {isExample
+                ? `Beispiel · ${summary.count} Mustertexte`
+                : `${summary.count} ${summary.count === 1 ? 'geprüfte Kundenbewertung' : 'geprüfte Kundenbewertungen'}`}
+            </span>
           </p>
         </div>
-
-        <div>
-          <ul class="grid gap-5 sm:grid-cols-2" data-reveal-group>
-            {cards.map((card, index) => (
-              <li hidden={index >= initial} data-review-extra={index >= initial ? '' : undefined}>
-                <figure class="card relative flex h-full flex-col p-6 transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-1 hover:border-teal hover:shadow-(--shadow-lift)">
-                  {isExample && (
-                    <span class="absolute top-4 right-4 rounded-full bg-warn-bg px-2 py-0.5 text-[0.7rem] font-semibold text-warn">
-                      Beispiel
-                    </span>
-                  )}
-                  <svg viewBox="0 0 24 24" class="size-7 text-teal/45" aria-hidden="true">
-                    <path
-                      d="M4 18v-5.5C4 8.4 6.2 6 10 5.5V8c-2 .5-3 1.8-3 4h3v6zm10 0v-5.5c0-4.1 2.2-6.5 6-7V8c-2 .5-3 1.8-3 4h3v6z"
-                      fill="currentColor"
-                    />
-                  </svg>
-                  <blockquote class="mt-3 flex-1 text-[0.98rem] leading-relaxed text-ink">
-                    <p>{card.text}</p>
-                  </blockquote>
-                  <figcaption class="mt-6 flex items-center gap-3">
-                    <span
-                      class="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-teal text-sm font-semibold text-white"
-                      aria-hidden="true"
-                    >
-                      {initials(card.authorName)}
-                    </span>
-                    <span class="min-w-0 text-sm">
-                      <span class="block font-semibold text-navy">{card.authorName}</span>
-                      <span class="block text-muted">{card.meta}</span>
-                    </span>
-                    <span class="sr-only">
-                      {card.rating} von 5 Sternen{card.date ? `, ${formatGermanDate(card.date)}` : ''}
-                    </span>
-                  </figcaption>
-                  {card.sourceLink && (
-                    <a href={card.sourceLink.href} rel="noopener noreferrer" class="mt-3 text-xs">
-                      {card.sourceLink.label}
-                    </a>
-                  )}
-                </figure>
-              </li>
-            ))}
-          </ul>
-          {cards.length > initial && (
-            <button type="button" class="btn btn-secondary mt-6" data-reviews-more>
-              Weitere Bewertungen anzeigen ({cards.length - initial})
+        <div class="flex gap-2 [&[hidden]]:hidden" data-reviews-controls hidden>
+          {[
+            { step: -1, label: 'Vorherige Bewertung', icon: 'rotate-180' },
+            { step: 1, label: 'Nächste Bewertung', icon: '' },
+          ].map((control) => (
+            <button
+              type="button"
+              class="inline-flex size-11 cursor-pointer items-center justify-center rounded-full border border-line-strong bg-surface text-navy transition-colors hover:border-teal hover:text-teal-700 aria-disabled:cursor-default aria-disabled:opacity-40"
+              data-reviews-step={control.step}
+            >
+              <Icon name="arrow-right" class={`size-5 ${control.icon}`} />
+              <span class="sr-only">{control.label}</span>
             </button>
-          )}
-          {!isExample && (
-            <p class="mt-6 flex gap-2 text-sm text-muted">
-              <Icon name="shield" class="mt-0.5 size-4 shrink-0 text-teal" />
-              Hinweis zur Echtheit: Hier erscheinen nur Bewertungen, die einem tatsächlich ausgeführten Auftrag zugeordnet wurden und deren
-              Verfasser der Veröffentlichung zugestimmt haben. Der Durchschnitt wird aus den angezeigten Bewertungen berechnet.
-            </p>
-          )}
+          ))}
         </div>
       </div>
+
+      <div
+        class="-mx-5 mt-8 snap-x snap-mandatory scroll-px-5 overflow-x-auto px-5 [scrollbar-width:none] sm:mx-0 sm:scroll-px-0 sm:px-0"
+        role="region"
+        aria-label="Kundenbewertungen, seitlich verschiebbar"
+        tabindex="0"
+        data-reviews-rail
+      >
+        <ul class="flex gap-5">
+          {cards.map((card) => (
+            <li class="w-[88%] shrink-0 snap-start sm:w-[calc((100%-1.25rem)/2)] lg:w-[calc((100%-2.5rem)/3)]">
+              <figure class="card flex h-full flex-col p-6">
+                <div class="flex items-center justify-between gap-3">
+                  <Stars value={card.rating} starClass="size-[1.15rem]" />
+                  {isExample && <span class="rounded-full bg-warn-bg px-2 py-0.5 text-[0.7rem] font-semibold text-warn">Beispiel</span>}
+                </div>
+                <blockquote class="mt-4 flex-1 leading-relaxed text-ink">
+                  <p>{card.text}</p>
+                </blockquote>
+                <figcaption class="mt-6 flex items-center gap-3 text-sm leading-snug">
+                  <span
+                    class="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-teal-50 font-semibold text-teal-700"
+                    aria-hidden="true"
+                  >
+                    {initials(card.authorName)}
+                  </span>
+                  <span class="min-w-0">
+                    <span class="block font-semibold text-navy">{card.authorName}</span> <span class="block text-muted">{card.meta}</span>{' '}
+                    {card.date && <span class="block text-muted">{formatGermanDate(card.date)}</span>}
+                  </span>
+                </figcaption>
+                {card.sourceLink && (
+                  <a href={card.sourceLink.href} rel="noopener noreferrer" class="mt-3 text-sm">
+                    {card.sourceLink.label}
+                  </a>
+                )}
+              </figure>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      {!isExample && (
+        <p class="mt-6 flex max-w-4xl gap-2 text-sm text-muted">
+          <Icon name="shield" class="mt-0.5 size-4 shrink-0 text-teal" />
+          Hinweis zur Echtheit: Hier erscheinen nur Bewertungen, die einem tatsächlich ausgeführten Auftrag zugeordnet wurden und deren
+          Verfasser der Veröffentlichung zugestimmt haben. Der Durchschnitt wird aus den angezeigten Bewertungen berechnet.
+        </p>
+      )}
     </div>
   </section>
 )}
 
 <script>
-  document.querySelectorAll<HTMLButtonElement>('[data-reviews-more]').forEach((button) => {
-    button.addEventListener('click', () => {
-      const section = button.closest('[data-reviews]')
-      const extras = Array.from(section?.querySelectorAll<HTMLElement>('[data-review-extra]') ?? [])
-      extras.forEach((el) => {
-        el.hidden = false
-        el.classList.add('is-revealed')
+  import { railState } from '../../lib/rail'
+
+  document.querySelectorAll<HTMLElement>('[data-reviews]').forEach((section) => {
+    const rail = section.querySelector<HTMLElement>('[data-reviews-rail]')
+    const controls = section.querySelector<HTMLElement>('[data-reviews-controls]')
+    if (!rail || !controls) return
+    const buttons = Array.from(controls.querySelectorAll<HTMLButtonElement>('[data-reviews-step]'))
+    const items = rail.querySelectorAll<HTMLElement>('li')
+
+    let ticking = false
+    const update = () => {
+      ticking = false
+      const state = railState(rail.scrollLeft, rail.clientWidth, rail.scrollWidth)
+      controls.hidden = !state.scrollable
+      for (const button of buttons) {
+        // aria-disabled keeps the keyboard focus on the button at the end of the row
+        const end = button.dataset.reviewsStep === '1' ? state.atEnd : state.atStart
+        button.setAttribute('aria-disabled', String(end))
+      }
+    }
+    const schedule = () => {
+      if (ticking) return
+      ticking = true
+      requestAnimationFrame(update)
+    }
+    rail.addEventListener('scroll', schedule, { passive: true })
+    new ResizeObserver(schedule).observe(rail)
+
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        const step = items.length > 1 ? items[1]!.offsetLeft - items[0]!.offsetLeft : rail.clientWidth
+        const smooth = window.matchMedia('(prefers-reduced-motion: no-preference)').matches
+        rail.scrollBy({ left: Number(button.dataset.reviewsStep) * step, behavior: smooth ? 'smooth' : 'auto' })
       })
-      button.remove()
-      const first = extras[0]?.querySelector<HTMLElement>('blockquote')
-      first?.setAttribute('tabindex', '-1')
-      first?.focus()
-    })
+    }
   })
 </script>

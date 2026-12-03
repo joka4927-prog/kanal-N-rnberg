@@ -13,8 +13,8 @@ export const photoCredit = (photo: CityPhotoSeed) => `Foto: ${photo.author} · L
 
 async function download(photo: CityPhotoSeed): Promise<{ data: Buffer; filename: string }> {
   const filename = decodeURIComponent(photo.file.split('/wiki/File:')[1] ?? photo.imageUrl.split('/').pop()!)
-  // A 2000 px rendition is plenty for cards and social previews and keeps uploads small.
-  const url = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(filename)}?width=2000`
+  // 1920 px is plenty for cards and social previews; Wikimedia limits requests for non-standard sizes.
+  const url = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(filename)}?width=1920`
   for (let attempt = 1; attempt <= 4; attempt++) {
     const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } })
     if (res.ok) return { data: Buffer.from(await res.arrayBuffer()), filename }
@@ -22,6 +22,34 @@ async function download(photo: CityPhotoSeed): Promise<{ data: Buffer; filename:
     await pause(5000 * attempt)
   }
   throw new Error(`${filename}: download failed`)
+}
+
+/** Uploads a Commons photo once and returns the credited image value for a document field. */
+export async function uploadPhoto(
+  client: SanityClient,
+  photo: CityPhotoSeed,
+  attempt = 1,
+): Promise<{ _type: string; asset: { _type: string; _ref: string }; alt: string; credit: string; rightsConfirmed: boolean }> {
+  let asset: { _id: string }
+  try {
+    const { data, filename } = await download(photo)
+    asset = await client.assets.upload('image', data, {
+      filename,
+      source: { name: 'wikimedia-commons', id: filename, url: photo.file },
+    })
+  } catch (error) {
+    // dropped connections are common with many large files
+    if (attempt >= 4) throw error
+    await pause(4000 * attempt)
+    return uploadPhoto(client, photo, attempt + 1)
+  }
+  return {
+    _type: 'imageWithRights',
+    asset: { _type: 'reference', _ref: asset._id },
+    alt: photo.alt,
+    credit: photoCredit(photo),
+    rightsConfirmed: true,
+  }
 }
 
 export async function importCityMedia(
@@ -51,22 +79,9 @@ export async function importCityMedia(
       populations++
     }
     if (entry.photo && state.pageId && (!state.hasImage || update)) {
-      const { data, filename } = await download(entry.photo)
-      const asset = await client.assets.upload('image', data, {
-        filename,
-        source: { name: 'wikimedia-commons', id: filename, url: entry.photo.file },
-      })
       await client
         .patch(state.pageId)
-        .set({
-          heroImage: {
-            _type: 'imageWithRights',
-            asset: { _type: 'reference', _ref: asset._id },
-            alt: entry.photo.alt,
-            credit: photoCredit(entry.photo),
-            rightsConfirmed: true,
-          },
-        })
+        .set({ heroImage: await uploadPhoto(client, entry.photo) })
         .commit()
       photos++
       await pause(1500)

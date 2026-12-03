@@ -12,7 +12,7 @@
  * - one blog post kept "in_review" → must NOT be routed
  * - the emergency service stays unconfirmed → /notdienst/ must NOT exist
  * - one CMS redirect (old URL scheme → city page) to prove the _redirects pipeline
- * - two clearly labelled TEST reviews: one verified + consented (shown), one unverified (must stay hidden)
+ * - clearly labelled TEST reviews: four verified + consented (shown, average 4,8), one unverified (must stay hidden)
  */
 
 type Doc = Record<string, unknown>
@@ -112,6 +112,21 @@ export function applyScenario(input: unknown): Snapshot {
       consentGiven: true,
       status: 'approved',
     },
+    ...[4, 5, 5].map((rating, index) => ({
+      id: `review-test-verified-${index + 2}`,
+      authorName: `Test ${'CDE'[index]}.`,
+      customerType: 'landlord',
+      locationLabel: null,
+      cityId: null,
+      rating,
+      text: `Weitere Testbewertung ${index + 2} für automatisierte Prüfungen – geprüft und mit Einwilligung.`,
+      date: `2026-11-1${index}`,
+      source: 'direct',
+      sourceUrl: null,
+      verified: true,
+      consentGiven: true,
+      status: 'approved',
+    })),
     {
       id: 'review-test-unverified',
       authorName: 'Test B.',

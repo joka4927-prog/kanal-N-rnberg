@@ -27,8 +27,10 @@ Not planned (scaled-content / doorway risk): pages per district, pages per servi
   - the town's Stadt-/Ortsteile;
   - questions people from that town actually ask.
 - **Service information first.** Local history, architecture or rivers only when they help someone with a drain problem (e.g. flood risk → backflow protection). A town page must be useful even without its keyword.
+- **Local research** (owner asked for it 2026-12-03): every town page and the homepage carry two researched sections – typical local drain problems (first) and the local sewer network (last) – plus three local questions. Data with one verbatim quote and URL per fact: `apps/studio/scripts/seed/townResearch.json`; visible sources below each section (text style „Quellenangabe“). Figures carry their date. Once a year re-check fault numbers, water hardness, inspection intervals and building dates. Keyword map, method and limits: `docs/seo/keyword-research.md`.
 - **Never change only the town name.** Copied pages with a swapped town name are what Google calls doorway/scaled content; in practice they are filtered out of results and do not rank.
 - Every local fact has a source in the page's `reviewNotes` (official sites first; Wikipedia marked „prüfen“). No source → leave it out.
+- **Helpful and positive:** texts use the search phrase, name the problem, present our service as the solution with a link, and show what happens next. No page, article or question warns about dishonest companies or tells readers to test or compare providers (owner, 2026-12-03; all existing passages were rewritten the same day).
 - German, Sie-form, plain. The place is named in H1, headings, cards and CTAs – no keyword stuffing (no repeated „Rohrreinigung {Ort}“ in body text, no lists of town names as text).
 
 ## Honesty (non-negotiable)
@@ -59,12 +61,14 @@ Not planned (scaled-content / doorway risk): pages per district, pages per servi
 - Separate `district` documents (kind: stadtteil / ortsteil / gemeindeteil / statistischer_bezirk). Statistical lists are labelled as statistical (names ≠ everyday neighbourhood names).
 - Shown as „Stadtteile im Detail“ (Nürnberg on the homepage, compact and searchable; each town on its page). Plain text, no district pages.
 
-## Design („Rohr“ theme, owner decision 2026-12-02)
+## Design (flat, modern, simple – owner decision 2026-12-03)
 
-- The pipe is the theme: steel pipes, flanges, flowing water, valves. Building blocks in `components/pipes/`, look in `styles/pipes.css`, rules in `lib/pipes.ts` (unit tested). Reuse them instead of adding new decoration.
-- Interactive parts: house cross-section (a blockage backs the water up), „Blick ins Rohr“ (pull spiral / jet / cutter through the pipe), service drawings (play on hover, on touch screens when in view). Drawings are schematic and labelled as such; methods match the service texts.
-- Water that runs endlessly needs the valve button (`<PipeDivider valve />`) on the same page: it is the pause control (WCAG 2.2.2). Everything must be complete without JavaScript and calm with `prefers-reduced-motion`.
-- No pipe or scroll indicator along the left edge (owner, 2026-12-02). Phones and tablets keep the thin water line under the header.
+- The owner rejected the metal look („i want something modern and simple“): no metal pipes between sections, no flange ring around photos, no valve wheels, no gauge. Page layout = clean edges, rounded cards (`rounded-2xl/3xl`), one accent colour, thin lines. Photos are plain rounded images.
+- Pipes appear only as flat explanatory drawings: house cross-section (a blockage backs the water up), „Blick ins Rohr“ (pull spiral / jet / cutter through the pipe), service drawings (play on hover, on touch screens when in view). Schematic and labelled as such; methods match the service texts. Fills: `components/pipes/PipeDefs.astro`, look: `styles/pipes.css`, rules: `lib/pipes.ts` (unit tested).
+- Motion that starts by itself ends within five seconds (WCAG 2.2.2), so no pause button is needed; it goes on only while the visitor points at or uses the drawing. Everything must be complete without JavaScript and calm with `prefers-reduced-motion`.
+- Reviews (`ReviewsSection`) stay simple: heading, rating in one line, plain white cards in one row with arrows. No pipes or gauge there (owner, 2026-12-03). All shown reviews are in the row (the average is calculated from them); example cards keep their „Beispiel“ label and stay preview-only.
+- Long local background on the homepage (`homePage.localSections`, `LocalStories`) = two cards with photo, opening paragraph and „Weiterlesen“. Do not make the homepage longer than necessary.
+- No pipe or scroll indicator along the left edge (owner, 2026-12-02). Phones and tablets keep the thin line under the header.
 - `ContactCard` (phone, request, address, e-mail on a schematic map) is the contact block for one place: town pages, homepage and Kontakt (Nürnberg).
 - Do not use `content-visibility` on page sections: it saves layout time but the „Rückruf anfordern“ jump then misses the form (measured 2026-12-02).
 
@@ -114,7 +118,10 @@ Only the **testing** rules of the owner's CRM workflow apply here – not its ar
 
 - Service area: the owner confirmed all 25 places on 2026-12-02 (`coverage = confirmed`, `indexingAllowed` on all 24 town pages). The service texts („Wir sind in … im Einsatz“) were rewritten the same day; they cover each municipality with all its Ortsteile and promise no prices, arrival times or branches.
 - Notdienst: the owner confirmed a 24-hour emergency service on 2026-12-02 (`emergencyServiceConfirmed`). The site promises 24-hour phone availability only – no arrival times, no prices. Link it through `emergencyLink()`.
-- Approvals: the owner approved the 6 service pages, 4 Ratgeber posts, „Über uns“ and „Kontakt“ on 2026-12-02. Still open: homepage, Impressum, Datenschutz. Town pages need at least one approved service (`services_missing`), so judge „ready for live“ with production rules, never in preview.
+- New content of 2026-12-03 waits for the owner's approval (`in_review`): all 24 town pages (new sections, titles, questions), the self-help article (new section „Nichts hilft“) and 6 new Ratgeber posts.
+- Service page „Abwasserrohre erneuern und verlegen“ (`abwasserrohre-erneuern`, `in_review`): approve only after the owner confirms the entry in the Handwerksrolle. Laying and repairing pipes belongs to the licensed Installateur trade; a pure „Rohr- und Kanalreiniger“ may only clean and inspect. Until then it is not offered in the request form and not linked from town pages.
+- Official Dichtheitsprüfungen: Nürnberg and Wendelstein expect proof of qualification (Güteschutz Kanalbau group I, VDRK, DWA-KI-Pass). The owner must say whether the business has it.
+- Approvals: the owner approved the 6 service pages, 4 Ratgeber posts, „Über uns“ and „Kontakt“ on 2026-12-02. Four of them were reworded on 2026-12-03 and are `in_review` again: the services Rohrreinigung and Notdienst, the cost article, „Über uns“. Still open: homepage, Impressum, Datenschutz. Town pages need at least one approved service (`services_missing`), so judge „ready for live“ with production rules, never in preview.
 - Business details for production (see Publishing rules).
 - Niederlassungen (branches): the owner sent 25 addresses on 2026-12-02; keep them exactly as sent. They are stored on `city` (`branchStreet`, `branchPostalCode`) with `branchConfirmed = false`. `ContactCard` shows them in preview without a note (owner decision); production shows „Im Einsatz in {Ort} …“ until the owner confirms, per town, that the address is the company's own office (`branchAddress()`). Never set `branchConfirmed` on their behalf.
 - Content review: town pages should lead with service information; flagged facts in `reviewNotes` (e.g. Wendelstein 10 vs 20 years, Lauf 20 vs 30 years).

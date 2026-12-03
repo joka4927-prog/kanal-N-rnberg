@@ -55,7 +55,7 @@ Checked against Google autocomplete (2026-12-02): people search „{Leistung} {O
 | Rohrreinigung Nürnberg Notdienst | `/notdienst/` | header, footer, town pages |
 | Rohrreinigung Kosten / Preise, Abfluss verstopft was tun | `/ratgeber/…/` | homepage, service, town and article pages |
 
-No page yet: „Dichtheitsprüfung (Kanal) Nürnberg“. Build it only if the owner offers the service.
+The full phrase map, including the articles from the keyword research of 2026-12-03, is in [keyword-research.md](keyword-research.md). „Dichtheitsprüfung“ is answered by an article with the deadlines per town; a service page follows only if the owner offers certified inspections.
 
 ## Validation
 

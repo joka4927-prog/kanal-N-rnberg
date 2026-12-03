@@ -15,28 +15,22 @@ const path = paths.areas()
 const crumbs = breadcrumbs(site, path)
 const directory = populationDirectory(site)
 const cities = directory.flatMap((g) => g.entries.map((e) => e.city))
-const pages = directory.flatMap((g) => g.entries).filter((e) => e.state === 'page').length
 const populationDates = [...new Set(cities.flatMap((c) => (c.population ? [c.population.asOf] : [])))]
 ---
 
 <BaseLayout
   site={site}
   path={path}
-  title="Einsatzgebiete rund um Nürnberg"
-  description="Rohrreinigung in Nürnberg und Umgebung: Übersicht der Orte mit eigener Seite, z. B. Fürth, Erlangen, Schwabach und Zirndorf – mit Hinweisen zur Verfügbarkeit."
+  title="Einsatzgebiete: alle Orte rund um Nürnberg mit Karte"
+  description="Unsere Einsatzgebiete für Rohr- und Kanalreinigung mit Karte und Suche: von Fürth, Erlangen und Schwabach bis Bamberg, Ansbach und Amberg."
   jsonLd={[breadcrumbJsonLd(crumbs, site.siteUrl, path)]}
 >
   <PageHero
     id="areas-title"
     crumbs={crumbs}
     title="Einsatzgebiete: Rohrreinigung rund um Nürnberg"
-    lead="Wir sind in Nürnberg und in den umliegenden Städten und Gemeinden im Einsatz. Auf den Ortsseiten lesen Sie, wer vor Ort für den Kanal zuständig ist, welche Regeln für Eigentümer gelten und wie Sie uns erreichen."
-  >
-    <p slot="lens" class="blueprint flex h-full flex-col items-center justify-center text-white">
-      <span class="text-7xl leading-none font-bold">{pages}</span>
-      <span class="mt-2 text-lg font-semibold">{pages === 1 ? 'Ort' : 'Orte'}</span>
-    </p>
-  </PageHero>
+    lead="Wir sind in Nürnberg und in den umliegenden Städten und Gemeinden im Einsatz. Auf den Ortsseiten lesen Sie, wer vor Ort für den Kanal zuständig ist, welche Nummer bei Störungen gilt und wie Sie uns erreichen."
+  />
 
   <section class="py-14 sm:py-20" aria-labelledby="directory-heading">
     <div class="container-page grid gap-12 xl:grid-cols-[1.25fr_1fr] xl:gap-16">

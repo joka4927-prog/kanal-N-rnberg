@@ -11,7 +11,6 @@ import {
   richTextToPlain,
   type PublishedCityPage,
 } from '@nsp/domain'
-import PipeDivider from '../components/pipes/PipeDivider.astro'
 import RichText from '../components/content/RichText.astro'
 import ContactCard from '../components/sections/ContactCard.astro'
 import CostFactors from '../components/sections/CostFactors.astro'
@@ -93,8 +92,6 @@ const jsonLd = [
   status={page.status}
 >
   <CityHero site={site} page={page} city={city} crumbs={crumbs} />
-  <PipeDivider valve />
-  <div class="h-7 bg-surface"></div>
   <InPageNav items={pageNav} />
 
   <div class="container-page grid gap-14 py-14 sm:py-20">

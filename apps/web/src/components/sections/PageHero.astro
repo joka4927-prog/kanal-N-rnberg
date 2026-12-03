@@ -1,13 +1,8 @@
 ---
 import type { Breadcrumb } from '@nsp/domain'
-import FlangeFrame from '../pipes/FlangeFrame.astro'
-import PipeDivider from '../pipes/PipeDivider.astro'
 import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
 
-/**
- * Dark page header for overview and company pages. Slot "lens": what is visible
- * through the pipe flange (large screens); default slot: notes below the lead.
- */
+/** Dark page header for overview and company pages; slot: notes or a button below the lead. */
 interface Props {
   id: string
   crumbs: Breadcrumb[]
@@ -15,24 +10,15 @@ interface Props {
   lead?: string
 }
 const { id, crumbs, title, lead } = Astro.props
-const hasLens = Astro.slots.has('lens')
 ---
 
 <section class="blueprint blueprint-hero text-white" aria-labelledby={id}>
-  <div class:list={['container-page grid items-center gap-12 pt-10 pb-16 sm:pt-12 lg:pb-20', hasLens && 'lg:grid-cols-[1fr_20rem]']}>
-    <div>
-      <Breadcrumbs items={crumbs} tone="dark" />
-      <h1 id={id} class="display display-long mt-7 text-white">
-        {title}
-      </h1>
-      {lead && <p class="mt-5 max-w-3xl text-lg leading-relaxed text-white/80 sm:text-xl">{lead}</p>}
-      <slot />
-    </div>
-    {hasLens && (
-      <FlangeFrame class="hidden lg:block">
-        <slot name="lens" />
-      </FlangeFrame>
-    )}
+  <div class="container-page pt-10 pb-16 sm:pt-12 lg:pb-20">
+    <Breadcrumbs items={crumbs} tone="dark" />
+    <h1 id={id} class="display display-long mt-7 max-w-4xl text-white">
+      {title}
+    </h1>
+    {lead && <p class="mt-5 max-w-3xl text-lg leading-relaxed text-white/80 sm:text-xl">{lead}</p>}
+    <slot />
   </div>
 </section>
-<PipeDivider valve />

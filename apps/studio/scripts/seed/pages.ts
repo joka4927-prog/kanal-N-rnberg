@@ -23,7 +23,7 @@ export const pages: PageSeed[] = [
     body: pt(
       h2('Worum es uns geht'),
       p(
-        'Eine verstopfte Leitung ist ärgerlich genug. Noch ärgerlicher ist es, wenn man in der Not an einen Anbieter gerät, der mit unklaren Preisen oder falschen Versprechen arbeitet. Diese Website verfolgt deshalb einen einfachen Grundsatz: Wir veröffentlichen nur Angaben, die stimmen – zu Leistungen, Einsatzgebieten, Erreichbarkeit und Kosten.',
+        'Eine verstopfte Leitung ist ärgerlich genug. Umso wichtiger ist, dass Sie schnell verstehen, was los ist, wie wir helfen und womit Sie rechnen können. Deshalb gilt auf dieser Website ein einfacher Grundsatz: Wir veröffentlichen nur Angaben, die stimmen – zu Leistungen, Einsatzgebieten, Erreichbarkeit und Kosten.',
       ),
       p(
         'Im Ratgeber erklären wir, was Sie bei einer Verstopfung selbst tun können und wann eine Fachfirma nötig ist. Auf den Leistungsseiten beschreiben wir, welche Verfahren es gibt und wofür sie geeignet sind.',

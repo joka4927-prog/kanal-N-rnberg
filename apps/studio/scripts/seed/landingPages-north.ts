@@ -10,9 +10,9 @@ export const landingPagesNorth: LandingPageSeed[] = [
   {
     citySlug: 'herzogenaurach',
     h1: 'Rohrreinigung Herzogenaurach',
-    seoTitle: 'Rohrreinigung Herzogenaurach – Kanal & Prüfpflicht',
+    seoTitle: 'Rohrreinigung Herzogenaurach – Abfluss & Notdienst',
     metaDescription:
-      'Rohrreinigung in Herzogenaurach: was die Satzung zur Prüfung privater Abwasserleitungen verlangt und wie Sie den Keller vor Rückstau schützen.',
+      'Abfluss verstopft in Herzogenaurach? 24 h erreichbar. Mit Tipps gegen hartes Wasser, für Hanglagen und zur Leitungsprüfung.',
     intro: pt(
       p(
         'Herzogenaurach liegt westlich von Erlangen an der Mittleren Aurach und ist die größte Stadt im Landkreis Erlangen-Höchstadt. Bekannt ist sie als Sitz von adidas, Puma und Schaeffler; im Alltag prägen aber eher die Altstadt mit ihren zwei mittelalterlichen Tortürmen und die Wohngebiete in Ortsteilen wie Niederndorf, Hauptendorf oder Haundorf das Bild.',
@@ -72,7 +72,11 @@ export const landingPagesNorth: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['kanalinspektion', 'rohrreinigung', 'kanalreinigung'],
-    postSlugs: ['wann-ist-eine-kanalinspektion-sinnvoll'],
+    postSlugs: [
+      'dichtheitspruefung-abwasserleitung-fristen-nuernberg',
+      'abfluss-gluckert-oder-stinkt',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -91,9 +95,9 @@ export const landingPagesNorth: LandingPageSeed[] = [
   {
     citySlug: 'eckental',
     h1: 'Rohrreinigung Eckental',
-    seoTitle: 'Rohrreinigung Eckental – Abfluss & Regenwasser',
+    seoTitle: 'Rohrreinigung Eckental – Abfluss, Kanal & Notdienst',
     metaDescription:
-      'Rohrreinigung in Eckental: wer im Markt für Abwasser zuständig ist, wie Regenwasser zählt und wo es Hochwasserkarten zur Schwabach gibt.',
+      'Abfluss oder Kanal verstopft in Eckental? 24 h erreichbar. Dazu: welche Störungsnummer in Ihrem Ortsteil gilt und was bei Starkregen hilft.',
     intro: pt(
       p(
         'Eckental ist kein gewachsener Einzelort, sondern ein Markt aus vielen Gemeindeteilen. Er entstand bei der bayerischen Gebietsreform in den 1970er-Jahren, unter anderem aus Eschenau, Eckenhaid, Forth und Brand, und liegt rund 20 Kilometer nordöstlich von Nürnberg im Tal der Schwabach. Seinen Namen hat er vom Eckenbach, der zwischen Forth und Brand in die Schwabach mündet.',
@@ -112,12 +116,12 @@ export const landingPagesNorth: LandingPageSeed[] = [
     ),
     sections: [
       section(
-        'Markt Eckental und Zweckverband Obere Schwabach: wer wofür zuständig ist',
+        'Markt Eckental und zwei Abwasserverbände: wer wofür zuständig ist',
         p(
           'Der Markt Eckental betreibt eine öffentliche Entwässerungseinrichtung und erhebt dafür Beiträge und Gebühren nach einer eigenen Beitrags- und Gebührensatzung. Ansprechpartner ist die Gemeindeverwaltung im Rathaus in Eschenau. Zugleich ist der Markt laut BayernPortal Mitglied im Zweckverband zur Abwasserbeseitigung Obere Schwabach mit Sitz in Igensdorf, zu dem auch Gräfenberg, Igensdorf, Neunkirchen am Brand und Weißenohe gehören.',
         ),
         p(
-          'Nach einem Projektsteckbrief des Bayerischen Umweltministeriums aus dem Jahr 2016 betreibt dieser Verband eine Kläranlage und 21 Mischwasserbehandlungsanlagen. Welche Eckentaler Gemeindeteile über welche Anlage entwässert werden, geht aus den Unterlagen, die wir einsehen konnten, nicht eindeutig hervor. Wenn Sie wissen möchten, wohin Ihr Hausanschluss führt oder welche Vorgaben für Ihr Grundstück gelten, fragen Sie am besten direkt beim Markt nach.',
+          'Dieser Verband ist in Eckental für Forth, Frohnhof und den Raum Herpersdorf da. Nach einem Projektsteckbrief des Bayerischen Umweltministeriums von 2016 betreibt er eine Kläranlage und 21 Mischwasserbehandlungsanlagen. Eckenhaid, Eschenau, Brand und Unterschöllenbach liegen dagegen an den Kanälen des Abwasserverbands Schwabachtal. Wohnen Sie in einem kleineren Ort oder möchten Sie wissen, welche Vorgaben für Ihr Grundstück gelten, fragen Sie am besten direkt beim Markt nach.',
         ),
         p(
           'Für die Leitungen auf dem eigenen Grundstück sind in Bayern in der Regel die Eigentümer verantwortlich, gleich wer den Kanal in der Straße betreibt. Dort setzen Abflussreinigung und Rohrreinigung an.',
@@ -139,7 +143,7 @@ export const landingPagesNorth: LandingPageSeed[] = [
     faqs: [
       faq(
         'Wer ist in Eckental für Abwasser und Kanal zuständig?',
-        'Der Markt Eckental betreibt die öffentliche Entwässerungseinrichtung; Ansprechpartner ist die Gemeindeverwaltung im Rathaus Eschenau. Außerdem ist der Markt Mitglied im Zweckverband zur Abwasserbeseitigung Obere Schwabach mit Sitz in Igensdorf.',
+        'Der Markt Eckental betreibt die öffentliche Entwässerungseinrichtung; Ansprechpartner ist die Gemeindeverwaltung im Rathaus Eschenau. Das Abwasser übernehmen zwei Verbände: der Abwasserverband Schwabachtal, zum Beispiel für Eschenau und Eckenhaid, und der Zweckverband Obere Schwabach, zum Beispiel für Forth.',
       ),
       faq(
         'Wie berücksichtigt der Markt Eckental das Regenwasser bei der Abwassergebühr?',
@@ -151,7 +155,11 @@ export const landingPagesNorth: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['abflussreinigung', 'rohrreinigung', 'kanalreinigung'],
-    postSlugs: ['abfluss-verstopft-was-koennen-sie-selbst-tun'],
+    postSlugs: [
+      'wasser-kommt-aus-dem-abfluss-hoch-rueckstau',
+      'rohrverstopfung-haeufige-ursachen-und-vorbeugung',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -171,9 +179,9 @@ export const landingPagesNorth: LandingPageSeed[] = [
   {
     citySlug: 'forchheim',
     h1: 'Rohrreinigung Forchheim',
-    seoTitle: 'Rohrreinigung Forchheim – Kontrollschacht & Rückstau',
+    seoTitle: 'Rohrreinigung Forchheim – 24-h-Notdienst, WC & Kanal',
     metaDescription:
-      'Rohrreinigung in Forchheim: Satzungsregeln der Stadtwerke zu Hausanschluss und Kontrollschacht sowie Hinweise zu Rückstau und Ratten.',
+      'WC oder Abfluss verstopft in Forchheim? 24 h erreichbar. Dazu: Urinstein bei 22 °dH, was das Baujahr verrät und die Störungsnummer.',
     intro: pt(
       p(
         'Forchheim ist Große Kreisstadt und Sitz des gleichnamigen Landkreises in Oberfranken. Regnitz, Wiesent und Main-Donau-Kanal prägen die Lage der Stadt, die als Eingangstor zur Fränkischen Schweiz gilt. Zur Altstadt mit Kaiserpfalz und Fachwerkhäusern am Rathausplatz kommen Stadtteile wie Buckenhofen, Burk, Kersbach, Reuth, Serlbach und Sigritzau.',
@@ -231,7 +239,11 @@ export const landingPagesNorth: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['rohrreinigung', 'kanalinspektion', 'kanalreinigung'],
-    postSlugs: ['rohrverstopfung-haeufige-ursachen-und-vorbeugung'],
+    postSlugs: [
+      'abfluss-verstopft-was-koennen-sie-selbst-tun',
+      'wasser-kommt-aus-dem-abfluss-hoch-rueckstau',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -249,9 +261,9 @@ export const landingPagesNorth: LandingPageSeed[] = [
   {
     citySlug: 'hoechstadt-an-der-aisch',
     h1: 'Rohrreinigung Höchstadt an der Aisch',
-    seoTitle: 'Rohrreinigung Höchstadt an der Aisch – Kanal',
+    seoTitle: 'Rohrreinigung Höchstadt an der Aisch – 24-h-Notdienst',
     metaDescription:
-      'Rohrreinigung in Höchstadt an der Aisch: wo die Zuständigkeit der Stadt endet, Prüfpflicht für Leitungen und Hochwasserkarten zur Aisch.',
+      'Abfluss oder Kanal verstopft in Höchstadt an der Aisch? 24 h erreichbar. Dazu: Kalk bei hartem Wasser, Starkregen und die Vorbereitung.',
     intro: pt(
       p(
         'Höchstadt an der Aisch liegt am Rand des Steigerwalds zwischen Erlangen und Bamberg und war bis zur Gebietsreform 1972 Kreisstadt. Über die Aisch führt eine Steinbrücke, die bereits 1391 erwähnt wird, und das Barockschloss ließen die Bamberger Fürstbischöfe errichten. Südlich der Kernstadt bestimmen Weiher die Landschaft, bekannt für den Aischgründer Spiegelkarpfen.',
@@ -309,7 +321,7 @@ export const landingPagesNorth: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['rohrreinigung', 'kanalinspektion', 'abflussreinigung'],
-    postSlugs: ['wann-ist-eine-kanalinspektion-sinnvoll'],
+    postSlugs: ['wasser-kommt-aus-dem-abfluss-hoch-rueckstau', 'wurzeln-im-abwasserrohr', 'was-kostet-eine-professionelle-rohrreinigung'],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [
@@ -326,9 +338,9 @@ export const landingPagesNorth: LandingPageSeed[] = [
   {
     citySlug: 'bamberg',
     h1: 'Rohrreinigung Bamberg',
-    seoTitle: 'Rohrreinigung Bamberg – Welterbe-Altstadt & Kanal',
+    seoTitle: 'Rohrreinigung Bamberg – Notdienst & Kanalinspektion',
     metaDescription:
-      'Rohrreinigung in Bamberg: Leitungen in Baudenkmälern der Welterbe-Altstadt und warum Eigentümer bis zum öffentlichen Kanal zuständig sind.',
+      'Abfluss oder Kanal verstopft in Bamberg? 24 h erreichbar. Dazu: alte Leitungen, Wasserhärte je Stadtteil und der neue Tiefensammler.',
     intro: pt(
       p(
         'Bamberg ist kreisfreie Stadt in Oberfranken und seit 1993 UNESCO-Welterbe. Dazu gehören die drei historischen Stadtbezirke Berg-, Insel- und Gärtnerstadt, deren Straßenverlauf bis heute mittelalterliche Merkmale zeigt; nach Angaben der Deutschen UNESCO-Kommission stehen über 1.000 Häuser unter Denkmalschutz. Die Regnitz teilt sich in der Stadt in zwei Arme, der rechte ist zum Main-Donau-Kanal ausgebaut.',
@@ -383,7 +395,11 @@ export const landingPagesNorth: LandingPageSeed[] = [
       ),
     ],
     serviceSlugs: ['kanalinspektion', 'rohrreinigung', 'kanalreinigung'],
-    postSlugs: ['wann-ist-eine-kanalinspektion-sinnvoll'],
+    postSlugs: [
+      'wasser-kommt-aus-dem-abfluss-hoch-rueckstau',
+      'wann-ist-eine-kanalinspektion-sinnvoll',
+      'was-kostet-eine-professionelle-rohrreinigung',
+    ],
     nearbySlugs: [],
     status: 'in_review',
     reviewNotes: [

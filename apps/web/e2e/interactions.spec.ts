@@ -48,25 +48,26 @@ test.describe('interactive sections', () => {
     await expect(range).toHaveValue('100')
   })
 
-  test('the valve stops and restarts all running water', async ({ page }) => {
+  test('water in the house drawing stops by itself and runs again while the visitor uses it', async ({ page }) => {
     await page.goto('/')
-    const running = () =>
+    const drawing = page.locator('[data-diagram]')
+    const endless = () =>
       page.evaluate(
         () => document.getAnimations().filter((a) => a.playState === 'running' && a.effect?.getTiming().iterations === Infinity).length,
       )
-    await expect.poll(running).toBeGreaterThan(0)
-    await page.getByRole('button', { name: /Wasser abdrehen/ }).click()
-    await expect.poll(running).toBe(0)
-    await page.getByRole('button', { name: /Wasser aufdrehen/ }).click()
-    await expect.poll(running).toBeGreaterThan(0)
+    const running = () => drawing.evaluate((el) => el.getAnimations({ subtree: true }).filter((a) => a.playState === 'running').length)
+    await expect(drawing).toBeInViewport()
+    expect(await endless()).toBe(0)
+    await expect.poll(running, { timeout: 8000 }).toBe(0)
+    await drawing.getByRole('button').first().focus()
+    await expect.poll(endless).toBeGreaterThan(0)
   })
 
-  test('without motion preference nothing moves and the valve is not offered', async ({ browser }) => {
+  test('without motion preference nothing moves', async ({ browser }) => {
     const context = await browser.newContext({ reducedMotion: 'reduce' })
     const page = await context.newPage()
     await page.goto('/')
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-    await expect(page.locator('[data-valve]')).toBeHidden()
     expect(await page.evaluate(() => document.getAnimations().filter((a) => a.effect?.getTiming().iterations === Infinity).length)).toBe(0)
     await context.close()
   })
@@ -133,14 +134,54 @@ test.describe('new homepage sections', () => {
     await page.goto('/')
     const section = page.locator('[data-reviews]')
     await expect(section.getByRole('heading', { level: 2 })).toHaveText('Was Kundinnen und Kunden aus Nürnberg sagen')
-    await expect(section.locator('blockquote')).toHaveCount(1)
-    await expect(section).toContainText('5,0')
-    await expect(section).toContainText('1 geprüfte Kundenbewertung')
+    await expect(section.locator('blockquote')).toHaveCount(4)
+    await expect(section).toContainText('4,8 von 5 Sternen')
+    await expect(section).toContainText('4 geprüfte Kundenbewertungen')
+    await expect(section.locator('figure').filter({ hasText: 'Test C.' }).getByRole('img', { name: '4 von 5 Sternen' })).toBeVisible()
     // example cards are a preview-only design aid and must never reach production
     await expect(section).not.toHaveAttribute('data-reviews-example')
     await expect(section).not.toContainText('Beispiel')
     await expect(section).not.toContainText('Ungeprüfte Testbewertung')
     await expect(section).toContainText('Hinweis zur Echtheit')
+  })
+
+  test('reviews slide with the arrows and the keyboard and stop at both ends', async ({ page }) => {
+    await page.goto('/')
+    const section = page.locator('[data-reviews]')
+    const rail = section.getByRole('region', { name: /Kundenbewertungen/ })
+    const back = section.getByRole('button', { name: 'Vorherige Bewertung' })
+    const next = section.getByRole('button', { name: 'Nächste Bewertung' })
+    const last = section.locator('figcaption').last()
+
+    // the whole row is on screen, so the last card can only be missing sideways
+    await rail.scrollIntoViewIfNeeded()
+    await expect(section.locator('figcaption').first()).toBeInViewport()
+    await expect(back).toHaveAttribute('aria-disabled', 'true')
+    await expect(next).toHaveAttribute('aria-disabled', 'false')
+    await expect(last).not.toBeInViewport()
+
+    await next.click()
+    await expect(back).toHaveAttribute('aria-disabled', 'false')
+    // the same row also scrolls with the keyboard
+    await rail.focus()
+    await expect(async () => {
+      await page.keyboard.press('ArrowRight')
+      await expect(next).toHaveAttribute('aria-disabled', 'true', { timeout: 400 })
+    }).toPass()
+    await expect(last).toBeInViewport()
+  })
+
+  test('Nürnberg background: the full text is in the page and opens on demand', async ({ page }) => {
+    await page.goto('/')
+    const stories = page.locator('[data-local-story]')
+    await expect(stories).toHaveCount(2)
+    const history = stories.filter({ hasText: 'Die Nürnberger Kanalisation' })
+    await expect(history.getByRole('img')).toHaveAttribute('alt', /Nürnberg/)
+    const source = history.getByRole('link', { name: /Jahresbericht 2025/ })
+    await expect(source).toBeHidden()
+    await history.getByText('Weiterlesen').click()
+    await expect(source).toBeVisible()
+    await expect(source).toHaveAttribute('href', /^https:\/\/www\.nuernberg\.de\//)
   })
 
   test('homepage previews selected towns; the area directory shows the full list with a map', async ({ page }) => {

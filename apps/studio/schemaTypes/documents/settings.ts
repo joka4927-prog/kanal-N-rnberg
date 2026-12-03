@@ -257,6 +257,16 @@ export const homePage = defineType({
       of: [{ type: 'reference', to: [{ type: 'city' }], options: { filter: 'isPrimary != true' } }],
       validation: (rule) => rule.max(9).unique(),
     }),
+    defineField({
+      name: 'localSections',
+      title: 'Nürnberg vor Ort – Abschnitte',
+      type: 'array',
+      group: 'sections',
+      description:
+        'Örtliche Informationen zu Nürnberg (Kanalnetz, typische Probleme), wie die Abschnitte einer Ortsseite. Jede örtliche Aussage braucht eine verlinkte Quelle.',
+      of: [{ type: 'contentSection' }],
+      validation: (rule) => rule.max(3),
+    }),
     defineField({ name: 'articlesHeading', title: 'Ratgeber – Überschrift', type: 'string', group: 'sections' }),
     defineField({
       name: 'featuredPosts',

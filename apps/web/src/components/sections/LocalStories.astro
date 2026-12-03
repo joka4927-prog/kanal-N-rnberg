@@ -1,0 +1,75 @@
+---
+import type { ContentSection, SiteModel } from '@nsp/domain'
+import RichText from '../content/RichText.astro'
+import Icon from '../ui/Icon.astro'
+
+/**
+ * Local background as two simple cards (homepage): photo, heading, opening paragraph,
+ * the rest behind „Weiterlesen“. The full text is in the HTML, also without JavaScript.
+ */
+interface Props {
+  site: SiteModel
+  sections: ContentSection[]
+}
+const { site, sections } = Astro.props
+interface Photo {
+  _type: string
+  alt?: string
+  credit?: string
+  rightsConfirmed?: boolean
+  asset?: { url: string }
+}
+const stories = sections.map((section) => {
+  const photo = section.body.find((b) => b._type === 'imageWithRights') as Photo | undefined
+  const text = section.body.filter((b) => b._type !== 'imageWithRights')
+  // opening = everything up to and including the first paragraph
+  const opening = text.findIndex((b) => b._type === 'block' && b.style === 'normal') + 1
+  return {
+    ...section,
+    photo: photo?.asset?.url && photo.alt && (photo.rightsConfirmed || site.env !== 'production') ? photo : undefined,
+    opening: text.slice(0, opening),
+    rest: text.slice(opening),
+  }
+})
+---
+
+<div class="grid items-start gap-6 lg:grid-cols-2">
+  {stories.map((story) => (
+    <article
+      class="overflow-hidden rounded-3xl border border-line bg-surface"
+      aria-labelledby={`vor-ort-${story.key}`}
+      data-local-story
+      data-reveal
+    >
+      {story.photo && (
+        <img
+          src={`${story.photo.asset!.url}?w=960&h=480&fit=crop&auto=format`}
+          srcset={[480, 720, 960, 1280].map((w) => `${story.photo!.asset!.url}?w=${w}&h=${w / 2}&fit=crop&auto=format ${w}w`).join(', ')}
+          sizes="(min-width: 1024px) 36rem, 100vw"
+          width="960"
+          height="480"
+          alt={story.photo.alt}
+          loading="lazy"
+          decoding="async"
+          class="aspect-[2/1] w-full object-cover"
+        />
+      )}
+      <div class="p-6 sm:p-8">
+        {story.photo?.credit && <p class="mb-4 text-xs text-muted">{story.photo.credit}</p>}
+        <h2 id={`vor-ort-${story.key}`} class="text-[1.6rem]">
+          {story.heading}
+        </h2>
+        <RichText value={story.opening} class="prose-content mt-4 [&>h3]:mt-0" />
+        {story.rest.length > 0 && (
+          <details class="group mt-5">
+            <summary class="btn btn-secondary cursor-pointer list-none group-open:hidden [&::-webkit-details-marker]:hidden">
+              Weiterlesen <Icon name="chevron-down" class="size-4" />
+              <span class="sr-only">: {story.heading}</span>
+            </summary>
+            <RichText value={story.rest} />
+          </details>
+        )}
+      </div>
+    </article>
+  ))}
+</div>
