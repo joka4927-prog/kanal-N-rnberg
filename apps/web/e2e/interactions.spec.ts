@@ -171,14 +171,17 @@ test.describe('new homepage sections', () => {
     await expect(last).toBeInViewport()
   })
 
-  test('homepage order: help first, then trust, places and reading matter; the request closes the page', async ({ page }) => {
+  test('homepage order: help first, then reviews, places and reasons; reading matter later, the request closes the page', async ({
+    page,
+  }) => {
     await page.goto('/')
     const order = [
       'services',
       'ablauf',
       'reviews',
-      'why',
       'umgebung',
+      'callband',
+      'why',
       'stadtteile',
       'lab',
       'nuernberg-vor-ort',
@@ -192,6 +195,7 @@ test.describe('new homepage sections', () => {
         services: at('#services-heading'),
         ablauf: at('#ablauf'),
         reviews: at('[data-reviews]'),
+        callband: at('section[aria-label*="Wir helfen Ihnen weiter"]'),
         why: at('#why-heading'),
         umgebung: at('[data-area-preview]'),
         stadtteile: at('#stadtteile'),

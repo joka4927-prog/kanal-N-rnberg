@@ -58,15 +58,15 @@ Not planned (scaled-content / doorway risk): pages per district, pages per servi
 
 ## Homepage order (owner, 2026-12-03)
 
-The order follows the visitor's questions: can you help, what happens, can I trust you, do you come to me. Reading matter comes after that, the request closes the page. Tested in `e2e/interactions.spec.ts`; change it only when the owner says so.
+The order follows the visitor's questions: can you help, what happens, were others happy, do you come to me, why you. Reading matter comes after that, the request closes the page. Tested in `e2e/interactions.spec.ts`; change it only when the owner says so.
 
 1. Hero with phone number
 2. Leistungen
 3. Ablauf in vier Schritten
 4. Kundenstimmen (live only with real, verified reviews)
-5. Warum Eigentümer auf uns setzen, with the link to „Über uns“
+5. Einsatzgebiete (directly below the reviews, owner's wish)
 6. Call band (`CtaBand`, jumps to the form on the same page)
-7. Einsatzgebiete
+7. Warum Eigentümer auf uns setzen, with the link to „Über uns“
 8. Stadtteile im Detail
 9. Blick ins Rohr
 10. Nürnberg vor Ort

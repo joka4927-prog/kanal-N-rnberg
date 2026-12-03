@@ -30,13 +30,14 @@ pnpm --filter @nsp/studio exec sanity login          # Sanity (project ooyooxhm)
 
 | Name | Kind | Value |
 |---|---|---|
-| `CLOUDFLARE_API_TOKEN` | secret | API token with *Workers Scripts: Edit* (plus *D1/KV: Edit* only if Workers are deployed from CI) for one account |
+| `CLOUDFLARE_API_TOKEN` | secret | API token with *Workers Scripts: Edit* for this one account, nothing else |
 | `CLOUDFLARE_ACCOUNT_ID` | secret | Cloudflare account id |
 | `PUBLIC_SITE_URL` | variable | `https://www.<domain>` (production canonical origin) |
-| `PREVIEW_SITE_URL` | variable | e.g. `https://nsp-web-preview.<subdomain>.workers.dev` |
+| `PREVIEW_SITE_URL` | secret | e.g. `https://nsp-web-preview.<subdomain>.workers.dev`; a secret only so that the address is masked in public logs |
 | `PUBLIC_LEAD_API_URL` | variable | e.g. `https://leads.<domain>` |
 | `PUBLIC_TURNSTILE_SITE_KEY` | variable | Turnstile site key (public) |
 | `DEPLOY_TARGET` | variable | `preview` until go-live, then `production` |
+| `DEPLOY_ENABLED` | variable | `true` switches on the upload after every push to `main` (preview, as long as `DEPLOY_TARGET` is not `production`) |
 
 3. Optional: create GitHub **Environments** `production` and `preview` with required reviewers. `deploy.yml` references them.
 

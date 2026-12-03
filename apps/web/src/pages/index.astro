@@ -109,19 +109,10 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
     </div>
   </section>
 
-  {/* Order = the visitor's questions: what happens, can I trust them, do they come to me; reading matter after that. */}
+  {/* Order decided by the owner, see CLAUDE.md „Homepage order“. */}
   <ProcessSteps heading={home.processHeading} intro={home.processIntro} steps={home.processSteps} note={intermediaryNote} />
 
   <ReviewsSection site={site} />
-
-  <WhyChooseUs site={site} more={aboutLink} />
-
-  <CtaBand
-    site={site}
-    heading="Rohr oder Abfluss verstopft? Wir helfen Ihnen weiter."
-    text="Rufen Sie an oder fordern Sie einen Rückruf an. Vorgehen und Kosten besprechen wir, bevor gearbeitet wird."
-    requestHref="#rueckruf"
-  />
 
   <AreaPreview
     site={site}
@@ -131,6 +122,15 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
     heading={home.areasHeading}
     intro={home.areasIntro}
   />
+
+  <CtaBand
+    site={site}
+    heading="Rohr oder Abfluss verstopft? Wir helfen Ihnen weiter."
+    text="Rufen Sie an oder fordern Sie einen Rückruf an. Vorgehen und Kosten besprechen wir, bevor gearbeitet wird."
+    requestHref="#rueckruf"
+  />
+
+  <WhyChooseUs site={site} more={aboutLink} />
 
   {hub && hubDistricts > 0 && (
     <div class="border-t border-line py-12 sm:py-16">
