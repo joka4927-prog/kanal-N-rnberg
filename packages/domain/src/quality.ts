@@ -267,7 +267,7 @@ export function validateBlogPost(post: BlogPost): QualityReport {
   const bodyWords = wordCount(richTextToPlain(post.body))
   if (bodyWords < QUALITY_LIMITS.postMinWords)
     issues.push(error('body_too_short', `Artikel hat ${bodyWords} Wörter (mindestens ${QUALITY_LIMITS.postMinWords}).`))
-  checkPlaceholders(issues, [post.title, post.excerpt, richTextToPlain(post.body)].join('\n'))
+  checkPlaceholders(issues, [post.title, post.excerpt, richTextToPlain(post.body), faqsToPlain(post.faqs)].join('\n'))
   checkImages(issues, [post.heroImage])
   return report(`blogPost:${post.slug}`, issues)
 }

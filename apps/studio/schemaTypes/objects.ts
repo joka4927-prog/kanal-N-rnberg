@@ -79,6 +79,8 @@ export const trustPoint = defineType({
           { title: 'Karte', value: 'map' },
           { title: 'Telefon', value: 'phone' },
           { title: 'Euro', value: 'euro' },
+          { title: 'Person', value: 'user' },
+          { title: 'Uhr', value: 'clock' },
         ],
       },
       initialValue: 'document',
@@ -120,6 +122,48 @@ export const callout = defineType({
     defineField({ name: 'text', title: 'Text', type: 'text', rows: 3, validation: (rule) => rule.required() }),
   ],
   preview: { select: { title: 'title', subtitle: 'text' } },
+})
+
+export const dataTable = defineType({
+  name: 'dataTable',
+  title: 'Tabelle',
+  type: 'object',
+  fields: [
+    defineField({ name: 'caption', title: 'Überschrift der Tabelle', type: 'string', validation: (rule) => rule.required() }),
+    defineField({
+      name: 'columns',
+      title: 'Spalten',
+      type: 'array',
+      of: [{ type: 'string' }],
+      description: 'Zwei oder drei Spalten. Mehr passen auf kein Handy.',
+      validation: (rule) => rule.required().min(2).max(3),
+    }),
+    defineField({
+      name: 'rows',
+      title: 'Zeilen',
+      type: 'array',
+      of: [
+        defineArrayMember({
+          name: 'tableRow',
+          title: 'Zeile',
+          type: 'object',
+          fields: [
+            defineField({
+              name: 'cells',
+              title: 'Zellen',
+              type: 'array',
+              of: [{ type: 'string' }],
+              description: 'So viele Zellen wie Spalten.',
+              validation: (rule) => rule.required().min(2).max(3),
+            }),
+          ],
+          preview: { select: { title: 'cells.0', subtitle: 'cells.1' } },
+        }),
+      ],
+      validation: (rule) => rule.required().min(1),
+    }),
+  ],
+  preview: { select: { title: 'caption' }, prepare: ({ title }) => ({ title, subtitle: 'Tabelle' }) },
 })
 
 /** Internal link targets. Links to pages that are not generated render as plain text. */
@@ -225,4 +269,4 @@ export const featureRow = defineType({
   preview: { select: { title: 'title', subtitle: 'text', media: 'image' } },
 })
 
-export const objectTypes = [imageWithRights, faqItem, contentSection, trustPoint, processStep, callout, richText, featureRow]
+export const objectTypes = [imageWithRights, faqItem, contentSection, trustPoint, processStep, callout, dataTable, richText, featureRow]

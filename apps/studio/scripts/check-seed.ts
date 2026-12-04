@@ -179,6 +179,7 @@ async function main() {
       publishedAt: p.publishedAt as string,
       updatedAt: p._updatedAt as string,
       body: (p.body as RichText) ?? [],
+      faqs: (p.faqs as { question: string; answer: string }[] | undefined) ?? [],
       serviceIds: refIds(p.relatedServices),
       cityIds: refIds(p.relatedCities),
       seoTitle: p.seoTitle as string,

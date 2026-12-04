@@ -353,6 +353,10 @@ describe('homepage', () => {
           { title: 'Klar', text: 'Verständlich erklärt', icon: 'chat' },
           { title: 'Ablauf', text: 'Vorher besprochen', icon: null },
         ],
+        highlights: [
+          { title: 'Erfahrene Monteure', text: 'Sie erklären jeden Schritt.', icon: 'user' },
+          { title: 'Rund um die Uhr', text: 'Sie sprechen mit uns.', icon: null },
+        ],
         processSteps: [{ title: 'Anfrage', text: 'Rufen Sie an.' }],
       })
     })
@@ -361,6 +365,10 @@ describe('homepage', () => {
       { title: 'Klar', text: 'Verständlich erklärt', icon: 'chat' },
       { title: 'Ablauf', text: 'Vorher besprochen', icon: 'document' },
     ])
+    expect(content.home.highlights).toEqual([
+      { title: 'Erfahrene Monteure', text: 'Sie erklären jeden Schritt.', icon: 'user' },
+      { title: 'Rund um die Uhr', text: 'Sie sprechen mit uns.', icon: 'document' },
+    ])
     expect(content.home.processSteps).toEqual([{ title: 'Anfrage', text: 'Rufen Sie an.' }])
   })
 
@@ -368,6 +376,7 @@ describe('homepage', () => {
     const content = mapPatched((raw) => {
       Object.assign(homeOf(raw), {
         heroPoints: null,
+        highlights: null,
         trustPoints: null,
         featureRows: null,
         processSteps: null,
@@ -379,6 +388,7 @@ describe('homepage', () => {
     })
     expect(content.home).toMatchObject({
       heroPoints: [],
+      highlights: [],
       trustPoints: [],
       featureRows: [],
       processSteps: [],
@@ -412,9 +422,13 @@ describe('homepage', () => {
         { question: 'Wie lange dauert es?', answer: 'Meist unter einer Stunde.' },
       ]
       first(raw.services).faqs = null
+      first(raw.posts).faqs = null
+      at(raw.posts, 1).faqs = [{ question: 'Wer zahlt?', answer: 'Meist der Vermieter.' }]
     })
     expect(content.home.faqs).toEqual([{ question: 'Wie lange dauert es?', answer: 'Meist unter einer Stunde.' }])
     expect(first(content.services).faqs).toEqual([])
+    expect(first(content.posts).faqs).toEqual([])
+    expect(at(content.posts, 1).faqs).toEqual([{ question: 'Wer zahlt?', answer: 'Meist der Vermieter.' }])
   })
 
   it('requires a hero title', () => {

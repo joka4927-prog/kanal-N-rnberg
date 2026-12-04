@@ -8,6 +8,7 @@ import {
   paths,
   readingMinutes,
   cityLinkLabel,
+  faqsToPlain,
   relatedPosts,
   richTextToPlain,
   serviceLinks,
@@ -16,6 +17,7 @@ import {
 import RichText from '../../components/content/RichText.astro'
 import ContactCard from '../../components/sections/ContactCard.astro'
 import CtaBand from '../../components/sections/CtaBand.astro'
+import FAQAccordion from '../../components/ui/FAQAccordion.astro'
 import Icon from '../../components/ui/Icon.astro'
 import RelatedArticles from '../../features/blog/RelatedArticles.astro'
 import TableOfContents from '../../features/blog/TableOfContents.astro'
@@ -40,8 +42,11 @@ const crumbs = breadcrumbs(site, path)
 const category = site.content.categories.find((c) => c.id === post.categoryId)
 const author = site.content.authors.find((a) => a.id === post.authorId)
 const authorName = author ? author.name.replace('[COMPANY_NAME]', site.brand) : `Redaktion ${site.brand}`
-const toc = tableOfContents(post.body)
-const minutes = readingMinutes(richTextToPlain(post.body))
+const toc = [
+  ...tableOfContents(post.body),
+  ...(post.faqs.length > 0 ? [{ id: 'haeufige-fragen', text: 'Häufige Fragen', level: 2 as const }] : []),
+]
+const minutes = readingMinutes([richTextToPlain(post.body), faqsToPlain(post.faqs)].join(' '))
 const services = serviceLinks(site, post.serviceIds, { withPlace: true })
 const cityLinks = post.cityIds.flatMap((id) => {
   const city = site.cityById.get(id)
@@ -131,6 +136,16 @@ const jsonLd = [
           <TableOfContents entries={toc} />
         </div>
         <RichText value={post.body} />
+        {post.faqs.length > 0 && (
+          <section class="mt-14 max-w-(--container-prose)" aria-labelledby="haeufige-fragen">
+            <h2 id="haeufige-fragen" class="text-2xl sm:text-[1.75rem]">
+              Häufige Fragen
+            </h2>
+            <div class="mt-5">
+              <FAQAccordion items={post.faqs} />
+            </div>
+          </section>
+        )}
         {(services.length > 0 || cityLinks.length > 0) && (
           <nav class="card mt-12 max-w-(--container-prose) p-5" aria-labelledby="post-links-heading">
             <p id="post-links-heading" class="eyebrow">

@@ -239,6 +239,10 @@
   .prose-content strong {
     @apply font-semibold text-navy;
   }
+  /* links in running text: bold and underlined, so they are found while scanning (owner, 2026-12-04) */
+  .prose-content :is(p, li):not(.source-line) > a {
+    @apply font-bold decoration-2;
+  }
   .prose-dark,
   .prose-dark strong {
     @apply text-white/85;

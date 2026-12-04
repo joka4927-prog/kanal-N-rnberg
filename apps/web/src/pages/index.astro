@@ -5,6 +5,7 @@ import ContactCard from '../components/sections/ContactCard.astro'
 import CleaningLab from '../components/sections/CleaningLab.astro'
 import CtaBand from '../components/sections/CtaBand.astro'
 import DrainageDiagram from '../components/sections/DrainageDiagram.astro'
+import Highlights from '../components/sections/Highlights.astro'
 import LocalStories from '../components/sections/LocalStories.astro'
 import ProcessSteps from '../components/sections/ProcessSteps.astro'
 import ReviewsSection from '../components/sections/ReviewsSection.astro'
@@ -91,6 +92,8 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
       </div>
     </div>
   </section>
+
+  <Highlights items={home.highlights} />
 
   <!-- Services -->
   <section class="py-16 sm:py-24" aria-labelledby="services-heading">

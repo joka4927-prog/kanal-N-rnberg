@@ -1,11 +1,22 @@
 import type { ContentSection, FaqItem, RichText } from './model'
 
-/** Extracts readable plain text from Portable Text blocks (paragraphs joined by blank lines). */
+const strings = (value: unknown): string[] => (Array.isArray(value) ? value.filter((v): v is string => typeof v === 'string') : [])
+
+function blockToPlain(block: RichText[number]): string {
+  if (block._type === 'dataTable') {
+    const rows = Array.isArray(block.rows) ? (block.rows as { cells?: unknown }[]) : []
+    return [strings([block.caption]), strings(block.columns), ...rows.map((row) => strings(row.cells))]
+      .filter((cells) => cells.length > 0)
+      .map((cells) => cells.join(' | '))
+      .join('\n')
+  }
+  return block._type === 'block' ? (block.children ?? []).map((child) => child.text ?? '').join('') : ''
+}
+
+/** Extracts readable plain text from Portable Text blocks and tables (joined by blank lines). */
 export function richTextToPlain(blocks: RichText | undefined): string {
-  if (!blocks) return ''
-  return blocks
-    .filter((block) => block._type === 'block' && Array.isArray(block.children))
-    .map((block) => (block.children ?? []).map((child) => child.text ?? '').join(''))
+  return (blocks ?? [])
+    .map(blockToPlain)
     .filter((text) => text.trim().length > 0)
     .join('\n\n')
 }

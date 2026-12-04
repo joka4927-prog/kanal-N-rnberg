@@ -2,6 +2,7 @@
 import type { RichText as RichTextValue } from '@nsp/domain'
 import { PortableText } from 'astro-portabletext'
 import Callout from './Callout.astro'
+import DataTable from './DataTable.astro'
 import ExternalLink from './ExternalLink.astro'
 import Heading from './Heading.astro'
 import InlineImage from './InlineImage.astro'
@@ -14,7 +15,7 @@ interface Props {
 }
 const { value, class: className = 'prose-content' } = Astro.props
 const components = {
-  type: { imageWithRights: InlineImage, callout: Callout },
+  type: { imageWithRights: InlineImage, callout: Callout, dataTable: DataTable },
   block: { h2: Heading, h3: Heading, h4: Heading, source: SourceLine },
   mark: { internalLink: InternalLink, link: ExternalLink },
 }

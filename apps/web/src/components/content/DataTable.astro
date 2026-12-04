@@ -1,0 +1,63 @@
+---
+import type { TypedObject } from 'astro-portabletext/types'
+
+/**
+ * Simple table in an article; the first column names the row. Tables with three columns
+ * become labelled blocks on phones, so nothing is cut off. The explicit roles keep the table
+ * structure for screen readers although the display type changes there.
+ */
+interface TableNode extends TypedObject {
+  caption?: string
+  columns?: string[]
+  rows?: { _key?: string; cells?: string[] }[]
+}
+const { node } = Astro.props as { node: TableNode }
+const columns = node.columns ?? []
+const rows = (node.rows ?? []).map((row) => row.cells ?? []).filter((cells) => cells.length > 0)
+const stacked = columns.length > 2
+const label = (column = '') => (/[?:…]$/.test(column) ? column : `${column}:`)
+const cellClass = ['px-4 align-top hyphens-auto wrap-anywhere sm:px-5 sm:py-3', stacked ? 'max-sm:block max-sm:py-0.5' : 'py-3']
+---
+
+{columns.length > 0 && rows.length > 0 && (
+  <div class="not-prose overflow-hidden rounded-2xl border border-line bg-surface" data-table>
+    <table class:list={['w-full border-collapse text-left text-[0.95rem]', stacked && 'max-sm:block']} role="table">
+      {node.caption && (
+        <caption class:list={['px-4 pt-4 pb-3 text-left font-semibold text-navy sm:px-5', stacked && 'max-sm:block']}>
+          {node.caption}
+        </caption>
+      )}
+      <thead class:list={[stacked && 'max-sm:sr-only']} role="rowgroup">
+        <tr class="bg-navy text-white" role="row">
+          {columns.map((column) => (
+            <th scope="col" role="columnheader" class="px-4 py-3 align-bottom font-semibold sm:px-5">
+              {column}
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody class:list={[stacked && 'max-sm:block']} role="rowgroup">
+        {rows.map((cells) => (
+          <tr class:list={['border-t border-line', stacked && 'max-sm:block max-sm:py-3']} role="row">
+            {cells.map((cell, index) =>
+              index === 0 ? (
+                <th scope="row" role="rowheader" class:list={[cellClass, 'font-semibold text-navy']}>
+                  {cell}
+                </th>
+              ) : (
+                <td role="cell" class:list={cellClass}>
+                  {stacked && (
+                    <span class="text-muted sm:hidden" aria-hidden="true">
+                      {label(columns[index])}{' '}
+                    </span>
+                  )}
+                  {cell}
+                </td>
+              ),
+            )}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+)}

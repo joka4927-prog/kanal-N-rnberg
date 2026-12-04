@@ -29,7 +29,7 @@ export async function uploadPhoto(
   client: SanityClient,
   photo: CityPhotoSeed,
   attempt = 1,
-): Promise<{ _type: string; asset: { _type: string; _ref: string }; alt: string; credit: string; rightsConfirmed: boolean }> {
+): Promise<Record<string, unknown> & { alt: string }> {
   let asset: { _id: string }
   try {
     const { data, filename } = await download(photo)
@@ -49,6 +49,7 @@ export async function uploadPhoto(
     alt: photo.alt,
     credit: photoCredit(photo),
     rightsConfirmed: true,
+    ...(photo.crop ? { crop: { _type: 'sanity.imageCrop', ...photo.crop } } : {}),
   }
 }
 

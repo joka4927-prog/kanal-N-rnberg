@@ -37,6 +37,7 @@ export const SITE_CONTENT_QUERY = defineQuery(/* groq */ `{
   },
   "home": *[_id == "homePage"][0]{
     seoTitle, metaDescription, heroEyebrow, heroTitle, heroIntro, heroPoints, "heroImage": heroImage${IMAGE},
+    highlights[]{ title, text, icon },
     servicesHeading, servicesIntro, trustHeading, trustIntro, trustPoints[]{ title, text, icon },
     featuresHeading, featuresIntro, featureRows[]{ title, text, points, visual, "image": image${IMAGE} }, reviewsHeading,
     processHeading, processIntro, processSteps[]{ title, text },
@@ -72,7 +73,7 @@ export const SITE_CONTENT_QUERY = defineQuery(/* groq */ `{
   "authors": *[_type == "author"]{ "id": _id, name, role, bio, isOrganization },
   "posts": *[_type == "blogPost" && defined(slug.current)] | order(publishedAt desc){
     "id": _id, "slug": slug.current, title, excerpt, "categoryId": category._ref, "authorId": author._ref,
-    publishedAt, "updatedAt": _updatedAt, "heroImage": heroImage${IMAGE}, "body": body${RICH_TEXT},
+    publishedAt, "updatedAt": _updatedAt, "heroImage": heroImage${IMAGE}, "body": body${RICH_TEXT}, "faqs": faqs${FAQS},
     ${REFS('relatedServices')}, ${REFS('relatedCities')}, seoTitle, metaDescription, status
   },
   "caseStudies": *[_type == "caseStudy"]{

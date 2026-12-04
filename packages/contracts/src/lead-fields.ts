@@ -7,8 +7,9 @@ export const LEAD_SERVICE_OPTIONS = [
   { value: 'rohrreinigung', label: 'Rohrreinigung' },
   { value: 'abflussreinigung', label: 'Abfluss verstopft / Abflussreinigung' },
   { value: 'wc-verstopfung', label: 'WC verstopft' },
-  { value: 'kanalreinigung', label: 'Kanalreinigung' },
-  { value: 'kanalinspektion', label: 'Kanalinspektion / Kamera' },
+  { value: 'kanalreinigung', label: 'Kanalreinigung / Hochdruckspülung' },
+  { value: 'kanalinspektion', label: 'Kanalinspektion / TV-Untersuchung' },
+  { value: 'wartung', label: 'Regelmäßige Wartung' },
   { value: 'notfall', label: 'Akutes Problem (Wasser läuft nicht ab)' },
   { value: 'sonstiges', label: 'Sonstiges' },
 ] as const

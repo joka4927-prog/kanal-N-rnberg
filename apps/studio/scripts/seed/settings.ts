@@ -85,6 +85,24 @@ export function homePage(featuredPostIds: string[], featuredCityIds: string[] = 
       'Vorgehen und Kosten werden vor Beginn erklärt',
       'Kamerainspektion bei wiederkehrenden Problemen',
     ],
+    // Owner's three phrases (2026-12-04) without „modernstes“ and „ohne Schäden“, which nobody can prove.
+    highlights: [
+      trustPoint(
+        'Modernes Equipment',
+        'Mit Spezialwerkzeug, Hochdruck und Kamera lösen wir auch hartnäckige Verstopfungen: schnell, sauber und ohne unnötiges Aufgraben.',
+        'wrench',
+      ),
+      trustPoint(
+        'Erfahrene Monteure',
+        'Unsere Techniker arbeiten präzise, erklären Ihnen jeden Schritt und hinterlassen Ihre Räume sauber.',
+        'user',
+      ),
+      trustPoint(
+        '24/7 persönlicher Service',
+        'Sie sprechen direkt mit einem Fachmann. Keine Warteschleife, keine Umwege, rund um die Uhr.',
+        'phone',
+      ),
+    ],
     servicesHeading: 'Leistungen rund um Rohr, Abfluss und Kanal',
     servicesIntro:
       'Vom verstopften Waschbecken bis zur Grundleitung unter dem Haus: Hier finden Sie die wichtigsten Leistungen und was dabei jeweils passiert.',
@@ -146,7 +164,7 @@ export function homePage(featuredPostIds: string[], featuredCityIds: string[] = 
     areasHeading: 'Einsatzgebiete im Großraum Nürnberg',
     areasIntro:
       'Außer in Nürnberg sind wir in Fürth, Erlangen, Schwabach und weiteren Städten und Gemeinden der Metropolregion im Einsatz. In der vollständigen Übersicht mit Karte finden Sie die Seite für Ihren Ort.',
-    articlesHeading: 'Ratgeber: verständlich erklärt',
+    articlesHeading: 'Tipps & Ratgeber rund um die Rohrreinigung',
     featuredPosts: featuredPostIds.map((id) => ({ _type: 'reference', _ref: id, _key: key() })),
     featuredCities: featuredCityIds.map((id) => ({ _type: 'reference', _ref: id, _key: key() })),
     faqHeading: 'Häufige Fragen zur Rohrreinigung in Nürnberg',

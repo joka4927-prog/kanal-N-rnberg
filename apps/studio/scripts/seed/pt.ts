@@ -70,6 +70,12 @@ export const callout = (tone: 'tip' | 'warning', title: string, text: string): B
   text,
 })
 
+/** Table with two or three columns; every row has as many cells as there are columns. */
+export function table(caption: string, columns: string[], rows: string[][]): Block {
+  for (const cells of rows) if (cells.length !== columns.length) throw new Error(`Tabelle „${caption}“: ${cells.join(' | ')}`)
+  return { _type: 'dataTable', _key: key(), caption, columns, rows: rows.map((cells) => ({ _type: 'tableRow', _key: key(), cells })) }
+}
+
 /** Flattens nested arrays of blocks (lists return arrays). */
 export const pt = (...parts: (Block | Block[])[]): Block[] => parts.flat()
 

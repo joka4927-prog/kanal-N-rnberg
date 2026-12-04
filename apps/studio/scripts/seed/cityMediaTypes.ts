@@ -11,6 +11,8 @@ export interface CityPhotoSeed {
   licenseUrl?: string
   /** German alt text describing what is actually visible */
   alt: string
+  /** Part cut off at each edge (0–1), so that the wide header shows what the photo is about */
+  crop?: { top: number; bottom: number; left: number; right: number }
 }
 
 export interface CityPopulationSeed {

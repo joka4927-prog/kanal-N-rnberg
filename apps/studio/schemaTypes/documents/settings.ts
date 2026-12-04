@@ -205,6 +205,16 @@ export const homePage = defineType({
       group: 'hero',
       description: 'Optional. Ohne freigegebenes Foto wird eine technische Illustration gezeigt.',
     }),
+    defineField({
+      name: 'highlights',
+      title: 'Vorteile direkt unter dem Kopfbereich',
+      type: 'array',
+      group: 'hero',
+      description:
+        'Zwei oder drei kurze Aussagen. Nur, was der Betrieb wirklich leistet: keine Superlative („modernste“) und keine Garantien.',
+      of: [{ type: 'trustPoint' }],
+      validation: (rule) => rule.max(3),
+    }),
     defineField({ name: 'servicesHeading', title: 'Leistungen – Überschrift', type: 'string', group: 'sections' }),
     defineField({ name: 'servicesIntro', title: 'Leistungen – Text', type: 'text', rows: 2, group: 'sections' }),
     defineField({ name: 'trustHeading', title: 'Arbeitsweise – Überschrift', type: 'string', group: 'sections' }),

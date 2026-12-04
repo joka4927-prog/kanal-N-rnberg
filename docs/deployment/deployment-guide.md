@@ -1,6 +1,6 @@
 # Deployment Guide
 
-> **State (2026-12-03):** only the preview exists: Worker `nsp-web-preview` on the workers.dev address of the owner's Cloudflare account (address not listed here because this repository is public; `noindex`, contact form inactive), uploaded by hand as described in section 3. GitHub runs the quality gate on every push to `main`; its deploy job is switched off. **Not set up yet:** production Worker, domain, lead API (D1, Turnstile, Resend), publish hook (KV) and Sanity webhook. Do not consider those parts functional until their steps have been carried out and tested. A new `workers.dev` address answers with a TLS error for the first minutes until its certificate exists.
+> **State (2026-12-03):** only the preview exists: Worker `nsp-web-preview` on the workers.dev address of the owner's Cloudflare account (address not listed here because this repository is public; `noindex`, contact form inactive), uploaded by GitHub after every push to `main` once all checks pass (`DEPLOY_ENABLED = true`, first run 2026-12-03). Changes in the CMS alone do not start an upload yet. **Not set up yet:** production Worker, domain, lead API (D1, Turnstile, Resend), publish hook (KV) and Sanity webhook. Do not consider those parts functional until their steps have been carried out and tested. A new `workers.dev` address answers with a TLS error for the first minutes until its certificate exists.
 
 All commands are Windows PowerShell, run from the repository root.
 

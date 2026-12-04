@@ -64,6 +64,7 @@ const rawImageSchema = z
   })
   .nullish()
 
+const trustPointsSchema = z.array(z.object({ title: strDefault(), text: strDefault(), icon: strDefault('document') })).nullish()
 const faqSchema = z.array(z.object({ question: strDefault(), answer: strDefault() })).nullish()
 const sectionsSchema = z
   .array(z.object({ key: str, heading: strDefault(), body: richTextSchema }))
@@ -100,11 +101,12 @@ export const rawContentSchema = z.object({
       heroIntro: strDefault(),
       heroPoints: z.array(z.string()).nullish(),
       heroImage: rawImageSchema,
+      highlights: trustPointsSchema,
       servicesHeading: strDefault('Leistungen'),
       servicesIntro: strDefault(),
       trustHeading: strDefault(),
       trustIntro: strDefault(),
-      trustPoints: z.array(z.object({ title: strDefault(), text: strDefault(), icon: strDefault('document') })).nullish(),
+      trustPoints: trustPointsSchema,
       featuresHeading: strDefault(),
       featuresIntro: strDefault(),
       featureRows: z
@@ -184,7 +186,7 @@ export const rawContentSchema = z.object({
       title: str,
       shortTitle: optStr,
       summary: strDefault(),
-      icon: z.enum(['pipe', 'drain', 'sewer', 'camera', 'toilet', 'alert', 'wrench']).nullish(),
+      icon: z.enum(['pipe', 'drain', 'sewer', 'camera', 'toilet', 'alert', 'wrench', 'jet', 'calendar']).nullish(),
       heroTitle: optStr,
       heroIntro: strDefault(),
       heroImage: rawImageSchema,
@@ -235,6 +237,7 @@ export const rawContentSchema = z.object({
       updatedAt: str,
       heroImage: rawImageSchema,
       body: richTextSchema,
+      faqs: faqSchema,
       relatedServicesIds: ids,
       relatedCitiesIds: ids,
       seoTitle: optStr,
@@ -419,6 +422,7 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
     heroIntro: h.heroIntro,
     heroPoints: h.heroPoints ?? [],
     heroImage: image(h.heroImage),
+    highlights: h.highlights ?? [],
     servicesHeading: h.servicesHeading,
     servicesIntro: h.servicesIntro,
     trustHeading: h.trustHeading,
@@ -528,6 +532,7 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
     updatedAt: p.updatedAt,
     heroImage: image(p.heroImage),
     body: p.body,
+    faqs: toFaqs(p.faqs),
     serviceIds: p.relatedServicesIds,
     cityIds: p.relatedCitiesIds,
     seoTitle: p.seoTitle,

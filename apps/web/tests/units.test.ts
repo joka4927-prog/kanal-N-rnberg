@@ -155,6 +155,20 @@ describe('output checks', () => {
     expect(messages.some((m) => m.includes('/alt/'))).toBe(false)
   })
 
+  it('reports a named or linked competitor, also on pages that are not indexed', () => {
+    const run = (body: string) =>
+      checkOutput({
+        siteUrl: 'https://x.de',
+        sitemap: [],
+        redirectSources: [],
+        assets: new Set(),
+        pages: [{ path: '/a/', html: page('/a/', `<h1>A</h1>${body}`, 'noindex, nofollow') }],
+      }).map((i) => i.message)
+    expect(run('<p>Laut ADAC hilft Spülmittel.</p>')).toEqual(['names the competitor "ADAC"'])
+    expect(run('<a href="https://www.adac.de/abfluss/">Quelle</a>')).toEqual(['names the competitor "adac.de"'])
+    expect(run('<p>Rufen Sie uns an.</p>')).toEqual([])
+  })
+
   it('reads link texts the way a search engine does', () => {
     const texts = extractFacts(
       page(

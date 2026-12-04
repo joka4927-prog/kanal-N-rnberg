@@ -319,6 +319,16 @@ describe('blog post rules', () => {
 
   it('requires excerpt, publication date and author', () => {
     expect(codes(validateBlogPost(post('p', 'x', { excerpt: '  ' })))).toEqual(['excerpt_missing'])
+    const body = post('p', 'x').body
+    const table = (cell: string) => ({
+      _type: 'dataTable',
+      caption: 'Preise',
+      columns: ['Leistung', 'Preis'],
+      rows: [{ cells: ['Spirale', cell] }],
+    })
+    expect(codes(validateBlogPost(post('p', 'x', { body: [...body, table('150 Euro')] })))).toEqual([])
+    expect(codes(validateBlogPost(post('p', 'x', { body: [...body, table('TODO')] })))).toEqual(['placeholder_text'])
+    expect(codes(validateBlogPost(post('p', 'x', { faqs: [{ question: 'Was kostet es?', answer: 'TBD' }] })))).toEqual(['placeholder_text'])
     expect(codes(validateBlogPost(post('p', 'x', { publishedAt: undefined })))).toEqual(['published_at_missing'])
     expect(codes(validateBlogPost(post('p', 'x', { authorId: undefined })))).toEqual(['author_missing'])
   })

@@ -120,7 +120,7 @@ export interface DistrictGroup {
   districts: string[]
 }
 
-export type ServiceIcon = 'pipe' | 'drain' | 'sewer' | 'camera' | 'toilet' | 'alert' | 'wrench'
+export type ServiceIcon = 'pipe' | 'drain' | 'sewer' | 'camera' | 'toilet' | 'alert' | 'wrench' | 'jet' | 'calendar'
 
 export interface Service {
   id: string
@@ -196,6 +196,7 @@ export interface BlogPost {
   updatedAt: string
   heroImage?: ImageAsset
   body: RichText
+  faqs: FaqItem[]
   serviceIds: string[]
   cityIds: string[]
   seoTitle?: string
@@ -287,6 +288,8 @@ export interface HomePage {
   heroIntro: string
   heroPoints: string[]
   heroImage?: ImageAsset
+  /** Short reasons directly below the hero (equipment, people, availability). */
+  highlights: TrustPoint[]
   servicesHeading: string
   servicesIntro: string
   trustHeading: string
@@ -305,7 +308,6 @@ export interface HomePage {
   featuredPostIds: string[]
   /** Surrounding places previewed on the homepage ("Nürnberg und Umgebung"), editorial order. */
   featuredCityIds: string[]
-  /** Local sections about Nürnberg (sewer network, typical problems), like the sections of a town page. */
   /** Local articles shown as two large cards („Nürnberg vor Ort“). */
   localPostIds: string[]
   faqHeading: string

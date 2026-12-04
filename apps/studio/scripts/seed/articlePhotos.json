@@ -70,5 +70,109 @@
     "license": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "alt": "Vergitterter, parabelförmiger Auslass des Nördlichen Hauptsammlers am Süßheimweg in Nürnberg-Schniegling, eingefasst von Betonwänden und Büschen"
+  },
+  "urinstein-kalk-im-abflussrohr-entfernen": {
+    "file": "https://commons.wikimedia.org/wiki/File:Wasserleitung-kalk_h.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Wasserleitung-kalk_h.jpg",
+    "author": "Hannes Grobe",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Abgesägtes altes Wasserrohr, dessen Öffnung durch eine dicke helle Kalkschicht stark verengt ist"
+  },
+  "abwasserrohr-defekt-erkennen": {
+    "file": "https://commons.wikimedia.org/wiki/File:2023-07-12_11_48_06_Subsidence_in_the_pavement_and_sidewalk_along_Seven_Oaks_Lane_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/2023-07-12_11_48_06_Subsidence_in_the_pavement_and_sidewalk_along_Seven_Oaks_Lane_in_the_Mountainview_section_of_Ewing_Township%2C_Mercer_County%2C_New_Jersey.jpg",
+    "author": "Famartin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Gehweg, Rasen und Straßenrand sind in der Mitte deutlich abgesackt, Verkehrskegel sichern die Stelle"
+  },
+  "toilette-verstopft-was-tun": {
+    "file": "https://commons.wikimedia.org/wiki/File:Flush_toilet_bowl_1.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Flush_toilet_bowl_1.jpg",
+    "author": "Sarang",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flush_toilet_bowl_1.jpg",
+    "alt": "Weiße Toilette von der Seite, der gebogene Abgang in der Keramik ist gut zu erkennen",
+    "crop": {
+      "top": 0.25,
+      "bottom": 0.15,
+      "left": 0,
+      "right": 0.19
+    }
+  },
+  "dusche-verstopft-was-tun": {
+    "file": "https://commons.wikimedia.org/wiki/File:ACO_Channel_Drain_Vancouver.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/ACO_Channel_Drain_Vancouver.jpg",
+    "author": "JohnFRWhipple",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Bodengleiche Dusche mit schmaler Ablaufrinne aus Edelstahl"
+  },
+  "spuele-verstopft-kuechenabfluss-frei-machen": {
+    "file": "https://commons.wikimedia.org/wiki/File:Kitchen_Lifestyle_Details_(46451867494).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Kitchen_Lifestyle_Details_%2846451867494%29.jpg",
+    "author": "Dejan Krsmanovic",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Rundes Spülbecken voller schmutziger Tassen, Teller und Töpfe"
+  },
+  "rohr-verstopft-was-tun": {
+    "file": "https://commons.wikimedia.org/wiki/File:Gusseisen_Abwasserrohre_Bleidichtung_Rohrverstopfung.png",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Gusseisen_Abwasserrohre_Bleidichtung_Rohrverstopfung.png",
+    "author": "UuMUfQ",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "alt": "Ausgebaute Abwasserrohre aus Gusseisen, ein Rohr ist innen völlig zugesetzt"
+  },
+  "kanalreinigung-kosten-ablauf": {
+    "file": "https://commons.wikimedia.org/wiki/File:SEWER_-_Open_Manhole_-_New_Orleans_September_2020.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/SEWER_-_Open_Manhole_-_New_Orleans_September_2020.jpg",
+    "author": "Bart Everson",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "alt": "Offener Kanalschacht, daneben liegt der Deckel mit der englischen Aufschrift „Sewer“ (Abwasserkanal)"
+  },
+  "rohrreinigung-notdienst-wann-anrufen": {
+    "file": "https://commons.wikimedia.org/wiki/File:Flash_flood_Canandaigua_NY_July_23,_2017_04_flooded_basement.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Flash_flood_Canandaigua_NY_July_23%2C_2017_04_flooded_basement.jpg",
+    "author": "B137",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Überfluteter Kellereingang, braunes Wasser steht bis in die offene Tür",
+    "crop": {
+      "top": 0.34,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+    }
+  },
+  "altes-haus-abwasserrohre-lebensdauer": {
+    "file": "https://commons.wikimedia.org/wiki/File:Old_bathroom_with_subway_tiles.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Old_bathroom_with_subway_tiles.JPG",
+    "author": "Alf van Beem",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "alt": "Älteres Badezimmer mit cremefarbenen Fliesen, Badewanne, Waschbecken und Toilette",
+    "crop": {
+      "top": 0.3,
+      "bottom": 0,
+      "left": 0,
+      "right": 0
+    }
+  },
+  "wie-laeuft-eine-rohrreinigung-ab": {
+    "file": "https://commons.wikimedia.org/wiki/File:Blocked_floor_drain.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Blocked_floor_drain.jpg",
+    "author": "Sgconlaw",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "alt": "Verstopfter Bodenablauf mit aufgeklapptem Sieb, darin steht trübes Wasser",
+    "crop": {
+      "top": 0.2,
+      "bottom": 0.28,
+      "left": 0,
+      "right": 0
+    }
   }
 }

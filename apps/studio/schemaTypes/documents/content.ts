@@ -56,6 +56,8 @@ export const service = defineType({
           { title: 'WC', value: 'toilet' },
           { title: 'Notfall', value: 'alert' },
           { title: 'Werkzeug', value: 'wrench' },
+          { title: 'Hochdruck', value: 'jet' },
+          { title: 'Kalender', value: 'calendar' },
         ],
       },
       initialValue: 'pipe',
@@ -183,6 +185,7 @@ export const blogPost = defineType({
       description: 'Zwischenüberschriften als H2/H3 anlegen – daraus entsteht das Inhaltsverzeichnis.',
       validation: (rule) => rule.required(),
     }),
+    faqsField('content', 'Fragen, wie man sie laut stellen würde, mit kurzen, direkten Antworten. Erscheinen unter dem Text.'),
     defineField({
       name: 'relatedServices',
       title: 'Passende Leistungen',

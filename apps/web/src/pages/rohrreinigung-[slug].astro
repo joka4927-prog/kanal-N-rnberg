@@ -12,6 +12,7 @@ import {
   type PublishedCityPage,
 } from '@nsp/domain'
 import RichText from '../components/content/RichText.astro'
+import CaseFinder from '../components/sections/CaseFinder.astro'
 import ContactCard from '../components/sections/ContactCard.astro'
 import CostFactors from '../components/sections/CostFactors.astro'
 import ProcessSteps from '../components/sections/ProcessSteps.astro'
@@ -59,6 +60,7 @@ const steps = site.content.home.processSteps
 const pageNav = [
   { id: 'verfuegbarkeit', label: `Verfügbarkeit in ${city.name}` },
   ...(services.length > 0 ? [{ id: 'leistungen', label: 'Leistungen' }] : []),
+  { id: 'ihr-fall', label: 'Ihr Fall' },
   ...(steps.length > 0 ? [{ id: 'ablauf', label: 'Ablauf' }] : []),
   ...(page.sections[0] ? [{ id: `section-${page.sections[0].key}`, label: `${city.name} vor Ort` }] : []),
   ...(city.districtGroups.length > 0 ? [{ id: 'stadtteile', label: city.districtLabel }] : []),
@@ -125,6 +127,8 @@ const jsonLd = [
       </section>
     )}
   </div>
+
+  <CaseFinder site={site} city={city} />
 
   <ProcessSteps heading={`So läuft ein Einsatz in ${city.name} ab`} steps={steps} id="ablauf" />
 

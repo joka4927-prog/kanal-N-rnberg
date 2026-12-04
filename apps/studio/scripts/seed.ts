@@ -162,6 +162,7 @@ async function main() {
         category: singleRef(need(categoryIds, post.categorySlug, 'Kategorie')),
         author: singleRef(authorId),
         body: later(post.body),
+        faqs: post.faqs ?? [],
         relatedServices: post.serviceSlugs.map((slug) => ref(need(serviceIds, slug, 'Leistung'))),
         relatedCities: post.citySlugs.map((slug) => ref(need(cityIds, slug, 'Ort'))),
         seoTitle: post.seoTitle,

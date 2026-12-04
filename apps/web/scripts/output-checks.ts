@@ -41,6 +41,9 @@ export interface Anchor {
   text: string
 }
 
+/** Competitors the owner does not want named or linked anywhere (2026-12-04). */
+const COMPETITOR = /\bADAC\b|\badac\.de\b/
+
 /** Link texts that say nothing about the target. */
 const GENERIC_LINK_TEXT =
   /^(?:hier|hier klicken|klicken|link|mehr|mehr erfahren|mehr lesen|weiter|weiterlesen|öffnen|ansehen|details|zur seite)$/i
@@ -172,6 +175,9 @@ export function checkOutput(input: CheckInput): OutputIssue[] {
       const resolves = pagePaths.has(target) || input.assets.has(target) || input.redirectSources.includes(target)
       if (!resolves) add(`broken internal link: ${href}`)
     }
+
+    const competitor = COMPETITOR.exec(page.html)
+    if (competitor) add(`names the competitor "${competitor[0]}"`)
 
     for (const { href, text } of facts.anchors) {
       if (!text) add(`link without text: ${href}`)

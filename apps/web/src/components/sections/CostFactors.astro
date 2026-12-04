@@ -12,7 +12,7 @@ interface Props {
   heading: string
 }
 const { site, heading } = Astro.props
-const costArticle = site.posts.find((p) => p.slug.includes('kosten'))
+const costArticle = site.posts.find((p) => p.slug.startsWith('was-kostet'))
 const factors = [
   {
     title: 'Art und Ort der Verstopfung',

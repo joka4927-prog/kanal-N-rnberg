@@ -34,3 +34,17 @@ test('mobile call bar and no horizontal overflow', { tag: '@smoke' }, async ({ p
   const box = await bar.getByRole('link', { name: 'Anrufen' }).boundingBox()
   expect(box?.height ?? 0).toBeGreaterThanOrEqual(44)
 })
+
+test('wide article tables become labelled blocks on phones instead of being cut off', async ({ page }) => {
+  await page.goto('/ratgeber/abwasserrohr-defekt-erkennen/')
+  const table = page.getByRole('table', { name: /Anzeichen, mögliche Ursache/ })
+  const row = table.getByRole('row', { name: /Ratten am oder im Haus/ })
+  await expect(row.getByText('Wie eilig?')).toBeVisible()
+  const box = (await table.boundingBox())!
+  expect(box.x).toBeGreaterThanOrEqual(0)
+  expect(box.x + box.width).toBeLessThanOrEqual(page.viewportSize()!.width)
+  for (const cell of await row.getByRole('cell').all()) {
+    const c = (await cell.boundingBox())!
+    expect(c.x + c.width).toBeLessThanOrEqual(box.x + box.width + 1)
+  }
+})

@@ -31,6 +31,13 @@ Not planned (scaled-content / doorway risk): pages per district, pages per servi
 - **Never change only the town name.** Copied pages with a swapped town name are what Google calls doorway/scaled content; in practice they are filtered out of results and do not rank.
 - Every local fact has a source in the page's `reviewNotes` (official sites first; Wikipedia marked „prüfen“). No source → leave it out.
 - **Helpful and positive:** texts use the search phrase, name the problem, present our service as the solution with a link, and show what happens next. No page, article or question warns about dishonest companies or tells readers to test or compare providers (owner, 2026-12-03; all existing passages were rewritten the same day).
+- **Ratgeber articles** („Tipps & Ratgeber rund um die Rohrreinigung“, owner's brief of 2026-12-04; models: `seed/ratgeber-1.ts` to `ratgeber-4.ts`):
+  - everyday scene with an open question → short answer („Kurz gesagt“) → facts → mistakes the reader recognises → consequences → our service as the way out → how it feels afterwards → „Geben Sie es an unser Team ab“;
+  - paragraphs of one to three sentences, bold words at the start of list items (people scan in an F shape), headings as real questions, one table, four spoken questions (`faqs`), links inside sentences (bold and underlined by CSS);
+  - scenes are scenes („Samstagabend, kurz nach acht“), **never invented customer cases**, results or percentages. A case needs a real job and the customer's consent (`caseStudy`). One openly labelled example story exists (`seed/ratgeber-5.ts`, „Wie läuft eine Rohrreinigung ab?“, 2026-12-04): title, teaser and first box say that the person is invented, and it has no price, arrival time or praise. Example stories always carry this label;
+  - every figure has a source and a date. **No prices, also no market ranges** (owner, 2026-12-04: „just say call us and we will let you know about the prices and the process“): name what the price depends on, then „Rufen Sie uns an oder fordern Sie einen Rückruf an. Wir informieren Sie über Preis und Ablauf.“;
+  - **never name, quote or link a competitor**, also not as a source. The ADAC counts as one, it offers drain cleaning itself (owner, 2026-12-04; `pnpm check:output` fails on it). Sources are authorities, laws, municipalities, consumer advice centres, insurance information and the press;
+  - one article per question, old URLs stay. „Rohrreinigung Notdienst: Ist das schon ein Notfall?“ only helps to decide; the service is `/notdienst/`. Toilet, shower and sink articles treat the one drain, „Rohr verstopft“ treats finding the spot, „Kanalreinigung“ the pipe under house and yard.
 - German, Sie-form, plain. The place is named in H1, headings, cards and CTAs – no keyword stuffing (no repeated „Rohrreinigung {Ort}“ in body text, no lists of town names as text).
 
 ## Honesty (non-negotiable)
@@ -53,6 +60,7 @@ Not planned (scaled-content / doorway risk): pages per district, pages per servi
   - `/einsatzgebiete/`: Nürnberg first, then by population.
 - Town pages link only a small **geographic** selection (≤ 6 nearest, editorial first) plus the directory.
 - Footer (owner decision 2026-12-02, replaces „no sitewide list“): all published towns as a compact block, Nürnberg first, then by population, link text „Rohrreinigung {Ort}“ = the H1 of the target page (owner wants the keyword there). Besides the footer, only the homepage photo cards and the area directory repeat the keyword; do not add further keyword lists.
+- „Ihr Fall“ on every town page (`CaseFinder`, `lib/cases.ts`; owner, 2026-12-03): what people search for (cases and questions from the German autocomplete research), each with a short answer and a link. Each phrase appears **once and without the town name**; the town is named in the heading only. The owner's example listed „{Leistung} {Ort}“ eleven times: Google names such lists as keyword stuffing, so do not add them. Cases appear only when their service or article is published. Numbers of requests or searches only when measured.
 - **One search phrase, one URL** (owner 2026-12-02: all links optimised for Google). „Rohrreinigung {Ort}“ links only to the homepage (Nürnberg) or that town page; other services are linked as „{Leistung} Nürnberg“; on town pages the card heading names the town as plain text and the link says „{Leistung} im Detail“. Use `cityLinkLabel`, `serviceKeywordLabel`, `serviceCardText`. Only the phrase is inside the `<a>` (no distances, numbers). `pnpm check:output` fails on empty, generic („Mehr erfahren“) and competing link texts.
 - In production only confirmed, published towns are linked anywhere.
 
@@ -61,18 +69,21 @@ Not planned (scaled-content / doorway risk): pages per district, pages per servi
 The order follows the visitor's questions: can you help, what happens, were others happy, do you come to me, why you. Reading matter comes after that, the request closes the page. Tested in `e2e/interactions.spec.ts`; change it only when the owner says so.
 
 1. Hero with phone number
-2. Leistungen
-3. Ablauf in vier Schritten
-4. Kundenstimmen (live only with real, verified reviews)
-5. Einsatzgebiete (directly below the reviews, owner's wish)
-6. Call band (`CtaBand`, jumps to the form on the same page)
-7. Warum Eigentümer auf uns setzen, with the link to „Über uns“
-8. Stadtteile im Detail
-9. Blick ins Rohr
-10. Nürnberg vor Ort
-11. Ratgeber
-12. Häufige Fragen
-13. Kontakt and form
+2. Three short reasons (`homePage.highlights`, `Highlights.astro`): Modernes Equipment, Erfahrene Monteure, 24/7 persönlicher Service (owner, 2026-12-04, place left to us)
+3. Leistungen
+4. Ablauf in vier Schritten
+5. Kundenstimmen (live only with real, verified reviews)
+6. Einsatzgebiete (directly below the reviews, owner's wish)
+7. Call band (`CtaBand`, jumps to the form on the same page)
+8. Warum Eigentümer auf uns setzen, with the link to „Über uns“
+9. Stadtteile im Detail
+10. Blick ins Rohr
+11. Nürnberg vor Ort
+12. Ratgeber
+13. Häufige Fragen
+14. Kontakt and form
+
+The owner's wording was „Modernstes Equipment“ and „ohne Schäden“. Both were softened: a superlative and a guarantee must be provable (§ 5 UWG).
 
 „So arbeiten wir“ was removed because it repeated „Ablauf“ and „Warum …“. Its texts stay in the CMS (`trustHeading`, `trustIntro`, `trustPoints`) but are not shown.
 
@@ -95,7 +106,7 @@ The order follows the visitor's questions: can you help, what happens, were othe
 ## Images
 
 - Own photos or freely licensed (Wikimedia Commons: CC0, PD, CC BY, CC BY-SA – never NC/ND). Credit line „Foto: … · Lizenz: … · Quelle: Wikimedia Commons“, German alt text describing what is visible, `rightsConfirmed` only when licensed.
-- Look at every image before publishing (no people in focus, no company names/ads, no competitors' vehicles).
+- Look at every image before publishing (no people in focus, no company names/ads, no competitors' vehicles). Article headers are cut to 7:3 and cards to 16:9: check that the subject is still visible, otherwise set `crop` (seed: `articlePhotos.json`). One photo per article.
 
 ## Sanity
 
@@ -138,10 +149,12 @@ Only the **testing** rules of the owner's CRM workflow apply here – not its ar
 
 - Service area: the owner confirmed all 25 places on 2026-12-02 (`coverage = confirmed`, `indexingAllowed` on all 24 town pages). The service texts („Wir sind in … im Einsatz“) were rewritten the same day; they cover each municipality with all its Ortsteile and promise no prices, arrival times or branches.
 - Notdienst: the owner confirmed a 24-hour emergency service on 2026-12-02 (`emergencyServiceConfirmed`). The site promises 24-hour phone availability only – no arrival times, no prices. Link it through `emergencyLink()`.
-- New content of 2026-12-03 waits for the owner's approval (`in_review`): all 24 town pages (new sections, titles, questions), the self-help article (new section „Nichts hilft“) and 8 new Ratgeber posts (two of them the Nürnberg articles linked from the homepage).
+- New content of 2026-12-03 waits for the owner's approval (`in_review`): all 24 town pages (new sections, titles, questions), the self-help article (new section „Nichts hilft“) and the new Ratgeber posts (two of them the Nürnberg articles linked from the homepage). On 2026-12-04 six articles were rewritten and nine added (Abwasserrohr defekt, Toilette, Dusche, Spüle, Rohr verstopft, Kanalreinigung, Notfall, Altes Haus, example story), all `in_review`.
+- The three reasons on the homepage are statements about the business: experienced own Monteure, and a specialist who answers the phone day and night without a waiting line. The owner confirmed both on 2026-12-04. Still open: whether all jobs are done by own staff or some are passed on (`businessModel`).
 - Service page „Abwasserrohre erneuern und verlegen“ (`abwasserrohre-erneuern`, `in_review`): approve only after the owner confirms the entry in the Handwerksrolle. Laying and repairing pipes belongs to the licensed Installateur trade; a pure „Rohr- und Kanalreiniger“ may only clean and inspect. Until then it is not offered in the request form and not linked from town pages.
+- Services added on 2026-12-04 (owner: everything related to pipe cleaning), all `in_review`: „Hochdruckspülung“ (`hochdruckspuelung`), „Rohrwartung“ (`rohrwartung`, regular cleaning for Gastronomie, Gewerbe, Hausverwaltungen) and the article „Urinstein und Kalk im Abflussrohr entfernen“. „Kanal-TV-Untersuchung“ is the same service as Kanalinspektion and has no page of its own (one phrase, one URL). **Not confirmed**, so not offered: emptying Fettabscheider (disposal business), servicing Rückstauklappen, any work on drinking-water pipes.
 - Official Dichtheitsprüfungen: Nürnberg and Wendelstein expect proof of qualification (Güteschutz Kanalbau group I, VDRK, DWA-KI-Pass). The owner must say whether the business has it.
-- Approvals: the owner approved the 6 service pages, 4 Ratgeber posts, „Über uns“ and „Kontakt“ on 2026-12-02. Four of them were reworded on 2026-12-03 and are `in_review` again: the services Rohrreinigung and Notdienst, the cost article, „Über uns“. Still open: homepage, Impressum, Datenschutz. Town pages need at least one approved service (`services_missing`), so judge „ready for live“ with production rules, never in preview.
+- Approvals: the owner approved the 6 service pages, 4 Ratgeber posts, „Über uns“ and „Kontakt“ on 2026-12-02. Five of them were reworded on 2026-12-03/04 and are `in_review` again: the services Rohrreinigung, Notdienst and Kanalinspektion, the cost article, „Über uns“. Still open: homepage, Impressum, Datenschutz. Town pages need at least one approved service (`services_missing`), so judge „ready for live“ with production rules, never in preview.
 - Business details for production (see Publishing rules).
 - Niederlassungen (branches): the owner sent 25 addresses on 2026-12-02; keep them exactly as sent. They are stored on `city` (`branchStreet`, `branchPostalCode`) with `branchConfirmed = false`. `ContactCard` shows them in preview without a note (owner decision); production shows „Im Einsatz in {Ort} …“ until the owner confirms, per town, that the address is the company's own office (`branchAddress()`). Never set `branchConfirmed` on their behalf.
 - Content review: town pages should lead with service information; flagged facts in `reviewNotes` (e.g. Wendelstein 10 vs 20 years, Lauf 20 vs 30 years).

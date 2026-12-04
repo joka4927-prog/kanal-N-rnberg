@@ -9,7 +9,7 @@ interface Props {
   class?: string
 }
 const { icon, class: className } = Astro.props
-const scene = ['drain', 'sewer', 'camera', 'toilet', 'alert', 'wrench'].includes(icon) ? icon : 'pipe'
+const scene = ['drain', 'sewer', 'camera', 'toilet', 'alert', 'wrench', 'jet', 'calendar'].includes(icon) ? icon : 'pipe'
 const casing = [
   { width: 30, color: 'var(--color-steel-800)' },
   { width: 26, color: 'var(--color-steel-400)' },
@@ -18,6 +18,8 @@ const casing = [
 ]
 const trap = 'M176 52V82a25 25 0 0 0 50 0v-6a16 16 0 0 1 16-16H380'
 const outlet = 'M196 98c8 26 22 34 54 34H380'
+// water jets of the nozzle, seen from the front
+const jets = Array.from({ length: 8 }, (_, i) => i * 45)
 ---
 
 <div class:list={['scene blueprint', className]} aria-hidden="true" data-scene="card">
@@ -167,6 +169,67 @@ const outlet = 'M196 98c8 26 22 34 54 34H380'
           <rect x="-260" y="39" width="400" height="3" fill="var(--color-water-300)" />
           <ellipse cx="140" cy="78" rx="13" ry="42" fill="none" stroke="var(--color-orange)" stroke-width="7" />
         </g>
+      </>
+    )}
+
+    {scene === 'jet' && (
+      <>
+        {/* view into the pipe: the nozzle washes the ring of sludge off the wall */}
+        <circle cx="180" cy="78" r="72" fill="var(--color-steel-400)" />
+        <circle cx="180" cy="78" r="68" fill="var(--color-steel-200)" />
+        <circle cx="180" cy="78" r="60" fill="var(--color-navy-950)" />
+        <path
+          class="s-out"
+          fill-rule="evenodd"
+          d="M180 18a60 60 0 1 0 0 120 60 60 0 0 0 0-120zm-4 26c14-5 30 4 34 16s-2 18 2 28-12 22-26 20-20 2-30-8-6-16-10-26 2-14 10-18 10-8 20-12z"
+          fill="var(--color-sludge-700)"
+        />
+        <path
+          class="s-out"
+          d="M134 62c-10 12-8 30 2 42M196 30c14 4 26 14 30 26M150 120c14 10 38 12 54 2"
+          fill="none"
+          stroke="var(--color-sludge)"
+          stroke-width="9"
+          stroke-linecap="round"
+        />
+        <g class="s-in">
+          <path d="M127 106a60 60 0 0 0 106 0c-18-6-34 4-53 0s-35-4-53 0z" fill="url(#water-v)" />
+          {jets.map((angle) => (
+            <path d="M176 62l-5-40h18l-5 40z" fill="var(--color-water-300)" transform={`rotate(${angle} 180 78)`} />
+          ))}
+        </g>
+        <circle cx="180" cy="78" r="17" fill="var(--color-orange)" />
+        <circle cx="180" cy="78" r="7" fill="var(--color-navy-950)" />
+      </>
+    )}
+
+    {scene === 'calendar' && (
+      <>
+        {/* planned dates keep the pipe below free */}
+        <rect x="-10" y="112" width="380" height="36" fill="url(#cavity-h)" />
+        <path d="M-10 132c50-5 90 5 140 0s110-5 250 0v16H-10z" fill="url(#water-v)" />
+        <path
+          class="s-out"
+          d="M40 112h92c-8 12-20 8-34 12s-24 4-34 0-18-4-24-12zM214 148h100c-8-12-22-8-36-14s-26 2-38 4-18 2-26 10z"
+          fill="url(#sludge-v)"
+        />
+        <rect x="-10" y="106" width="380" height="8" fill="url(#steel-h)" />
+        <rect x="-10" y="146" width="380" height="8" fill="url(#steel-h)" />
+        <rect x="112" y="10" width="136" height="88" rx="10" fill="#fff" />
+        <path d="M122 10h116a10 10 0 0 1 10 10v10H112V20a10 10 0 0 1 10-10z" fill="var(--color-orange)" />
+        <path d="M144 5v12M216 5v12" stroke="var(--color-steel-400)" stroke-width="6" stroke-linecap="round" />
+        {[0, 1, 2, 3].flatMap((x) =>
+          [0, 1].map((y) => <rect x={124 + x * 29} y={39 + y * 28} width="24" height="22" rx="5" fill="var(--color-teal-50)" />),
+        )}
+        <path
+          class="s-in"
+          d="M130 51l5 5 8-10M188 51l5 5 8-10M159 79l5 5 8-10M217 79l5 5 8-10"
+          fill="none"
+          stroke="var(--color-teal)"
+          stroke-width="4.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
       </>
     )}
 

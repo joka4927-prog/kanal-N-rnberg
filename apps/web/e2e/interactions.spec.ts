@@ -176,6 +176,7 @@ test.describe('new homepage sections', () => {
   }) => {
     await page.goto('/')
     const order = [
+      'highlights',
       'services',
       'ablauf',
       'reviews',
@@ -192,6 +193,7 @@ test.describe('new homepage sections', () => {
     const found = await page.locator('main').evaluate((main) => {
       const at = (selector: string) => main.querySelector(selector)?.getBoundingClientRect().top ?? null
       return {
+        highlights: at('[data-highlights]'),
         services: at('#services-heading'),
         ablauf: at('#ablauf'),
         reviews: at('[data-reviews]'),
@@ -212,6 +214,11 @@ test.describe('new homepage sections', () => {
         .sort((a, b) => a[1]! - b[1]!)
         .map(([name]) => name),
     ).toEqual(order)
+    await expect(page.locator('[data-highlights]').getByRole('heading', { level: 3 })).toHaveText([
+      'Modernes Equipment',
+      'Erfahrene Monteure',
+      '24/7 persönlicher Service',
+    ])
     // the call band in the middle jumps to the form on the same page
     await page
       .getByRole('region', { name: /Wir helfen Ihnen weiter/ })
@@ -219,6 +226,25 @@ test.describe('new homepage sections', () => {
       .click()
     await expect(page).toHaveURL(/\/#rueckruf$/)
     await expect(page.locator('#rueckruf')).toBeInViewport()
+  })
+
+  test('town page: choosing a case shows how we help and leads to the service', async ({ page }) => {
+    await page.goto('/rohrreinigung-fuerth/')
+    const finder = page.locator('[data-case-finder]')
+    await expect(finder.getByRole('heading', { level: 2 })).toHaveText('Womit wir Ihnen in Fürth helfen')
+    const answer = finder.getByText('Ausbauen müssen wir die Toilette nur selten.')
+    await expect(answer).toBeHidden()
+    await finder.locator('summary', { hasText: 'Toilette verstopft' }).first().click()
+    await expect(answer).toBeVisible()
+    // opening another case of the same column closes the first one
+    await finder.locator('summary', { hasText: 'Rohrreinigung Kosten' }).click()
+    await expect(answer).toBeHidden()
+    await finder.getByRole('link', { name: 'Wovon der Preis abhängt' }).click()
+    await expect(page).toHaveURL(/\/rohrreinigung-fuerth\/#kosten$/)
+    await expect(page.locator('#kosten')).toBeInViewport()
+    await finder.locator('summary', { hasText: 'Toilette verstopft' }).first().click()
+    await finder.getByRole('link', { name: 'WC-Verstopfung im Detail' }).click()
+    await expect(page).toHaveURL(/\/leistungen\/wc-verstopfung\/$/)
   })
 
   test('Nürnberg stories: each card leads to its own article with sources', async ({ page }) => {
@@ -236,6 +262,30 @@ test.describe('new homepage sections', () => {
     await expect(page).toHaveURL(/\/ratgeber\/nuernberger-kanalisation-geschichte\/$/)
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Die Nürnberger Kanalisation: von 1874 bis heute')
     await expect(page.getByRole('link', { name: /Jahresbericht 2025/ })).toHaveAttribute('href', /^https:\/\/www\.nuernberg\.de\//)
+  })
+
+  test('article: table, no prices but the way to ask us, questions with answers, bold links to our services', async ({ page }) => {
+    await page.goto('/ratgeber/was-kostet-eine-professionelle-rohrreinigung/')
+    const table = page.getByRole('table', { name: 'Was den Preis einer Rohrreinigung bestimmt' })
+    await expect(table.getByRole('columnheader')).toHaveText(['Punkt', 'Weniger Aufwand', 'Mehr Aufwand'])
+    await expect(table.getByRole('row', { name: /^Technik/ })).toContainText('Hochdruck, Fräse oder Kamera')
+    // owner, 2026-12-04: no market prices, readers ask us for the price
+    await expect(page.locator('main')).not.toContainText(/ADAC|\d Euro(?! im Jahr)/)
+    await expect(page.locator('.prose-content').getByRole('link', { name: 'fordern Sie einen Rückruf an' })).toHaveAttribute(
+      'href',
+      '/kontakt/#rueckruf',
+    )
+    const answer = page.getByText('Den Preis erfahren Sie in beiden Fällen vorher.')
+    await expect(answer).toBeHidden()
+    await page.locator('summary', { hasText: 'Ist eine Rohrreinigung am Wochenende teurer?' }).click()
+    await expect(answer).toBeVisible()
+    const link = page.locator('.prose-content').getByRole('link', { name: 'Hochdruckspülung' })
+    await expect(link).toHaveCSS('font-weight', '700')
+    await expect(link).toHaveCSS('text-decoration-line', 'underline')
+    await expect(link).toHaveAttribute('href', '/leistungen/hochdruckspuelung/')
+    // the table of contents also leads to the questions
+    await page.getByRole('navigation', { name: 'Inhalt' }).getByRole('link', { name: 'Häufige Fragen' }).click()
+    await expect(page).toHaveURL(/#haeufige-fragen$/)
   })
 
   test('articles show the contact card at the side: phone, request, place and e-mail', async ({ page }) => {

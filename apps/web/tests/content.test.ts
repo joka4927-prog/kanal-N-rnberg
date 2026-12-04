@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { applyScenario } from '../fixtures/scenario'
 import { ContentValidationError, mapContent, toDistricts } from '../src/infrastructure/content/schema'
+import { caseGroups, SEARCHED_QUESTIONS } from '../src/lib/cases'
 
 /**
  * Integration tests of the content pipeline on the recorded GROQ snapshot:
@@ -168,5 +169,50 @@ describe('district and population mapping', () => {
   it('rejects impossible population values', () => {
     expect(() => withFirstCity({ population: -5, populationAsOf: '2025-12-31' })).toThrow(ContentValidationError)
     expect(() => withFirstCity({ population: 12.5, populationAsOf: '2025-12-31' })).toThrow(ContentValidationError)
+  })
+})
+
+describe('cases on town pages („Ihr Fall“)', () => {
+  const later = new Date('2026-12-31T12:00:00Z')
+  const build = (patch: (content: ReturnType<typeof mapContent>) => void = () => undefined) => {
+    const content = mapContent(applyScenario(snapshot), options)
+    content.settings.emergencyServiceConfirmed = true
+    for (const entry of [...content.services, ...content.posts]) entry.status = 'approved'
+    patch(content)
+    return buildSite(content, { env: 'production', siteUrl: 'http://127.0.0.1:8790', now: later })
+  }
+  const titles = (site: ReturnType<typeof build>) => caseGroups(site).flatMap((g) => g.cases.map((c) => c.title))
+
+  it('links every case to a page of this build', () => {
+    const site = build()
+    expect(caseGroups(site).map((g) => g.cases.length)).toEqual([4, 5, 5])
+    for (const { link } of caseGroups(site).flatMap((g) => g.cases)) {
+      expect(link.label).not.toBe('')
+      if (link.href !== '#kosten') expect(site.registry.has(link.href)).toBe(true)
+    }
+  })
+
+  it('leaves out cases whose service, article or emergency service is not published', () => {
+    const withoutWc = build((c) => c.services.forEach((s) => s.slug === 'wc-verstopfung' && (s.status = 'in_review')))
+    expect(titles(withoutWc)).not.toContain('Toilette verstopft')
+    expect(titles(withoutWc)).toContain('Abfluss verstopft')
+    const withoutRoots = build((c) => c.posts.forEach((p) => p.slug === 'wurzeln-im-abwasserrohr' && (p.status = 'in_review')))
+    expect(titles(withoutRoots)).not.toContain('Wurzeln im Abwasserrohr')
+    expect(titles(build((c) => (c.settings.emergencyServiceConfirmed = false)))).not.toContain('Notdienst rund um die Uhr')
+  })
+
+  it('drops a group that would be empty', () => {
+    const site = build((c) => {
+      c.settings.emergencyServiceConfirmed = false
+      for (const s of c.services) if (['abflussreinigung', 'kanalreinigung', 'rohrreinigung'].includes(s.slug)) s.status = 'in_review'
+    })
+    expect(caseGroups(site).map((g) => g.heading)).toEqual(['Typische Anlässe', 'Kamera, Spülung und Prüfung'])
+  })
+
+  it('never repeats a phrase and never combines it with a town (keyword stuffing)', () => {
+    const phrases = [...titles(build()), ...SEARCHED_QUESTIONS.map((q) => q.question)]
+    expect(new Set(phrases).size).toBe(phrases.length)
+    const towns = mapContent(snapshot, options).cities.map((c) => c.name)
+    for (const phrase of phrases) expect(towns.filter((town) => new RegExp(`(?<!\\p{L})${town}(?!\\p{L})`, 'u').test(phrase))).toEqual([])
   })
 })

@@ -1,5 +1,5 @@
 ---
-import { formatGermanDate, readingMinutes, richTextToPlain, type BlogPost, type SiteModel } from '@nsp/domain'
+import { faqsToPlain, formatGermanDate, readingMinutes, richTextToPlain, type BlogPost, type SiteModel } from '@nsp/domain'
 import Icon from '../../components/ui/Icon.astro'
 
 interface Props {
@@ -12,7 +12,7 @@ const Heading = headingLevel
 const href = site.postHref(post.id) as string
 const category = site.content.categories.find((c) => c.id === post.categoryId)
 const date = post.publishedAt ? formatGermanDate(post.publishedAt) : undefined
-const minutes = readingMinutes(richTextToPlain(post.body))
+const minutes = readingMinutes([richTextToPlain(post.body), faqsToPlain(post.faqs)].join(' '))
 const image = post.heroImage && (post.heroImage.rightsConfirmed || site.env !== 'production') ? post.heroImage : undefined
 ---
 

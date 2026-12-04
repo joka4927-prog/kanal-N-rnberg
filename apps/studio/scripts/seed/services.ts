@@ -1,12 +1,14 @@
 import { callout, faq, p, section, ul, type Block } from './pt'
+import { hochdruckspuelung } from './service-hochdruck'
 import { rohrerneuerung } from './service-rohrerneuerung'
+import { rohrwartung } from './service-wartung'
 
 export interface ServiceSeed {
   slug: string
   title: string
   shortTitle: string
   summary: string
-  icon: 'pipe' | 'drain' | 'sewer' | 'camera' | 'toilet' | 'alert' | 'wrench'
+  icon: 'pipe' | 'drain' | 'sewer' | 'camera' | 'toilet' | 'alert' | 'wrench' | 'jet' | 'calendar'
   heroTitle: string
   heroIntro: string
   symptoms: string[]
@@ -83,7 +85,7 @@ export const services: ServiceSeed[] = [
         'In der Regel ja, denn die Fachkraft braucht Zugang zu Abläufen, Revisionsöffnungen oder dem Kontrollschacht. Klären Sie bei der Terminabsprache, welche Räume zugänglich sein müssen.',
       ),
     ],
-    related: ['abflussreinigung', 'kanalinspektion', 'kanalreinigung'],
+    related: ['abflussreinigung', 'kanalinspektion', 'kanalreinigung', 'rohrwartung'],
     isEmergency: false,
     order: 10,
     seoTitle: 'Rohrreinigung – Verfahren, Ablauf & Kosten',
@@ -223,7 +225,7 @@ export const services: ServiceSeed[] = [
         'Nein, in den allermeisten Fällen nicht. Gereinigt wird über vorhandene Schächte und Revisionsöffnungen. Gegraben wird erst, wenn eine Leitung beschädigt ist und nicht grabenlos saniert werden kann.',
       ),
     ],
-    related: ['kanalinspektion', 'rohrreinigung'],
+    related: ['hochdruckspuelung', 'kanalinspektion', 'rohrreinigung'],
     isEmergency: false,
     order: 30,
     seoTitle: 'Kanalreinigung Nürnberg – Grundleitung & Hausanschluss',
@@ -233,10 +235,10 @@ export const services: ServiceSeed[] = [
   },
   {
     slug: 'kanalinspektion',
-    title: 'Kanalinspektion mit TV-Kamera',
+    title: 'Kanalinspektion und Kanal-TV-Untersuchung',
     shortTitle: 'Kanalinspektion',
     summary:
-      'Kamerainspektion von Abwasserleitungen: Schäden, Wurzeln und Ablagerungen sichtbar machen – bei wiederkehrenden Verstopfungen, Hauskauf oder geforderter Prüfung.',
+      'Kanal-TV-Untersuchung mit der Kamera: Schäden, Wurzeln und Ablagerungen sichtbar machen – bei wiederkehrenden Verstopfungen, Hauskauf oder geforderter Prüfung.',
     icon: 'camera',
     heroTitle: 'Kanalinspektion: sehen, was in der Leitung los ist',
     heroIntro:
@@ -249,6 +251,21 @@ export const services: ServiceSeed[] = [
       'Vor einer geplanten Sanierung oder einem Umbau',
     ],
     sections: [
+      section(
+        'Kanal-TV-Untersuchung oder Kamerabefahrung: ein Verfahren, viele Namen',
+        p(
+          'Ob Sie eine Kanal-TV-Untersuchung, eine Kamerabefahrung oder eine Kanalinspektion suchen: Gemeint ist dasselbe. Eine Kamera fährt durch die Abwasserleitung und überträgt das Bild auf einen Monitor. Statt zu raten oder aufzugraben, sehen wir nach und beantworten Ihnen diese Fragen:',
+        ),
+        ul([
+          'Warum verstopft die Leitung immer wieder?',
+          'Wo genau sitzt der Schaden, und wie groß ist er?',
+          'Wo verläuft die Leitung, und was ist daran angeschlossen?',
+          'Genügt eine Reinigung, oder muss repariert werden?',
+        ]),
+        p(
+          'Damit die Bilder etwas zeigen, muss das Rohr sauber sein. Deshalb geht meist eine [Hochdruckspülung](intern:service/hochdruckspuelung) voraus.',
+        ),
+      ),
       section(
         'So funktioniert die Kamerainspektion',
         p(
@@ -292,6 +309,10 @@ export const services: ServiceSeed[] = [
     ],
     faqs: [
       faq(
+        'Was kostet eine Kanal-TV-Untersuchung?',
+        'Das hängt von der Länge der Leitung, der Zahl der Abzweige, dem Zugang und davon ab, ob vorher gereinigt werden muss. Haben Sie einen Entwässerungsplan, können wir den Aufwand genauer einschätzen. Wie abgerechnet wird, erfahren Sie vor Beginn der Arbeit.',
+      ),
+      faq(
         'Bekomme ich die Aufnahmen der Kanalinspektion?',
         'Üblich ist ein Bericht mit Fotos der Auffälligkeiten und auf Wunsch die Videoaufzeichnung. Klären Sie vorab, in welcher Form die Dokumentation übergeben wird, besonders wenn Sie sie bei der Gemeinde einreichen müssen.',
       ),
@@ -304,12 +325,12 @@ export const services: ServiceSeed[] = [
         'Meist ja. Ablagerungen und Wasserstände verdecken Schäden und können die Kamera behindern. Ob eine Reinigung nötig ist, wird bei der Vorbesprechung geklärt.',
       ),
     ],
-    related: ['kanalreinigung', 'rohrreinigung'],
+    related: ['kanalreinigung', 'hochdruckspuelung', 'rohrreinigung'],
     isEmergency: false,
     order: 40,
-    seoTitle: 'Kanalinspektion Nürnberg – TV-Kamera & Bericht',
+    seoTitle: 'Kanalinspektion Nürnberg – Kanal-TV-Untersuchung',
     metaDescription:
-      'Kanalinspektion mit TV-Kamera: wann sie sinnvoll ist, welche Prüfpflichten in Bayern gelten können und was ein Inspektionsbericht enthält.',
+      'Kanal-TV-Untersuchung mit Kamera: wann die Kanalinspektion sinnvoll ist, was sie zeigt, wovon die Kosten abhängen und was im Bericht steht.',
     status: 'in_review',
   },
   {
@@ -460,4 +481,6 @@ export const services: ServiceSeed[] = [
     status: 'in_review',
   },
   rohrerneuerung,
+  hochdruckspuelung,
+  rohrwartung,
 ]
