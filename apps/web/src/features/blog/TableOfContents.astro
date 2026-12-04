@@ -1,21 +1,39 @@
 ---
 import type { TocEntry } from '../../lib/headings'
 
+/**
+ * „Inhalt“ of a long page. A box above the text on phones; from `lg` a plain list for the side
+ * column. Plain anchor links (works without JS); with JS the section being read is marked.
+ */
 interface Props {
   entries: TocEntry[]
+  class?: string
 }
-const { entries } = Astro.props
+const { entries, class: className } = Astro.props
 ---
 
 {entries.length >= 3 && (
-  <nav aria-labelledby="toc-heading" class="rounded-(--radius-card) border border-line bg-surface p-5">
+  <nav
+    aria-labelledby="toc-heading"
+    class:list={[
+      'rounded-(--radius-card) border border-line bg-surface p-5 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0',
+      className,
+    ]}
+    data-toc
+  >
     <p id="toc-heading" class="eyebrow">
       Inhalt
     </p>
-    <ol class="mt-3 gap-x-8 space-y-1.5 text-[0.95rem] sm:columns-2">
+    <ol class="mt-3 gap-x-8 text-[0.95rem] max-lg:space-y-1.5 sm:max-lg:columns-2 lg:border-l lg:border-line lg:text-[0.92rem] lg:leading-snug">
       {entries.map((entry) => (
-        <li class:list={['break-inside-avoid', entry.level === 3 && 'pl-4']}>
-          <a href={`#${entry.id}`} class="text-ink/85 no-underline hover:text-teal-700 hover:underline">
+        <li class="break-inside-avoid">
+          <a
+            href={`#${entry.id}`}
+            class:list={[
+              'text-ink/85 no-underline hover:text-teal-700 hover:underline lg:-ml-px lg:block lg:border-l-2 lg:border-transparent lg:py-1.5 lg:text-muted lg:transition-colors lg:hover:no-underline lg:aria-[current=true]:border-teal lg:aria-[current=true]:font-semibold lg:aria-[current=true]:text-navy',
+              entry.level === 3 ? 'max-lg:pl-4 lg:pl-7' : 'lg:pl-4',
+            ]}
+          >
             {entry.text}
           </a>
         </li>
@@ -23,3 +41,32 @@ const { entries } = Astro.props
     </ol>
   </nav>
 )}
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-toc]').forEach((nav) => {
+    if (!('IntersectionObserver' in window)) return
+    const entries = Array.from(nav.querySelectorAll<HTMLAnchorElement>('a')).flatMap((link) => {
+      const heading = document.getElementById(decodeURIComponent(link.hash.slice(1)))
+      return heading ? [{ link, heading }] : []
+    })
+    const reached = new Set<Element>()
+    // The observed area reaches from far above the page down to the upper third of the window,
+    // so a heading counts as reached as long as it is above that line.
+    const observer = new IntersectionObserver(
+      (changes) => {
+        for (const { target, isIntersecting } of changes) {
+          if (isIntersecting) reached.add(target)
+          else reached.delete(target)
+        }
+        const current = entries.filter(({ heading }) => reached.has(heading)).at(-1)?.link
+        for (const { link } of entries) {
+          if (link === current) link.setAttribute('aria-current', 'true')
+          else link.removeAttribute('aria-current')
+        }
+        if (current && nav.scrollHeight > nav.clientHeight) nav.scrollTop = current.offsetTop - nav.clientHeight / 2
+      },
+      { rootMargin: '1000000px 0px -65% 0px' },
+    )
+    entries.forEach(({ heading }) => observer.observe(heading))
+  })
+</script>

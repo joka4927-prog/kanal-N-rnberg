@@ -101,6 +101,7 @@ The owner's wording was „Modernstes Equipment“ and „ohne Schäden“. Both
 - Local background on the homepage (`homePage.localPosts`, `LocalStories`) = two large cards with photo, title and short text; each leads to its own article (owner, 2026-12-03). Do not repeat the article text on the homepage and do not make it longer than necessary.
 - No pipe or scroll indicator along the left edge (owner, 2026-12-02). Phones and tablets keep the thin line under the header.
 - `ContactCard` (phone, request, address, e-mail on a schematic map) is the contact block for one place: town pages, homepage and Kontakt (Nürnberg), and beside every Ratgeber article (Nürnberg; stays in view while reading, on phones below the text – owner, 2026-12-03).
+- „Inhalt“ of an article stands in the side column (`TableOfContents`; owner, 2026-12-04): from 1280 px left of the text, in view while reading, with the current section marked; on small laptops above the contact card; on phones above the text.
 - Do not use `content-visibility` on page sections: it saves layout time but the „Rückruf anfordern“ jump then misses the form (measured 2026-12-02).
 
 ## Images

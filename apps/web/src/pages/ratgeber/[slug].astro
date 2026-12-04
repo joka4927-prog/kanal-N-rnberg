@@ -46,6 +46,7 @@ const toc = [
   ...tableOfContents(post.body),
   ...(post.faqs.length > 0 ? [{ id: 'haeufige-fragen', text: 'Häufige Fragen', level: 2 as const }] : []),
 ]
+const showToc = toc.length >= 3
 const minutes = readingMinutes([richTextToPlain(post.body), faqsToPlain(post.faqs)].join(' '))
 const services = serviceLinks(site, post.serviceIds, { withPlace: true })
 const cityLinks = post.cityIds.flatMap((id) => {
@@ -130,11 +131,19 @@ const jsonLd = [
       </figure>
     )}
 
-    <div class="container-page grid gap-12 py-12 sm:py-16 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-14">
-      <div class="min-w-0">
-        <div class="mb-10 max-w-(--container-prose)">
-          <TableOfContents entries={toc} />
+    {/* Large screens: contents left, text, contact card right. Small laptops: contents above the card. Phones: above the text. */}
+    <div
+      class:list={[
+        'container-page grid gap-x-14 gap-y-10 py-12 sm:py-16 lg:grid-cols-[minmax(0,1fr)_22rem]',
+        showToc && 'lg:grid-rows-[auto_1fr] xl:grid-cols-[12.5rem_minmax(0,1fr)_20rem] xl:grid-rows-1 xl:gap-x-10',
+      ]}
+    >
+      {showToc && (
+        <div class="max-w-(--container-prose) lg:col-start-2 lg:row-start-1 xl:col-start-1">
+          <TableOfContents entries={toc} class="xl:sticky xl:top-24" />
         </div>
+      )}
+      <div class:list={['min-w-0', showToc && 'lg:col-start-1 lg:row-span-2 lg:row-start-1 xl:col-start-2 xl:row-span-1']}>
         <RichText value={post.body} />
         {post.faqs.length > 0 && (
           <section class="mt-14 max-w-(--container-prose)" aria-labelledby="haeufige-fragen">
@@ -173,7 +182,7 @@ const jsonLd = [
         )}
       </div>
       {site.primaryCity && (
-        <aside aria-label="Kontakt">
+        <aside aria-label="Kontakt" class:list={[showToc && 'lg:col-start-2 lg:row-start-2 xl:col-start-3 xl:row-start-1']}>
           {/* stays in view while reading, as long as the window is tall enough for the whole card */}
           <ContactCard
             site={site}

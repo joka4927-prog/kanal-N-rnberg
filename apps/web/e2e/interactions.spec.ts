@@ -303,6 +303,34 @@ test.describe('new homepage sections', () => {
     await expect(page.locator('#rueckruf')).toBeInViewport()
   })
 
+  test('article contents stand beside the text, stay in view and mark the section being read', async ({ page }) => {
+    await page.goto('/ratgeber/abfluss-kanal-verstopft-nuernberg/')
+    const toc = page.getByRole('navigation', { name: 'Inhalt' })
+    const text = page.locator('.prose-content').first()
+    const card = page.locator('[data-contact-card]')
+    const left = async (locator: typeof toc) => (await locator.boundingBox())!.x
+    // large screen: contents, text, contact card from left to right
+    expect(await left(toc)).toBeLessThan(await left(text))
+    expect(await left(text)).toBeLessThan(await left(card))
+    await expect(toc.locator('[aria-current]')).toHaveCount(0)
+
+    const entry = toc.getByRole('link', { name: /^Fall 3/ })
+    await entry.click()
+    await expect(page.getByRole('heading', { name: /^Fall 3/ })).toBeInViewport()
+    await expect(entry).toBeInViewport()
+    await expect(entry).toHaveAttribute('aria-current', 'true')
+    await expect(toc.locator('[aria-current]')).toHaveCount(1)
+    // back at the top nothing is marked any more
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }))
+    await expect(toc.locator('[aria-current]')).toHaveCount(0)
+
+    // small laptop: no room for three columns, so the contents move above the contact card
+    await page.setViewportSize({ width: 1100, height: 800 })
+    expect(await left(toc)).toBe(await left(card))
+    expect((await toc.boundingBox())!.y).toBeLessThan((await card.boundingBox())!.y)
+    expect(await left(text)).toBeLessThan(await left(toc))
+  })
+
   test('homepage previews selected towns; the area directory shows the full list with a map', async ({ page }) => {
     await page.goto('/')
     const preview = page.locator('[data-area-preview]')

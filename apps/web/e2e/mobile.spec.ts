@@ -48,3 +48,11 @@ test('wide article tables become labelled blocks on phones instead of being cut 
     expect(c.x + c.width).toBeLessThanOrEqual(box.x + box.width + 1)
   }
 })
+
+test('article contents stand above the text on phones', async ({ page }) => {
+  await page.goto('/ratgeber/abfluss-kanal-verstopft-nuernberg/')
+  const toc = (await page.getByRole('navigation', { name: 'Inhalt' }).boundingBox())!
+  const text = (await page.locator('.prose-content').first().boundingBox())!
+  expect(toc.y + toc.height).toBeLessThanOrEqual(text.y)
+  expect(toc.x + toc.width).toBeLessThanOrEqual(page.viewportSize()!.width)
+})

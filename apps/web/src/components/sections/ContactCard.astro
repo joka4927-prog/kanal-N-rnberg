@@ -42,7 +42,7 @@ const chip = 'inline-flex size-11 shrink-0 items-center justify-center rounded-f
 ---
 
 <div
-  class:list={['group relative overflow-hidden rounded-3xl border border-line bg-canvas shadow-(--shadow-lift)', className]}
+  class:list={['group @container relative overflow-hidden rounded-3xl border border-line bg-canvas shadow-(--shadow-lift)', className]}
   data-contact-card
 >
   <svg
@@ -70,7 +70,12 @@ const chip = 'inline-flex size-11 shrink-0 items-center justify-center rounded-f
   <div class="absolute inset-0 bg-linear-to-r from-canvas via-canvas/75 to-canvas/10" aria-hidden="true"></div>
 
   {/* map pin: the drop of the logo */}
-  <svg viewBox="0 0 120 150" class="map-pin absolute top-16 right-5 w-24 sm:right-7 sm:w-28" aria-hidden="true" focusable="false">
+  <svg
+    viewBox="0 0 120 150"
+    class="map-pin absolute top-16 right-5 w-24 sm:right-7 sm:w-28 @max-[21rem]:right-4 @max-[21rem]:w-20"
+    aria-hidden="true"
+    focusable="false"
+  >
     <ellipse class="map-pin__ripple" cx="60" cy="136" rx="46" ry="11" fill="none" stroke="var(--color-teal)" stroke-width="3"></ellipse>
     <ellipse cx="60" cy="136" rx="24" ry="6" fill="var(--color-navy)" opacity=".28"></ellipse>
     <g class="map-pin__body">
@@ -87,7 +92,9 @@ const chip = 'inline-flex size-11 shrink-0 items-center justify-center rounded-f
       </span>
       Kontakt {city.name}
     </p>
-    <Heading class="mt-5 max-w-[13rem] text-[1.6rem] leading-[1.12] sm:max-w-[15rem] sm:text-[1.8rem]">{title}</Heading>
+    <Heading class="mt-5 max-w-[13rem] text-[1.6rem] leading-[1.12] sm:max-w-[15rem] sm:text-[1.8rem] @max-[21rem]:max-w-[12rem] @max-[21rem]:text-[1.6rem]">
+      {title}
+    </Heading>
 
     <ul class="mt-8 space-y-3">
       <li>
