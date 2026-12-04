@@ -30,7 +30,7 @@ const REFS = (field: string) => /* groq */ `"${field}Ids": coalesce(${field}[]._
 
 export const SITE_CONTENT_QUERY = defineQuery(/* groq */ `{
   "settings": *[_id == "siteSettings"][0]{
-    brandName, legalName, phoneDisplay, phoneE164, email, address, addressVerified,
+    brandName, legalName, copyrightHolder, phoneDisplay, phoneE164, email, address, addressVerified,
     openingHours[]{ label, hours }, openingHoursVerified, businessModel, intermediaryDisclosure,
     emergencyServiceConfirmed, serviceAreaStatement, socialLinks[]{ label, url },
     defaultMetaDescription, "defaultOgImage": defaultOgImage${IMAGE}

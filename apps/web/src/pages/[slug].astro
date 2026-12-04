@@ -91,7 +91,7 @@ const directory = page?.kind === 'contact' ? regionDirectory(site) : []
     </PageHero>
 
     {page.kind === 'legal' && (
-      <div class="container-page grid gap-10 py-12 sm:py-16 lg:grid-cols-[16rem_1fr] lg:gap-16">
+      <div class="container-page grid grid-cols-1 gap-10 py-12 sm:py-16 lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-16">
         <aside class="lg:sticky lg:top-28 lg:self-start">
           <TableOfContents entries={toc} />
         </aside>

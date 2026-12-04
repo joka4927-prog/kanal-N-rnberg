@@ -11,6 +11,7 @@ export const siteSettings = {
   _type: 'siteSettings',
   brandName: '',
   legalName: '',
+  copyrightHolder: 'MEDIA MARKETING LIMITED',
   businessModel: 'unconfirmed',
   addressVerified: false,
   openingHours: [],

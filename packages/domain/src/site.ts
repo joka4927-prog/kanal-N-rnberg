@@ -75,6 +75,12 @@ function postDate(post: BlogPost): string {
   return post.publishedAt ?? post.updatedAt
 }
 
+/** „© Jahr Name“: the named copyright holder, otherwise the operator, otherwise the brand. */
+export function copyrightName(site: Pick<SiteModel, 'brand' | 'content'>): string {
+  const { copyrightHolder, legalName } = site.content.settings
+  return copyrightHolder || legalName || site.brand
+}
+
 /**
  * Turns validated CMS content into the set of pages that exist in this build.
  * All publication, quality and linking decisions are made here, once, so that

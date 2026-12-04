@@ -4,6 +4,7 @@ import {
   PLACEHOLDER_IDENTITY,
   ProductionReadinessError,
   buildSite,
+  copyrightName,
   findPlaceholder,
   validateBusinessIdentity,
   validateRootPageSlug,
@@ -159,6 +160,21 @@ describe('brand', () => {
     expect(build(content({ settings: settings({ brandName: PLACEHOLDER_IDENTITY.brandName }) }), 'preview').brand).toBe(
       PLACEHOLDER_IDENTITY.brandName,
     )
+  })
+})
+
+describe('copyright line', () => {
+  it('names the copyright holder, otherwise the operator, otherwise the brand', () => {
+    const name = (overrides: Partial<SiteSettings>) =>
+      copyrightName(build(content({ settings: settings({ brandName: 'Rohrprofi', legalName: 'Muster GmbH', ...overrides }) }), 'preview'))
+    expect(name({ copyrightHolder: 'Agentur Limited' })).toBe('Agentur Limited')
+    expect(name({})).toBe('Muster GmbH')
+    expect(name({ legalName: '' })).toBe('Rohrprofi')
+  })
+
+  it('does not replace the legal name that production requires', () => {
+    const c = content({ settings: settings({ legalName: '', copyrightHolder: 'Agentur Limited' }) })
+    expect(readinessProblems(c)).toHaveLength(1)
   })
 })
 

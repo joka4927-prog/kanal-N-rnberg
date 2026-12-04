@@ -49,6 +49,17 @@ test('wide article tables become labelled blocks on phones instead of being cut 
   }
 })
 
+test('long German words on the legal pages fit on small phones', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 700 })
+  for (const path of ['/agb/', '/datenschutz/', '/impressum/']) {
+    await page.goto(path)
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+    expect(overflow, path).toBeLessThanOrEqual(0)
+    const title = await page.locator('h1').evaluate((el) => el.scrollWidth - el.clientWidth)
+    expect(title, `title of ${path}`).toBeLessThanOrEqual(0)
+  }
+})
+
 test('article contents stand above the text on phones', async ({ page }) => {
   await page.goto('/ratgeber/abfluss-kanal-verstopft-nuernberg/')
   const toc = (await page.getByRole('navigation', { name: 'Inhalt' }).boundingBox())!

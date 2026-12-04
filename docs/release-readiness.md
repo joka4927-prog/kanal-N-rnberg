@@ -89,7 +89,7 @@ Package totals: lead-api 98.8 %, contracts 97.5 %, publish-hook 97.1 %, web 98.0
 | E-mail | placeholder `kontakt@example.com` (unreachable) – blocks production |
 | Phone | owner's number 0151 112 68299 (accepted) |
 | Business model (own work vs. intermediary) | not confirmed |
-| Impressum, Datenschutz | not final / not legally reviewed |
+| Impressum, Datenschutz, AGB | rewritten 2026-12-04 for Kanalreinigung Zentrale; company data missing, not legally reviewed. The AGB do not block the build, they are left out until approved |
 | Homepage approval | in review |
 | Service areas | **done 2026-12-02** – the owner confirmed all 25 places. All 24 town pages pass the live rules. The older „nicht bestätigt“ / „geplant“ texts were rewritten the same day |
 | Service pages (6), Ratgeber posts (4), „Über uns“, „Kontakt“ | **done 2026-12-02** – approved by the owner. (The first version of this report did not list them; without approved services all 24 town pages would have been excluded.) |

@@ -1,5 +1,5 @@
 ---
-import { cityLinkLabel, linkableSurroundingCities, paths, serviceLinks, type SiteModel } from '@nsp/domain'
+import { cityLinkLabel, copyrightName, linkableSurroundingCities, paths, serviceLinks, type SiteModel } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
 import Logo from '../ui/Logo.astro'
 import { CURRENT_YEAR, emailView, phoneView } from '../../lib/view'
@@ -29,15 +29,16 @@ const companyLinks = [
 const legalLinks = [
   { href: paths.page('impressum'), label: 'Impressum' },
   { href: paths.page('datenschutz'), label: 'Datenschutz' },
+  { href: paths.page('agb'), label: 'AGB' },
 ].filter((l) => site.registry.has(l.href))
-const owner = settings.legalName || site.brand
+const owner = copyrightName(site)
 ---
 
 <footer class="bg-navy-950 text-white/75" aria-labelledby="footer-heading">
   <h2 id="footer-heading" class="sr-only">
     Seitenfuß
   </h2>
-  <div class="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr] lg:gap-12">
+  <div class="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr] lg:gap-12">
     <div class="space-y-5">
       <a href="/" class="group inline-block no-underline">
         <Logo brand={site.brand} variant="light" />
@@ -102,6 +103,21 @@ const owner = settings.legalName || site.brand
         ))}
       </ul>
     </nav>
+
+    <nav aria-label="Rechtliches">
+      <h3 class="mb-4 text-sm font-semibold tracking-[0.12em] text-white uppercase" style="font-stretch:100%">
+        Rechtliches
+      </h3>
+      <ul class="space-y-2.5 text-sm">
+        {legalLinks.map((link) => (
+          <li>
+            <a href={link.href} class="text-white/75 no-underline hover:text-white hover:underline">
+              {link.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
   </div>
 
   <nav aria-label="Einsatzgebiete" class="border-t border-white/10">
@@ -131,24 +147,13 @@ const owner = settings.legalName || site.brand
       <p>
         © {CURRENT_YEAR} <span class:list={[owner.startsWith('[') && 'placeholder-token']}>{owner}</span>
       </p>
-      <ul class="flex flex-wrap items-center gap-x-6 gap-y-2">
-        {legalLinks.map((link) => (
-          <li>
-            <a href={link.href} class="text-white/75 no-underline hover:text-white hover:underline">
-              {link.label}
-            </a>
-          </li>
-        ))}
-        <li>
-          <button
-            type="button"
-            class="cursor-pointer text-white/75 underline-offset-[0.2em] hover:text-white hover:underline"
-            data-open-privacy-settings
-          >
-            Datenschutz-Einstellungen
-          </button>
-        </li>
-      </ul>
+      <button
+        type="button"
+        class="cursor-pointer self-start text-white/75 underline-offset-[0.2em] hover:text-white hover:underline"
+        data-open-privacy-settings
+      >
+        Datenschutz-Einstellungen
+      </button>
     </div>
   </div>
 </footer>

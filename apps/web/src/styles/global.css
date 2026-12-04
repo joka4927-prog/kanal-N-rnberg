@@ -202,9 +202,20 @@
     @apply text-[2.2rem] leading-[1.02] sm:text-[3rem] lg:text-[3.4rem];
   }
 
+  /* Titles with a word of about 20 letters (Geschäftsbedingungen) shrink on phones until it fits. */
+  .display-long-word {
+    @media (width < 40rem) {
+      font-size: min(2.2rem, (100vw - 2.5rem) / 10.5);
+    }
+  }
+
   /* Long-form text (Portable Text) */
   .prose-content {
     @apply max-w-(--container-prose) text-ink;
+  }
+  .prose-content :is(h2, h3) {
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
   .prose-content > * + * {
     margin-top: 1.1em;

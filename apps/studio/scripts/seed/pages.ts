@@ -1,4 +1,5 @@
-import { h2, h3, p, pt, ul, type Block } from './pt'
+import { legalPages } from './legal'
+import { h2, p, pt, ul, type Block } from './pt'
 
 export interface PageSeed {
   slug: string
@@ -64,110 +65,5 @@ export const pages: PageSeed[] = [
       ),
     ),
   },
-  {
-    slug: 'impressum',
-    title: 'Impressum',
-    kind: 'legal',
-    intro:
-      'Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG). Vorlage – vor Veröffentlichung vollständig ausfüllen und rechtlich prüfen lassen.',
-    seoTitle: 'Impressum',
-    metaDescription: 'Impressum mit den gesetzlich vorgeschriebenen Angaben zum Anbieter dieser Website gemäß § 5 DDG.',
-    body: pt(
-      h2('Diensteanbieter'),
-      p('[FIRMENNAME]'),
-      p('[RECHTSFORM]'),
-      p('[ANSCHRIFT: STRASSE UND HAUSNUMMER, PLZ ORT]'),
-      h2('Vertreten durch'),
-      p('[VERTRETUNGSBERECHTIGTE PERSON]'),
-      h2('Kontakt'),
-      p('Telefon: [TELEFONNUMMER]'),
-      p('E-Mail: [E-MAIL-ADRESSE]'),
-      h2('Registereintrag'),
-      p('Registergericht und Registernummer: [REGISTERGERICHT/NUMMER]'),
-      h2('Umsatzsteuer-Identifikationsnummer'),
-      p('Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: [UST-IDNR]'),
-      h2('Berufsrechtliche Angaben'),
-      p(
-        '[ANGABEN ZUR HANDWERKSKAMMER UND BERUFSBEZEICHNUNG, FALLS ZUTREFFEND] – Nur ausfüllen, wenn der Betreiber selbst als Handwerksbetrieb tätig ist. Bei einer Vermittlung an Fachbetriebe ist hier zusätzlich klarzustellen, wer die Arbeiten ausführt.',
-      ),
-      h2('Verantwortlich für den Inhalt'),
-      p('[NAME UND ANSCHRIFT DER FÜR DEN INHALT VERANTWORTLICHEN PERSON, § 18 ABS. 2 MSTV, FALLS ERFORDERLICH]'),
-      h2('Verbraucherstreitbeilegung'),
-      p(
-        'Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. [VOR FREIGABE PRÜFEN: Diese Aussage muss der tatsächlichen Haltung des Unternehmens entsprechen.]',
-      ),
-    ),
-  },
-  {
-    slug: 'datenschutz',
-    title: 'Datenschutzerklärung',
-    kind: 'legal',
-    intro:
-      'Vorlage – diese Datenschutzerklärung beschreibt den technisch geplanten Aufbau der Website. Sie muss vor der Veröffentlichung vervollständigt und rechtlich geprüft werden.',
-    seoTitle: 'Datenschutzerklärung',
-    metaDescription:
-      'So verarbeitet diese Website personenbezogene Daten: Hosting, Kontaktformular, Schutz vor Missbrauch, Karte und Ihre Rechte.',
-    body: pt(
-      h2('1. Verantwortlicher'),
-      p(
-        'Verantwortlich für die Datenverarbeitung auf dieser Website ist: [FIRMENNAME], [ANSCHRIFT], E-Mail: [E-MAIL-ADRESSE], Telefon: [TELEFONNUMMER].',
-      ),
-      p('[FALLS BESTELLT: KONTAKTDATEN DES DATENSCHUTZBEAUFTRAGTEN]'),
-      h2('2. Hosting und Server-Protokolle'),
-      p(
-        'Diese Website wird als statische Website über die Infrastruktur der Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA) ausgeliefert. Beim Aufruf der Website verarbeitet Cloudflare technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit des Abrufs, aufgerufene Seite, Browser und Betriebssystem, um die Website auszuliefern und vor Angriffen zu schützen. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und stabilen Bereitstellung (Art. 6 Abs. 1 lit. f DSGVO).',
-      ),
-      p(
-        'Cloudflare ist unter dem EU-US Data Privacy Framework zertifiziert; ergänzend bestehen Standardvertragsklauseln. Mit Cloudflare besteht ein Vertrag zur Auftragsverarbeitung. [VOR FREIGABE PRÜFEN: Vertrag, Zertifizierungsstatus und Speicherdauer der Protokolle.]',
-      ),
-      h2('3. Kontaktformular und Rückrufanfragen'),
-      p(
-        'Wenn Sie das Rückrufformular nutzen, verarbeiten wir die von Ihnen eingegebenen Daten: Name, Telefonnummer, optional E-Mail-Adresse, Ort oder Postleitzahl, Art des Problems und Ihre Nachricht. Wir nutzen diese Daten ausschließlich, um Ihre Anfrage zu bearbeiten und Sie zurückzurufen. Rechtsgrundlage ist die Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage (Art. 6 Abs. 1 lit. b DSGVO).',
-      ),
-      p(
-        'Die Anfrage wird an eine Schnittstelle übermittelt, die ebenfalls auf der Infrastruktur von Cloudflare betrieben wird, und dort in einer Datenbank (Cloudflare D1) gespeichert. Ihre IP-Adresse wird nicht im Klartext, sondern nur als verschlüsselter Prüfwert (Hash) gespeichert, um Missbrauch zu erkennen.',
-      ),
-      p(
-        'Über eingegangene Anfragen werden wir per E-Mail benachrichtigt. Für den Versand nutzen wir den Dienst Resend (Resend, Inc., USA). Dabei werden die Inhalte Ihrer Anfrage an Resend übermittelt. Die Übermittlung in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework beziehungsweise von Standardvertragsklauseln. [VOR FREIGABE PRÜFEN: Auftragsverarbeitungsvertrag und Zertifizierung von Resend.]',
-      ),
-      p(
-        '[FALLS ZUTREFFEND: Werden die Arbeiten von einem Partnerbetrieb ausgeführt, geben wir die für den Einsatz nötigen Angaben an diesen Betrieb weiter. Name des Partnerbetriebs bzw. Kategorien von Empfängern hier angeben.]',
-      ),
-      h3('Speicherdauer'),
-      p(
-        'Anfragen werden nach 180 Tagen automatisch gelöscht, sofern sie nicht für einen erteilten Auftrag oder aufgrund gesetzlicher Aufbewahrungspflichten länger benötigt werden.',
-      ),
-      h2('4. Schutz vor Missbrauch (Cloudflare Turnstile)'),
-      p(
-        'Um das Formular vor automatisierten Anfragen zu schützen, setzen wir Cloudflare Turnstile ein. Dabei werden technische Merkmale Ihres Browsers und Ihre IP-Adresse an Cloudflare übermittelt und ausgewertet. Der Dienst wird erst geladen, wenn Sie das Formular verwenden. Rechtsgrundlage ist unser berechtigtes Interesse an der Abwehr von Missbrauch (Art. 6 Abs. 1 lit. f DSGVO). [VOR FREIGABE PRÜFEN: Einwilligungserfordernis nach § 25 TDDDG bewerten.]',
-      ),
-      h2('5. Karte (OpenStreetMap)'),
-      p(
-        'Auf einzelnen Seiten können Sie eine Karte einblenden. Die Karte wird erst geladen, nachdem Sie auf „Karte laden“ geklickt haben. Erst dann wird eine Verbindung zu den Servern der OpenStreetMap Foundation (St John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS, Vereinigtes Königreich) hergestellt und Ihre IP-Adresse übermittelt. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Ihre Auswahl können Sie jederzeit über „Cookie- und Inhaltseinstellungen“ im Fußbereich der Website widerrufen.',
-      ),
-      h2('6. Schriftarten'),
-      p(
-        'Die auf dieser Website verwendeten Schriftarten werden von unserem eigenen Server geladen. Es findet keine Verbindung zu Google Fonts oder anderen Schriftanbietern statt.',
-      ),
-      h2('7. Cookies, Analyse und Tracking'),
-      p(
-        'Wir setzen keine Analyse- oder Marketing-Dienste und keine Tracking-Cookies ein. Ihre Auswahl zu externen Inhalten (etwa der Karte) speichern wir im lokalen Speicher Ihres Browsers; diese Information verlässt Ihr Gerät nicht.',
-      ),
-      h2('8. Ihre Rechte'),
-      p('Sie haben im Rahmen der gesetzlichen Vorgaben das Recht auf:'),
-      ul([
-        'Auskunft über die zu Ihrer Person gespeicherten Daten (Art. 15 DSGVO)',
-        'Berichtigung unrichtiger Daten (Art. 16 DSGVO)',
-        'Löschung (Art. 17 DSGVO) und Einschränkung der Verarbeitung (Art. 18 DSGVO)',
-        'Datenübertragbarkeit (Art. 20 DSGVO)',
-        'Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO)',
-        'Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)',
-      ]),
-      p(
-        'Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren. Für nicht-öffentliche Stellen in Bayern ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, zuständig.',
-      ),
-      h2('9. Stand'),
-      p('Stand: [DATUM]. Diese Erklärung wird angepasst, wenn sich die Website oder die eingesetzten Dienste ändern.'),
-    ),
-  },
+  ...legalPages,
 ]

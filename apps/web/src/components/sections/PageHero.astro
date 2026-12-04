@@ -10,12 +10,13 @@ interface Props {
   lead?: string
 }
 const { id, crumbs, title, lead } = Astro.props
+const hasLongWord = title.split(' ').some((word) => word.length > 18)
 ---
 
 <section class="blueprint blueprint-hero text-white" aria-labelledby={id}>
   <div class="container-page pt-10 pb-16 sm:pt-12 lg:pb-20">
     <Breadcrumbs items={crumbs} tone="dark" />
-    <h1 id={id} class="display display-long mt-7 max-w-4xl text-white">
+    <h1 id={id} class:list={['display display-long mt-7 max-w-4xl text-white', hasLongWord && 'display-long-word']}>
       {title}
     </h1>
     {lead && <p class="mt-5 max-w-3xl text-lg leading-relaxed text-white/80 sm:text-xl">{lead}</p>}

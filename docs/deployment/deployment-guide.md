@@ -203,7 +203,8 @@ Status codes:
 ## 6. Go-live checklist
 
 - [ ] **Firmendaten:** brand, legal name, phone (E.164), e-mail, business model (and the intermediary disclosure if applicable), opening hours verified, address verified if shown.
-- [ ] **Impressum and Datenschutz:** placeholders replaced, legal review done (`Rechtlich geprüft`), approved. Data-processing agreements with Cloudflare and Resend concluded. Turnstile consent question decided.
+- [ ] **Impressum, Datenschutz and AGB:** placeholders replaced, legal review done (`Rechtlich geprüft`), approved. Data-processing agreements with Cloudflare and Resend concluded. Turnstile consent question (§ 25 TDDDG) decided. Resend's certification under the EU-US Data Privacy Framework checked. The contract partner in the AGB matches `businessModel`.
+- [ ] **Withdrawal instruction:** the text on the website is not enough. Customers get it in text form before the contract (e-mail or paper form on site).
 - [ ] **Startseite** reviewed: the „Warum …“ and process texts match what the business really does. Status approved.
 - [ ] **Coverage:** confirmed per city; city pages reviewed against [publishing-quality](../seo/publishing-quality.md); `reviewNotes` resolved; `indexingAllowed` set.
 - [ ] **Emergency service:** confirmed or left unpublished.

@@ -410,6 +410,20 @@ test.describe('new homepage sections', () => {
     await expect(section.locator('[data-district]:visible')).toHaveCount(0)
   })
 
+  test('footer lists the legal pages and names the copyright holder', async ({ page }) => {
+    await page.goto('/')
+    const footer = page.getByRole('contentinfo')
+    const legal = footer.getByRole('navigation', { name: 'Rechtliches' })
+    expect(await legal.getByRole('link').allInnerTexts()).toEqual(['Impressum', 'Datenschutz', 'AGB'])
+    await expect(footer).toContainText(`© ${new Date().getFullYear()} Testagentur Limited (Testdaten)`)
+    await footer.getByRole('button', { name: 'Datenschutz-Einstellungen' }).click()
+    await expect(page.getByRole('dialog', { name: 'Datenschutz-Einstellungen' })).toBeVisible()
+    await page.keyboard.press('Escape')
+    await legal.getByRole('link', { name: 'AGB' }).click()
+    await expect(page).toHaveURL('/agb/')
+    await expect(page.locator('h1')).toHaveText('Allgemeine Geschäftsbedingungen')
+  })
+
   test('service links name the place people search for and never compete with a town page', async ({ page }) => {
     await page.goto('/rohrreinigung-fuerth/')
     const footer = page.getByRole('contentinfo')

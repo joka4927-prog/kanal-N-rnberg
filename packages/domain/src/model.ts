@@ -333,6 +333,8 @@ export interface SiteSettings {
   /** Public brand. Empty until the business confirms it. */
   brandName: string
   legalName: string
+  /** Name in the copyright line of the footer if it is not the operator of the business. */
+  copyrightHolder?: string
   phoneDisplay?: string
   phoneE164?: string
   email?: string

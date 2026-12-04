@@ -76,6 +76,7 @@ export const rawContentSchema = z.object({
     .object({
       brandName: strDefault(),
       legalName: strDefault(),
+      copyrightHolder: optStr,
       phoneDisplay: optStr,
       phoneE164: optStr,
       email: optStr,
@@ -397,6 +398,7 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
   const settings: SiteSettings = {
     brandName: s.brandName,
     legalName: s.legalName,
+    copyrightHolder: s.copyrightHolder,
     phoneDisplay: s.phoneDisplay,
     phoneE164: s.phoneE164,
     email: s.email,

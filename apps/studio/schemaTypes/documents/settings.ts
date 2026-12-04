@@ -31,6 +31,13 @@ export const siteSettings = defineType({
       description: 'Vollständiger Name inkl. Rechtsform, wie im Handelsregister bzw. Gewerbeschein.',
     }),
     defineField({
+      name: 'copyrightHolder',
+      title: 'Copyright im Seitenfuß',
+      type: 'string',
+      group: 'identity',
+      description: 'Name nach „© Jahr“. Leer lassen, wenn dort der rechtliche Firmenname stehen soll. Ersetzt keine Angabe im Impressum.',
+    }),
+    defineField({
       name: 'businessModel',
       title: 'Geschäftsmodell',
       type: 'string',

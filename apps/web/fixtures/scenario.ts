@@ -52,6 +52,7 @@ export function applyScenario(input: unknown): Snapshot {
     ...data.settings,
     brandName: 'Testbetrieb Rohrtechnik',
     legalName: 'Testbetrieb Rohrtechnik GmbH (Testdaten)',
+    copyrightHolder: 'Testagentur Limited (Testdaten)',
     phoneDisplay: '0911 0000000',
     phoneE164: '+499110000000',
     email: 'kontakt@example.org',

@@ -17872,11 +17872,1157 @@
     {
       "body": [
         {
-          "_key": "1ab563d2a422",
+          "_key": "dd902347170b",
           "_type": "block",
           "children": [
             {
-              "_key": "4b32cccb7b83",
+              "_key": "77e551e4150b",
+              "_type": "span",
+              "marks": [],
+              "text": "1. Geltungsbereich und Vertragspartner"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "7e8ac88d193e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "78e9fa833634",
+              "_type": "span",
+              "marks": [],
+              "text": "Diese Bedingungen gelten für Verträge über die Reinigung, Untersuchung und Wartung von Rohren, Abflüssen und Kanälen. Ihr Vertragspartner ist [FIRMENNAME MIT RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT], Betreiber von Kanalreinigung Zentrale (im Folgenden „wir“)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "670f49ab6e81",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5e83e2906de6",
+              "_type": "span",
+              "marks": [],
+              "text": "Verbraucher ist, wer den Auftrag überwiegend für private Zwecke erteilt (§ 13 BGB). Unternehmer ist, wer in Ausübung seiner gewerblichen oder selbstständigen beruflichen Tätigkeit handelt (§ 14 BGB). Gilt ein Absatz nur für eine der beiden Gruppen, steht das dabei."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "8687aff0b212",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "cd102ac9b253",
+              "_type": "span",
+              "marks": [],
+              "text": "2. Anfrage und Vertragsschluss"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "c63c12bee87e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "87d017e59d88",
+              "_type": "span",
+              "marks": [],
+              "text": "Die Angaben auf unserer Website sind noch kein verbindliches Angebot. Mit dem Rückrufformular bitten Sie nur um einen Rückruf. Einen Auftrag erteilen Sie damit nicht."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "8c040c04ec04",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "13707fe29bab",
+              "_type": "span",
+              "marks": [],
+              "text": "Der Vertrag kommt zustande, wenn wir uns mit Ihnen am Telefon, in Textform oder vor Ort über die Leistung und die Kosten geeinigt haben. Wir beginnen erst, wenn Sie zugestimmt haben."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "380e48745913",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "932f6a66de16",
+              "_type": "span",
+              "marks": [],
+              "text": "3. Unsere Leistung"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "e48dbfbd2ccb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8cdbd0f11d05",
+              "_type": "span",
+              "marks": [],
+              "text": "Was wir für Sie tun, ergibt sich aus der Vereinbarung mit Ihnen. Ob Spirale, Hochdruck, Fräse oder Kamera passt, entscheiden wir nach der Lage vor Ort und besprechen es mit Ihnen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "5f5eca3dfebb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e4ae8f36c48f",
+              "_type": "span",
+              "marks": [],
+              "text": "Zeigt sich, dass eine Leitung beschädigt ist und sich durch Reinigen nicht freimachen lässt, unterbrechen wir die Arbeit, erklären Ihnen den Befund und besprechen das weitere Vorgehen. Zusätzliche Arbeiten führen wir nur aus, wenn Sie sie beauftragen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3eeb89204639",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "40ae63cfcb82",
+              "_type": "span",
+              "marks": [],
+              "text": "Wir dürfen geeignete Fachbetriebe einsetzen. Ihr Vertragspartner bleiben wir, und wir stehen für deren Arbeit ein wie für unsere eigene. [VOR FREIGABE ENTSCHEIDEN: Dieser Absatz passt nur, wenn der Betreiber selbst Vertragspartner ist. Bei reiner Vermittlung sind andere Bedingungen nötig.]"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "7f72634c6b9f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6e428533b8e5",
+              "_type": "span",
+              "marks": [],
+              "text": "4. Termine"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "a147a8a9414a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "240b56181057",
+              "_type": "span",
+              "marks": [],
+              "text": "Können wir einen vereinbarten Termin nicht einhalten, sagen wir Ihnen so früh wie möglich Bescheid. Ihre gesetzlichen Rechte bei Verzögerungen bleiben bestehen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "39a3df81ab94",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9f317069bf2f",
+              "_type": "span",
+              "marks": [],
+              "text": "5. Was wir von Ihnen brauchen"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "56e08018b2bb",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a7ab6e311e61",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Zugang:"
+            },
+            {
+              "_key": "8fb59acd45ea",
+              "_type": "span",
+              "marks": [],
+              "text": " Abflüsse, Reinigungsöffnungen und Schächte sind erreichbar."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b61238fb19c4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3189ca76b1cb",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Wasser und Strom:"
+            },
+            {
+              "_key": "95eb0f3ca7f6",
+              "_type": "span",
+              "marks": [],
+              "text": " Beides steht am Einsatzort zur Verfügung, soweit wir es für die Arbeit brauchen."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "4d4717a8a699",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b8300d39f836",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Hinweise:"
+            },
+            {
+              "_key": "4c41119ad4ef",
+              "_type": "span",
+              "marks": [],
+              "text": " Sie sagen uns, was Sie über Schäden, frühere Reparaturen und bereits verwendete Rohrreiniger wissen. Chemische Mittel im Rohr können unsere Monteure verletzen."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "016984319496",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4c6329b5ca5d",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Berechtigung:"
+            },
+            {
+              "_key": "8d1f20dbb065",
+              "_type": "span",
+              "marks": [],
+              "text": " Sie dürfen den Auftrag erteilen. Wer zur Miete wohnt, klärt Arbeiten an gemeinsamen Leitungen vorher mit dem Vermieter oder der Hausverwaltung."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b0c8f7d91eec",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2acc01b43561",
+              "_type": "span",
+              "marks": [],
+              "text": "Fehlt die nötige Mitwirkung, gelten die gesetzlichen Regeln (§§ 642, 643 BGB)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "14512691fff2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "92b3101ce097",
+              "_type": "span",
+              "marks": [],
+              "text": "6. Kosten und Zahlung"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "39dd8a11c44a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8ac9a8a1663b",
+              "_type": "span",
+              "marks": [],
+              "text": "Es gilt die Vergütung, die wir vor Beginn der Arbeiten mit Ihnen vereinbart haben. Preise gegenüber Verbrauchern enthalten die gesetzliche Umsatzsteuer."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6cf2237bf907",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "64b1bea5b988",
+              "_type": "span",
+              "marks": [],
+              "text": "Haben wir einen Kostenanschlag gemacht und zeichnet sich ab, dass er wesentlich überschritten wird, informieren wir Sie sofort. Sie können den Vertrag dann kündigen. In diesem Fall zahlen Sie nur die bis dahin geleistete Arbeit und die Auslagen, die darin nicht enthalten sind (§§ 645, 649 BGB)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "298499033df4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4500c4eb7823",
+              "_type": "span",
+              "marks": [],
+              "text": "Die Vergütung wird mit der Abnahme fällig. Sie erhalten eine Rechnung. [ZAHLUNGSARTEN UND ZAHLUNGSFRIST]"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6bfdafefeec3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4eec8463b52e",
+              "_type": "span",
+              "marks": [],
+              "text": "7. Abnahme"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "03c0f5d075d4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "47536979339d",
+              "_type": "span",
+              "marks": [],
+              "text": "Nach der Reinigung machen wir mit Ihnen einen Probelauf. Ist die Leistung vertragsgemäß erbracht, nehmen Sie sie ab. Wegen unwesentlicher Mängel dürfen Sie die Abnahme nicht verweigern (§ 640 BGB)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "438891d09c88",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5fde86884b10",
+              "_type": "span",
+              "marks": [],
+              "text": "8. Kündigung"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "34b4c6ecd5c8",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e9b6967db9dd",
+              "_type": "span",
+              "marks": [],
+              "text": "Sie können den Vertrag jederzeit kündigen, solange die Arbeit nicht abgeschlossen ist. Was Sie dann zahlen, richtet sich nach § 648 BGB: Von der vereinbarten Vergütung ziehen wir ab, was wir durch die Kündigung sparen oder anderweitig verdienen. Das Recht beider Seiten, aus wichtigem Grund zu kündigen, bleibt bestehen (§ 648a BGB)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "363bc6647f21",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d51d02e1b6e4",
+              "_type": "span",
+              "marks": [],
+              "text": "Für eine regelmäßige Wartung gelten die Laufzeit und die Kündigungsfrist aus Ihrem Wartungsvertrag."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "2d70f2d73aae",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "99cd30822d9c",
+              "_type": "span",
+              "marks": [],
+              "text": "9. Mängel"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "257705a784bf",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "be95d0f02983",
+              "_type": "span",
+              "marks": [],
+              "text": "Bei Mängeln haben Sie die gesetzlichen Rechte (§§ 633 ff. BGB). Läuft das Wasser nach unserer Arbeit nicht richtig ab, melden Sie sich bitte möglichst bald, damit wir nachsehen und nachbessern können."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "54a220fb89a0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b67732dd1423",
+              "_type": "span",
+              "marks": [],
+              "text": "Kein Mangel unserer Arbeit ist eine neue Verstopfung, die nach der Abnahme durch die Nutzung entsteht oder durch einen Rohrschaden, auf den wir Sie hingewiesen haben."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "8bf16cd204e5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6c97e4f34ab7",
+              "_type": "span",
+              "marks": [],
+              "text": "10. Haftung"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "be03e7befb98",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f5f87475811c",
+              "_type": "span",
+              "marks": [],
+              "text": "Wir haften unbeschränkt:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "73ce93e3b8fe",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2470720e4857",
+              "_type": "span",
+              "marks": [],
+              "text": "bei Vorsatz und grober Fahrlässigkeit,"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "40ccffab0d1e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ecf49d9c1172",
+              "_type": "span",
+              "marks": [],
+              "text": "bei Verletzung von Leben, Körper oder Gesundheit,"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "d5f35b92dbef",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6178186ed559",
+              "_type": "span",
+              "marks": [],
+              "text": "nach dem Produkthaftungsgesetz und soweit wir eine Garantie übernommen oder einen Mangel arglistig verschwiegen haben."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "93d2cf323eb0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6080219aeb68",
+              "_type": "span",
+              "marks": [],
+              "text": "Bei einfacher Fahrlässigkeit haften wir sonst nur, wenn wir eine wesentliche Vertragspflicht verletzen. Das ist eine Pflicht, ohne deren Erfüllung der Auftrag seinen Zweck verfehlt und auf deren Einhaltung Sie sich verlassen dürfen. Unsere Haftung ist dann auf den Schaden begrenzt, der bei einem solchen Auftrag typisch und vorhersehbar ist."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "02720364f4a5",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bee961d2842a",
+              "_type": "span",
+              "marks": [],
+              "text": "Diese Regeln gelten auch für unsere Mitarbeiter und für Betriebe, die wir einsetzen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "850173f5abfe",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "564847124b1c",
+              "_type": "span",
+              "marks": [],
+              "text": "11. Widerrufsrecht für Verbraucher"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "25d9c9eec693",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bfe0ed5eee68",
+              "_type": "span",
+              "marks": [],
+              "text": "Haben Sie den Vertrag am Telefon, per E-Mail oder bei sich zu Hause geschlossen, können Sie ihn als Verbraucher grundsätzlich widerrufen. Für dringende Reparaturen gilt eine Ausnahme, die unten erklärt ist."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "c1769b7deb18",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "dad19de00889",
+              "_type": "span",
+              "marks": [],
+              "text": "Widerrufsbelehrung"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "ac48fde6c255",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3a55fe57dbcb",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Widerrufsrecht"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "1451a3f7f21b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1f2a5b0bd2de",
+              "_type": "span",
+              "marks": [],
+              "text": "Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "7e4ebf7915f9",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3f36c07f143d",
+              "_type": "span",
+              "marks": [],
+              "text": "Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "4ffa367ba62f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3c64ec40ca69",
+              "_type": "span",
+              "marks": [],
+              "text": "Um Ihr Widerrufsrecht auszuüben, müssen Sie uns ([FIRMENNAME MIT RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT], Telefon: "
+            },
+            {
+              "_key": "1767581c4767",
+              "_type": "span",
+              "marks": [
+                "aba12386bbc9"
+              ],
+              "text": "0151 112 68299"
+            },
+            {
+              "_key": "cdd9796a2af2",
+              "_type": "span",
+              "marks": [],
+              "text": ", E-Mail: [E-MAIL-ADRESSE]) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist."
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "aba12386bbc9",
+              "_type": "link",
+              "href": "tel:+4915111268299"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "87743b592102",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "67b27fa0b980",
+              "_type": "span",
+              "marks": [],
+              "text": "Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "822537db8bdf",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b6d9d034beaa",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Folgen des Widerrufs"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "afd63d94e67f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a3d72a6b6275",
+              "_type": "span",
+              "marks": [],
+              "text": "Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "0300675430af",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c3557e911465",
+              "_type": "span",
+              "marks": [],
+              "text": "Haben Sie verlangt, dass die Dienstleistungen während der Widerrufsfrist beginnen sollen, so haben Sie uns einen angemessenen Betrag zu zahlen, der dem Anteil der bis zu dem Zeitpunkt, zu dem Sie uns von der Ausübung des Widerrufsrechts hinsichtlich dieses Vertrags unterrichten, bereits erbrachten Dienstleistungen im Vergleich zum Gesamtumfang der im Vertrag vorgesehenen Dienstleistungen entspricht."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b3009c9fdae1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "528949b69f0d",
+              "_type": "span",
+              "marks": [],
+              "text": "Wann es kein Widerrufsrecht gibt"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "ac72b045ccb2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ae1dbf4f966d",
+              "_type": "span",
+              "marks": [],
+              "text": "Haben Sie uns ausdrücklich gebeten, zu Ihnen zu kommen, um dringende Reparatur- oder Instandhaltungsarbeiten auszuführen, besteht für diese Arbeiten kein Widerrufsrecht (§ 312g Abs. 2 Nr. 11 BGB). Für weitere Leistungen, die Sie nicht ausdrücklich verlangt haben, gilt es trotzdem."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6cc8f8e37204",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "029a665f6486",
+              "_type": "span",
+              "marks": [],
+              "text": "Außerdem erlischt das Widerrufsrecht, wenn wir die Leistung vollständig erbracht haben, nachdem Sie dem vorzeitigen Beginn ausdrücklich zugestimmt und bestätigt haben, dass Sie diese Folge kennen (§ 356 Abs. 5 BGB)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a6d7c39b7549",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f472779d5810",
+              "_type": "span",
+              "marks": [],
+              "text": "Muster-Widerrufsformular"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "894d5bca4aea",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "55ec12463233",
+              "_type": "span",
+              "marks": [],
+              "text": "(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "f9d0503ac7b8",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "b1249fca38d4",
+              "_type": "span",
+              "marks": [],
+              "text": "An [FIRMENNAME MIT RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT], [E-MAIL-ADRESSE]:"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "4b54821efdd0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5106259c54cb",
+              "_type": "span",
+              "marks": [],
+              "text": "Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "c0bdc545a91b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6e8489e45756",
+              "_type": "span",
+              "marks": [],
+              "text": "Bestellt am (*)/erhalten am (*)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "e2ab5dc10b07",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1ed1e4767b3b",
+              "_type": "span",
+              "marks": [],
+              "text": "Name des/der Verbraucher(s)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "02873d51ed9e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f22f19f409b3",
+              "_type": "span",
+              "marks": [],
+              "text": "Anschrift des/der Verbraucher(s)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "95c86e086b40",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e9039b49d55c",
+              "_type": "span",
+              "marks": [],
+              "text": "Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "e59e165c6470",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "011b5213103b",
+              "_type": "span",
+              "marks": [],
+              "text": "Datum"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "a9ef79809188",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "fb2baa83ab67",
+              "_type": "span",
+              "marks": [],
+              "text": "(*) Unzutreffendes streichen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "5252bed2e2fc",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "79681b2570f9",
+              "_type": "span",
+              "marks": [],
+              "text": "12. Verbraucherstreitbeilegung"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "8857760edb78",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7fc01a0c2546",
+              "_type": "span",
+              "marks": [],
+              "text": "Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "1c2aef0d1dfd",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f28376d259b1",
+              "_type": "span",
+              "marks": [],
+              "text": "13. Recht und Gerichtsstand"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "8a43362cdcb4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "8539b4071fa7",
+              "_type": "span",
+              "marks": [],
+              "text": "Es gilt deutsches Recht. Sind Sie Verbraucher und wohnen in einem anderen Staat, bleibt Ihnen der Schutz der dort zwingenden Vorschriften erhalten."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b3f13949f79f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3185a009a6c4",
+              "_type": "span",
+              "marks": [],
+              "text": "Sind Sie Kaufmann, ist [ORT DES FIRMENSITZES] Gerichtsstand für alle Streitigkeiten aus dem Vertrag."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "6f664472db36",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6dd36e901bf3",
+              "_type": "span",
+              "marks": [],
+              "text": "Sollte eine dieser Bestimmungen unwirksam sein, gilt an ihrer Stelle das Gesetz. Die übrigen Bestimmungen bleiben wirksam."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        }
+      ],
+      "id": "2xf0xy5pePkDUOlCVZS5Je",
+      "intro": "Diese Bedingungen gelten, wenn Sie Kanalreinigung Zentrale mit der Reinigung, Untersuchung oder Wartung Ihrer Rohre beauftragen.",
+      "kind": "legal",
+      "legalReviewCompleted": false,
+      "metaDescription": "AGB von Kanalreinigung Zentrale: Auftrag, Kosten, Abnahme, Haftung und Ihr Widerrufsrecht bei Rohr- und Kanalreinigung.",
+      "seoTitle": "Allgemeine Geschäftsbedingungen (AGB)",
+      "slug": "agb",
+      "status": "in_review",
+      "title": "Allgemeine Geschäftsbedingungen",
+      "updatedAt": "2026-12-04T13:56:03Z"
+    },
+    {
+      "body": [
+        {
+          "_key": "16fb4d83273b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "341d0f8a09d6",
+              "_type": "span",
+              "marks": [],
+              "text": "Das Wichtigste in Kürze"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "e26b02190242",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c91224e18461",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Kein Tracking:"
+            },
+            {
+              "_key": "f97fd56b8133",
+              "_type": "span",
+              "marks": [],
+              "text": " Wir setzen keine Analyse- oder Werbedienste und keine Tracking-Cookies ein."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "0291372c978d",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7afd857afa06",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Ihre Anfrage:"
+            },
+            {
+              "_key": "b6f8d62092e6",
+              "_type": "span",
+              "marks": [],
+              "text": " Was Sie uns am Telefon, per E-Mail oder im Formular mitteilen, nutzen wir nur für Ihr Anliegen."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "10f852a168c2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "640403ba9ed0",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Karte:"
+            },
+            {
+              "_key": "2cc25c8d6376",
+              "_type": "span",
+              "marks": [],
+              "text": " Die interaktive Karte lädt erst, wenn Sie zustimmen."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "401fe5182eff",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "9ab9ca9a7884",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Ihre Rechte:"
+            },
+            {
+              "_key": "b65a0cf9634d",
+              "_type": "span",
+              "marks": [],
+              "text": " Sie können jederzeit erfahren, was wir gespeichert haben, und die Löschung verlangen."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "3e749d8a619f",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5ab5a2ccee2e",
               "_type": "span",
               "marks": [],
               "text": "1. Verantwortlicher"
@@ -17886,322 +19032,216 @@
           "style": "h2"
         },
         {
-          "_key": "890cc0eb40dd",
+          "_key": "afb9f050cdde",
           "_type": "block",
           "children": [
             {
-              "_key": "fac21a1a8399",
+              "_key": "c681a383e43e",
               "_type": "span",
               "marks": [],
-              "text": "Verantwortlich für die Datenverarbeitung auf dieser Website ist: [FIRMENNAME], [ANSCHRIFT], E-Mail: [E-MAIL-ADRESSE], Telefon: [TELEFONNUMMER]."
+              "text": "Verantwortlich für die Datenverarbeitung auf dieser Website und bei Ihren Anfragen an Kanalreinigung Zentrale ist:"
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "a9cedb2361c9",
+          "_key": "53eb6c24c8f7",
           "_type": "block",
           "children": [
             {
-              "_key": "f6412f805551",
+              "_key": "a672f2572772",
               "_type": "span",
               "marks": [],
-              "text": "[FALLS BESTELLT: KONTAKTDATEN DES DATENSCHUTZBEAUFTRAGTEN]"
+              "text": "[FIRMENNAME MIT RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT]"
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "7744c87304bb",
+          "_key": "ac18cb4cff82",
           "_type": "block",
           "children": [
             {
-              "_key": "34f87e15b65b",
+              "_key": "8d7530533fde",
               "_type": "span",
               "marks": [],
-              "text": "2. Hosting und Server-Protokolle"
+              "text": "Telefon: "
+            },
+            {
+              "_key": "b5d9b2e7be68",
+              "_type": "span",
+              "marks": [
+                "34de8b8d1c4d"
+              ],
+              "text": "0151 112 68299"
+            },
+            {
+              "_key": "eb27b139370a",
+              "_type": "span",
+              "marks": [],
+              "text": ", E-Mail: [E-MAIL-ADRESSE]"
+            }
+          ],
+          "markDefs": [
+            {
+              "_key": "34de8b8d1c4d",
+              "_type": "link",
+              "href": "tel:+4915111268299"
+            }
+          ],
+          "style": "normal"
+        },
+        {
+          "_key": "ac0c68d9b03a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "43c4626446ee",
+              "_type": "span",
+              "marks": [],
+              "text": "2. Aufruf der Website"
             }
           ],
           "markDefs": [],
           "style": "h2"
         },
         {
-          "_key": "acd6234f4b92",
+          "_key": "dd1c9ecd3104",
           "_type": "block",
           "children": [
             {
-              "_key": "938438872872",
+              "_key": "162193c86548",
               "_type": "span",
               "marks": [],
-              "text": "Diese Website wird als statische Website über die Infrastruktur der Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA) ausgeliefert. Beim Aufruf der Website verarbeitet Cloudflare technisch notwendige Daten wie IP-Adresse, Datum und Uhrzeit des Abrufs, aufgerufene Seite, Browser und Betriebssystem, um die Website auszuliefern und vor Angriffen zu schützen. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und stabilen Bereitstellung (Art. 6 Abs. 1 lit. f DSGVO)."
+              "text": "Diese Website wird über die Server der Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, USA) ausgeliefert. Wenn Sie eine Seite öffnen, verarbeitet Cloudflare technisch notwendige Daten: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem."
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "e21c9478c2db",
+          "_key": "4bb162d45f37",
           "_type": "block",
           "children": [
             {
-              "_key": "66f4eb262762",
+              "_key": "695305d1a812",
               "_type": "span",
               "marks": [],
-              "text": "Cloudflare ist unter dem EU-US Data Privacy Framework zertifiziert; ergänzend bestehen Standardvertragsklauseln. Mit Cloudflare besteht ein Vertrag zur Auftragsverarbeitung. [VOR FREIGABE PRÜFEN: Vertrag, Zertifizierungsstatus und Speicherdauer der Protokolle.]"
+              "text": "Ohne diese Daten kann die Seite nicht angezeigt und nicht vor Angriffen geschützt werden. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren und stabilen Website (Art. 6 Abs. 1 lit. f DSGVO). Die Verbindung ist mit TLS verschlüsselt."
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "fa7f5ea18de0",
+          "_key": "2a97e958f9e1",
           "_type": "block",
           "children": [
             {
-              "_key": "46a41a1cf742",
+              "_key": "3c86dd7977f0",
               "_type": "span",
               "marks": [],
-              "text": "3. Kontaktformular und Rückrufanfragen"
+              "text": "Die Schriftarten liegen auf unserer eigenen Website. Es besteht keine Verbindung zu Google Fonts oder anderen Schriftanbietern."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "e572a9a2b5f4",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "2ffd17cf24cb",
+              "_type": "span",
+              "marks": [],
+              "text": "3. Anruf, E-Mail und Auftrag"
             }
           ],
           "markDefs": [],
           "style": "h2"
         },
         {
-          "_key": "da3b00d7b93b",
+          "_key": "3a2e550163c9",
           "_type": "block",
           "children": [
             {
-              "_key": "dedca6cf89a8",
+              "_key": "c426a6767dbf",
               "_type": "span",
               "marks": [],
-              "text": "Wenn Sie das Rückrufformular nutzen, verarbeiten wir die von Ihnen eingegebenen Daten: Name, Telefonnummer, optional E-Mail-Adresse, Ort oder Postleitzahl, Art des Problems und Ihre Nachricht. Wir nutzen diese Daten ausschließlich, um Ihre Anfrage zu bearbeiten und Sie zurückzurufen. Rechtsgrundlage ist die Durchführung vorvertraglicher Maßnahmen auf Ihre Anfrage (Art. 6 Abs. 1 lit. b DSGVO)."
+              "text": "Wenn Sie uns anrufen oder schreiben, verarbeiten wir Ihre Kontaktdaten, den Einsatzort und Ihre Schilderung des Problems. So können wir Ihre Frage beantworten, einen Einsatz planen und den Auftrag abrechnen."
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "8dc952ed70a2",
+          "_key": "66ab3e294fc6",
           "_type": "block",
           "children": [
             {
-              "_key": "74911d2a84c5",
+              "_key": "cd2a01cf1cba",
               "_type": "span",
               "marks": [],
-              "text": "Die Anfrage wird an eine Schnittstelle übermittelt, die ebenfalls auf der Infrastruktur von Cloudflare betrieben wird, und dort in einer Datenbank (Cloudflare D1) gespeichert. Ihre IP-Adresse wird nicht im Klartext, sondern nur als verschlüsselter Prüfwert (Hash) gespeichert, um Missbrauch zu erkennen."
+              "text": "Rechtsgrundlage ist die Anbahnung und Erfüllung eines Vertrags (Art. 6 Abs. 1 lit. b DSGVO). Rechnungen und Geschäftsbriefe bewahren wir auf, weil das Gesetz es verlangt (Art. 6 Abs. 1 lit. c DSGVO)."
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "1413bff8c7ec",
+          "_key": "6892c10bbe50",
           "_type": "block",
           "children": [
             {
-              "_key": "a0323b6a9377",
+              "_key": "279feff86ccf",
               "_type": "span",
               "marks": [],
-              "text": "Über eingegangene Anfragen werden wir per E-Mail benachrichtigt. Für den Versand nutzen wir den Dienst Resend (Resend, Inc., USA). Dabei werden die Inhalte Ihrer Anfrage an Resend übermittelt. Die Übermittlung in die USA erfolgt auf Grundlage des EU-US Data Privacy Framework beziehungsweise von Standardvertragsklauseln. [VOR FREIGABE PRÜFEN: Auftragsverarbeitungsvertrag und Zertifizierung von Resend.]"
+              "text": "[FALLS ZUTREFFEND: Führt ein Partnerbetrieb die Arbeiten aus, geben wir ihm die Angaben weiter, die er für den Einsatz braucht. Partnerbetrieb oder Art der Betriebe nennen.]"
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "818d4708b120",
+          "_key": "a2a469eae712",
           "_type": "block",
           "children": [
             {
-              "_key": "9c852125c82c",
+              "_key": "cf5e6251ab03",
               "_type": "span",
               "marks": [],
-              "text": "[FALLS ZUTREFFEND: Werden die Arbeiten von einem Partnerbetrieb ausgeführt, geben wir die für den Einsatz nötigen Angaben an diesen Betrieb weiter. Name des Partnerbetriebs bzw. Kategorien von Empfängern hier angeben.]"
-            }
-          ],
-          "markDefs": [],
-          "style": "normal"
-        },
-        {
-          "_key": "81278c1ae097",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "78cda1f947ed",
-              "_type": "span",
-              "marks": [],
-              "text": "Speicherdauer"
-            }
-          ],
-          "markDefs": [],
-          "style": "h3"
-        },
-        {
-          "_key": "aae263bcf934",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "d9c41ab7e947",
-              "_type": "span",
-              "marks": [],
-              "text": "Anfragen werden nach 180 Tagen automatisch gelöscht, sofern sie nicht für einen erteilten Auftrag oder aufgrund gesetzlicher Aufbewahrungspflichten länger benötigt werden."
-            }
-          ],
-          "markDefs": [],
-          "style": "normal"
-        },
-        {
-          "_key": "26080efbf927",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "63730bf0dc25",
-              "_type": "span",
-              "marks": [],
-              "text": "4. Schutz vor Missbrauch (Cloudflare Turnstile)"
+              "text": "4. Rückrufformular"
             }
           ],
           "markDefs": [],
           "style": "h2"
         },
         {
-          "_key": "8bd49a34f1e3",
+          "_key": "2da9af4369cd",
           "_type": "block",
           "children": [
             {
-              "_key": "6362c10c64fc",
+              "_key": "34a74d4507ae",
               "_type": "span",
               "marks": [],
-              "text": "Um das Formular vor automatisierten Anfragen zu schützen, setzen wir Cloudflare Turnstile ein. Dabei werden technische Merkmale Ihres Browsers und Ihre IP-Adresse an Cloudflare übermittelt und ausgewertet. Der Dienst wird erst geladen, wenn Sie das Formular verwenden. Rechtsgrundlage ist unser berechtigtes Interesse an der Abwehr von Missbrauch (Art. 6 Abs. 1 lit. f DSGVO). [VOR FREIGABE PRÜFEN: Einwilligungserfordernis nach § 25 TDDDG bewerten.]"
+              "text": "Im Rückrufformular fragen wir nur ab, was wir für den Rückruf brauchen:"
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "dd2298bf3af4",
+          "_key": "3d4750b2a188",
           "_type": "block",
           "children": [
             {
-              "_key": "b788442f5461",
+              "_key": "f86b62d67c2c",
               "_type": "span",
               "marks": [],
-              "text": "5. Karte (OpenStreetMap)"
-            }
-          ],
-          "markDefs": [],
-          "style": "h2"
-        },
-        {
-          "_key": "13eb0694a9ea",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "2ac0d1704a90",
-              "_type": "span",
-              "marks": [],
-              "text": "Auf einzelnen Seiten können Sie eine Karte einblenden. Die Karte wird erst geladen, nachdem Sie auf „Karte laden“ geklickt haben. Erst dann wird eine Verbindung zu den Servern der OpenStreetMap Foundation (St John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS, Vereinigtes Königreich) hergestellt und Ihre IP-Adresse übermittelt. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Ihre Auswahl können Sie jederzeit über „Cookie- und Inhaltseinstellungen“ im Fußbereich der Website widerrufen."
-            }
-          ],
-          "markDefs": [],
-          "style": "normal"
-        },
-        {
-          "_key": "74cca3d85964",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "02e36f7062c2",
-              "_type": "span",
-              "marks": [],
-              "text": "6. Schriftarten"
-            }
-          ],
-          "markDefs": [],
-          "style": "h2"
-        },
-        {
-          "_key": "89e1ec8fcb6b",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "cbf607fa11b4",
-              "_type": "span",
-              "marks": [],
-              "text": "Die auf dieser Website verwendeten Schriftarten werden von unserem eigenen Server geladen. Es findet keine Verbindung zu Google Fonts oder anderen Schriftanbietern statt."
-            }
-          ],
-          "markDefs": [],
-          "style": "normal"
-        },
-        {
-          "_key": "890326a5da95",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "9d6516799677",
-              "_type": "span",
-              "marks": [],
-              "text": "7. Cookies, Analyse und Tracking"
-            }
-          ],
-          "markDefs": [],
-          "style": "h2"
-        },
-        {
-          "_key": "d5371adc903b",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "deed5f63c071",
-              "_type": "span",
-              "marks": [],
-              "text": "Wir setzen keine Analyse- oder Marketing-Dienste und keine Tracking-Cookies ein. Ihre Auswahl zu externen Inhalten (etwa der Karte) speichern wir im lokalen Speicher Ihres Browsers; diese Information verlässt Ihr Gerät nicht."
-            }
-          ],
-          "markDefs": [],
-          "style": "normal"
-        },
-        {
-          "_key": "763f1bc37d31",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "5b1d505aef39",
-              "_type": "span",
-              "marks": [],
-              "text": "8. Ihre Rechte"
-            }
-          ],
-          "markDefs": [],
-          "style": "h2"
-        },
-        {
-          "_key": "cc60351ddd03",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "398073fd2cb2",
-              "_type": "span",
-              "marks": [],
-              "text": "Sie haben im Rahmen der gesetzlichen Vorgaben das Recht auf:"
-            }
-          ],
-          "markDefs": [],
-          "style": "normal"
-        },
-        {
-          "_key": "ef448ced5a81",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "191476f26629",
-              "_type": "span",
-              "marks": [],
-              "text": "Auskunft über die zu Ihrer Person gespeicherten Daten (Art. 15 DSGVO)"
+              "text": "Name und Telefonnummer"
             }
           ],
           "level": 1,
@@ -18210,14 +19250,14 @@
           "style": "normal"
         },
         {
-          "_key": "22b22ca0915e",
+          "_key": "a924edfed20c",
           "_type": "block",
           "children": [
             {
-              "_key": "5ae4348c9c3a",
+              "_key": "35664755111c",
               "_type": "span",
               "marks": [],
-              "text": "Berichtigung unrichtiger Daten (Art. 16 DSGVO)"
+              "text": "Ort oder Postleitzahl des Einsatzes und die Art des Problems"
             }
           ],
           "level": 1,
@@ -18226,11 +19266,369 @@
           "style": "normal"
         },
         {
-          "_key": "44d4ab318f43",
+          "_key": "e98db7b8c2bc",
           "_type": "block",
           "children": [
             {
-              "_key": "cdfd818158d4",
+              "_key": "bd2f36551803",
+              "_type": "span",
+              "marks": [],
+              "text": "freiwillig: E-Mail-Adresse und eine kurze Beschreibung"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "52f4e5fe7578",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "0152874a87d1",
+              "_type": "span",
+              "marks": [],
+              "text": "Mit der Anfrage speichern wir, wann und auf welcher Seite Sie das Formular abgeschickt haben. Ihre IP-Adresse speichern wir nicht im Klartext, sondern nur als Prüfwert (Hash), um Missbrauch zu erkennen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "f9955e41d54e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5ef551dc6138",
+              "_type": "span",
+              "marks": [],
+              "text": "Die Anfrage liegt in einer Datenbank bei Cloudflare. Über neue Anfragen werden wir per E-Mail benachrichtigt; den Versand übernimmt der Dienst Resend (Resend, Inc., USA). Rechtsgrundlage ist die Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO), für den Schutz vor Missbrauch unser berechtigtes Interesse (Art. 6 Abs. 1 lit. f DSGVO)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "0dfd432de280",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "ccc6c54cd608",
+              "_type": "span",
+              "marks": [],
+              "text": "5. Schutz des Formulars (Cloudflare Turnstile)"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "104d70eeb994",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "e77ca174af26",
+              "_type": "span",
+              "marks": [],
+              "text": "Damit keine Programme das Formular mit Anfragen überhäufen, nutzen wir Cloudflare Turnstile. Der Dienst prüft technische Merkmale Ihres Browsers und Ihre IP-Adresse. Er lädt erst, wenn Sie in das Formular klicken."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "260a4fd257d0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "fabe77b4656c",
+              "_type": "span",
+              "marks": [],
+              "text": "Rechtsgrundlage ist unser berechtigtes Interesse an einem funktionierenden Formular (Art. 6 Abs. 1 lit. f DSGVO)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "0e434ee3f560",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "df36a040ef34",
+              "_type": "span",
+              "marks": [],
+              "text": "6. Interaktive Karte (OpenStreetMap)"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "2c71f522f3f1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "55f5930677a1",
+              "_type": "span",
+              "marks": [],
+              "text": "Auf einigen Seiten können Sie eine interaktive Karte laden. Erst nach Ihrem Klick entsteht eine Verbindung zu den Servern der OpenStreetMap Foundation (St John’s Innovation Centre, Cowley Road, Cambridge, CB4 0WS, Vereinigtes Königreich), und Ihre IP-Adresse wird dorthin übertragen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "e6fd753ca1b1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "baed2fa96cf5",
+              "_type": "span",
+              "marks": [],
+              "text": "Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie können sie jederzeit über „Datenschutz-Einstellungen“ am Ende jeder Seite widerrufen. Für das Vereinigte Königreich besteht ein Angemessenheitsbeschluss der EU-Kommission."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b00d364f7ebf",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "4e9e052e8dee",
+              "_type": "span",
+              "marks": [],
+              "text": "7. Links zu anderen Websites"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "ba53c7ab5cc1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "f90f0a379fd4",
+              "_type": "span",
+              "marks": [],
+              "text": "Wir verlinken auf Quellen, etwa Städte und Behörden, und auf Google Maps. Diese Anbieter erhalten Daten erst, wenn Sie den Link anklicken. Dann gelten deren Datenschutzhinweise."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "c97b6561c182",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "95476bf3e982",
+              "_type": "span",
+              "marks": [],
+              "text": "8. Cookies und lokaler Speicher"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "ac6146ce14e1",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "71b12f9abfef",
+              "_type": "span",
+              "marks": [],
+              "text": "Wir setzen keine Cookies für Analyse oder Werbung. Ihre Auswahl zur Karte merkt sich Ihr Browser im lokalen Speicher, damit wir Sie nicht jedes Mal fragen. Diese Information bleibt auf Ihrem Gerät (§ 25 Abs. 2 Nr. 2 TDDDG)."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "967d84a9c8c0",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "3341bbbe5e4e",
+              "_type": "span",
+              "marks": [],
+              "text": "9. Empfänger und Übermittlung in die USA"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "5697948c6d0a",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c82d8d580a15",
+              "_type": "span",
+              "marks": [],
+              "text": "Cloudflare und Resend verarbeiten Daten in unserem Auftrag und nach unseren Weisungen (Art. 28 DSGVO). Dabei können Daten in die USA gelangen. Grundlage dafür ist der Angemessenheitsbeschluss zum EU-US Data Privacy Framework, soweit der Anbieter zertifiziert ist, sonst die Standardvertragsklauseln der EU-Kommission. Wir verkaufen keine Daten."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "0487ed137067",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5460f898cdfd",
+              "_type": "span",
+              "marks": [],
+              "text": "10. Wie lange wir Daten speichern"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "ec4c19ed9f85",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "a2379524d704",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Rückrufanfragen:"
+            },
+            {
+              "_key": "a0ba13db6857",
+              "_type": "span",
+              "marks": [],
+              "text": " Sie werden nach 180 Tagen automatisch gelöscht, wenn kein Auftrag daraus entsteht."
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "44f960fc479b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5227ff09969a",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Geschäftsbriefe:"
+            },
+            {
+              "_key": "e76c0c58790e",
+              "_type": "span",
+              "marks": [],
+              "text": " sechs Jahre (§ 147 Abgabenordnung, § 257 Handelsgesetzbuch)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "f1d18b4859c9",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "0d54dca3ed1c",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Rechnungen und andere Buchungsbelege:"
+            },
+            {
+              "_key": "bd4ef7273f0c",
+              "_type": "span",
+              "marks": [],
+              "text": " acht Jahre"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "d4f53956bbd2",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "1b0e78b0865a",
+              "_type": "span",
+              "marks": [],
+              "text": "11. Ihre Rechte"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "e179c92e8771",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "d044c70897c7",
+              "_type": "span",
+              "marks": [],
+              "text": "Sie haben das Recht auf:"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "34928d96dae3",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "c928a79d9901",
+              "_type": "span",
+              "marks": [],
+              "text": "Auskunft über Ihre gespeicherten Daten (Art. 15 DSGVO)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "bb5a6c8cb650",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "7cbb5f49569c",
+              "_type": "span",
+              "marks": [],
+              "text": "Berichtigung falscher Daten (Art. 16 DSGVO)"
+            }
+          ],
+          "level": 1,
+          "listItem": "bullet",
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "8aa6ef838811",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6b22de1585a5",
               "_type": "span",
               "marks": [],
               "text": "Löschung (Art. 17 DSGVO) und Einschränkung der Verarbeitung (Art. 18 DSGVO)"
@@ -18242,14 +19640,14 @@
           "style": "normal"
         },
         {
-          "_key": "5aedd3e33dc9",
+          "_key": "c793d5628476",
           "_type": "block",
           "children": [
             {
-              "_key": "5db165e87386",
+              "_key": "a45e5bd1aecb",
               "_type": "span",
               "marks": [],
-              "text": "Datenübertragbarkeit (Art. 20 DSGVO)"
+              "text": "Übertragung Ihrer Daten (Art. 20 DSGVO)"
             }
           ],
           "level": 1,
@@ -18258,14 +19656,14 @@
           "style": "normal"
         },
         {
-          "_key": "e613affb3190",
+          "_key": "f306ed579625",
           "_type": "block",
           "children": [
             {
-              "_key": "3edb9d11351c",
+              "_key": "5bd8996332e5",
               "_type": "span",
               "marks": [],
-              "text": "Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21 DSGVO)"
+              "text": "Widerruf einer Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)"
             }
           ],
           "level": 1,
@@ -18274,58 +19672,106 @@
           "style": "normal"
         },
         {
-          "_key": "6a9588838e41",
+          "_key": "5023c9b1ef3b",
           "_type": "block",
           "children": [
             {
-              "_key": "1579bf394de6",
+              "_key": "9450d4fa45b8",
               "_type": "span",
               "marks": [],
-              "text": "Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)"
-            }
-          ],
-          "level": 1,
-          "listItem": "bullet",
-          "markDefs": [],
-          "style": "normal"
-        },
-        {
-          "_key": "67dfb8c6c19b",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "d07d06a71479",
-              "_type": "span",
-              "marks": [],
-              "text": "Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren. Für nicht-öffentliche Stellen in Bayern ist das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, zuständig."
+              "text": "Eine kurze Nachricht an [E-MAIL-ADRESSE] oder ein Anruf genügt."
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "a2b1a32af7dc",
+          "_key": "f7c5dad87287",
           "_type": "block",
           "children": [
             {
-              "_key": "468fbfa4f234",
+              "_key": "cecdc9d7268e",
               "_type": "span",
               "marks": [],
-              "text": "9. Stand"
+              "text": "Widerspruchsrecht"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "9113cafed997",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "11d1c754458d",
+              "_type": "span",
+              "marks": [
+                "strong"
+              ],
+              "text": "Verarbeiten wir Daten auf Grundlage unseres berechtigten Interesses, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit Widerspruch einlegen (Art. 21 DSGVO)."
+            },
+            {
+              "_key": "1573f65226a9",
+              "_type": "span",
+              "marks": [],
+              "text": " Wir verarbeiten die Daten dann nicht mehr, außer wir haben zwingende schutzwürdige Gründe oder brauchen sie für Rechtsansprüche."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "b126caef9819",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bf0c2bb14abe",
+              "_type": "span",
+              "marks": [],
+              "text": "Beschwerde"
+            }
+          ],
+          "markDefs": [],
+          "style": "h3"
+        },
+        {
+          "_key": "769e853819da",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "36a46eb3ca65",
+              "_type": "span",
+              "marks": [],
+              "text": "Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel dort, wo Sie wohnen oder arbeiten. In Bayern ist das für Unternehmen das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "c53991e22cff",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "5d795420bd8d",
+              "_type": "span",
+              "marks": [],
+              "text": "12. Müssen Sie Daten angeben?"
             }
           ],
           "markDefs": [],
           "style": "h2"
         },
         {
-          "_key": "1c5a8d6ded08",
+          "_key": "35a7418cd897",
           "_type": "block",
           "children": [
             {
-              "_key": "6dd977c56d55",
+              "_key": "14a4663b4eb4",
               "_type": "span",
               "marks": [],
-              "text": "Stand: [DATUM]. Diese Erklärung wird angepasst, wenn sich die Website oder die eingesetzten Dienste ändern."
+              "text": "Nein. Ohne Telefonnummer und Einsatzort können wir Sie aber nicht zurückrufen und keinen Einsatz planen. Entscheidungen, die allein ein Computer trifft, gibt es bei uns nicht (Art. 22 DSGVO)."
             }
           ],
           "markDefs": [],
@@ -18333,7 +19779,7 @@
         }
       ],
       "id": "6vIjNswgaKIw4UNrWBSkIa",
-      "intro": "Vorlage – diese Datenschutzerklärung beschreibt den technisch geplanten Aufbau der Website. Sie muss vor der Veröffentlichung vervollständigt und rechtlich geprüft werden.",
+      "intro": "Welche Daten wir verarbeiten, wenn Sie diese Website besuchen, uns anrufen oder einen Rückruf anfordern, und welche Rechte Sie haben.",
       "kind": "legal",
       "legalReviewCompleted": false,
       "metaDescription": "So verarbeitet diese Website personenbezogene Daten: Hosting, Kontaktformular, Schutz vor Missbrauch, Karte und Ihre Rechte.",
@@ -18341,7 +19787,7 @@
       "slug": "datenschutz",
       "status": "in_review",
       "title": "Datenschutzerklärung",
-      "updatedAt": "2026-12-04T13:18:27Z"
+      "updatedAt": "2026-12-04T13:56:03Z"
     },
     {
       "body": [
@@ -18622,95 +20068,97 @@
     {
       "body": [
         {
-          "_key": "f637dec678d9",
+          "_key": "1f0476e8bdeb",
           "_type": "block",
           "children": [
             {
-              "_key": "788fcb917fc2",
+              "_key": "dd62c46247a0",
               "_type": "span",
               "marks": [],
-              "text": "Diensteanbieter"
+              "text": "Anbieter"
             }
           ],
           "markDefs": [],
           "style": "h2"
         },
         {
-          "_key": "750cec575ded",
+          "_key": "c518e7f9e249",
           "_type": "block",
           "children": [
             {
-              "_key": "6245cc93963b",
+              "_key": "b1a49609b39b",
               "_type": "span",
               "marks": [],
-              "text": "[FIRMENNAME]"
+              "text": "Kanalreinigung Zentrale ist ein Angebot von:"
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "ad27d45a7560",
+          "_key": "3ab9fdcd1758",
           "_type": "block",
           "children": [
             {
-              "_key": "8011f9673187",
+              "_key": "534a90f29f34",
               "_type": "span",
-              "marks": [],
-              "text": "[RECHTSFORM]"
+              "marks": [
+                "strong"
+              ],
+              "text": "[FIRMENNAME MIT RECHTSFORM]"
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "f03e747398b6",
+          "_key": "e5b1275370ed",
           "_type": "block",
           "children": [
             {
-              "_key": "39aaaeb6f2a5",
+              "_key": "e4a34cb2f98c",
               "_type": "span",
               "marks": [],
-              "text": "[ANSCHRIFT: STRASSE UND HAUSNUMMER, PLZ ORT]"
+              "text": "[STRASSE UND HAUSNUMMER, PLZ ORT]"
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "f476b49c4ade",
+          "_key": "8ac96455e4be",
           "_type": "block",
           "children": [
             {
-              "_key": "2c304d5f796f",
+              "_key": "65e440ffaee5",
               "_type": "span",
               "marks": [],
-              "text": "Vertreten durch"
+              "text": "Vertretungsberechtigt"
             }
           ],
           "markDefs": [],
           "style": "h2"
         },
         {
-          "_key": "23f21fc1de7d",
+          "_key": "c695b4ff33a9",
           "_type": "block",
           "children": [
             {
-              "_key": "ce378e5731cd",
+              "_key": "fe8c5689e03e",
               "_type": "span",
               "marks": [],
-              "text": "[VERTRETUNGSBERECHTIGTE PERSON]"
+              "text": "[VOR- UND NACHNAME DER VERTRETUNGSBERECHTIGTEN PERSON]"
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "ab0780461e52",
+          "_key": "ceee15cef44c",
           "_type": "block",
           "children": [
             {
-              "_key": "f9a4fd21d3c2",
+              "_key": "36f363445fd9",
               "_type": "span",
               "marks": [],
               "text": "Kontakt"
@@ -18720,25 +20168,39 @@
           "style": "h2"
         },
         {
-          "_key": "b6785acddc38",
+          "_key": "8554e67cf8e0",
           "_type": "block",
           "children": [
             {
-              "_key": "ac2160a6d3e0",
+              "_key": "ab0d17e5b2b4",
               "_type": "span",
               "marks": [],
-              "text": "Telefon: [TELEFONNUMMER]"
+              "text": "Telefon: "
+            },
+            {
+              "_key": "cacc3fcfa2a9",
+              "_type": "span",
+              "marks": [
+                "6b2e04822519"
+              ],
+              "text": "0151 112 68299"
             }
           ],
-          "markDefs": [],
+          "markDefs": [
+            {
+              "_key": "6b2e04822519",
+              "_type": "link",
+              "href": "tel:+4915111268299"
+            }
+          ],
           "style": "normal"
         },
         {
-          "_key": "fef9552b3ccc",
+          "_key": "54bef8b246a0",
           "_type": "block",
           "children": [
             {
-              "_key": "9cb499f42d67",
+              "_key": "90b341248b3e",
               "_type": "span",
               "marks": [],
               "text": "E-Mail: [E-MAIL-ADRESSE]"
@@ -18748,11 +20210,11 @@
           "style": "normal"
         },
         {
-          "_key": "159d2b3360d9",
+          "_key": "5756304ab4bb",
           "_type": "block",
           "children": [
             {
-              "_key": "98ba387cdbb8",
+              "_key": "491e6b1b406d",
               "_type": "span",
               "marks": [],
               "text": "Registereintrag"
@@ -18762,25 +20224,25 @@
           "style": "h2"
         },
         {
-          "_key": "1e4d6e765733",
+          "_key": "45e153b906ad",
           "_type": "block",
           "children": [
             {
-              "_key": "dc8e593bdeef",
+              "_key": "2332fd8315f1",
               "_type": "span",
               "marks": [],
-              "text": "Registergericht und Registernummer: [REGISTERGERICHT/NUMMER]"
+              "text": "Eingetragen im [REGISTER UND REGISTERGERICHT] unter der Nummer [REGISTERNUMMER]."
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "4888a7f4137b",
+          "_key": "9e5bfb3e2fa3",
           "_type": "block",
           "children": [
             {
-              "_key": "afa2fe6d8312",
+              "_key": "4aade05d9c72",
               "_type": "span",
               "marks": [],
               "text": "Umsatzsteuer-Identifikationsnummer"
@@ -18790,11 +20252,11 @@
           "style": "h2"
         },
         {
-          "_key": "553eec6bfcf4",
+          "_key": "fcb9e9ce034f",
           "_type": "block",
           "children": [
             {
-              "_key": "ae6d7aa4c837",
+              "_key": "6ea14931ea6f",
               "_type": "span",
               "marks": [],
               "text": "Umsatzsteuer-Identifikationsnummer gemäß § 27a Umsatzsteuergesetz: [UST-IDNR]"
@@ -18804,67 +20266,95 @@
           "style": "normal"
         },
         {
-          "_key": "b43ee882639c",
+          "_key": "82b47a89ed08",
           "_type": "block",
           "children": [
             {
-              "_key": "bd2e167d2f4c",
+              "_key": "12dc4e330e4d",
               "_type": "span",
               "marks": [],
-              "text": "Berufsrechtliche Angaben"
+              "text": "Handwerkskammer"
             }
           ],
           "markDefs": [],
           "style": "h2"
         },
         {
-          "_key": "402f45c9c6f8",
+          "_key": "28ba576ca944",
           "_type": "block",
           "children": [
             {
-              "_key": "1c2424f06016",
+              "_key": "a7a061d9b404",
               "_type": "span",
               "marks": [],
-              "text": "[ANGABEN ZUR HANDWERKSKAMMER UND BERUFSBEZEICHNUNG, FALLS ZUTREFFEND] – Nur ausfüllen, wenn der Betreiber selbst als Handwerksbetrieb tätig ist. Bei einer Vermittlung an Fachbetriebe ist hier zusätzlich klarzustellen, wer die Arbeiten ausführt."
+              "text": "Die Rohr- und Kanalreinigung gehört nach Anlage B der Handwerksordnung zu den handwerksähnlichen Gewerben. Zuständig ist die [HANDWERKSKAMMER, BEI DER DER BETRIEB EINGETRAGEN IST]."
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "7c6bd4dca2b1",
+          "_key": "d8139ab9b867",
           "_type": "block",
           "children": [
             {
-              "_key": "67402e93d518",
+              "_key": "c9a7495e3657",
               "_type": "span",
               "marks": [],
-              "text": "Verantwortlich für den Inhalt"
+              "text": "Berufshaftpflichtversicherung"
             }
           ],
           "markDefs": [],
           "style": "h2"
         },
         {
-          "_key": "193d5d1c6ae6",
+          "_key": "72764d014685",
           "_type": "block",
           "children": [
             {
-              "_key": "4a550b445d68",
+              "_key": "ad23504e220f",
               "_type": "span",
               "marks": [],
-              "text": "[NAME UND ANSCHRIFT DER FÜR DEN INHALT VERANTWORTLICHEN PERSON, § 18 ABS. 2 MSTV, FALLS ERFORDERLICH]"
+              "text": "[NAME UND ANSCHRIFT DES VERSICHERERS, RÄUMLICHER GELTUNGSBEREICH, FALLS EINE VERSICHERUNG BESTEHT]"
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "28ef546a3852",
+          "_key": "00e7dfda924d",
           "_type": "block",
           "children": [
             {
-              "_key": "9b77d3a185b8",
+              "_key": "451ac6bfbed6",
+              "_type": "span",
+              "marks": [],
+              "text": "Redaktionell verantwortlich"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "74b8599c0d2e",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "bf2cca27d2b0",
+              "_type": "span",
+              "marks": [],
+              "text": "Verantwortlich für die Inhalte des Ratgebers gemäß § 18 Abs. 2 Medienstaatsvertrag: [VOR- UND NACHNAME, ANSCHRIFT]"
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "1f0aa4c5ff73",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "eb1b3783b7c3",
               "_type": "span",
               "marks": [],
               "text": "Verbraucherstreitbeilegung"
@@ -18874,14 +20364,42 @@
           "style": "h2"
         },
         {
-          "_key": "1ebcbfb56f2c",
+          "_key": "d5e00a742b47",
           "_type": "block",
           "children": [
             {
-              "_key": "06209db19603",
+              "_key": "5d233ca59719",
               "_type": "span",
               "marks": [],
-              "text": "Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. [VOR FREIGABE PRÜFEN: Diese Aussage muss der tatsächlichen Haltung des Unternehmens entsprechen.]"
+              "text": "Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+            }
+          ],
+          "markDefs": [],
+          "style": "normal"
+        },
+        {
+          "_key": "ca8878ee4e9c",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "dc6b81da7274",
+              "_type": "span",
+              "marks": [],
+              "text": "Fotos"
+            }
+          ],
+          "markDefs": [],
+          "style": "h2"
+        },
+        {
+          "_key": "3abf0e36531b",
+          "_type": "block",
+          "children": [
+            {
+              "_key": "6c51325d0535",
+              "_type": "span",
+              "marks": [],
+              "text": "Urheber, Lizenz und Quelle stehen direkt beim jeweiligen Foto."
             }
           ],
           "markDefs": [],
@@ -18889,15 +20407,15 @@
         }
       ],
       "id": "ufY4NYI7Z2V9iWx08V01oU",
-      "intro": "Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG). Vorlage – vor Veröffentlichung vollständig ausfüllen und rechtlich prüfen lassen.",
+      "intro": "Wer hinter Kanalreinigung Zentrale steht und wie Sie uns erreichen. Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG).",
       "kind": "legal",
       "legalReviewCompleted": false,
-      "metaDescription": "Impressum mit den gesetzlich vorgeschriebenen Angaben zum Anbieter dieser Website gemäß § 5 DDG.",
+      "metaDescription": "Impressum von Kanalreinigung Zentrale: Anbieter, Kontakt, Registereintrag und weitere Pflichtangaben gemäß § 5 DDG.",
       "seoTitle": "Impressum",
       "slug": "impressum",
       "status": "in_review",
       "title": "Impressum",
-      "updatedAt": "2026-11-30T13:57:10Z"
+      "updatedAt": "2026-12-04T13:56:49Z"
     }
   ],
   "posts": [
@@ -41169,6 +42687,7 @@
     "addressVerified": false,
     "brandName": "Kanalreinigung Zentrale",
     "businessModel": "unconfirmed",
+    "copyrightHolder": "MEDIA MARKETING LIMITED",
     "defaultMetaDescription": "Rohrreinigung, Abflussreinigung, Kanalreinigung und Kanalinspektion in Nürnberg und Umgebung – verständlich erklärt, mit klarem Ablauf und transparenter Kostenklärung.",
     "defaultOgImage": null,
     "email": "kontakt@example.com",

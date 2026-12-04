@@ -126,10 +126,10 @@ Shown as „Stadtteile im Detail“ on the place page (for Nürnberg on the home
 `title`, `service` (required), `city` (actual location, required), `locationDetail` (district only, no street), `date`, `description` (approved text), `photos[]` (own photographs), `publicationAuthorized` (an approved status without it fails validation), `status`. Shown on the city page only when authorised. No case studies are seeded, because none exist.
 
 ### Page (`page`)
-`title`, `slug` (root level, reserved segments rejected), `kind` (`company` \| `contact` \| `legal`), `intro`, `body`, `seoTitle`, `metaDescription`, `legalReviewCompleted` (legal pages), `status`. `impressum` and `datenschutz` are **required** for production.
+`title`, `slug` (root level, reserved segments rejected), `kind` (`company` \| `contact` \| `legal`: Impressum, Datenschutz, AGB), `intro`, `body`, `seoTitle`, `metaDescription`, `legalReviewCompleted` (legal pages), `status`. `impressum` and `datenschutz` are **required** for production.
 
 ### Site settings (`siteSettings`, singleton) — "Business Settings"
-`brandName`, `legalName`, `businessModel` (`unconfirmed` \| `direct` \| `intermediary`), `intermediaryDisclosure` (required when intermediary), `phoneDisplay`, `phoneE164` (E.164), `email`, `address {street, postalCode, city}`, `addressVerified`, `openingHours[]`, `openingHoursVerified`, `emergencyServiceConfirmed`, `serviceAreaStatement`, `socialLinks[]`, `defaultMetaDescription`, `defaultOgImage`.
+`brandName`, `legalName` (operator named in the Impressum), `copyrightHolder` (only the copyright line in the footer; falls back to `legalName`, then the brand), `businessModel` (`unconfirmed` \| `direct` \| `intermediary`), `intermediaryDisclosure` (required when intermediary), `phoneDisplay`, `phoneE164` (E.164), `email`, `address {street, postalCode, city}`, `addressVerified`, `openingHours[]`, `openingHoursVerified`, `emergencyServiceConfirmed`, `serviceAreaStatement`, `socialLinks[]`, `defaultMetaDescription`, `defaultOgImage`.
 
 Unverified opening hours and addresses are never shown or emitted as structured data. An incomplete identity blocks production builds.
 

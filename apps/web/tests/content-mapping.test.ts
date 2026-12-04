@@ -262,6 +262,12 @@ describe('company settings', () => {
     expect(content.settings.addressVerified).toBe(false)
   })
 
+  it('keeps the copyright holder apart from the operator of the business', () => {
+    const named = mapPatched((raw) => Object.assign(settingsOf(raw), { copyrightHolder: 'Agentur Limited', legalName: '' }))
+    expect(named.settings).toMatchObject({ copyrightHolder: 'Agentur Limited', legalName: '' })
+    expect(mapPatched((raw) => Object.assign(settingsOf(raw), { copyrightHolder: null })).settings.copyrightHolder).toBeUndefined()
+  })
+
   it('keeps only complete opening hours and social links with a URL', () => {
     const content = mapPatched((raw) => {
       Object.assign(settingsOf(raw), {
