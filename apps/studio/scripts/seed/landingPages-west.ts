@@ -12,7 +12,7 @@ export const landingPagesWest: LandingPageSeed[] = [
     h1: 'Rohrreinigung Oberasbach',
     seoTitle: 'Rohrreinigung Oberasbach – Abfluss, Kanal & Notdienst',
     metaDescription:
-      'Abfluss oder Kanal verstopft in Oberasbach? 24 h erreichbar. Dazu: Rückstau bei Gewitter, Wurzeln im Rohr und die Prüfung alle 25 Jahre.',
+      'Rohrreinigung in Oberasbach: Abfluss oder Kanal verstopft? 24 h erreichbar. Dazu: Rückstau bei Gewitter und die Prüfung alle 25 Jahre.',
     intro: pt(
       p(
         'Oberasbach im Landkreis Fürth wurde am 30. April 1994 zur Stadt erhoben und zählt damit zu den jüngsten Städten Bayerns. Sie ist aus mehreren Dörfern zusammengewachsen: Altenberg, Kreutles, Neumühle, Oberasbach und Unterasbach wurden im 19. Jahrhundert vereinigt, Rehdorf kam 1976 hinzu, ab 1993 entstand die Linder Siedlung. An Neumühle fließt die Rednitz vorbei, durch Rehdorf der Asbach.',
@@ -98,7 +98,7 @@ export const landingPagesWest: LandingPageSeed[] = [
     h1: 'Rohrreinigung Stein',
     seoTitle: 'Rohrreinigung Stein bei Nürnberg – 24-h-Notdienst',
     metaDescription:
-      'Abfluss oder Fallrohr verstopft in Stein bei Nürnberg? 24 h erreichbar. Mit Tipps für Hochhaus und Hofstelle und zur Leitung unter der Straße.',
+      'Rohrreinigung in Stein bei Nürnberg: Abfluss oder Fallrohr verstopft? 24 h erreichbar. Mit Tipps für Hochhaus und Hofstelle.',
     intro: pt(
       p(
         'Stein liegt im Landkreis Fürth am südwestlichen Stadtrand von Nürnberg, am linken Ufer der Rednitz. Bekannt ist die Stadt durch den Schreibwarenhersteller Faber-Castell und das Faberschloss. Städtisch geprägt sind vor allem Stein selbst und Deutenbach, während Ortsteile wie Eckershof, Loch, Gutzberg sowie Unter- und Oberbüchlein noch landwirtschaftlich ausgerichtet sind und ihren dörflichen Charakter weitgehend bewahrt haben.',
@@ -188,7 +188,7 @@ export const landingPagesWest: LandingPageSeed[] = [
     h1: 'Rohrreinigung Ansbach',
     seoTitle: 'Rohrreinigung Ansbach – 24-h-Notdienst & Kanalreinigung',
     metaDescription:
-      'Abfluss oder Kanal verstopft in Ansbach? 24 h erreichbar. Dazu: Belag oder Rückstau erkennen, Kanalauskunft und Störungsnummer der awean.',
+      'Rohrreinigung in Ansbach: Abfluss oder Kanal verstopft? 24 h erreichbar. Dazu: Belag oder Rückstau erkennen, Störungsnummer der awean.',
     intro: pt(
       p(
         'Ansbach ist kreisfreie Stadt. Neben der Altstadt mit der Residenz gehören Stadtteile wie Meinhardswinden, Wasserzell, Katterbach und Käferbach dazu. Die Fränkische Rezat durchfließt das Stadtgebiet auf 8,6 Kilometern – von der Stadtgrenze nordwestlich von Wasserzell bis zur Stadtgrenze südöstlich von Eyb. So führt sie das Landesamt für Umwelt in seiner Übersicht der Gewässer mit potenziell signifikantem Hochwasserrisiko.',
@@ -280,7 +280,7 @@ export const landingPagesWest: LandingPageSeed[] = [
     h1: 'Rohrreinigung Neustadt an der Aisch',
     seoTitle: 'Rohrreinigung Neustadt an der Aisch – 24-h-Notdienst',
     metaDescription:
-      'Abfluss verstopft in Neustadt an der Aisch? 24 h erreichbar. Dazu: Kanalsanierung in der Altstadt, Keller am Hang und im Tal, Dichtheitsnachweis.',
+      'Rohrreinigung in Neustadt an der Aisch: Abfluss verstopft? 24 h erreichbar. Dazu: Keller am Hang und im Tal, Dichtheitsnachweis.',
     intro: pt(
       p(
         'Neustadt an der Aisch ist seit 1972 Kreisstadt des Landkreises Neustadt a.d.Aisch-Bad Windsheim, der damals aus drei früheren Landkreisen gebildet wurde. Die Stadtgeschichte reicht weit zurück: Im Zweiten Markgrafenkrieg brannte die Stadt 1553 nieder; beim Wiederaufbau ab 1557 entstand das Neue Schloss. In den 1980er- und 1990er-Jahren wurde die Altstadt mit Städtebauförderungsmitteln revitalisiert.',

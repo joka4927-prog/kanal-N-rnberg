@@ -16,7 +16,7 @@ export const dichtheitspruefung: PostSeed = {
   publishedAt: '2026-12-03T08:50:00Z',
   serviceSlugs: ['kanalinspektion', 'kanalreinigung'],
   citySlugs: [],
-  seoTitle: 'Dichtheitsprüfung Abwasser: Fristen Raum Nürnberg',
+  seoTitle: 'Dichtheitsprüfung Abwasserleitung: Fristen in Nürnberg',
   metaDescription:
     'Dichtheitsprüfung der Abwasserleitung in Bayern: Pflicht, Ablauf und die Fristen für Nürnberg, Fürth, Schwabach, Bamberg, Lauf und weitere Orte.',
   body: pt(

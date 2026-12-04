@@ -31,7 +31,7 @@ const corePages: LandingPageSeed[] = [
     h1: 'Rohrreinigung Fürth',
     seoTitle: 'Rohrreinigung Fürth – 24-h-Notdienst, Abfluss & Kanal',
     metaDescription:
-      'Abfluss oder Kanal verstopft in Fürth? Hilfe für Altbau und Siedlung, 24 h erreichbar. Mit Störungsnummer, Prüfpflicht und Wasserhärte je Stadtteil.',
+      'Rohrreinigung in Fürth: Abfluss oder Kanal verstopft? Hilfe für Altbau und Siedlung, 24 h erreichbar. Mit Störungsnummer und Prüfpflicht.',
     intro: pt(
       p(
         'Fürth grenzt unmittelbar an Nürnberg und hat doch einen ganz eigenen Gebäudebestand: Weil die Stadt im Zweiten Weltkrieg deutlich weniger zerstört wurde als ihre Nachbarstadt, prägen bis heute viele Häuser aus der Gründerzeit und dem frühen 20. Jahrhundert das Stadtbild. Für Eigentümer und Hausverwaltungen bedeutet das häufig Abwasserleitungen, die deutlich älter sind als Bad und Küche darüber.',
@@ -115,7 +115,7 @@ const corePages: LandingPageSeed[] = [
     h1: 'Rohrreinigung Erlangen',
     seoTitle: 'Rohrreinigung Erlangen – Notdienst, Abfluss & Kanal',
     metaDescription:
-      'Abfluss oder Küchenstrang verstopft in Erlangen? 24 h erreichbar. Dazu: wer für die Leitung unter der Straße zahlt und wo es alte Pläne gibt.',
+      'Rohrreinigung in Erlangen: Abfluss oder Küchenstrang verstopft? 24 h erreichbar. Dazu: wer für die Leitung unter der Straße zahlt.',
     intro: pt(
       p(
         'Erlangen ist Universitätsstadt, und das prägt auch die Gebäude: Neben der barocken Neustadt, die ab 1686 als Planstadt für hugenottische Glaubensflüchtlinge angelegt wurde, gibt es viele Mehrfamilienhäuser, Wohnanlagen und Wohnheime. Wo sich viele Haushalte eine Fallleitung teilen, betrifft eine Verstopfung schnell mehrere Wohnungen auf einmal.',
@@ -193,7 +193,7 @@ const corePages: LandingPageSeed[] = [
     h1: 'Rohrreinigung Schwabach',
     seoTitle: 'Rohrreinigung Schwabach – Notdienst & Kanalprüfung',
     metaDescription:
-      'Abfluss, WC oder Kanal verstopft in Schwabach? 24 h erreichbar. Dazu: Bäder im Altbau, hartes Wasser und die Leitungsprüfung alle 20 Jahre.',
+      'Rohrreinigung in Schwabach: Abfluss, WC oder Kanal verstopft? 24 h erreichbar. Dazu: hartes Wasser und die Leitungsprüfung alle 20 Jahre.',
     intro: pt(
       p(
         'Schwabach liegt südlich von Nürnberg und ist seit 1972 kreisfreie Stadt. Bekannt als Goldschlägerstadt, verbindet sie eine historische Innenstadt rund um den Marktplatz mit insgesamt 15 Stadtteilen, von dicht bebauten Wohngebieten bis zu Ortsteilen mit dörflichem Charakter. Entsprechend unterschiedlich sind die Abwassersituationen, auf die man bei einer Rohrreinigung in Schwabach trifft.',
@@ -276,7 +276,7 @@ const corePages: LandingPageSeed[] = [
     h1: 'Rohrreinigung Zirndorf',
     seoTitle: 'Rohrreinigung Zirndorf – WC, Abfluss & Kanal, 24 h',
     metaDescription:
-      'WC, Dusche oder Kanal verstopft in Zirndorf? 24 h erreichbar. Dazu: Tipps bei hartem Wasser, Fristen für die Prüfung und der Blick in den Schacht.',
+      'Rohrreinigung in Zirndorf: WC, Dusche oder Kanal verstopft? 24 h erreichbar. Dazu: Tipps bei hartem Wasser und Fristen für die Prüfung.',
     intro: pt(
       p(
         'Zirndorf liegt im Landkreis Fürth, zwischen Fürth, Oberasbach und Stein, westlich von Nürnberg. Durch Leichendorf und die Kernstadt fließt die Bibert, die auf ihrem letzten Abschnitt die Grenze zu Oberasbach bildet. Zum Stadtgebiet gehören neben Zirndorf selbst Ortsteile wie Weiherhof, Weinzierlein, Leichendorf und Anwanden.',

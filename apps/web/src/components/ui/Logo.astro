@@ -25,7 +25,10 @@ const dark = variant === 'dark'
     />
   </svg>
   <span class:list={['leading-tight', dark ? 'text-navy' : 'text-white']}>
-    <span class:list={['block text-[1.05rem] font-bold tracking-tight', isPlaceholder && 'placeholder-token']} style="font-stretch: 87.5%">
+    <span
+      class:list={['block text-[0.95rem] font-bold tracking-tight min-[360px]:text-[1.05rem]', isPlaceholder && 'placeholder-token']}
+      style="font-stretch: 87.5%"
+    >
       {brand}
     </span>{' '}
     <span class:list={['block text-[0.7rem] font-medium tracking-[0.12em] uppercase', dark ? 'text-muted' : 'text-teal-300']}>

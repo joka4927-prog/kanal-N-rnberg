@@ -1,6 +1,6 @@
 # Deployment Guide
 
-> **State (2026-12-03):** only the preview exists: Worker `nsp-web-preview` on the workers.dev address of the owner's Cloudflare account (address not listed here because this repository is public; `noindex`, contact form inactive), uploaded by GitHub after every push to `main` once all checks pass (`DEPLOY_ENABLED = true`, first run 2026-12-03). Changes in the CMS alone do not start an upload yet. **Not set up yet:** production Worker, domain, lead API (D1, Turnstile, Resend), publish hook (KV) and Sanity webhook. Do not consider those parts functional until their steps have been carried out and tested. A new `workers.dev` address answers with a TLS error for the first minutes until its certificate exists.
+> **State (2026-12-03):** only the preview exists: Worker `nsp-web-preview` on the workers.dev address of the owner's Cloudflare account (address not listed here because this repository is public; `noindex`, contact form inactive), uploaded by GitHub after every push to `main` once all checks pass (`DEPLOY_ENABLED = true`, first run 2026-12-03). Changes in the CMS alone do not start an upload yet. **Not set up yet:** production Worker, connection of the domain (`kanalreinigung-zentrale.de`, bought 2026-12-04, see 2.6), lead API (D1, Turnstile, Resend), publish hook (KV) and Sanity webhook. Do not consider those parts functional until their steps have been carried out and tested. A new `workers.dev` address answers with a TLS error for the first minutes until its certificate exists.
 
 All commands are Windows PowerShell, run from the repository root.
 
@@ -102,6 +102,10 @@ sanity.io/manage → project `ooyooxhm` → **API → Webhooks → Create webhoo
 Test by publishing a small change. In the publish-hook logs, a dispatch appears and GitHub starts **Deploy**. A second delivery with the same `idempotency-key` is logged as duplicate.
 
 ### 2.6 Website (`apps/web`) and domain
+
+Production domain: **kanalreinigung-zentrale.de** (bought by the owner on 2026-12-04, registrar GoDaddy). It is `<domain>` in this guide. On that day it still showed the registrar's parking page and had no mail records. It is connected only after the owner approves the go-live.
+
+Preparation that publishes nothing: add the domain to the Cloudflare account (Full setup), delete the imported parking records, switch off DNSSEC at GoDaddy and enter the two Cloudflare nameservers there. A custom domain for a Worker needs this zone to be active. Set up the mailbox and the Resend records after the switch, in Cloudflare.
 
 1. The first deploy can run locally (see section 3) or via `workflow_dispatch`.
 2. Custom domain: Worker `nsp-web` → Settings → Domains & Routes → add `www.<domain>` and the apex. Alternatively, add `"routes": [{ "pattern": "www.<domain>", "custom_domain": true }]` to `apps/web/wrangler.jsonc`. Add a `_redirects` rule or Cloudflare redirect rule so the apex goes to `www`, or the other way round. Pick one canonical host and use it as `PUBLIC_SITE_URL`.

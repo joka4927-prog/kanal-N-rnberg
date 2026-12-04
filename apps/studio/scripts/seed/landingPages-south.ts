@@ -13,7 +13,7 @@ export const landingPagesSouth: LandingPageSeed[] = [
     h1: 'Rohrreinigung Roth',
     seoTitle: 'Rohrreinigung Roth – 24-h-Notdienst, Abfluss & Kanal',
     metaDescription:
-      'Abfluss in Roth immer wieder verstopft? 24 h erreichbar. So grenzen Sie die Stelle ein, das zeigt die Kamera und dafür ist die Stadt zuständig.',
+      'Rohrreinigung in Roth: Abfluss immer wieder verstopft? 24 h erreichbar. So grenzen Sie die Stelle ein, und das zeigt die Kamera.',
     intro: pt(
       p(
         'Roth ist Kreisstadt des gleichnamigen Landkreises und liegt am Zusammenfluss von Roth, Rednitz und Aurach, gut 20 Kilometer südlich von Nürnberg. In der städtischen Kläranlage am Büchenbacher Weg, deren Grundstein in den 1960er-Jahren gelegt wurde, wird nicht nur Rother Abwasser gereinigt: Die Stadt nimmt auch Abwasser aus der Nachbarschaft auf, etwa vom Zweckverband Rothsee mit dem Markt Allersberg, von der Gemeinde Büchenbach und vom Abwasserzweckverband Aurachtal.',
@@ -88,7 +88,7 @@ export const landingPagesSouth: LandingPageSeed[] = [
     h1: 'Rohrreinigung Wendelstein',
     seoTitle: 'Rohrreinigung Wendelstein – Kanalprüfung & Notdienst',
     metaDescription:
-      'Abfluss verstopft oder Kanalprüfung fällig in Wendelstein? 24 h erreichbar. Geprüft wird alle zehn Jahre: Das verlangt der Markt.',
+      'Rohrreinigung in Wendelstein: Abfluss verstopft oder Kanalprüfung fällig? 24 h erreichbar. Der Markt verlangt die Prüfung alle zehn Jahre.',
     intro: pt(
       p(
         'Wendelstein grenzt unmittelbar an den Süden Nürnbergs und liegt im Tal der Schwarzach. Zum Markt gehören neben dem Hauptort unter anderem Großschwarzenlohe, Kleinschwarzenlohe, Röthenbach bei Sankt Wolfgang, Raubersried, Sorg, Neuses und Sperberslohe. Nördlich des Hauptortes verläuft der historische Ludwig-Donau-Main-Kanal, der auch Röthenbach durchzieht.',
@@ -173,7 +173,7 @@ export const landingPagesSouth: LandingPageSeed[] = [
     h1: 'Rohrreinigung Burgthann',
     seoTitle: 'Rohrreinigung Burgthann – Abfluss, Kanal & Notdienst',
     metaDescription:
-      'Abfluss oder Hausanschluss verstopft in Burgthann? 24 h erreichbar. Dazu: Notfallnummer des Zweckverbands, Hebeanlage und Kleinkläranlagen.',
+      'Rohrreinigung in Burgthann: Abfluss oder Hausanschluss verstopft? 24 h erreichbar. Dazu: Hebeanlage, Kleinkläranlage und Notfallnummer.',
     intro: pt(
       p(
         'Burgthann liegt im Landkreis Nürnberger Land und erstreckt sich mit seinen Ortsteilen vom Schwarzachtal bis an die Grenze zur Oberpfalz. Neben dem Hauptort rund um die Burg Thann gehören unter anderem Mimberg, Pattenhofen, Dörlbach, Schwarzenbach, Grub, Ezelsdorf sowie Ober- und Unterferrieden zur Gemeinde. Quer durch das Gemeindegebiet zieht sich der Ludwig-Donau-Main-Kanal.',
@@ -261,7 +261,7 @@ export const landingPagesSouth: LandingPageSeed[] = [
     h1: 'Rohrreinigung Neumarkt in der Oberpfalz',
     seoTitle: 'Rohrreinigung Neumarkt i. d. OPf. – 24-h-Notdienst',
     metaDescription:
-      'Abfluss oder Kanal verstopft in Neumarkt in der Oberpfalz? 24 h erreichbar. Dazu: Kalk, Wurzeln, Wolkenbruch und ob Stadt oder Fachfirma hilft.',
+      'Rohrreinigung in Neumarkt in der Oberpfalz: Abfluss oder Kanal verstopft? 24 h erreichbar. Dazu: Kalk, Wurzeln und Wolkenbruch.',
     intro: pt(
       p(
         'Neumarkt in der Oberpfalz ist Große Kreisstadt und liegt überwiegend in einer Tallage am Westrand des Oberpfälzer Jura, auf dessen Hochfläche im Osten noch ein kleiner Teil des Stadtgebiets liegt. Die Altstadt wurde im April 1945 größtenteils zerstört und wieder aufgebaut; um den Kern liegen Wohngebiete, die nach außen hin lockerer bebaut und stärker begrünt sind.',
@@ -336,7 +336,7 @@ export const landingPagesSouth: LandingPageSeed[] = [
     h1: 'Rohrreinigung Hilpoltstein',
     seoTitle: 'Rohrreinigung Hilpoltstein – Abfluss, Kanal & Notdienst',
     metaDescription:
-      'Abfluss verstopft in Hilpoltstein? 24 h erreichbar. Dazu: Wurzeln in der Hausleitung, alte Gruben, Starkregen und die Kamera vor dem Hauskauf.',
+      'Rohrreinigung in Hilpoltstein: Abfluss verstopft? 24 h erreichbar. Dazu: Wurzeln in der Hausleitung und die Kamera vor dem Hauskauf.',
     intro: pt(
       p(
         'Hilpoltstein liegt im Landkreis Roth, rund 30 Kilometer südlich von Nürnberg an der Roth. Die Anfänge der Burg und der Stadt zu ihren Füßen reichen bis ins 10. Jahrhundert zurück. Zum Stadtgebiet gehören viele Dörfer und Weiler; die Entwässerungssatzung führt mehr als 30 Gemeindeteile auf, für die die Stadt ihre öffentliche Entwässerungseinrichtung betreibt – darunter auch die Bereiche Am Rothsee und Am Main-Donau-Kanal.',

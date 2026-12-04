@@ -12,7 +12,7 @@ export const landingPagesNorth: LandingPageSeed[] = [
     h1: 'Rohrreinigung Herzogenaurach',
     seoTitle: 'Rohrreinigung Herzogenaurach – Abfluss & Notdienst',
     metaDescription:
-      'Abfluss verstopft in Herzogenaurach? 24 h erreichbar. Mit Tipps gegen hartes Wasser, für Hanglagen und zur Leitungsprüfung.',
+      'Rohrreinigung in Herzogenaurach: Abfluss verstopft? 24 h erreichbar. Mit Tipps gegen hartes Wasser und für Häuser in Hanglage.',
     intro: pt(
       p(
         'Herzogenaurach liegt westlich von Erlangen an der Mittleren Aurach und ist die größte Stadt im Landkreis Erlangen-Höchstadt. Bekannt ist sie als Sitz von adidas, Puma und Schaeffler; im Alltag prägen aber eher die Altstadt mit ihren zwei mittelalterlichen Tortürmen und die Wohngebiete in Ortsteilen wie Niederndorf, Hauptendorf oder Haundorf das Bild.',
@@ -97,7 +97,7 @@ export const landingPagesNorth: LandingPageSeed[] = [
     h1: 'Rohrreinigung Eckental',
     seoTitle: 'Rohrreinigung Eckental – Abfluss, Kanal & Notdienst',
     metaDescription:
-      'Abfluss oder Kanal verstopft in Eckental? 24 h erreichbar. Dazu: welche Störungsnummer in Ihrem Ortsteil gilt und was bei Starkregen hilft.',
+      'Rohrreinigung in Eckental: Abfluss oder Kanal verstopft? 24 h erreichbar. Dazu: welche Störungsnummer in Ihrem Ortsteil gilt.',
     intro: pt(
       p(
         'Eckental ist kein gewachsener Einzelort, sondern ein Markt aus vielen Gemeindeteilen. Er entstand bei der bayerischen Gebietsreform in den 1970er-Jahren, unter anderem aus Eschenau, Eckenhaid, Forth und Brand, und liegt rund 20 Kilometer nordöstlich von Nürnberg im Tal der Schwabach. Seinen Namen hat er vom Eckenbach, der zwischen Forth und Brand in die Schwabach mündet.',
@@ -181,7 +181,7 @@ export const landingPagesNorth: LandingPageSeed[] = [
     h1: 'Rohrreinigung Forchheim',
     seoTitle: 'Rohrreinigung Forchheim – 24-h-Notdienst, WC & Kanal',
     metaDescription:
-      'WC oder Abfluss verstopft in Forchheim? 24 h erreichbar. Dazu: Urinstein bei 22 °dH, was das Baujahr verrät und die Störungsnummer.',
+      'Rohrreinigung in Forchheim: WC oder Abfluss verstopft? 24 h erreichbar. Dazu: Urinstein bei 22 °dH und was das Baujahr verrät.',
     intro: pt(
       p(
         'Forchheim ist Große Kreisstadt und Sitz des gleichnamigen Landkreises in Oberfranken. Regnitz, Wiesent und Main-Donau-Kanal prägen die Lage der Stadt, die als Eingangstor zur Fränkischen Schweiz gilt. Zur Altstadt mit Kaiserpfalz und Fachwerkhäusern am Rathausplatz kommen Stadtteile wie Buckenhofen, Burk, Kersbach, Reuth, Serlbach und Sigritzau.',
@@ -263,7 +263,7 @@ export const landingPagesNorth: LandingPageSeed[] = [
     h1: 'Rohrreinigung Höchstadt an der Aisch',
     seoTitle: 'Rohrreinigung Höchstadt an der Aisch – 24-h-Notdienst',
     metaDescription:
-      'Abfluss oder Kanal verstopft in Höchstadt an der Aisch? 24 h erreichbar. Dazu: Kalk bei hartem Wasser, Starkregen und die Vorbereitung.',
+      'Rohrreinigung in Höchstadt an der Aisch: Abfluss oder Kanal verstopft? 24 h erreichbar. Dazu: Kalk bei hartem Wasser und Starkregen.',
     intro: pt(
       p(
         'Höchstadt an der Aisch liegt am Rand des Steigerwalds zwischen Erlangen und Bamberg und war bis zur Gebietsreform 1972 Kreisstadt. Über die Aisch führt eine Steinbrücke, die bereits 1391 erwähnt wird, und das Barockschloss ließen die Bamberger Fürstbischöfe errichten. Südlich der Kernstadt bestimmen Weiher die Landschaft, bekannt für den Aischgründer Spiegelkarpfen.',
@@ -340,7 +340,7 @@ export const landingPagesNorth: LandingPageSeed[] = [
     h1: 'Rohrreinigung Bamberg',
     seoTitle: 'Rohrreinigung Bamberg – Notdienst & Kanalinspektion',
     metaDescription:
-      'Abfluss oder Kanal verstopft in Bamberg? 24 h erreichbar. Dazu: alte Leitungen, Wasserhärte je Stadtteil und der neue Tiefensammler.',
+      'Rohrreinigung in Bamberg: Abfluss oder Kanal verstopft? 24 h erreichbar. Dazu: alte Leitungen und die Wasserhärte in Ihrem Stadtteil.',
     intro: pt(
       p(
         'Bamberg ist kreisfreie Stadt in Oberfranken und seit 1993 UNESCO-Welterbe. Dazu gehören die drei historischen Stadtbezirke Berg-, Insel- und Gärtnerstadt, deren Straßenverlauf bis heute mittelalterliche Merkmale zeigt; nach Angaben der Deutschen UNESCO-Kommission stehen über 1.000 Häuser unter Denkmalschutz. Die Regnitz teilt sich in der Stadt in zwei Arme, der rechte ist zum Main-Donau-Kanal ausgebaut.',

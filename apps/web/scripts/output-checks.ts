@@ -2,6 +2,8 @@
  * Production output checks on generated HTML (no dependencies, regex-based on
  * Astro's predictable output). Used by scripts/check-output.ts and unit tests.
  */
+// The file itself, not the package: Node runs this script without a bundler.
+import { SERP_LIMITS, descriptionWidthPx, titleWidthPx } from '../../../packages/domain/src/serp.ts'
 
 export interface PageFile {
   /** URL path, e.g. /rohrreinigung-fuerth/ */
@@ -155,6 +157,11 @@ export function checkOutput(input: CheckInput): OutputIssue[] {
     if (indexable) {
       const placeholder = PLACEHOLDER.exec(page.html)
       if (placeholder) add(`placeholder "${placeholder[0]}" on an indexable page`)
+      const titlePx = titleWidthPx(facts.title ?? '')
+      if (titlePx > SERP_LIMITS.titlePx) add(`title is ${titlePx} px wide, Google shows about ${SERP_LIMITS.titlePx}`)
+      const descriptionPx = descriptionWidthPx(decodeEntities(facts.description ?? ''))
+      if (descriptionPx > SERP_LIMITS.descriptionPx)
+        add(`meta description is ${descriptionPx} px wide, Google shows about ${SERP_LIMITS.descriptionPx}`)
       if (facts.title) {
         const other = titles.get(facts.title)
         if (other) add(`duplicate title (also on ${other})`)

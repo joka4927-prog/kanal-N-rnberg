@@ -84,7 +84,8 @@ Package totals: lead-api 98.8 %, contracts 97.5 %, publish-hook 97.1 %, web 98.0
 | Item | Status |
 |---|---|
 | Legal company name | missing |
-| Company/brand name | placeholder „Noris Rohrservice“ – blocks production until replaced or confirmed |
+| Company/brand name | **done 2026-12-04** – „Kanalreinigung Zentrale“, named by the owner (the stand-in „Noris Rohrservice“ stays blocked) |
+| Domain | `kanalreinigung-zentrale.de` bought 2026-12-04, not connected |
 | E-mail | placeholder `kontakt@example.com` (unreachable) – blocks production |
 | Phone | owner's number 0151 112 68299 (accepted) |
 | Business model (own work vs. intermediary) | not confirmed |

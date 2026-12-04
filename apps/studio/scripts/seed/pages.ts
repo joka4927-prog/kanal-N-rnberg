@@ -19,7 +19,7 @@ export const pages: PageSeed[] = [
       'Diese Website soll Menschen im Großraum Nürnberg helfen, bei Problemen mit Rohren, Abflüssen und Kanälen schnell die richtige Unterstützung zu finden – mit verständlichen Informationen und ehrlichen Angaben.',
     seoTitle: 'Über uns – Rohrreinigung im Großraum Nürnberg',
     metaDescription:
-      'Wer hinter dieser Website steht, wie Anfragen bearbeitet werden und warum wir nur bestätigte Angaben zu Einsatzgebieten und Leistungen veröffentlichen.',
+      'Kanalreinigung Zentrale im Großraum Nürnberg: worum es uns geht, wie wir Ihre Anfrage bearbeiten und in welchen Orten wir im Einsatz sind.',
     body: pt(
       h2('Worum es uns geht'),
       p(
@@ -48,7 +48,7 @@ export const pages: PageSeed[] = [
       'Rufen Sie an oder fordern Sie einen Rückruf an. Je genauer Sie Ihr Anliegen beschreiben, desto besser kann die Situation eingeschätzt werden.',
     seoTitle: 'Kontakt – Rückruf anfordern',
     metaDescription:
-      'Kontakt für Rohrreinigung, Abflussreinigung und Kanalinspektion im Großraum Nürnberg: Rückruf anfordern und erfahren, welche Angaben hilfreich sind.',
+      'Kontakt für Rohr- und Kanalreinigung in Nürnberg und Umgebung: 24 h anrufen oder einen Rückruf anfordern und kurz das Problem schildern.',
     body: pt(
       h2('Diese Angaben helfen bei der Einschätzung'),
       ul([
@@ -106,7 +106,7 @@ export const pages: PageSeed[] = [
       'Vorlage – diese Datenschutzerklärung beschreibt den technisch geplanten Aufbau der Website. Sie muss vor der Veröffentlichung vervollständigt und rechtlich geprüft werden.',
     seoTitle: 'Datenschutzerklärung',
     metaDescription:
-      'Informationen zur Verarbeitung personenbezogener Daten auf dieser Website: Hosting, Kontaktformular, Schutz vor Missbrauch, Karte und Ihre Rechte.',
+      'So verarbeitet diese Website personenbezogene Daten: Hosting, Kontaktformular, Schutz vor Missbrauch, Karte und Ihre Rechte.',
     body: pt(
       h2('1. Verantwortlicher'),
       p(

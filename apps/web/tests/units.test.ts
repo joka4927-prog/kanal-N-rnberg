@@ -169,6 +169,25 @@ describe('output checks', () => {
     expect(run('<p>Rufen Sie uns an.</p>')).toEqual([])
   })
 
+  it('reports titles and descriptions that Google would cut off, on indexable pages only', () => {
+    const run = (title: string, description: string, robots = 'index, follow') =>
+      checkOutput({
+        siteUrl: 'https://x.de',
+        sitemap: robots.startsWith('index') ? ['/a/'] : [],
+        redirectSources: [],
+        assets: new Set(),
+        pages: [{ path: '/a/', html: page('/a/', '<h1>A</h1>', robots).replace('T /a/', title).replace('D /a/', description) }],
+      }).map((i) => i.message)
+    // 'n' is 11.12 px wide in titles, 70 % of that in descriptions; '&amp;' counts as one character.
+    // Exactly 580 px and 920 px are fine, one more letter is not.
+    const title = 'n'.repeat(51) + '&amp;'
+    const description = 'n'.repeat(117) + '&amp;'
+    expect(run(title, description)).toEqual([])
+    expect(run(title + 'n', description)).toEqual(['title is 592 px wide, Google shows about 580'])
+    expect(run(title, description + 'n')).toEqual(['meta description is 928 px wide, Google shows about 920'])
+    expect(run(title + 'n', description + 'n', 'noindex, nofollow')).toEqual([])
+  })
+
   it('reads link texts the way a search engine does', () => {
     const texts = extractFacts(
       page(

@@ -20,7 +20,7 @@ export const postsFromResearch: PostSeed[] = [
     citySlugs: [],
     seoTitle: 'Rohrreinigung in der Nähe – Nürnberg & Umgebung, 24 h',
     metaDescription:
-      'Rohrreinigung in der Nähe gesucht? Wir helfen bei verstopftem Abfluss, WC, Rohr und Kanal in Nürnberg, Fürth, Erlangen und Umgebung, 24 h erreichbar.',
+      'Rohrreinigung in der Nähe gesucht? Hilfe bei verstopftem Abfluss, WC und Kanal in Nürnberg, Fürth, Erlangen und Umgebung, 24 h erreichbar.',
     body: pt(
       p(
         'Sie suchen eine Rohrreinigung in der Nähe, weil das Wasser nicht mehr abläuft? Dann sind Sie hier richtig. Wir befreien verstopfte Abflüsse, Toiletten, Rohre und Kanäle in Nürnberg und in den Städten und Gemeinden ringsum. In dringenden Fällen erreichen Sie uns rund um die Uhr am Telefon.',

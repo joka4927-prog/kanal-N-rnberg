@@ -3,8 +3,9 @@ import type { SiteModel } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
 
 /**
- * Transparency about who performs the work. Intermediaries must say so;
- * while the model is unconfirmed, preview builds show an editorial reminder.
+ * Transparency about who performs the work: intermediaries must say so, everyone else needs no
+ * note. Pages show no reminder while the model is unconfirmed (owner, 2026-12-04); the production
+ * build stays blocked until it is set (domain: `business_model_unconfirmed`).
  */
 interface Props {
   site: SiteModel
@@ -12,22 +13,11 @@ interface Props {
 }
 const { site, class: className } = Astro.props
 const { businessModel, intermediaryDisclosure } = site.content.settings
-const text =
-  businessModel === 'intermediary'
-    ? intermediaryDisclosure
-    : businessModel === 'unconfirmed' && site.env !== 'production'
-      ? 'Hinweis für die Redaktion: Ob die Arbeiten selbst ausgeführt oder an selbstständige Fachbetriebe vermittelt werden, ist noch nicht bestätigt. Vor der Veröffentlichung in den Firmendaten festlegen.'
-      : undefined
+const text = businessModel === 'intermediary' ? intermediaryDisclosure : undefined
 ---
 
 {text && (
-  <p
-    class:list={[
-      'flex gap-3 rounded-lg border p-4 text-sm',
-      businessModel === 'intermediary' ? 'border-line bg-surface text-ink' : 'border-warn/30 bg-warn-bg text-warn',
-      className,
-    ]}
-  >
+  <p class:list={['flex gap-3 rounded-lg border border-line bg-surface p-4 text-sm text-ink', className]}>
     <Icon name="info" class="mt-0.5 size-5 shrink-0" />
     <span>{text}</span>
   </p>
