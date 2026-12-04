@@ -1,4 +1,4 @@
-import { STATUS_LABELS, type PublicationStatus, type SiteModel } from '@nsp/domain'
+import type { SiteModel } from '@nsp/domain'
 import { PUBLIC_LEAD_API_URL, PUBLIC_TURNSTILE_SITE_KEY } from 'astro:env/client'
 
 /** Small view helpers shared by templates. No business rules live here. */
@@ -23,10 +23,6 @@ export function emailView(site: SiteModel): { href?: string; display: string; is
 
 export function isPreview(site: SiteModel): boolean {
   return site.env !== 'production'
-}
-
-export function statusLabel(status: PublicationStatus): string {
-  return STATUS_LABELS[status]
 }
 
 export interface LeadFormConfig {

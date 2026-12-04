@@ -71,7 +71,6 @@ const directory = page?.kind === 'contact' ? regionDirectory(site) : []
     title={page.seoTitle || page.title}
     description={buildMetaDescription(page.metaDescription, page.intro, richTextToPlain(page.body))}
     jsonLd={[breadcrumbJsonLd(crumbs, site.siteUrl, path)]}
-    status={page.status}
   >
     <PageHero id="page-title" crumbs={crumbs} title={page.title} lead={page.intro}>
       {page.kind === 'legal' && <p class="mt-4 text-sm text-white/75">Stand: {formatGermanDate(page.updatedAt)}</p>}

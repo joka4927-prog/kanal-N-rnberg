@@ -9,7 +9,7 @@ flowchart TB
   subgraph build["Astro build (Node)"]
     pages["<b>Pages</b><br/>src/pages/**<br/>index, leistungen/[slug], einsatzgebiete/index, rohrreinigung-[slug],<br/>ratgeber/[...index], ratgeber/[slug], [slug], 404,<br/>sitemap.xml.ts, robots.txt.ts, cf-redirects.txt.ts, build-report.json.ts"]
     features["<b>Feature components</b><br/>src/features/{geography,services,blog,leads,seo}<br/>CityHero, NearbyCities, AreaPreview, DistrictDetails, RegionDirectory, RegionMap, MapConsent,<br/>ServiceCard, ServicesGrid, BlogCard, RelatedArticles, TableOfContents,<br/>ContactForm, SeoHead, Breadcrumbs"]
-    ui["<b>Layout + UI</b><br/>src/layouts, src/components/{layout,ui,sections,content}<br/>BaseLayout, SiteHeader, SiteFooter, MobileCallBar,<br/>PreviewBanner, PrivacySettings, FAQAccordion, RichText …"]
+    ui["<b>Layout + UI</b><br/>src/layouts, src/components/{layout,ui,sections,content}<br/>BaseLayout, SiteHeader, SiteFooter, MobileCallBar,<br/>PrivacySettings, FAQAccordion, RichText …"]
     access["<b>Content-access layer</b><br/>src/infrastructure/content/index.ts<br/>getSite() – memoized per build"]
     port["<b>ContentSource port</b><br/>src/infrastructure/content/source.ts"]
     sanityAd["<b>Sanity adapter</b><br/>infrastructure/sanity/sanitySource.ts + queries.ts<br/>sanity:client, one GROQ query"]
