@@ -1,5 +1,5 @@
 import type { BlogPost, City, Review, CityLandingPage, Service, SiteContent, SiteEnvironment, StaticPage } from './model'
-import { ProductionReadinessError, isStatusVisible } from './publication'
+import { ProductionReadinessError, environmentAllowsIndexing, isStatusVisible } from './publication'
 import { isReviewPublishable } from './reviews'
 import {
   type QualityReport,
@@ -10,7 +10,8 @@ import {
   validateService,
   validateStaticPage,
 } from './quality'
-import { RouteRegistry, type RedirectValidation, paths, validateRedirects, validateRootPageSlug } from './routing'
+import { type RouteEntry, RouteRegistry, type RedirectValidation, paths, validateRedirects, validateRootPageSlug } from './routing'
+import { previewRobotsTxt, robotsTxt } from './seo'
 
 export const BRAND_PLACEHOLDER = '[COMPANY_NAME]'
 
@@ -73,6 +74,19 @@ function byOrder<T extends { order: number; title: string }>(a: T, b: T): number
 
 function postDate(post: BlogPost): string {
   return post.publishedAt ?? post.updatedAt
+}
+
+/** Production: open to everyone. Preview: only Google may read (noindex). Development: closed. */
+export function siteRobotsTxt(site: Pick<SiteModel, 'env' | 'siteUrl'>): string {
+  return site.env === 'preview' ? previewRobotsTxt(site.siteUrl) : robotsTxt(environmentAllowsIndexing(site.env), site.siteUrl)
+}
+
+/**
+ * Pages for sitemap.xml. The preview has no indexable page; it lists all of them so that Search
+ * Console can read the sitemap before go-live. Listing a page does not make it indexable.
+ */
+export function sitemapEntries(site: Pick<SiteModel, 'env' | 'registry'>): RouteEntry[] {
+  return site.env === 'preview' ? site.registry.all() : site.registry.indexable()
 }
 
 /** „© Jahr Name“: the named copyright holder, otherwise the operator, otherwise the brand. */

@@ -76,7 +76,7 @@
 | XSS, clickjacking, MIME sniffing | `_headers`: CSP (`default-src 'self'`, scripts from self + Turnstile, frames only Turnstile/OSM, `frame-ancestors 'none'`, `object-src 'none'`), `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff` | V3 | implemented (verify after deploy) |
 | Downgrade / MITM | HTTPS via Cloudflare; HSTS `max-age=31536000; includeSubDomains` | V12 | implemented (enable HTTPS-only on the zone) |
 | Privacy leaks to third parties | No analytics or tracking cookies; self-hosted fonts; OpenStreetMap only after consent; Turnstile only on form interaction; `Referrer-Policy: strict-origin-when-cross-origin` | V14 | implemented |
-| Indexing of demo or staging content | `SITE_ENV` defaults to development; preview → `noindex` + `Disallow: /`; production build blocks placeholder data | V13 | implemented |
+| Indexing of demo or staging content | `SITE_ENV` defaults to development; preview → `noindex` on every page (checked before each upload), only Googlebot may crawl; production build blocks placeholder data | V13 | implemented |
 
 **Known CSP trade-off:** `script-src` and `style-src` allow `'unsafe-inline'`, because Astro inlines small scripts and styles. Hardening option: hashes or `astro.config` `experimental.csp`, once verified for Astro 7.
 

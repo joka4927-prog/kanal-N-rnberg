@@ -48,7 +48,14 @@ const redirectSources = existsSync(redirectsFile)
       .filter((s) => s.startsWith('/'))
   : []
 
-const issues = checkOutput({ pages, sitemap, redirectSources, assets, siteUrl: canonicalOrigin })
+const issues = checkOutput({
+  pages,
+  sitemap,
+  redirectSources,
+  assets,
+  siteUrl: canonicalOrigin,
+  preview: process.env.SITE_ENV === 'preview',
+})
 const indexable = pages.filter((p) => /<meta name="robots" content="index/.test(p.html)).length
 console.log(
   `Checked ${pages.length} pages in ${relative(root, outDir)} (${indexable} indexable, ${sitemap.length} in sitemap, ${redirectSources.length} redirect rules).`,

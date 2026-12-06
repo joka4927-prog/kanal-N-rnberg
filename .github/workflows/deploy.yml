@@ -7,7 +7,7 @@
 # else "preview". Production must be enabled explicitly; a production build additionally refuses to
 # run while business data, homepage approval or legal pages are incomplete (ProductionReadinessError).
 #
-# Required for the preview: secrets CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID, PREVIEW_SITE_URL; variable DEPLOY_ENABLED.
+# Required for the preview: secrets CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID; variable DEPLOY_ENABLED.
 # Later for production: variables PUBLIC_SITE_URL, PUBLIC_LEAD_API_URL, PUBLIC_TURNSTILE_SITE_KEY, DEPLOY_TARGET.
 # Deployment is OPT-IN (owner approval): pushes and CMS publishes only run the quality gate until the
 # repository variable DEPLOY_ENABLED is set to 'true'. A manual "Run workflow" (workflow_dispatch) by
@@ -52,8 +52,8 @@ jobs:
     env:
       REQUESTED_TARGET: ${{ github.event.inputs.target || vars.DEPLOY_TARGET || 'preview' }}
       PRODUCTION_SITE_URL: ${{ vars.PUBLIC_SITE_URL }}
-      # a secret only so that GitHub masks the address in the logs of this public repository
-      PREVIEW_SITE_URL: ${{ secrets.PREVIEW_SITE_URL }}
+      # The preview is shown on the real domain since 2026-12-04 (noindex); canonicals and sitemap name it.
+      PREVIEW_SITE_URL: https://kanalreinigung-zentrale.de
       PUBLIC_LEAD_API_URL: ${{ vars.PUBLIC_LEAD_API_URL }}
       PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.PUBLIC_TURNSTILE_SITE_KEY }}
       CONTENT_SOURCE: sanity
@@ -99,7 +99,7 @@ jobs:
         shell: bash
         run: |
           if [ -z "$PUBLIC_SITE_URL" ]; then
-            echo "::error::Variable PUBLIC_SITE_URL (production) or secret PREVIEW_SITE_URL (preview) is not set."
+            echo "::error::Variable PUBLIC_SITE_URL (production) or PREVIEW_SITE_URL in this file (preview) is not set."
             exit 1
           fi
 

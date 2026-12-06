@@ -52,7 +52,8 @@ Every other combination yields `noindex` and keeps the page out of the sitemap:
 
 | Environment | robots.txt | Sitemap | Page robots |
 |---|---|---|---|
-| development / preview | `Disallow: /` | empty `<urlset>` | `noindex, nofollow` everywhere |
+| development | `Disallow: /` | empty `<urlset>` | `noindex, nofollow` everywhere |
+| preview | only `Googlebot` allowed, everyone else `Disallow: /`; names the sitemap (owner, 2026-12-04) | all pages of the build, so that Search Console can read it | `noindex, nofollow` everywhere (`check:output` fails on an indexable page) |
 | production | `Allow: /` + `Sitemap:` line | indexable routes only, with `lastmod` | per registry |
 
 Production cannot even be built while the business identity, homepage approval or legal pages are incomplete (`ProductionReadinessError`). Demo claims therefore cannot become indexable by accident.

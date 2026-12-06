@@ -168,6 +168,15 @@ export function robotsTxt(allowIndexing: boolean, siteUrl: string): string {
   return `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl.replace(/\/+$/, '')}/sitemap.xml\n`
 }
 
+/**
+ * Preview on the real domain (owner, 2026-12-04): only Google may read, so that Search Console can
+ * fetch the pages and the sitemap. Every page still says `noindex`, which Google only sees when it
+ * may open the page. All other crawlers stay out.
+ */
+export function previewRobotsTxt(siteUrl: string): string {
+  return `User-agent: Googlebot\nAllow: /\n\nUser-agent: *\nDisallow: /\n\nSitemap: ${siteUrl.replace(/\/+$/, '')}/sitemap.xml\n`
+}
+
 function escapeXml(value: string): string {
   return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;')
 }

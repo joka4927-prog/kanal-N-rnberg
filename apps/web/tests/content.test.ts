@@ -25,7 +25,7 @@ describe('GROQ data mapping', () => {
     )
     expect(content.landingPages).toHaveLength(24)
     for (const page of content.landingPages) expect(content.cities.some((c) => c.id === page.cityId)).toBe(true)
-    expect(content.settings.businessModel).toBe('unconfirmed')
+    expect(content.settings.businessModel).toBe('direct')
   })
 
   it('maps district documents into ordered groups with the right terminology', () => {

@@ -12,7 +12,7 @@ export const siteSettings = {
   brandName: '',
   legalName: '',
   copyrightHolder: 'MEDIA MARKETING LIMITED',
-  businessModel: 'unconfirmed',
+  businessModel: 'direct',
   addressVerified: false,
   openingHours: [],
   openingHoursVerified: false,

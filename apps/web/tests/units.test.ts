@@ -155,6 +155,22 @@ describe('output checks', () => {
     expect(messages.some((m) => m.includes('/alt/'))).toBe(false)
   })
 
+  it('lets a preview list its noindex pages in the sitemap, but reports every indexable one', () => {
+    const run = (preview: boolean, robots: string) =>
+      checkOutput({
+        siteUrl: 'https://x.de',
+        sitemap: ['/a/'],
+        redirectSources: [],
+        assets: new Set(),
+        pages: [{ path: '/a/', html: page('/a/', '<h1>A</h1>', robots) }],
+        preview,
+      }).map((i) => i.message)
+    expect(run(true, 'noindex, nofollow')).toEqual([])
+    expect(run(true, 'index, follow')).toEqual(['indexable page in a preview build'])
+    expect(run(false, 'noindex, nofollow')).toEqual(['noindex page listed in sitemap.xml'])
+    expect(run(false, 'index, follow')).toEqual([])
+  })
+
   it('reports a named or linked competitor, also on pages that are not indexed', () => {
     const run = (body: string) =>
       checkOutput({

@@ -6,6 +6,8 @@ import {
   buildSite,
   copyrightName,
   findPlaceholder,
+  siteRobotsTxt,
+  sitemapEntries,
   validateBusinessIdentity,
   validateRootPageSlug,
   type CityLandingPage,
@@ -139,6 +141,43 @@ describe('production readiness', () => {
       expect(site.registry.has('/impressum/')).toBe(false)
       expect(site.registry.indexable()).toEqual([])
     }
+  })
+})
+
+describe('what crawlers may read', () => {
+  const PRODUCTION_ROBOTS = ['User-agent: *', 'Allow: /', '', 'Sitemap: https://www.example.de/sitemap.xml', '']
+  const PREVIEW_ROBOTS = [
+    'User-agent: Googlebot',
+    'Allow: /',
+    '',
+    'User-agent: *',
+    'Disallow: /',
+    '',
+    'Sitemap: https://www.example.de/sitemap.xml',
+    '',
+  ]
+  it.each([
+    ['production', PRODUCTION_ROBOTS],
+    ['preview', PREVIEW_ROBOTS],
+    ['development', ['User-agent: *', 'Disallow: /', '']],
+  ] as const)('robots.txt in %s', (env, lines) => {
+    expect(siteRobotsTxt({ env, siteUrl: 'https://www.example.de//' }).split(String.fromCharCode(10))).toEqual(lines)
+  })
+
+  it('lists the pages of the preview in its sitemap although none of them is indexable', () => {
+    const site = build(content(), 'preview')
+    expect(site.registry.indexable()).toEqual([])
+    expect(sitemapEntries(site).map((e) => e.path)).toEqual(site.registry.all().map((e) => e.path))
+    expect(sitemapEntries(site).map((e) => e.path)).toContain('/rohrreinigung-fuerth/')
+  })
+
+  it('lists only indexable pages in production and nothing in development', () => {
+    const site = build(content())
+    site.registry.register({ path: '/nur-intern/', kind: 'page', title: 'Intern', indexable: false })
+    const paths = sitemapEntries(site).map((e) => e.path)
+    expect(paths).toContain('/rohrreinigung-fuerth/')
+    expect(paths).not.toContain('/nur-intern/')
+    expect(sitemapEntries(build(content(), 'development'))).toEqual([])
   })
 })
 

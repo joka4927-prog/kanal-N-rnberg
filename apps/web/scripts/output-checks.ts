@@ -116,6 +116,8 @@ export interface CheckInput {
   /** Static files that exist besides pages (e.g. /favicon.svg). */
   assets: Set<string>
   siteUrl: string
+  /** Preview build: no page may be indexable, and the sitemap lists its noindex pages (see `sitemapEntries`). */
+  preview?: boolean
 }
 
 /** Runs all checks and returns every problem found. */
@@ -150,8 +152,9 @@ export function checkOutput(input: CheckInput): OutputIssue[] {
     const indexable = Boolean(facts.robots && !facts.robots.includes('noindex'))
     if (!isErrorPage) {
       if (facts.canonical !== `${origin}${page.path}`) add(`canonical "${facts.canonical}" does not match ${origin}${page.path}`)
+      if (indexable && input.preview) add('indexable page in a preview build')
       if (indexable && !sitemap.has(page.path)) add('indexable page missing from sitemap.xml')
-      if (!indexable && sitemap.has(page.path)) add('noindex page listed in sitemap.xml')
+      if (!indexable && !input.preview && sitemap.has(page.path)) add('noindex page listed in sitemap.xml')
     } else if (indexable) add('404 page must be noindex')
 
     if (indexable) {

@@ -10,7 +10,7 @@ All commands are Windows PowerShell, run from the repository root.
 |---|---|---|---|---|---|
 | Development | `development` | Sanity (published perspective) or fixtures | never (`noindex`, `Disallow: /`) | `pnpm dev` (localhost:4321) | `development` (local D1, log notifier) |
 | CI fixtures | `production` + `CONTENT_SOURCE=fixtures` | `apps/web/fixtures` | production rules, **never deployed** (`dist-fixtures`, local Wrangler only) | `wrangler dev -c wrangler.fixtures.jsonc` on :8790 | — |
-| Staging / preview | `preview` | Sanity, including unapproved content | never | Worker `nsp-web-preview` (`wrangler deploy --env preview`) | separate dev-mode Worker or none |
+| Staging / preview | `preview` | Sanity, including unapproved content | never (`noindex`; only Googlebot may crawl) | Worker `nsp-web-preview` (`wrangler deploy --env preview`) | separate dev-mode Worker or none |
 | Production | `production` | Sanity, approved and quality-checked only | per page | Worker `nsp-web` + custom domain | `production` |
 
 ## 2. One-time setup
@@ -33,7 +33,7 @@ pnpm --filter @nsp/studio exec sanity login          # Sanity (project ooyooxhm)
 | `CLOUDFLARE_API_TOKEN` | secret | API token with *Workers Scripts: Edit* for this one account, nothing else |
 | `CLOUDFLARE_ACCOUNT_ID` | secret | Cloudflare account id |
 | `PUBLIC_SITE_URL` | variable | `https://www.<domain>` (production canonical origin) |
-| `PREVIEW_SITE_URL` | secret | e.g. `https://nsp-web-preview.<subdomain>.workers.dev`; a secret only so that the address is masked in public logs |
+| `PREVIEW_SITE_URL` | in `deploy.yml` | `https://kanalreinigung-zentrale.de` since 2026-12-04, used for canonicals and the sitemap. The old secret of this name is no longer read and can be deleted |
 | `PUBLIC_LEAD_API_URL` | variable | e.g. `https://leads.<domain>` |
 | `PUBLIC_TURNSTILE_SITE_KEY` | variable | Turnstile site key (public) |
 | `DEPLOY_TARGET` | variable | `preview` until go-live, then `production` |
@@ -134,7 +134,7 @@ pnpm --filter @nsp/web run deploy
 Remove-Item Env:SITE_ENV, Env:PUBLIC_SITE_URL, Env:DEPLOY
 ```
 
-> Expose the preview Worker only to reviewers if possible, e.g. with Cloudflare Access. It is `noindex` and `robots.txt` disallows crawling, but it is publicly reachable.
+> Expose the preview Worker only to reviewers if possible, e.g. with Cloudflare Access. It is `noindex` and `robots.txt` lets in only Googlebot, but it is publicly reachable.
 
 ## 4. CI/CD pipeline
 

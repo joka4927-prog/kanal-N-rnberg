@@ -18005,7 +18005,7 @@
               "_key": "40ae63cfcb82",
               "_type": "span",
               "marks": [],
-              "text": "Wir dürfen geeignete Fachbetriebe einsetzen. Ihr Vertragspartner bleiben wir, und wir stehen für deren Arbeit ein wie für unsere eigene. [VOR FREIGABE ENTSCHEIDEN: Dieser Absatz passt nur, wenn der Betreiber selbst Vertragspartner ist. Bei reiner Vermittlung sind andere Bedingungen nötig.]"
+              "text": "Die Arbeiten führen unsere eigenen Monteure aus."
             }
           ],
           "markDefs": [],
@@ -18429,7 +18429,7 @@
               "_key": "bee961d2842a",
               "_type": "span",
               "marks": [],
-              "text": "Diese Regeln gelten auch für unsere Mitarbeiter und für Betriebe, die wir einsetzen."
+              "text": "Diese Regeln gelten auch für unsere Mitarbeiter."
             }
           ],
           "markDefs": [],
@@ -18903,7 +18903,7 @@
       "slug": "agb",
       "status": "in_review",
       "title": "Allgemeine Geschäftsbedingungen",
-      "updatedAt": "2026-12-04T13:56:03Z"
+      "updatedAt": "2026-12-04T16:53:26Z"
     },
     {
       "body": [
@@ -19186,20 +19186,6 @@
               "_type": "span",
               "marks": [],
               "text": "Rechtsgrundlage ist die Anbahnung und Erfüllung eines Vertrags (Art. 6 Abs. 1 lit. b DSGVO). Rechnungen und Geschäftsbriefe bewahren wir auf, weil das Gesetz es verlangt (Art. 6 Abs. 1 lit. c DSGVO)."
-            }
-          ],
-          "markDefs": [],
-          "style": "normal"
-        },
-        {
-          "_key": "6892c10bbe50",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "279feff86ccf",
-              "_type": "span",
-              "marks": [],
-              "text": "[FALLS ZUTREFFEND: Führt ein Partnerbetrieb die Arbeiten aus, geben wir ihm die Angaben weiter, die er für den Einsatz braucht. Partnerbetrieb oder Art der Betriebe nennen.]"
             }
           ],
           "markDefs": [],
@@ -19787,7 +19773,7 @@
       "slug": "datenschutz",
       "status": "in_review",
       "title": "Datenschutzerklärung",
-      "updatedAt": "2026-12-04T13:56:03Z"
+      "updatedAt": "2026-12-04T16:53:26Z"
     },
     {
       "body": [
@@ -42686,7 +42672,7 @@
     "address": null,
     "addressVerified": false,
     "brandName": "Kanalreinigung Zentrale",
-    "businessModel": "unconfirmed",
+    "businessModel": "direct",
     "copyrightHolder": "MEDIA MARKETING LIMITED",
     "defaultMetaDescription": "Rohrreinigung, Abflussreinigung, Kanalreinigung und Kanalinspektion in Nürnberg und Umgebung – verständlich erklärt, mit klarem Ablauf und transparenter Kostenklärung.",
     "defaultOgImage": null,

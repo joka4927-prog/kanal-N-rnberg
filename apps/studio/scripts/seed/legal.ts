@@ -88,9 +88,6 @@ export const legalPages: PageSeed[] = [
       p(
         'Rechtsgrundlage ist die Anbahnung und Erfüllung eines Vertrags (Art. 6 Abs. 1 lit. b DSGVO). Rechnungen und Geschäftsbriefe bewahren wir auf, weil das Gesetz es verlangt (Art. 6 Abs. 1 lit. c DSGVO).',
       ),
-      p(
-        '[FALLS ZUTREFFEND: Führt ein Partnerbetrieb die Arbeiten aus, geben wir ihm die Angaben weiter, die er für den Einsatz braucht. Partnerbetrieb oder Art der Betriebe nennen.]',
-      ),
       h2('4. Rückrufformular'),
       p('Im Rückrufformular fragen wir nur ab, was wir für den Rückruf brauchen:'),
       ul([
@@ -189,9 +186,7 @@ export const legalPages: PageSeed[] = [
       p(
         'Zeigt sich, dass eine Leitung beschädigt ist und sich durch Reinigen nicht freimachen lässt, unterbrechen wir die Arbeit, erklären Ihnen den Befund und besprechen das weitere Vorgehen. Zusätzliche Arbeiten führen wir nur aus, wenn Sie sie beauftragen.',
       ),
-      p(
-        'Wir dürfen geeignete Fachbetriebe einsetzen. Ihr Vertragspartner bleiben wir, und wir stehen für deren Arbeit ein wie für unsere eigene. [VOR FREIGABE ENTSCHEIDEN: Dieser Absatz passt nur, wenn der Betreiber selbst Vertragspartner ist. Bei reiner Vermittlung sind andere Bedingungen nötig.]',
-      ),
+      p('Die Arbeiten führen unsere eigenen Monteure aus.'),
       h2('4. Termine'),
       p(
         'Können wir einen vereinbarten Termin nicht einhalten, sagen wir Ihnen so früh wie möglich Bescheid. Ihre gesetzlichen Rechte bei Verzögerungen bleiben bestehen.',
@@ -238,7 +233,7 @@ export const legalPages: PageSeed[] = [
       p(
         'Bei einfacher Fahrlässigkeit haften wir sonst nur, wenn wir eine wesentliche Vertragspflicht verletzen. Das ist eine Pflicht, ohne deren Erfüllung der Auftrag seinen Zweck verfehlt und auf deren Einhaltung Sie sich verlassen dürfen. Unsere Haftung ist dann auf den Schaden begrenzt, der bei einem solchen Auftrag typisch und vorhersehbar ist.',
       ),
-      p('Diese Regeln gelten auch für unsere Mitarbeiter und für Betriebe, die wir einsetzen.'),
+      p('Diese Regeln gelten auch für unsere Mitarbeiter.'),
       h2('11. Widerrufsrecht für Verbraucher'),
       p(
         'Haben Sie den Vertrag am Telefon, per E-Mail oder bei sich zu Hause geschlossen, können Sie ihn als Verbraucher grundsätzlich widerrufen. Für dringende Reparaturen gilt eine Ausnahme, die unten erklärt ist.',
