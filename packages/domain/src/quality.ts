@@ -299,6 +299,14 @@ export const PLACEHOLDER_IDENTITY = {
   email: 'kontakt@example.com',
 } as const
 
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+/** The address visitors may write to: undefined while it is missing, invalid or still the placeholder. */
+export function contactEmail(settings: Pick<SiteSettings, 'email'>): string | undefined {
+  const email = settings.email?.trim()
+  return email && EMAIL_PATTERN.test(email) && email.toLowerCase() !== PLACEHOLDER_IDENTITY.email ? email : undefined
+}
+
 export function validateBusinessIdentity(settings: SiteSettings): QualityReport {
   const issues: QualityIssue[] = []
   if (!settings.brandName.trim() || findPlaceholder(settings.brandName))
@@ -318,8 +326,7 @@ export function validateBusinessIdentity(settings: SiteSettings): QualityReport 
     issues.push(
       error('phone_placeholder', `Telefonnummer ist noch der Platzhalter ${PLACEHOLDER_IDENTITY.phoneDisplay} – echte Nummer eintragen.`),
     )
-  if (!settings.email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(settings.email))
-    issues.push(error('email_missing', 'E-Mail-Adresse fehlt oder ist ungültig.'))
+  if (!settings.email || !EMAIL_PATTERN.test(settings.email)) issues.push(error('email_missing', 'E-Mail-Adresse fehlt oder ist ungültig.'))
   else if (settings.email.toLowerCase() === PLACEHOLDER_IDENTITY.email)
     issues.push(
       error('email_placeholder', `E-Mail-Adresse ist noch der Platzhalter ${PLACEHOLDER_IDENTITY.email} – echte Adresse eintragen.`),

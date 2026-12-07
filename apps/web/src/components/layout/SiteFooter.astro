@@ -52,16 +52,18 @@ const owner = copyrightName(site)
             <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
           </a>
         </li>
-        <li class="inline-flex items-center gap-2">
-          <Icon name="mail" class="size-4 text-orange" />
-          {email.href ? (
-            <a href={email.href} class="text-white no-underline hover:text-orange">
-              {email.display}
-            </a>
-          ) : (
-            <span class="placeholder-token">{email.display}</span>
-          )}
-        </li>
+        {email && (
+          <li class="inline-flex items-center gap-2">
+            <Icon name="mail" class="size-4 text-orange" />
+            {email.href ? (
+              <a href={email.href} class="text-white no-underline hover:text-orange">
+                {email.display}
+              </a>
+            ) : (
+              <span class="placeholder-token">{email.display}</span>
+            )}
+          </li>
+        )}
         {settings.openingHoursVerified &&
           settings.openingHours.map((row) => (
             <li class="flex items-center gap-2">

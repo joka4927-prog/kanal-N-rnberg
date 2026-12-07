@@ -77,7 +77,7 @@ erDiagram
 
 A city may exist without a landing page; it then appears in preview directories as „in Planung“ and nowhere in production unless its coverage is confirmed.
 
-City can store the company's own office: `branchStreet`, `branchPostalCode` and `branchConfirmed`. `branchAddress(city, env)` returns it in production only when confirmed; preview shows unconfirmed addresses too. Never enter town halls or other people's addresses.
+City can store the company's own office: `branchStreet`, `branchPostalCode` and `branchConfirmed`. `branchAddress(city, indexed)` returns it on builds that search engines index (production, an opened preview) only when confirmed; closed builds show unconfirmed addresses too. Never enter town halls or other people's addresses.
 
 City also stores `population`, `populationAsOf` and `populationSource` (Bayerisches Landesamt für Statistik); the homepage cards and the area directory sort by population and show the reference date. Town photos live on the landing page (`heroImage`, Wikimedia Commons with credit and licence).
 

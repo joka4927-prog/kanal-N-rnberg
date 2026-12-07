@@ -106,12 +106,15 @@ const directory = page?.kind === 'contact' ? regionDirectory(site) : []
             <div class="card p-6">
               <p class="eyebrow">Unternehmensangaben</p>
               <dl class="mt-4 space-y-3 text-[0.95rem]">
-                <div>
-                  <dt class="text-muted">Name</dt>
-                  <dd class:list={['font-semibold text-navy', !settings.legalName && 'placeholder-token']}>
-                    {settings.legalName || '[RECHTLICHER FIRMENNAME]'}
-                  </dd>
-                </div>
+                {/* Indexed builds leave out a missing name instead of showing the placeholder in Google. */}
+                {(settings.legalName || !site.indexing) && (
+                  <div>
+                    <dt class="text-muted">Name</dt>
+                    <dd class:list={['font-semibold text-navy', !settings.legalName && 'placeholder-token']}>
+                      {settings.legalName || '[RECHTLICHER FIRMENNAME]'}
+                    </dd>
+                  </div>
+                )}
                 <div>
                   <dt class="text-muted">Telefon</dt>
                   <dd>
@@ -120,10 +123,14 @@ const directory = page?.kind === 'contact' ? regionDirectory(site) : []
                     </a>
                   </dd>
                 </div>
-                <div>
-                  <dt class="text-muted">E-Mail</dt>
-                  <dd>{email.href ? <a href={email.href}>{email.display}</a> : <span class="placeholder-token">{email.display}</span>}</dd>
-                </div>
+                {email && (
+                  <div>
+                    <dt class="text-muted">E-Mail</dt>
+                    <dd>
+                      {email.href ? <a href={email.href}>{email.display}</a> : <span class="placeholder-token">{email.display}</span>}
+                    </dd>
+                  </div>
+                )}
               </dl>
               {site.registry.has('/impressum/') && (
                 <a href="/impressum/" class="mt-4 inline-block text-sm font-semibold">

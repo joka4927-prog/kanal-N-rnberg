@@ -1,4 +1,4 @@
-import type { SiteModel } from '@nsp/domain'
+import { contactEmail, type SiteModel } from '@nsp/domain'
 import { PUBLIC_LEAD_API_URL, PUBLIC_TURNSTILE_SITE_KEY } from 'astro:env/client'
 
 /** Small view helpers shared by templates. No business rules live here. */
@@ -16,9 +16,14 @@ export function phoneView(site: SiteModel): PhoneView {
   return { href: '/kontakt/#rueckruf', display: '[TELEFONNUMMER]', isPlaceholder: true }
 }
 
-export function emailView(site: SiteModel): { href?: string; display: string; isPlaceholder: boolean } {
-  const { email } = site.content.settings
-  return email ? { href: `mailto:${email}`, display: email, isPlaceholder: false } : { display: '[E-MAIL]', isPlaceholder: true }
+/**
+ * The real address; a visible placeholder while there is none; nothing at all where search engines
+ * index the site (no placeholder in Google, and no address before its mailbox works).
+ */
+export function emailView(site: SiteModel): { href?: string; display: string; isPlaceholder: boolean } | undefined {
+  const email = contactEmail(site.content.settings)
+  if (email) return { href: `mailto:${email}`, display: email, isPlaceholder: false }
+  return site.indexing ? undefined : { display: '[E-MAIL]', isPlaceholder: true }
 }
 
 export function isPreview(site: SiteModel): boolean {

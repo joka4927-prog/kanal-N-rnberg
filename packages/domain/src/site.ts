@@ -23,6 +23,12 @@ export interface BuildOptions {
   /** Absolute origin without trailing slash, e.g. https://www.example.de */
   siteUrl: string
   now?: Date
+  /**
+   * Preview only: search engines may index it (owner, 2026-12-06: the domain shows the preview and
+   * Google may index it before the final version). Pages that fail their quality check stay
+   * `noindex`. Development ignores it; production is always indexable.
+   */
+  previewIndexing?: boolean
 }
 
 export interface PublishedCityPage {
@@ -39,6 +45,8 @@ export interface ExcludedEntity {
 
 export interface SiteModel {
   env: SiteEnvironment
+  /** Search engines may index this build: production, or a preview the owner opened to them. */
+  indexing: boolean
   siteUrl: string
   content: SiteContent
   /** Display brand; the placeholder token when the brand is not confirmed. */
@@ -76,17 +84,21 @@ function postDate(post: BlogPost): string {
   return post.publishedAt ?? post.updatedAt
 }
 
-/** Production: open to everyone. Preview: only Google may read (noindex). Development: closed. */
-export function siteRobotsTxt(site: Pick<SiteModel, 'env' | 'siteUrl'>): string {
-  return site.env === 'preview' ? previewRobotsTxt(site.siteUrl) : robotsTxt(environmentAllowsIndexing(site.env), site.siteUrl)
+/** Indexed builds are open to everyone. A closed preview lets only Google read (noindex). Development: closed. */
+export function siteRobotsTxt(site: Pick<SiteModel, 'env' | 'indexing' | 'siteUrl'>): string {
+  return closedPreview(site) ? previewRobotsTxt(site.siteUrl) : robotsTxt(site.indexing, site.siteUrl)
+}
+
+function closedPreview(site: Pick<SiteModel, 'env' | 'indexing'>): boolean {
+  return site.env === 'preview' && !site.indexing
 }
 
 /**
- * Pages for sitemap.xml. The preview has no indexable page; it lists all of them so that Search
- * Console can read the sitemap before go-live. Listing a page does not make it indexable.
+ * Pages for sitemap.xml: the indexable ones. A closed preview has none; it lists all of its pages so
+ * that Search Console can read the sitemap before go-live. Listing a page does not make it indexable.
  */
-export function sitemapEntries(site: Pick<SiteModel, 'env' | 'registry'>): RouteEntry[] {
-  return site.env === 'preview' ? site.registry.all() : site.registry.indexable()
+export function sitemapEntries(site: Pick<SiteModel, 'env' | 'indexing' | 'registry'>): RouteEntry[] {
+  return closedPreview(site) ? site.registry.all() : site.registry.indexable()
 }
 
 /** „© Jahr Name“: the named copyright holder, otherwise the operator, otherwise the brand. */
@@ -103,6 +115,9 @@ export function copyrightName(site: Pick<SiteModel, 'brand' | 'content'>): strin
 export function buildSite(content: SiteContent, options: BuildOptions): SiteModel {
   const { env } = options
   const production = env === 'production'
+  const indexing = environmentAllowsIndexing(env, options.previewIndexing)
+  /** Documents whose quality check passes; only they may be indexed (in production nothing else is built). */
+  const passing = new Set<string>()
   const now = options.now ?? new Date()
   const reports: QualityReport[] = []
   const excluded: ExcludedEntity[] = []
@@ -123,6 +138,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
   for (const service of [...content.services].sort(byOrder)) {
     const quality = validateService(service)
     reports.push(quality)
+    if (quality.passes) passing.add(service.id)
     if (!isStatusVisible(service.status, env)) {
       excluded.push({ entity: quality.entity, reason: `Status „${service.status}“` })
       continue
@@ -185,7 +201,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
       excluded.push({ entity: quality.entity, reason: 'Qualitätsprüfung nicht bestanden' })
       continue
     }
-    const entry: PublishedCityPage = { page, city, quality, indexable: production && page.indexingAllowed }
+    const entry: PublishedCityPage = { page, city, quality, indexable: indexing && quality.passes && page.indexingAllowed }
     cityPages.push(entry)
     cityPageByCityId.set(city.id, entry)
   }
@@ -196,6 +212,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
   for (const post of content.posts) {
     const quality = validateBlogPost(post)
     reports.push(quality)
+    if (quality.passes) passing.add(post.id)
     if (!isStatusVisible(post.status, env)) {
       excluded.push({ entity: quality.entity, reason: `Status „${post.status}“` })
       continue
@@ -218,6 +235,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
   for (const page of content.pages) {
     const quality = validateStaticPage(page)
     reports.push(quality)
+    if (quality.passes) passing.add(page.id)
     const slugProblem = validateRootPageSlug(page.slug)
     if (slugProblem) {
       excluded.push({ entity: quality.entity, reason: slugProblem })
@@ -246,13 +264,13 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
   // --- Route registry -------------------------------------------------------
   const registry = new RouteRegistry()
   const latest = (dates: (string | undefined)[]) => dates.filter(Boolean).sort().pop()
-  registry.register({ path: paths.home(), kind: 'home', title: brand, label: 'Startseite', indexable: production })
+  registry.register({ path: paths.home(), kind: 'home', title: brand, label: 'Startseite', indexable: indexing })
   if (services.length > 0)
     registry.register({
       path: paths.services(),
       kind: 'services',
       title: 'Leistungen',
-      indexable: production,
+      indexable: indexing,
       lastModified: latest(services.map((s) => s.updatedAt)),
     })
   for (const service of services)
@@ -262,7 +280,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
       documentId: service.id,
       title: service.title,
       label: service.shortTitle,
-      indexable: production,
+      indexable: indexing && passing.has(service.id),
       lastModified: service.updatedAt,
     })
   if (emergencyService)
@@ -272,10 +290,10 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
       documentId: emergencyService.id,
       title: emergencyService.title,
       label: emergencyService.shortTitle,
-      indexable: production,
+      indexable: indexing && passing.has(emergencyService.id),
       lastModified: emergencyService.updatedAt,
     })
-  registry.register({ path: paths.areas(), kind: 'areas', title: 'Einsatzgebiete', indexable: production })
+  registry.register({ path: paths.areas(), kind: 'areas', title: 'Einsatzgebiete', indexable: indexing })
   for (const { page, city, indexable } of cityPages)
     registry.register({
       path: paths.city(city.slug),
@@ -291,7 +309,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
       path: paths.blog(),
       kind: 'blog',
       title: 'Ratgeber',
-      indexable: production,
+      indexable: indexing,
       lastModified: latest(posts.map(postDate)),
     })
   for (const post of posts)
@@ -300,7 +318,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
       kind: 'post',
       documentId: post.id,
       title: post.title,
-      indexable: production,
+      indexable: indexing && passing.has(post.id),
       lastModified: post.updatedAt,
     })
   for (const page of pages)
@@ -309,7 +327,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
       kind: 'page',
       documentId: page.id,
       title: page.title,
-      indexable: production,
+      indexable: indexing && passing.has(page.id),
       lastModified: page.updatedAt,
     })
 
@@ -320,6 +338,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
   const pageSlugs = new Set(pages.map((p) => p.slug))
   return {
     env,
+    indexing,
     siteUrl: options.siteUrl.replace(/\/+$/, ''),
     content,
     brand,

@@ -17893,7 +17893,7 @@
               "_key": "78e9fa833634",
               "_type": "span",
               "marks": [],
-              "text": "Diese Bedingungen gelten für Verträge über die Reinigung, Untersuchung und Wartung von Rohren, Abflüssen und Kanälen. Ihr Vertragspartner ist [FIRMENNAME MIT RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT], Betreiber von Kanalreinigung Zentrale (im Folgenden „wir“)."
+              "text": "Diese Bedingungen gelten für Verträge über die Reinigung, Untersuchung und Wartung von Rohren, Abflüssen und Kanälen. Ihr Vertragspartner ist Kanalreinigung Zentrale [RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT], Betreiber von Kanalreinigung Zentrale (im Folgenden „wir“)."
             }
           ],
           "markDefs": [],
@@ -18529,7 +18529,7 @@
               "_key": "3c64ec40ca69",
               "_type": "span",
               "marks": [],
-              "text": "Um Ihr Widerrufsrecht auszuüben, müssen Sie uns ([FIRMENNAME MIT RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT], Telefon: "
+              "text": "Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (Kanalreinigung Zentrale [RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT], Telefon: "
             },
             {
               "_key": "1767581c4767",
@@ -18691,7 +18691,7 @@
               "_key": "b1249fca38d4",
               "_type": "span",
               "marks": [],
-              "text": "An [FIRMENNAME MIT RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT], [E-MAIL-ADRESSE]:"
+              "text": "An Kanalreinigung Zentrale [RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT], [E-MAIL-ADRESSE]:"
             }
           ],
           "level": 1,
@@ -18903,7 +18903,7 @@
       "slug": "agb",
       "status": "in_review",
       "title": "Allgemeine Geschäftsbedingungen",
-      "updatedAt": "2026-12-04T16:53:26Z"
+      "updatedAt": "2026-12-07T08:12:01Z"
     },
     {
       "body": [
@@ -19053,7 +19053,7 @@
               "_key": "a672f2572772",
               "_type": "span",
               "marks": [],
-              "text": "[FIRMENNAME MIT RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT]"
+              "text": "Kanalreinigung Zentrale [RECHTSFORM], [STRASSE UND HAUSNUMMER, PLZ ORT]"
             }
           ],
           "markDefs": [],
@@ -19773,7 +19773,7 @@
       "slug": "datenschutz",
       "status": "in_review",
       "title": "Datenschutzerklärung",
-      "updatedAt": "2026-12-04T16:53:26Z"
+      "updatedAt": "2026-12-07T08:12:01Z"
     },
     {
       "body": [
@@ -20091,7 +20091,7 @@
               "marks": [
                 "strong"
               ],
-              "text": "[FIRMENNAME MIT RECHTSFORM]"
+              "text": "Kanalreinigung Zentrale [RECHTSFORM]"
             }
           ],
           "markDefs": [],
@@ -20401,7 +20401,7 @@
       "slug": "impressum",
       "status": "in_review",
       "title": "Impressum",
-      "updatedAt": "2026-12-04T13:56:49Z"
+      "updatedAt": "2026-12-07T08:12:01Z"
     }
   ],
   "posts": [
@@ -42679,7 +42679,7 @@
     "email": "kontakt@example.com",
     "emergencyServiceConfirmed": true,
     "intermediaryDisclosure": null,
-    "legalName": "",
+    "legalName": "Kanalreinigung Zentrale",
     "openingHours": [],
     "openingHoursVerified": false,
     "phoneDisplay": "0151 112 68299",

@@ -116,7 +116,7 @@ The full variable, secret and binding tables are in [docs/deployment/deployment-
 pnpm dev                       # http://localhost:4321, live content from Sanity (development mode)
 ```
 
-Development and preview builds show a yellow banner and mark placeholders such as `[COMPANY_NAME]` and `[TELEFONNUMMER]`. All their pages are `noindex`, and `robots.txt` disallows crawling.
+Development and preview builds mark placeholders such as `[COMPANY_NAME]` and `[TELEFONNUMMER]`. Their pages are `noindex` and `robots.txt` disallows crawling, unless a preview is built with `PREVIEW_INDEXING=true` (the domain's preview since 2026-12-06): then every page that passes its quality check is indexable.
 
 Useful variants:
 

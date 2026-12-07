@@ -36,6 +36,8 @@ export default defineConfig({
         values: ['development', 'preview', 'production'],
         default: 'development',
       }),
+      // Preview only: search engines may index it (owner, 2026-12-06). Production is always indexable.
+      PREVIEW_INDEXING: envField.boolean({ context: 'server', access: 'public', default: false }),
       CONTENT_SOURCE: envField.enum({
         context: 'server',
         access: 'public',

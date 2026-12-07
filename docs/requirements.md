@@ -146,7 +146,7 @@ The system has no physical actuators. In this domain, safety concerns users acti
 
 ## 6. Technical SEO requirements (summary)
 
-Unique titles and descriptions, one H1, self-referencing canonicals, robots meta matching registry, XML sitemap of indexable pages only (the preview lists its `noindex` pages for Search Console), `robots.txt` disallowing everything outside production except Googlebot on the preview, BreadcrumbList on every non-home page, Organization only for verified identity, no LocalBusiness without a verified address, no ratings or reviews markup. Details: [seo/information-architecture.md](seo/information-architecture.md).
+Unique titles and descriptions, one H1, self-referencing canonicals, robots meta matching registry, XML sitemap of indexable pages only (a closed preview lists its `noindex` pages for Search Console), `robots.txt` disallowing everything outside production except Googlebot on a closed preview; a preview opened with `PREVIEW_INDEXING` (owner, 2026-12-06) is indexable like production except for pages failing their quality check, BreadcrumbList on every non-home page, Organization only for verified identity, no LocalBusiness without a verified address, no ratings or reviews markup. Details: [seo/information-architecture.md](seo/information-architecture.md).
 
 **No ranking, indexing or traffic outcome is guaranteed by any of these measures.**
 

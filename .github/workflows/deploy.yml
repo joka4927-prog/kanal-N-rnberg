@@ -52,8 +52,11 @@ jobs:
     env:
       REQUESTED_TARGET: ${{ github.event.inputs.target || vars.DEPLOY_TARGET || 'preview' }}
       PRODUCTION_SITE_URL: ${{ vars.PUBLIC_SITE_URL }}
-      # The preview is shown on the real domain since 2026-12-04 (noindex); canonicals and sitemap name it.
+      # The preview is shown on the real domain since 2026-12-04; canonicals and sitemap name it.
       PREVIEW_SITE_URL: https://kanalreinigung-zentrale.de
+      # Owner, 2026-12-06: Google may index the preview before the final version. 'false' closes it again
+      # (noindex everywhere). Pages that fail their quality check stay noindex either way.
+      PREVIEW_INDEXING: 'true'
       PUBLIC_LEAD_API_URL: ${{ vars.PUBLIC_LEAD_API_URL }}
       PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.PUBLIC_TURNSTILE_SITE_KEY }}
       CONTENT_SOURCE: sanity

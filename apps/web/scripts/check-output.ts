@@ -54,7 +54,7 @@ const issues = checkOutput({
   redirectSources,
   assets,
   siteUrl: canonicalOrigin,
-  preview: process.env.SITE_ENV === 'preview',
+  preview: process.env.SITE_ENV === 'preview' && process.env.PREVIEW_INDEXING !== 'true',
 })
 const indexable = pages.filter((p) => /<meta name="robots" content="index/.test(p.html)).length
 console.log(

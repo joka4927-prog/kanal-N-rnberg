@@ -10,7 +10,7 @@ All commands are Windows PowerShell, run from the repository root.
 |---|---|---|---|---|---|
 | Development | `development` | Sanity (published perspective) or fixtures | never (`noindex`, `Disallow: /`) | `pnpm dev` (localhost:4321) | `development` (local D1, log notifier) |
 | CI fixtures | `production` + `CONTENT_SOURCE=fixtures` | `apps/web/fixtures` | production rules, **never deployed** (`dist-fixtures`, local Wrangler only) | `wrangler dev -c wrangler.fixtures.jsonc` on :8790 | — |
-| Staging / preview | `preview` | Sanity, including unapproved content | never (`noindex`; only Googlebot may crawl) | Worker `nsp-web-preview` (`wrangler deploy --env preview`) | separate dev-mode Worker or none |
+| Staging / preview | `preview` | Sanity, including unapproved content | since 2026-12-06 yes (owner): `PREVIEW_INDEXING: 'true'` in `deploy.yml`; pages failing their quality check stay `noindex`. With `'false'`: `noindex`, only Googlebot may crawl | Worker `nsp-web-preview` (`wrangler deploy --env preview`) | separate dev-mode Worker or none |
 | Production | `production` | Sanity, approved and quality-checked only | per page | Worker `nsp-web` + custom domain | `production` |
 
 ## 2. One-time setup
@@ -134,7 +134,7 @@ pnpm --filter @nsp/web run deploy
 Remove-Item Env:SITE_ENV, Env:PUBLIC_SITE_URL, Env:DEPLOY
 ```
 
-> Expose the preview Worker only to reviewers if possible, e.g. with Cloudflare Access. It is `noindex` and `robots.txt` lets in only Googlebot, but it is publicly reachable.
+> Expose the preview Worker only to reviewers if possible, e.g. with Cloudflare Access. Since 2026-12-06 the owner lets Google index it (`PREVIEW_INDEXING: 'true'`); with `'false'` it is `noindex` and `robots.txt` lets in only Googlebot, but it stays publicly reachable.
 
 ## 4. CI/CD pipeline
 

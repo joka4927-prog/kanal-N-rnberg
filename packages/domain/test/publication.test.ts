@@ -28,6 +28,11 @@ describe('publication policy: visibility per environment', () => {
   it('only production may produce indexable pages', () => {
     expect(ENVIRONMENTS.filter((env) => environmentAllowsIndexing(env))).toEqual(['production'])
   })
+
+  it('opens a preview only when the owner allows it, never development', () => {
+    expect(ENVIRONMENTS.filter((env) => environmentAllowsIndexing(env, true))).toEqual(['preview', 'production'])
+    expect(environmentAllowsIndexing('preview', false)).toBe(false)
+  })
 })
 
 describe('publication policy: environment parsing (fail-safe)', () => {

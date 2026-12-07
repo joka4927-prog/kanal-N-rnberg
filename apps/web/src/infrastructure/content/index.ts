@@ -1,5 +1,5 @@
 import { buildSite, type SiteModel } from '@nsp/domain'
-import { CONTENT_SOURCE, SITE_ENV } from 'astro:env/server'
+import { CONTENT_SOURCE, PREVIEW_INDEXING, SITE_ENV } from 'astro:env/server'
 import { memoizeLoad } from './cache'
 import { fixtureSource } from './fixtureSource'
 import { mapContent } from './schema'
@@ -34,7 +34,7 @@ async function loadSite(): Promise<SiteModel> {
     projectId: import.meta.env.PUBLIC_SANITY_PROJECT_ID || 'ooyooxhm',
     dataset: import.meta.env.PUBLIC_SANITY_DATASET || 'production',
   })
-  return buildSite(content, { env: SITE_ENV, siteUrl: import.meta.env.SITE ?? 'http://localhost:4321' })
+  return buildSite(content, { env: SITE_ENV, previewIndexing: PREVIEW_INDEXING, siteUrl: import.meta.env.SITE ?? 'http://localhost:4321' })
 }
 
 /** Machine-readable summary written to .reports/ after each build (see integrations/). */
@@ -43,6 +43,7 @@ export function buildReport(site: SiteModel) {
   const failing = site.reports.filter((r) => !r.passes)
   return {
     environment: site.env,
+    indexing: site.indexing,
     generatedAt: new Date().toISOString(),
     routes: { total: routes.length, indexable: routes.filter((r) => r.indexable).length, list: routes },
     excluded: site.excluded,

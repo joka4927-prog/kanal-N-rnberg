@@ -116,7 +116,10 @@ export interface CheckInput {
   /** Static files that exist besides pages (e.g. /favicon.svg). */
   assets: Set<string>
   siteUrl: string
-  /** Preview build: no page may be indexable, and the sitemap lists its noindex pages (see `sitemapEntries`). */
+  /**
+   * Preview closed to search engines: no page may be indexable, and the sitemap lists its noindex pages
+   * (see `sitemapEntries`). A preview opened with PREVIEW_INDEXING is checked like production.
+   */
   preview?: boolean
 }
 

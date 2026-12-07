@@ -9,7 +9,8 @@ import { h2, h3, p, pt, ul } from './pt'
  * instruction and form follow the official wording (Anlage 1 and 2 zu Art. 246a EGBGB).
  * A lawyer has to review all three before `legalReviewCompleted` is set.
  */
-const COMPANY = '[FIRMENNAME MIT RECHTSFORM]'
+// Company name from the owner (2026-12-07); the legal form is still missing.
+const COMPANY = 'Kanalreinigung Zentrale [RECHTSFORM]'
 const ADDRESS = '[STRASSE UND HAUSNUMMER, PLZ ORT]'
 const EMAIL = '[E-MAIL-ADRESSE]'
 const PHONE = '[0151 112 68299](tel:+4915111268299)'

@@ -18,8 +18,8 @@ stateDiagram-v2
 | State | Preview build (`SITE_ENV=preview`) | Production build |
 |---|---|---|
 | Sanity draft (unpublished changes) | not visible (builds read the `published` perspective only) | not visible |
-| Published, `draft` / `in_review` | rendered, `noindex` (the yellow preview banner was removed on 2026-12-04, owner; the status stands in the CMS) | **not generated** |
-| Published, `approved` | rendered, `noindex` | generated if quality and coverage rules pass; `index` only if `indexingAllowed` (city pages) |
+| Published, `draft` / `in_review` | rendered, `noindex` (the yellow preview banner was removed on 2026-12-04, owner; the status stands in the CMS); with `PREVIEW_INDEXING=true` (domain since 2026-12-06, owner) `index` if the quality check passes | **not generated** |
+| Published, `approved` | rendered, `noindex`; with `PREVIEW_INDEXING=true` `index` if the quality check passes | generated if quality and coverage rules pass; `index` only if `indexingAllowed` (city pages) |
 | `archived` | not generated | not generated |
 
 Sanity's own "Publish" action and the `status` field are two separate steps on purpose:

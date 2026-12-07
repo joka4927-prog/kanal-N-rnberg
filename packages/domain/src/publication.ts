@@ -21,12 +21,12 @@ export function isStatusVisible(status: PublicationStatus, env: SiteEnvironment)
 }
 
 /**
- * The office address a visitor may see. A wrong business address misleads customers, so
- * production shows only addresses the business confirmed as its own office; preview
- * builds show the others too.
+ * The office address a visitor may see. A wrong business address misleads customers, so a
+ * build that search engines index (production, an opened preview) shows only addresses the
+ * business confirmed as its own office; closed builds show the others too.
  */
-export function branchAddress(city: City, env: SiteEnvironment): CityBranch | undefined {
-  return city.branch?.confirmed || env !== 'production' ? city.branch : undefined
+export function branchAddress(city: City, indexed: boolean): CityBranch | undefined {
+  return city.branch?.confirmed || !indexed ? city.branch : undefined
 }
 
 /** Unknown or misspelled values fall back to the most restrictive environment's opposite: never indexable. */
@@ -35,8 +35,9 @@ export function parseEnvironment(value: string | undefined): SiteEnvironment {
   return 'development'
 }
 
-export function environmentAllowsIndexing(env: SiteEnvironment): boolean {
-  return env === 'production'
+/** Production is always indexable; a preview only when the owner opened it to search engines; development never. */
+export function environmentAllowsIndexing(env: SiteEnvironment, previewIndexing = false): boolean {
+  return env === 'production' || (env === 'preview' && previewIndexing)
 }
 
 export class ProductionReadinessError extends Error {

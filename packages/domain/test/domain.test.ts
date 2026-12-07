@@ -511,15 +511,14 @@ describe('internal linking', () => {
     expect(serviceLinks(site, [], { fallbackToAll: true })).toHaveLength(1)
   })
 
-  it('shows an office address in production only after the business confirmed it', () => {
+  it('shows an office address on indexed builds only after the business confirmed it', () => {
     const branch = { street: 'Teststraße 1', postalCode: '90762' }
     const open = city('fuerth', 'Fürth', { branch: { ...branch, confirmed: false } })
     const confirmed = city('fuerth', 'Fürth', { branch: { ...branch, confirmed: true } })
-    expect(branchAddress(open, 'production')).toBeUndefined()
-    expect(branchAddress(confirmed, 'production')).toEqual({ ...branch, confirmed: true })
-    expect(branchAddress(open, 'preview')).toEqual({ ...branch, confirmed: false })
-    expect(branchAddress(open, 'development')).toEqual({ ...branch, confirmed: false })
-    for (const env of ['production', 'preview'] as const) expect(branchAddress(city('roth', 'Roth'), env)).toBeUndefined()
+    expect(branchAddress(open, true)).toBeUndefined()
+    expect(branchAddress(confirmed, true)).toEqual({ ...branch, confirmed: true })
+    expect(branchAddress(open, false)).toEqual({ ...branch, confirmed: false })
+    for (const indexed of [true, false]) expect(branchAddress(city('roth', 'Roth'), indexed)).toBeUndefined()
   })
 
   describe('link texts: one search phrase, one URL', () => {

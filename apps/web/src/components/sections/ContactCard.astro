@@ -31,11 +31,11 @@ const {
 const Heading = headingLevel
 const phone = phoneView(site)
 const email = emailView(site)
-const address = branchAddress(city, site.env)
+const address = branchAddress(city, site.indexing)
 const mapHref =
   address &&
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${address.street}, ${address.postalCode} ${city.name}`)}`
-const [mailName, mailDomain] = email.display.split('@')
+const [mailName, mailDomain] = email?.display.split('@') ?? []
 const row = 'relative flex items-center gap-3.5 rounded-2xl border border-line bg-surface p-3 text-navy no-underline shadow-(--shadow-card)'
 const rowLink = `${row} transition-[transform,border-color] duration-300 hover:-translate-y-0.5 hover:border-water hover:text-navy`
 const chip = 'inline-flex size-11 shrink-0 items-center justify-center rounded-full'
@@ -141,26 +141,28 @@ const chip = 'inline-flex size-11 shrink-0 items-center justify-center rounded-f
           </p>
         )}
       </li>
-      <li>
-        {email.href ? (
-          <a href={email.href} class={rowLink}>
-            <span class:list={[chip, 'bg-teal-50 text-teal-700']}>
-              <Icon name="mail" class="size-5" />
-            </span>
-            <span class="min-w-0 leading-snug font-medium">
-              {mailName}@<wbr />
-              {mailDomain}
-            </span>
-          </a>
-        ) : (
-          <p class={row}>
-            <span class:list={[chip, 'bg-teal-50 text-teal-700']}>
-              <Icon name="mail" class="size-5" />
-            </span>
-            <span class="placeholder-token">{email.display}</span>
-          </p>
-        )}
-      </li>
+      {email && (
+        <li>
+          {email.href ? (
+            <a href={email.href} class={rowLink}>
+              <span class:list={[chip, 'bg-teal-50 text-teal-700']}>
+                <Icon name="mail" class="size-5" />
+              </span>
+              <span class="min-w-0 leading-snug font-medium">
+                {mailName}@<wbr />
+                {mailDomain}
+              </span>
+            </a>
+          ) : (
+            <p class={row}>
+              <span class:list={[chip, 'bg-teal-50 text-teal-700']}>
+                <Icon name="mail" class="size-5" />
+              </span>
+              <span class="placeholder-token">{email.display}</span>
+            </p>
+          )}
+        </li>
+      )}
     </ul>
   </div>
   <span class="water-edge h-2" aria-hidden="true"></span>

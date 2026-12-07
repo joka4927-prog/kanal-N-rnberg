@@ -4,6 +4,7 @@ import {
   PLACEHOLDER_IDENTITY,
   ProductionReadinessError,
   buildSite,
+  contactEmail,
   copyrightName,
   findPlaceholder,
   siteRobotsTxt,
@@ -157,11 +158,12 @@ describe('what crawlers may read', () => {
     '',
   ]
   it.each([
-    ['production', PRODUCTION_ROBOTS],
-    ['preview', PREVIEW_ROBOTS],
-    ['development', ['User-agent: *', 'Disallow: /', '']],
-  ] as const)('robots.txt in %s', (env, lines) => {
-    expect(siteRobotsTxt({ env, siteUrl: 'https://www.example.de//' }).split(String.fromCharCode(10))).toEqual(lines)
+    ['production', true, PRODUCTION_ROBOTS],
+    ['preview', false, PREVIEW_ROBOTS],
+    ['preview', true, PRODUCTION_ROBOTS],
+    ['development', false, ['User-agent: *', 'Disallow: /', '']],
+  ] as const)('robots.txt in %s (indexing %s)', (env, indexing, lines) => {
+    expect(siteRobotsTxt({ env, indexing, siteUrl: 'https://www.example.de//' }).split(String.fromCharCode(10))).toEqual(lines)
   })
 
   it('lists the pages of the preview in its sitemap although none of them is indexable', () => {
@@ -178,6 +180,90 @@ describe('what crawlers may read', () => {
     expect(paths).toContain('/rohrreinigung-fuerth/')
     expect(paths).not.toContain('/nur-intern/')
     expect(sitemapEntries(build(content(), 'development'))).toEqual([])
+  })
+})
+
+describe('a preview opened to search engines (owner, 2026-12-06)', () => {
+  const open = (c: SiteContent, env: SiteEnvironment = 'preview') => buildSite(c, { env, siteUrl: SITE, now: NOW, previewIndexing: true })
+  const indexed = (site: SiteModel) => site.registry.indexable().map((e) => e.path)
+
+  it('indexes every page, also those still in review, and lists them in the sitemap', () => {
+    const c = content()
+    c.home.status = 'in_review'
+    for (const item of [...c.services, ...c.landingPages, ...c.posts, ...c.pages]) item.status = 'in_review'
+    const site = open(c)
+    expect(site.indexing).toBe(true)
+    expect(indexed(site)).toEqual(site.registry.all().map((e) => e.path))
+    expect(indexed(site)).toEqual(
+      expect.arrayContaining(['/', '/einsatzgebiete/', '/leistungen/', '/notdienst/', '/ratgeber/', '/impressum/']),
+    )
+    expect(sitemapEntries(site).map((e) => e.path)).toEqual(indexed(site))
+    expect(siteRobotsTxt(site).split(String.fromCharCode(10)).slice(0, 2)).toEqual(['User-agent: *', 'Allow: /'])
+  })
+
+  it('keeps pages that fail their quality check out of search engines', () => {
+    const placeholder = paragraph('Betreiber: [FIRMENNAME]')
+    const c = content({
+      services: [
+        service('svc-rohr', 'rohrreinigung'),
+        service('svc-kanal', 'kanalreinigung', { metaDescription: '' }),
+        service('svc-notdienst', 'notdienst', { isEmergency: true, order: 90, metaDescription: '' }),
+      ],
+      posts: [post('post-a', 'abfluss-verstopft'), post('post-b', 'kanalinspektion', { body: placeholder })],
+      pages: [legalPage('impressum', { body: placeholder }), legalPage('datenschutz')],
+    })
+    c.landingPages[1]!.metaDescription = ''
+    c.landingPages[2]!.indexingAllowed = false
+    const site = open(c)
+    expect(site.registry.all().map((e) => e.path)).toEqual(
+      expect.arrayContaining([
+        '/leistungen/kanalreinigung/',
+        '/notdienst/',
+        '/ratgeber/kanalinspektion/',
+        '/impressum/',
+        '/rohrreinigung-zirndorf/',
+      ]),
+    )
+    expect(indexed(site)).toEqual([
+      '/',
+      '/datenschutz/',
+      '/einsatzgebiete/',
+      '/leistungen/',
+      '/leistungen/rohrreinigung/',
+      '/ratgeber/',
+      '/ratgeber/abfluss-verstopft/',
+      '/rohrreinigung-fuerth/',
+    ])
+    expect(site.cityPages.map((p) => [p.city.id, p.indexable])).toEqual([
+      ['erlangen', false],
+      ['fuerth', true],
+      ['zirndorf', false],
+    ])
+    expect(sitemapEntries(site).map((e) => e.path)).toEqual(indexed(site))
+  })
+
+  it('changes nothing in development and is not needed in production', () => {
+    const development = open(content(), 'development')
+    expect(development.indexing).toBe(false)
+    expect(development.registry.indexable()).toEqual([])
+    expect(build(content(), 'preview').indexing).toBe(false)
+    expect(build(content()).indexing).toBe(true)
+  })
+})
+
+describe('contact e-mail shown to visitors', () => {
+  it.each([
+    ['kontakt@kanalreinigung-zentrale.de', 'kontakt@kanalreinigung-zentrale.de'],
+    ['  info@firma.de ', 'info@firma.de'],
+    [PLACEHOLDER_IDENTITY.email, undefined],
+    ['Kontakt@Example.com', undefined],
+    ['keine-adresse', undefined],
+    ['info@firma', undefined],
+    ['in fo@firma.de', undefined],
+    ['', undefined],
+    [undefined, undefined],
+  ])('%j → %j', (email, expected) => {
+    expect(contactEmail({ email })).toBe(expected)
   })
 })
 

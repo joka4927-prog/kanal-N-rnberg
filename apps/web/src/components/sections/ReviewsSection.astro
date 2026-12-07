@@ -97,7 +97,8 @@ const real: CardView[] = site.reviews.map((review) => {
   }
 })
 
-const isExample = real.length === 0 && site.env !== 'production'
+// Example cards only where search engines do not index the site (never in Google, § 5b UWG).
+const isExample = real.length === 0 && !site.indexing
 const cards = isExample ? EXAMPLES : real
 const summary = isExample
   ? { count: EXAMPLES.length, average: Math.round((EXAMPLES.reduce((s, r) => s + r.rating, 0) / EXAMPLES.length) * 10) / 10 }

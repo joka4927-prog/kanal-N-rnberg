@@ -10,7 +10,7 @@ export const siteSettings = {
   _id: 'siteSettings',
   _type: 'siteSettings',
   brandName: '',
-  legalName: '',
+  legalName: 'Kanalreinigung Zentrale',
   copyrightHolder: 'MEDIA MARKETING LIMITED',
   businessModel: 'direct',
   addressVerified: false,
