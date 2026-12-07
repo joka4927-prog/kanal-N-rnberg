@@ -1,0 +1,918 @@
+{
+  "citySlug": "eckental",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f5",
+      "claim": "Markt und Verband sanieren 2026 Kanäle und Schächte in Unterschöllenbach; der Verbandssammler erhält einen Inliner.",
+      "quote": "Gemeinsam mit dem Markt Eckental saniert der Verband die Kanäle und Schächte in Unterschöllenbach. […] wird dieser mit einem Inliner renoviert, ebenso die Schächte.",
+      "url": "https://av-schwabachtal.de/kanalsanierung-unterschoellenbach-2144769/",
+      "source": "Abwasserverband Schwabachtal, Meldung vom 06.07.2026",
+      "reused": true
+    },
+    {
+      "id": "f12",
+      "claim": "Das Verbandsgebiet wird überwiegend im Mischsystem entwässert.",
+      "quote": "Aufgrund der Historie wird überwiegend im Mischsystem (Schmutzwasser + Regenwasser in einem Kanal) entwässert.",
+      "url": "https://av-schwabachtal.de/aktuelles/pumpenkiller-was-ist-das/",
+      "source": "Abwasserverband Schwabachtal: Pumpenkiller",
+      "reused": true
+    },
+    {
+      "id": "f13",
+      "claim": "Beim Unwetter am 15. August 2021 war Eckental besonders betroffen; teils wurden Kanaldeckel herausgespült.",
+      "quote": "Besonders betroffen war dabei die östliche Hälfte des Landkreises - vor allem die Marktgemeinden Eckental und Heroldsberg sowie Kalchreuth. Teilweise konnte die Kanalisation die Regenmengen nicht mehr aufnehmen, sodass Kanaldeckel herausgespült wurden",
+      "url": "https://www.infranken.de/lk/erlangenhoechstadt/landkreis-erlangen-hoechstadt-erneute-gewitter-sorgen-fuer-rund-30-feuerwehreinsaetze-art-5268861,PRINT",
+      "source": "inFranken.de, 16.08.2021",
+      "reused": true
+    },
+    {
+      "id": "f14",
+      "claim": "Wasserhärte laut Analyse vom 8. Juni 2026: 14,1 °dH, Härtebereich hart.",
+      "quote": "Gesamthärte: 14,1 °dH Härtebereich : hart (WRMG)",
+      "url": "https://eckental.de/zweckverbande-wasser-abwasser/",
+      "source": "Zweckverband zur Wasserversorgung der Schwabachgruppe (Markt Eckental)",
+      "reused": true
+    },
+    {
+      "id": "f15",
+      "claim": "Störungsdienst des Abwasserverbands Schwabachtal: 09131 611878.",
+      "quote": "Störungsdienst Rufen Sie uns bei Problemen an unter der Telefonnummer 09131 611878",
+      "url": "https://av-schwabachtal.de/",
+      "source": "Abwasserverband Schwabachtal, Startseite",
+      "reused": true
+    },
+    {
+      "id": "n1",
+      "claim": "Der Wasserzweckverband Schwabachgruppe fördert sein Rohwasser aus sechs eigenen Brunnen mit 90 bis 120 Metern Tiefe.",
+      "quote": "Der Zweckverband fördert sein gesamtes Rohwasser aus sechs eigenen Brunnen. […] Die Brunnen des Zweckverbandes haben eine Tiefe von 90 m bis 120 m.",
+      "url": "https://eckental.de/zweckverbande-wasser-abwasser/",
+      "source": "Markt Eckental: Trinkwasser – Zweckverband zur Wasserversorgung der Schwabachgruppe (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n2",
+      "claim": "In der Tabelle des Zweckverbands nach dem Wasch- und Reinigungsmittelgesetz beginnt der Härtebereich „hart“ bei 14 °dH.",
+      "quote": "Härtebereich nach dem Wasch- und Reinigungsmittelgesetz […] hart […] ab 14",
+      "url": "https://eckental.de/zweckverbande-wasser-abwasser/",
+      "source": "Markt Eckental: Trinkwasser – Zweckverband zur Wasserversorgung der Schwabachgruppe (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n3",
+      "claim": "Der Abwasserverband Schwabachtal verweist auf das Einleitungsverbot der gemeindlichen Entwässerungssatzung: feste Stoffe, auch zerkleinert, und Stoffe, die Ablagerungen, Verstopfungen oder Verklebungen verursachen.",
+      "quote": "Dieses Verbot gilt insbesondere für […] a) feste Stoffe, auch in zerkleinerter Form, […] b) Stoffe, die Ablagerungen, Verstopfungen oder Verklebungen in den Kanälen verursachen",
+      "url": "https://av-schwabachtal.de/aktuelles/pumpenkiller-was-ist-das/",
+      "source": "Abwasserverband Schwabachtal: Pumpenkiller – was ist das?",
+      "reused": false
+    },
+    {
+      "id": "n4",
+      "claim": "Nach § 3 der Entwässerungssatzung reicht der Grundstücksanschluss vom Kanal bis zum Kontrollschacht auf dem Grundstück; ohne Kontrollschacht endet er an der Grundstücksgrenze.",
+      "quote": "sind die Leitungen vom Kanal bis zum Kontrollschacht auf dem […] Fehlen des Kontrollschachtes endet der […] an der Grundstucksgrenze.",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n5",
+      "claim": "Die Grundstücksanschlüsse gehören bis zur Grundstücksgrenze zur Entwässerungsanlage des Marktes; der Markt stellt sie her und unterhält sie. Für Teile, die nicht zur öffentlichen Anlage gehören, kann er dies dem Eigentümer auf Antrag oder von Amts wegen übertragen (§ 1 Abs. 3, § 8 Abs. 1 EWS).",
+      "quote": "des Marktes gehoren auch die Grundstucksanschlusse […] bis zur Grenze der […] werden vom Markt hergestellt, angeschafft, verbessert, […] und unterhalten. […] auf Antrag zulassen oder von Amts wegen anordnen",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n6",
+      "claim": "Der Kontrollschacht ist Teil der Grundstücksentwässerungsanlage des Eigentümers und dient deren Reinigung und Kontrolle; am Ende der Anlage ist ein Kontrollschacht vorzusehen (§§ 3, 9 Abs. 3 EWS).",
+      "quote": "Kontrollschacht ist Bestandteil der […] und dient deren Reinigung und Kontrolle. […] Am Ende der […] ist ein Kontrollschacht vorzusehen.",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n7",
+      "claim": "Beim Zweckverband Obere Schwabach gelten Kläranlage, Schmutzwassersammler und Übergabebauwerke als Verbandsanlagen; der Ausbau der Ortskanalisationen bleibt in der Verantwortung der Gemeinden.",
+      "quote": "Unter Wahrung der gemeindlichen Verantwortung für den Ausbau der Ortskanalisationen gelten als Verbandsanlagen die Kläranlage, die Schmutzwassersammler bis zu den verstreut liegenden Ortsteilen und die Übergabebauwerke",
+      "url": "https://www.igensdorf.de/Kommunales/Abwasserzweckverband/",
+      "source": "Markt Igensdorf: Zweckverband zur Abwasserbeseitigung Obere Schwabach (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n8",
+      "claim": "Nach dem Abwasserverband Schwabachtal reinigt die erste Regenwelle die Kanäle von alten Ablagerungen.",
+      "quote": "da die erste Regenwasserwelle durch ihre Wassermenge und Fließgeschwindigkeit soviel Kraft entwickelt, dass sie die Kanäle von alten Ablagerungen reinigt.",
+      "url": "https://av-schwabachtal.de/ueber-uns/aufgaben-und-technik/",
+      "source": "Abwasserverband Schwabachtal: Aufgaben und Technik (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n9",
+      "claim": "Für das Regenüberlaufbecken RüB 1a in Eckenhaid kündigte der Verband im Juli 2026 eine Reinigung per Schwallspülung über Spülklappen und einen Schwenkjet an; die bisherige Vakuumtechnik funktionierte mit dem luftdurchlässigen Beton nicht.",
+      "quote": "Zukünftig sollen die offenen Klappen mit einer Schwallspülung gereinigt werden welche durch das Öffnen von Spülklappen ausgelöst wird. Die bisher verbaute Vakuumtechnik funktioniert mit luftdurchlässigem Beton nicht […] Die Kammer unter der Pflanzfläche erhält wegen der eingebauten Säulen einen Schwenkjet.",
+      "url": "https://av-schwabachtal.de/ertuechtigung-beckenreinigungseinrichtung-rueb-1a-eckenhaid-9206342/",
+      "source": "Abwasserverband Schwabachtal: Ertüchtigung Beckenreinigungseinrichtung RüB 1a Eckenhaid (06.07.2026)",
+      "reused": false
+    },
+    {
+      "id": "n10",
+      "claim": "Die Entwässerungssatzung verbietet, feste Stoffe einzuleiten, auch zerkleinert, etwa Schutt, Asche, Sand, Kies, Faserstoffe und Zement (§ 15 Abs. 2 Nr. 7 EWS).",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement,",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n11",
+      "claim": "In der Kläranlage des Zweckverbands Obere Schwabach sorgt ein belüfteter Langsandfang dafür, dass schwere Stoffe wie Sand zu Boden sinken.",
+      "quote": "Es wurde ein so genannter belüfteter Langsandfang errichtet, wo durch die Aufweitung des Gerinnes die Fließgeschwindigkeit abgemindert wird, so dass schwerere Stoffe (Sand) zu Boden sinken können.",
+      "url": "https://www.igensdorf.de/Kommunales/Abwasserzweckverband/",
+      "source": "Markt Igensdorf: Zweckverband zur Abwasserbeseitigung Obere Schwabach (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n12",
+      "claim": "Eigentümer lassen die von ihnen zu unterhaltende Grundstücksentwässerungsanlage in Abständen von zehn Jahren durch einen fachlich geeigneten Unternehmer auf Bauzustand, insbesondere Dichtigkeit und Funktionsfähigkeit, untersuchen und legen dem Markt eine Bestätigung des Unternehmens vor (§ 12 Abs. 2 EWS).",
+      "quote": "von zehn Jahren durch einen fachlich geeigneten Unternehmer auf Bauzustand, insbesondere Dichtigkeit […] ist dem Markt eine […] des damit beauftragten",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n13",
+      "claim": "Der Markt kann verlangen, dass die Dichtheit der Grundleitungen durch Wasserdruck nachgewiesen wird (§ 11 Abs. 2 EWS).",
+      "quote": "die Dichtheit der Grundleitungen und der […] durch Wasserdruck",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n14",
+      "claim": "Seit 2020 laufen in Eckenhaid Maßnahmen, um das Fremdwasser in den Schmutzwasserkanälen zu verringern; in der Sudetenstraße sanierten Gemeinde und Wasserzweckverband dafür Kanal und Trinkwasserleitungen.",
+      "quote": "laufen seit 2020 in Eckenhaid umfangreiche Maßnahmen zur Reduzierung des Fremdwassers in den Schmutzwasserkanälen und zur Sanierung der Wasserleitungen. […] Aktuell sanieren die Gemeinde und der Wasserzweckverband den Kanal und Trinkwasserleitungen in der Sudetenstraße",
+      "url": "https://eckental.de/aktuelle-ereignisse/in-eckenhaid-werden-kanal-und-wasserleitungen-saniert/",
+      "source": "Markt Eckental: In Eckenhaid werden Kanal und Wasserleitungen saniert (Meldung aus 2023, online seit 14.08.2024)",
+      "reused": false
+    },
+    {
+      "id": "n15",
+      "claim": "Zum Schutz der Brunnen 4, 5 und 6 des Wasserzweckverbands Schwabachgruppe soll ein Wasserschutzgebiet neu ausgewiesen werden, das auch Flächen im Markt Eckental umfasst; der Entwurf lag 2019 öffentlich aus.",
+      "quote": "Ausweisung eines Wasserschutzgebietes im Markt Eckental, in der Gemeinde Kalchreuth und im gemeindefreien Gebiet Dormitzer Forst […] zum Schutz der Brunnen 4, 5 und 6 […] Das hier bisher bestehende Wasserschutzgebiet entspricht nicht mehr den gesetzlichen Anforderungen. […] Der Entwurf der Verordnung und die zugehörigen Unterlagen liegen in der Zeit vom",
+      "url": "https://www.kalchreuth.de/_Resources/Persistent/6/6/3/6/66364ec84612ec564502cf3d520beee4aff4248e/BekanntmachungVollzugderWassergesetze.pdf",
+      "source": "Landratsamt Erlangen-Höchstadt: Bekanntmachung Wasserschutzgebiet Brunnen 4, 5 und 6 vom 12.04.2019 (veröffentlicht von der Gemeinde Kalchreuth)",
+      "reused": false
+    },
+    {
+      "id": "n16",
+      "claim": "Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird, sind dem Markt Unterlagen in doppelter Fertigung einzureichen, darunter ein amtlicher Lageplan; begonnen werden darf erst nach schriftlicher Zustimmung (§ 10 EWS).",
+      "quote": "Markt folgende […] in doppelter Fertigung einzureichen: […] amtlicher Lageplan […] Zustimmung des Marktes begonnen werden.",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n17",
+      "claim": "Den Beginn von Herstellung, Änderung oder größeren Unterhaltungsarbeiten zeigen Eigentümer dem Markt drei Tage vorher schriftlich an und benennen den Unternehmer (§ 11 Abs. 1 EWS).",
+      "quote": "Unterhaltungsarbeiten […] drei Tage vorher schriftlich anzuzeigen und gleichzeitig den",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n18",
+      "claim": "Leitungen dürfen nur mit vorheriger Zustimmung des Marktes verdeckt werden; sonst kann er anordnen, sie freizulegen (§ 11 Abs. 2 EWS).",
+      "quote": "nur mit vorheriger Zustimmung des Marktes verdeckt werden. Andernfalls sind sie auf Anordnung des Marktes Freizulegen.",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n19",
+      "claim": "Arbeiten an der Grundstücksentwässerungsanlage dürfen nur fachlich geeignete Unternehmer ausführen (§ 9 Abs. 7 EWS).",
+      "quote": "sowie Arbeiten daran […] nur durch fachlich geeignete",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n20",
+      "claim": "In Unterschöllenbach sollen 2026 alle defekten Schachtabdeckungen in der Ortsdurchfahrt getauscht werden; an den Ortskanälen werden überwiegend Teilreparaturen ausgeführt.",
+      "quote": "In diesem Jahr sollen noch die defekten (alle) Schachtabdeckungen in der Ortsdurchfahrt ausgetauscht werden. […] An den Ortskanäle werden überwiegend partiellen Reparaturen durchgeführt.",
+      "url": "https://av-schwabachtal.de/kanalsanierung-unterschoellenbach-2144769/",
+      "source": "Abwasserverband Schwabachtal: Kanalsanierung Unterschöllenbach (06.07.2026)",
+      "reused": false
+    },
+    {
+      "id": "n21",
+      "claim": "Das Ensemble Ortskern Eschenau umfasst den früheren Straßenmarkt mit überwiegend zweigeschossigen, giebelständigen Häusern des 18. Jahrhunderts; die Bauern- und Handwerkerhäuser sind aus Sandsteinquadern gebaut.",
+      "quote": "Ensemble Ortskern Eschenau. Das Ensemble umfasst den ehemaligen Straßenmarkt Eschenau […] Der Straßenmarkt ist beidseitig mit zumeist zweigeschossigen, giebelständigen Satteldachhäusern des 18. Jahrhunderts bebaut. Den Bauern- und Handwerkerhäusern aus Sandsteinquadern",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_572121.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Markt Eckental (Stand 27.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "n22",
+      "claim": "Die Denkmalliste führt für Eckental 85 Baudenkmäler und 68 Bodendenkmäler (Stand 27.11.2026).",
+      "quote": "Anzahl Baudenkmäler: 85 […] Bodendenkmäler - Stand 27.11.2026 […] Anzahl Bodendenkmäler: 68",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_572121.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Markt Eckental (Stand 27.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "n23",
+      "claim": "Im Bereich des früheren Herrschaftssitzes Eschenau sind archäologische Befunde als Bodendenkmal eingetragen.",
+      "quote": "Archäologische Befunde im Bereich des Herrschaftssitzes […] mit hochmittelalterlichem Vorgänger- und frühneuzeitlichen Folgebauten.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_572121.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Markt Eckental (Stand 27.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "n24",
+      "claim": "Wer Erdarbeiten vornehmen will, obwohl er weiß, vermutet oder annehmen muss, dass dort Bodendenkmäler liegen, braucht nach Art. 7 Abs. 1 BayDSchG eine Erlaubnis.",
+      "quote": "Wer auf einem Grundstück nach Bodendenkmälern graben oder zu einem anderen Zweck Erdarbeiten auf einem Grundstück vornehmen will, obwohl er weiß oder vermutet oder den Umständen nach annehmen muß, daß sich dort Bodendenkmäler befinden, bedarf der Erlaubnis.",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG-7",
+      "source": "Bayerisches Denkmalschutzgesetz, Art. 7 (gesetze-bayern.de)",
+      "reused": false
+    },
+    {
+      "id": "n25",
+      "claim": "Muss zur Trockenhaltung einer Baugrube vorübergehend Grundwasser abgeleitet werden, kann der Markt auf Antrag eine zeitweilige Ableitung in den Kanal gestatten (§ 14 Abs. 7 EWS).",
+      "quote": "zur Trockenhaltung der Baugruben […] kann abweichend anderer Regelungen auf Antrag eine zeitweilige Ableitung des Grundwassers auch in",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n26",
+      "claim": "Nach dem Abwasserverband Schwabachtal erreicht feuchtes Toilettenpapier spätestens nach 20 Minuten eine Drossel, Pumpe oder ein Messgerät im Kanal.",
+      "quote": "aber spätestens nach 20 Minuten erreicht diese feuchte Toilettenpapier eine Drossel, Pumpe oder ein Messgerät und kann diesen Schaden zufügen.",
+      "url": "https://av-schwabachtal.de/aktuelles/pumpenkiller-was-ist-das/",
+      "source": "Abwasserverband Schwabachtal: Pumpenkiller – was ist das?",
+      "reused": false
+    },
+    {
+      "id": "n27",
+      "claim": "Der Verband schreibt, dass auch als biologisch abbaubar beworbene Tücher nicht in die Toilette gehören, egal was die Verpackung verspricht, und schlägt einen 15-Minuten-Test vor.",
+      "quote": "Egal was auf der Verpackung versprochen wird. […] gehören nicht in die Toilette, denn diese können sich nicht so schnell zersetzen, wie es für den schadlosen Abfluss notwendig wäre. […] Schafft es das in unter 15 Minuten?",
+      "url": "https://av-schwabachtal.de/ueber-uns/baumassnahmen/",
+      "source": "Abwasserverband Schwabachtal: Baumaßnahmen – RüB 2 Eschenau / Westkreisel (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n28",
+      "claim": "Die Sammler des Zweckverbands Obere Schwabach verlaufen überwiegend im freien Gefälle; teils sind Pumpwerke nötig, etwa am Sammler Forth.",
+      "quote": "Sie verlaufen in den überwiegenden Fällen in freier Vorflut, teilweise sind jedoch Pumpwerke erforderlich (z.B. Sammler Forth).",
+      "url": "https://www.igensdorf.de/Kommunales/Abwasserzweckverband/",
+      "source": "Markt Igensdorf: Zweckverband zur Abwasserbeseitigung Obere Schwabach (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n29",
+      "claim": "Fehlt zum Kanal das natürliche Gefälle, kann der Markt vom Eigentümer den Einbau und Betrieb einer Hebeanlage verlangen (§ 9 Abs. 4 EWS).",
+      "quote": "Besteht zum Kanal kein […] so kann der Markt vom […] den Einbau und Betrieb einer Hebeanlage zur",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n30",
+      "claim": "Am RüB 2 Eschenau/Westkreisel hat der Verband einen Rechen nachgerüstet, der bei Regenentlastungen Hygieneartikel im Kanalnetz zurückhält, bevor das Wasser in die Steppach fließt; Feststoffe zerstören laut Verband auch Laufräder von Pumpen oder verstopfen Rohrleitungen.",
+      "quote": "RüB 2 Eschenau / Westkreisel – Nachrüstung Feststoffrückhalt […] Dieser Rechen hält bei Regenentlastungen nun die Hygieneartikel im Kanalnetz […] fließt in die Steppach. […] Feststoffe zerstören auch die Laufräder von Pumpen oder führen zu verstopften Rohrleitungen.",
+      "url": "https://av-schwabachtal.de/ueber-uns/baumassnahmen/",
+      "source": "Abwasserverband Schwabachtal: Baumaßnahmen – RüB 2 Eschenau / Westkreisel (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n31",
+      "claim": "Im April 2020 bat der Verband, Toilettenpapier nicht ohne ausreichend Spülwasser in den Kanal zu geben, sonst verstopften irgendwann auch die Hausanschlussleitungen.",
+      "quote": "Bitte, werft nicht mehr soviel Toilettenpapier ohne zusätzliches Spülwasser in den Kanal. […] aber bitte spült mit ausreichend Wasser. Sonst verstopfen irgendwann auch Eure Hausanschlussleitungen.",
+      "url": "https://av-schwabachtal.de/aktuelles/wir-brauchen-hilfe-zuviel-toilettenpapier-im-kanal-8282173/",
+      "source": "Abwasserverband Schwabachtal: Wir brauchen Hilfe – zuviel Toilettenpapier im Kanal! (04.04.2020)",
+      "reused": false
+    },
+    {
+      "id": "n32",
+      "claim": "Wo Öle und Fette mit dem Abwasser abgeschwemmt werden können, sind Abscheider einzubauen; der Markt kann den Nachweis der Leerung verlangen und behält sich vor, Abscheider einmal jährlich, bei Bedarf öfter, durch einen Beauftragten prüfen zu lassen (§ 16 EWS).",
+      "quote": "Benzin, Benzol, Ole und Fette […] Abscheider einzuschalten und insoweit […] Der Markt kann den Nachweis der […] Entleerung verlangen. […] einmal, bei Notwendigkeit auch […] durch einen Beauftragten des Marktes",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n33",
+      "claim": "Abwasser aus Gewerbebetrieben, das aufschwimmende Öle und Fette enthält, fällt unter das Einleitungsverbot (§ 15 Abs. 2 Nr. 11 EWS).",
+      "quote": "11. Abwasser aus Industrie- und Gewerbebetrieben, […] das aufschwimmende Ole und Fette enthait",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n34",
+      "claim": "Laut Denkmalliste sind das ehemalige Schloss in Eckenhaid (1711 neu erbaut, jetzt Gasthaus) und das ehemalige Bünausche Amtshaus in Forth (seit 1802 Gasthaus) Baudenkmäler.",
+      "quote": "Am Eckenhaider Schloß 1. Ehem. Schloss, jetzt Gasthaus, […] nach Zerstörung neu erbaut 1711 […] Forther Hauptstraße 33. Ehem. Bünausches Amtshaus, ab 1749 Herrenhaus des Heinrich von Bünau, seit 1802 Gasthaus",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_572121.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Markt Eckental (Stand 27.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "n35",
+      "claim": "Durch das neue RÜB 2 am Eschenauer Kreisel fließen bei trockenem Wetter tagsüber etwa 5,5 l/s, bei Regen 50 bis 100 l/s.",
+      "quote": "Fließen durch das neue RÜB 2 am Eschenauer Kreisel bei trockenem Wetter tagsüber gerade mal 5,5 l/s, so werden bei Regen 50 - 100 l/s daraus.",
+      "url": "https://av-schwabachtal.de/ueber-uns/aufgaben-und-technik/",
+      "source": "Abwasserverband Schwabachtal: Aufgaben und Technik (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n36",
+      "claim": "Die Rückstauebene ist nach § 3 EWS die Höhe der Straßenmitte vor dem Grundstück, soweit nichts anderes festgesetzt ist.",
+      "quote": "RUckstauebene ist die Hohe der StraBenmitte vor dem Grundstuck, soweit nicht im Einzelfall",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n37",
+      "claim": "Gegen Rückstau aus dem Kanal muss sich jeder Anschlussnehmer selbst schützen; für Rückstauschäden, die sich auch bei ordnungsgemäßem Betrieb nicht vermeiden lassen, haftet der Markt nicht (§ 9 Abs. 5, § 18 Abs. 1 EWS).",
+      "quote": "Gegen Ruckstau des Abwassers aus dem […] nehmer selbst zu schutzen. […] Der Markt haftet unbeschadet Abs. 2 nicht […] die durch Ruckstau hervorgerufen werden.",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n38",
+      "claim": "Bei Grundstücken, die von offenen Gewässern überschwemmt werden können, kann der Markt Abläufe unter dem höchsten Wasserstand verbieten (§ 9 Abs. 6 EWS).",
+      "quote": "die der Oberschwemmung durch offene Gewasser ausgesetzt sind, […] kann der Markt die Herstellung von […] unter dem hochsten Wasserstand dieser",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    },
+    {
+      "id": "n39",
+      "claim": "Am Samstag, 5. Juni 2021, waren wegen Unwetter im Bereich Eckental die Feuerwehren Eckenhaid, Eschenau und Forth im Einsatz.",
+      "quote": "seit Samstag (05.06.2021) […] Am späten Samstagnachmittag etwa seien die Feuerwehren aus dem Erlanger Oberland im Bereich Eckental gefordert gewesen. […] Im Einsatz seien an diesem Abend die Feuerwehren Eckenhaid, Eschenau und Forth",
+      "url": "https://www.infranken.de/lk/erlangenhoechstadt/erlangen-hoechstadt-fast-50-unwetter-einsaetze-der-feuerwehr-dwd-warnt-erneut-art-5221729,PRINT",
+      "source": "inFranken.de, 10.06.2021",
+      "reused": false
+    },
+    {
+      "id": "n40",
+      "claim": "Die Geschäftsstelle des Abwasserverbands Schwabachtal hat feste Öffnungszeiten (Stand ab 01.01.2022) und ist mittwochs geschlossen.",
+      "quote": "Öffnungszeiten ab 01.01.2022 […] Mittwoch geschlossen!",
+      "url": "https://av-schwabachtal.de/",
+      "source": "Abwasserverband Schwabachtal, Startseite (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n41",
+      "claim": "Muss wegen Gefahr in Verzug sofort an der Grundstücksentwässerung gearbeitet werden, ist der Beginn innerhalb von 24 Stunden schriftlich beim Markt anzuzeigen (§ 11 Abs. 1 EWS).",
+      "quote": "wegen Gefahr in Verzug mit den Arbeiten sofort begonnen werden, so ist der Beginn innerhalb 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf",
+      "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Eckental",
+      "seoTitle": "Abflussreinigung Eckental – Kalk, Fett & Haare lösen",
+      "metaDescription": "Abflussreinigung in Eckental: Spüle oder Dusche läuft schlecht ab? 24 h erreichbar. Was 14,1 °dH hartes Wasser im Abfluss anrichtet.",
+      "intro": [
+        "Für das Leitungswasser in Eckental weist die Analyse vom 8. Juni 2026 eine Gesamthärte von 14,1 °dH aus. Ab 14 °dH zählt Wasser nach dem Wasch- und Reinigungsmittelgesetz als hart.",
+        "Im Abfluss verbindet sich der Kalk mit Seifenresten, Haaren und Küchenfett zu einem zähen Belag. Erst läuft das Waschbecken träge, später bleibt das Wasser in der Duschtasse stehen. Wir holen den Belag mechanisch aus Siphon und Anschlussleitung, ohne ätzende Mittel."
+      ],
+      "localServiceInfo": [
+        "Verstopfte Abflüsse von Küchenspüle, Waschtisch, Dusche und Badewanne reinigen wir in allen Gemeindeteilen, etwa in Brand, Oberschöllenbach, Herpersdorf oder Ebach. Meist genügt die Spirale; sitzt der Belag tiefer in der Wand, spülen wir die Leitung.",
+        "Sagen Sie uns am Telefon, welcher Ablauf betroffen ist und ob ein zweiter gluckert. Haben Sie schon einen chemischen Reiniger eingefüllt, erwähnen Sie das bitte, damit sich niemand an Spritzern verletzt."
+      ],
+      "sections": [
+        {
+          "heading": "Was richten 14,1 °dH aus den Eckentaler Tiefbrunnen in Dusche und Waschbecken an?",
+          "blocks": [
+            {
+              "p": "Das Trinkwasser für Eckental fördert der Wasserzweckverband Schwabachgruppe aus sechs eigenen Brunnen, die 90 bis 120 Meter tief reichen. In der Tabelle des Verbands beginnt der Härtebereich „hart“ bei 14 °dH, gemessen wurden im Juni 2026 14,1 °dH."
+            },
+            {
+              "p": "Kalk allein verstopft selten ein Rohr. Zusammen mit Seife, Duschgel und Haaren entsteht aber eine raue Schicht, an der weiterer Schmutz hängen bleibt. Diese Anzeichen deuten darauf hin:"
+            },
+            {
+              "ul": [
+                "**Dusche:** Nach dem Duschen steht das Wasser noch einige Minuten in der Wanne.",
+                "**Waschtisch:** Der Ablauf gluckert, obwohl das Sieb sauber ist.",
+                "**Badewanne:** Beim Ablassen dreht sich ein Strudel, doch der Pegel sinkt kaum."
+              ]
+            },
+            {
+              "p": "Solche Beläge tragen wir mit der Spirale ab und spülen die Leitung anschließend durch. Ein Sieb im Duschablauf hält zumindest die Haare zurück, bevor sie sich mit dem Kalk verbinden."
+            }
+          ],
+          "factIds": ["f14", "n1", "n2"]
+        },
+        {
+          "heading": "Was der Abwasserverband Schwabachtal in Eckental nicht im Ausguss sehen will",
+          "blocks": [
+            {
+              "p": "Der Abwasserverband Schwabachtal verweist auf das Einleitungsverbot der gemeindlichen Entwässerungssatzung. Danach dürfen feste Stoffe nicht in den Kanal, auch nicht in zerkleinerter Form, und ebenso wenig Stoffe, die Ablagerungen, Verstopfungen oder Verklebungen verursachen."
+            },
+            { "p": "Für die Küche heißt das ganz praktisch:" },
+            {
+              "ul": [
+                "**Speisereste:** gehören in den Abfall, auch wenn ein Zerkleinerer sie klein mahlen könnte.",
+                "**Bratfett:** wird im kühlen Rohr fest. Wischen Sie Pfanne und Topf vorher mit Küchenpapier aus.",
+                "**Kaffeesatz und Reis:** setzen sich im Siphon ab und quellen dort auf."
+              ]
+            },
+            {
+              "p": "Läuft die Spüle trotzdem schlecht ab, reinigen wir den Anschluss bis zur Fallleitung. Hängt die Spülmaschine am selben Ablauf, prüfen wir auch ihren Abfluss, denn sie drückt ihr Wasser sonst ins Becken zurück."
+            }
+          ],
+          "factIds": ["n3"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Mein Waschbecken in Eckenhaid läuft immer langsamer – liegt das am harten Wasser?",
+          "a": "Oft ist es eine Mischung. Kalk aus dem Eckentaler Wasser, im Juni 2026 waren es 14,1 °dH, bildet mit Seife und Haaren einen Belag im Siphon. Schrauben Sie den Siphon über einem Eimer ab und reinigen Sie ihn. Bleibt das Becken danach träge, sitzt der Belag weiter hinten in der Leitung.",
+          "factIds": ["f14"]
+        },
+        {
+          "q": "Darf ich in Eckental einen Küchenabfallzerkleinerer an die Spüle anschließen?",
+          "a": "Nach dem Einleitungsverbot, auf das der Abwasserverband Schwabachtal hinweist, dürfen feste Stoffe auch zerkleinert nicht in den Kanal. Gemahlene Speisereste würden sich außerdem in flachen Leitungen absetzen. Fragen Sie im Zweifel beim Markt Eckental nach, bevor Sie ein solches Gerät einbauen.",
+          "factIds": ["n3"]
+        },
+        {
+          "q": "In Brand laufen bei uns Dusche und Waschbecken gleichzeitig schlecht ab – was soll ich am Telefon sagen?",
+          "a": "Nennen Sie Gemeindeteil und Straße und welche Abläufe betroffen sind. Laufen Dusche und Waschbecken zugleich schlecht ab, sitzt der Pfropfen meist in der gemeinsamen Leitung dahinter. Dann reinigen wir über eine Revisionsöffnung und testen am Ende jeden Ablauf mit reichlich Wasser.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Eckental",
+      "seoTitle": "Kanalreinigung Eckental – bis zum Kontrollschacht",
+      "metaDescription": "Kanalreinigung in Eckental: Wasser steigt im Kellerablauf? 24 h erreichbar. Wo laut Satzung des Marktes Ihr Teil der Leitung endet.",
+      "intro": [
+        "Unter jedem angeschlossenen Haus in Eckental sammelt eine Grundleitung das Abwasser aller Etagen und führt es zum Kanal in der Straße. Setzt sie sich zu, zeigt sich das ganz unten zuerst: im Kellerablauf oder an der Toilette im Untergeschoss.",
+        "Wie weit Ihre Zuständigkeit reicht, regelt die Entwässerungssatzung des Marktes. Wir reinigen den Teil der Leitung, der Ihnen gehört, und sagen Ihnen, wenn das Hindernis dahinter liegt."
+      ],
+      "localServiceInfo": [
+        "Grundleitungen und Hausanschlüsse spülen wir in Eschenau, Forth, Frohnhof und Unterschöllenbach ebenso wie in den kleineren Orten. Gearbeitet wird vom Kontrollschacht oder einer Reinigungsöffnung im Keller aus, mit der Hochdruckdüse und bei eingewachsenen Wurzeln mit der Fräse.",
+        "Hilfreich für uns: Wo liegt der Schacht, ist sein Deckel frei zugänglich, und steht darin schon Wasser? Ein Entwässerungsplan aus den Bauunterlagen spart Suchzeit, ist aber keine Voraussetzung."
+      ],
+      "sections": [
+        {
+          "heading": "Kontrollschacht oder Grundstücksgrenze: wo in Eckental Ihr Teil der Leitung endet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Marktes Eckental unterscheidet zwei Abschnitte. Der Grundstücksanschluss reicht vom Kanal in der Straße bis zum Kontrollschacht auf dem Grundstück; fehlt ein Schacht, endet er an der Grundstücksgrenze. Alles davor, im Haus und auf dem Grundstück bis einschließlich Schacht, ist die Grundstücksentwässerungsanlage des Eigentümers."
+            },
+            {
+              "p": "Bis zur Grenze gehört der Anschluss zur öffentlichen Anlage, die der Markt herstellt und unterhält. Für das Stück zwischen Grenze und Schacht kann er diese Aufgabe auf Antrag oder von Amts wegen dem Eigentümer übertragen. Wie das bei Ihrem Haus geregelt ist, sagt Ihnen das Rathaus."
+            },
+            {
+              "p": "Der Kontrollschacht dient laut Satzung der Reinigung und Kontrolle der Anlage, für uns ist er der richtige Zugang. Von hier aus spülen wir die Grundleitung Richtung Haus. Steht der Schacht voll, während die Leitung zum Haus frei ist, liegt das Hindernis meist weiter in Richtung Straße."
+            }
+          ],
+          "factIds": ["n4", "n5", "n6"]
+        },
+        {
+          "heading": "Mischwasser, Ortskanal, Verbandssammler: der Weg des Abwassers aus Eckentaler Häusern",
+          "blocks": [
+            {
+              "p": "Im Gebiet des Abwasserverbands Schwabachtal fließen Schmutz- und Regenwasser aus historischen Gründen überwiegend in einem gemeinsamen Kanal. Auf Grundstücken können deshalb auch Fallrohre und Hofabläufe an der Grundleitung hängen."
+            },
+            {
+              "p": "Mit dem Regen kommen Sand und feines Laub in die Leitung. Beides setzt sich dort ab, wo das Gefälle nachlässt, etwa vor einem Bogen oder kurz vor dem Schacht. Zusammen mit Fett aus der Küche wird daraus ein fester Belag, der den Querschnitt Jahr für Jahr enger macht."
+            },
+            {
+              "p": "Hinter Ihrem Grundstück geht die Kette weiter. Beim Zweckverband Obere Schwabach etwa zählen Kläranlage, Schmutzwassersammler und Übergabebauwerke zu den Verbandsanlagen, während der Ausbau der Ortskanalisation Sache der Gemeinde bleibt. Ihre Grundleitung ist das erste Glied dieser Kette und das einzige, das Sie selbst reinigen lassen."
+            }
+          ],
+          "factIds": ["f12", "n7"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Muss ich in Eckental den Kontrollschacht auf meinem Grundstück selbst sauber halten?",
+          "a": "Ja. Nach der Satzung des Marktes ist der Kontrollschacht Teil Ihrer Grundstücksentwässerungsanlage. Halten Sie den Deckel frei von Pflaster, Kies und Pflanzkübeln, damit man im Ernstfall hineinsehen kann. Gerinne und Wände des Schachts reinigen wir bei der Kanalreinigung gleich mit.",
+          "factIds": ["n6"]
+        },
+        {
+          "q": "In Forth steht bei uns und beim Nachbarn Wasser im Keller – wen rufe ich an?",
+          "a": "Sind mehrere Häuser einer Straße betroffen, liegt die Störung wahrscheinlich im öffentlichen Kanal. Melden Sie das beim Markt Eckental. Ist nur Ihr Haus betroffen und Ihr Kontrollschacht leer, sitzt die Verstopfung in der Grundleitung zwischen Haus und Schacht. Dann sind wir die Richtigen.",
+          "factIds": []
+        },
+        {
+          "q": "Wir pflastern in Oberschöllenbach die Einfahrt neu – sollten wir vorher den Kanal reinigen lassen?",
+          "a": "Das ist ein guter Zeitpunkt. Liegt die Grundleitung unter der Einfahrt, lässt sie sich jetzt reinigen und mit der Kamera ansehen, bevor neues Pflaster darauf liegt. Fehlt ein Kontrollschacht: Die Satzung sieht am Ende der Grundstücksleitung einen vor. Ob er nachgerüstet werden muss, klärt der Markt.",
+          "factIds": ["n6"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Eckental",
+      "seoTitle": "Hochdruckspülung Eckental – Sand und Fett aus dem Rohr",
+      "metaDescription": "Hochdruckspülung in Eckental: Rohr setzt sich immer wieder zu? 24 h erreichbar. Was der Regen im Straßenkanal schafft und im Hausrohr nicht.",
+      "intro": [
+        "Im öffentlichen Kanal in Eckental übernimmt der Regen einen Teil der Reinigung: Nach Angaben des Abwasserverbands Schwabachtal spült die erste Welle nach einem Schauer alte Ablagerungen aus den Rohren. In Küchen- und Badleitungen fehlt dieser Schwall, dort fließen meist nur kleine Mengen.",
+        "Sand, Fett und Seifenreste bleiben liegen und werden mit den Jahren zu einem festen Belag. Eine Hochdruckspülung ersetzt den Schwall gezielt, nur mit Wasser und ohne Chemie."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Küchenstränge, Fallleitungen und Grundleitungen in Eckenhaid, Eschenau, Herpersdorf oder Benzendorf. Düse und Druck richten sich nach Durchmesser und Material; bei sehr alten Rohren sehen wir zuerst mit der Kamera nach.",
+        "Erzählen Sie uns, wie oft sich die Leitung schon zugesetzt hat und ob kürzlich gebaut wurde. Zementschlamm von einer Baustelle braucht ein anderes Vorgehen als Fett aus der Küche."
+      ],
+      "sections": [
+        {
+          "heading": "Was die Schwallspülung im Eckenhaider Regenbecken mit Ihrem Hausrohr gemeinsam hat",
+          "blocks": [
+            {
+              "p": "Auch der Abwasserverband Schwabachtal reinigt mit Wasser. Für sein Regenüberlaufbecken RüB 1a in Eckenhaid hat er im Juli 2026 eine neue Beckenreinigung angekündigt: Spülklappen sollen einen Schwall auslösen, eine Kammer unter der Pflanzfläche erhält einen Schwenkjet. Die bisherige Vakuumtechnik funktionierte mit dem luftdurchlässigen Beton nicht."
+            },
+            {
+              "p": "Das Prinzip ist dasselbe wie bei uns, nur in größerem Maßstab: Wasser in Bewegung nimmt mit, was sich abgesetzt hat. In der Hausleitung zieht der Wasserdruck die Düse vorwärts, ihre Strahlen lösen den Belag von der Rohrwand, und beim Zurückziehen wandert der Schmutz zum Schacht."
+            },
+            {
+              "p": "Der Unterschied liegt in der Menge. Die erste Regenwelle hat im Straßenkanal genug Kraft, um alte Ablagerungen mitzureißen. In einer Küchenleitung kommt so viel Wasser auf einmal nicht vor, deshalb bleibt dort liegen, was sich einmal abgesetzt hat."
+            }
+          ],
+          "factIds": ["n8", "n9"]
+        },
+        {
+          "heading": "Sand, Zement, Fett: was laut Eckentaler Satzung nicht ins Rohr darf und trotzdem darin landet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Marktes Eckental verbietet, feste Stoffe einzuleiten, auch zerkleinert, und nennt ausdrücklich Schutt, Asche, Sand, Kies, Faserstoffe und Zement. In der Praxis gelangen sie trotzdem ins Rohr: beim Auswaschen von Eimern nach dem Fliesenlegen, beim Abspritzen der Einfahrt oder über den Hofablauf."
+            },
+            {
+              "p": "Dass Sand mit dem Abwasser wandert, sieht man an der Kläranlage des Zweckverbands Obere Schwabach. Dort lässt ein belüfteter Langsandfang schwere Stoffe wie Sand zu Boden sinken, bevor das Abwasser weiterfließt."
+            },
+            {
+              "ul": [
+                "**Sand und Splitt:** sammeln sich in Bögen und flachen Abschnitten. Die Düse spült sie zum Schacht, dort werden sie abgesaugt.",
+                "**Zementschlamm:** wird mit der Zeit hart. Frisch lässt er sich ausspülen, ausgehärtet tragen wir ihn mit der Fräse ab.",
+                "**Küchenfett:** klebt an der Rohrwand und bindet Kalk. Der Strahl löst die Schicht rundum, nicht nur in der Mitte."
+              ]
+            }
+          ],
+          "factIds": ["n10", "n11"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Nach dem Badumbau in Eschenau läuft die Dusche schlecht ab – kann das Baustaub sein?",
+          "a": "Gut möglich. Fliesenkleber, Mörtel und Zementschlamm setzen sich in der Leitung ab und werden fest. Die Eckentaler Satzung verbietet genau deshalb, solche Stoffe einzuleiten. Je früher gespült wird, desto eher löst Wasser den Belag noch; was schon hart ist, tragen wir mit der Fräse ab.",
+          "factIds": ["n10"]
+        },
+        {
+          "q": "Spült der Abwasserverband bei seinen Arbeiten in Eckenhaid auch meinen Hausanschluss mit?",
+          "a": "Nein. Der Verband reinigt seine eigenen Becken und Sammler. Die Leitungen in Ihrem Haus und auf dem Grundstück bis einschließlich Kontrollschacht gehören zur Anlage des Eigentümers. Diese Strecke spülen wir vom Schacht oder von einer Reinigungsöffnung im Keller aus.",
+          "factIds": ["n6", "n9"]
+        },
+        {
+          "q": "Kann ich den Hofablauf in Eckental selbst mit dem Hochdruckreiniger durchspülen?",
+          "a": "Bei einem kurzen, gut zugänglichen Stück im Freien kann das genügen. Achten Sie darauf, dass gelöster Sand nicht einfach weiter in die Grundleitung wandert, denn Sand darf laut Satzung des Marktes ohnehin nicht in den Kanal. Läuft es danach bald wieder schlecht ab, spülen wir die Leitung bis zum Schacht und saugen den Sand dort ab.",
+          "factIds": ["n10"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Eckental",
+      "seoTitle": "Kanalinspektion Eckental – Kamerabefund mit Bildbericht",
+      "metaDescription": "Kanalinspektion in Eckental: Prüfung der Hausleitung steht an? 24 h erreichbar. Was die Satzung des Marktes alle zehn Jahre verlangt.",
+      "intro": [
+        "Wer in Eckental ein Haus besitzt, soll die eigenen Abwasserleitungen nach der Entwässerungssatzung des Marktes in Abständen von zehn Jahren untersuchen lassen. Geprüft werden Bauzustand, Dichtigkeit und Funktion, der Markt erhält darüber eine Bestätigung.",
+        "Die Kamera zeigt, was im Rohr los ist, ohne dass jemand gräbt. Risse, Wurzeln und verschobene Muffen sehen Sie auf dem Bildschirm, die Aufnahmen bekommen Sie mit."
+      ],
+      "localServiceInfo": [
+        "Grundleitungen, Fallleitungen und Hausanschlüsse befahren wir mit der Kamera, in Eckenhaid und Eschenau genauso wie in Illhof, Oedhof oder Mausgesees. Jede Auffälligkeit halten wir mit Entfernungsangabe fest, damit sie sich später genau wiederfinden lässt.",
+        "Sagen Sie uns, wofür Sie den Befund brauchen: für den Markt, für einen Hauskauf oder weil eine Leitung immer wieder verstopft. Liegen alte Bauunterlagen vor, legen Sie den Lageplan der Leitungen bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Alle zehn Jahre: welche Prüfung die Eckentaler Entwässerungssatzung verlangt",
+          "blocks": [
+            {
+              "p": "Nach § 12 der Entwässerungssatzung des Marktes Eckental lässt der Eigentümer die Anlagen, die er zu unterhalten hat, alle zehn Jahre von einem fachlich geeigneten Unternehmer untersuchen: auf Bauzustand, insbesondere Dichtigkeit und Funktionsfähigkeit. Gefundene Mängel sind zu beseitigen, und dem Markt ist eine Bestätigung des Unternehmens vorzulegen."
+            },
+            {
+              "p": "Darüber hinaus kann der Markt verlangen, dass die Dichtheit der Grundleitungen mit Wasserdruck nachgewiesen wird. Das ist eine eigene Prüfung: Die Kamera zeigt sichtbare Schäden, die Druckprüfung belegt, ob die Leitung wirklich dicht ist."
+            },
+            {
+              "p": "Den Kamerabefund mit Bildern und Lageangaben erstellen wir. Welche Unterlagen der Markt als Bestätigung annimmt und wann Ihre Frist läuft, erfragen Sie am besten vorher im Rathaus."
+            }
+          ],
+          "factIds": ["n12", "n13"]
+        },
+        {
+          "heading": "Fremdwasser in Eckenhaid, Schutzgebiet für Brunnen: warum dichte Hausleitungen in Eckental zählen",
+          "blocks": [
+            {
+              "p": "Seit 2020 laufen in Eckenhaid Maßnahmen, um das Fremdwasser in den Schmutzwasserkanälen zu verringern; in der Sudetenstraße waren dafür Kanal und Trinkwasserleitungen an der Reihe. Fremdwasser ist Grund- oder Regenwasser, das durch undichte Rohre und Schächte eindringt und die Kläranlage unnötig belastet."
+            },
+            {
+              "p": "Undichte Leitungen wirken auch in die andere Richtung: Abwasser kann ins Erdreich sickern. Zum Schutz der Brunnen 4, 5 und 6 des Wasserzweckverbands Schwabachgruppe soll ein Wasserschutzgebiet neu ausgewiesen werden, das auch Flächen im Markt Eckental umfasst; der Entwurf lag 2019 aus."
+            },
+            {
+              "p": "In Wasserschutzgebieten gelten für Abwasserleitungen oft strengere Regeln. Ob Ihr Grundstück betroffen ist, erfahren Sie beim Markt. Die Kamerabefahrung zeigt in jedem Fall, ob Muffen offen oder Rohre gerissen sind, und damit, ob Ihre Leitung Wasser verliert oder zieht."
+            }
+          ],
+          "factIds": ["n14", "n15"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir kaufen in Forth ein Haus von 1975 – sollten wir vorher die Abwasserleitung ansehen lassen?",
+          "a": "Ja, wenn der Verkäufer zustimmt und Schacht oder Reinigungsöffnung zugänglich sind. Eine Leitung aus dieser Zeit liegt seit rund 50 Jahren im Boden. Die Kamera zeigt, ob Muffen dicht und Wurzeln eingewachsen sind. Fragen Sie auch nach dem letzten Prüfbericht, den die Eckentaler Satzung alle zehn Jahre vorsieht.",
+          "factIds": ["n12"]
+        },
+        {
+          "q": "Unser Haus in Eckenhaid hat keinen Kontrollschacht – geht eine Kamerabefahrung trotzdem?",
+          "a": "Meist ja. Wir führen die Kamera dann über eine Reinigungsöffnung im Keller ein; für enge Hausleitungen gibt es kleine Schiebekameras. Den Verlauf der Leitung zeichnen wir dabei mit auf. Ob ein Schacht nachgerüstet werden sollte, besprechen wir anhand der Bilder.",
+          "factIds": []
+        },
+        {
+          "q": "Wo erfahre ich, ob mein Grundstück in Eckental in einem Wasserschutzgebiet liegt?",
+          "a": "Fragen Sie beim Markt Eckental oder schauen Sie im UmweltAtlas Bayern nach, der Trinkwasserschutzgebiete zeigt. 2019 lag der Entwurf für ein neues Schutzgebiet der Brunnen 4, 5 und 6 aus, das auch Eckentaler Flächen einschließt. Liegt Ihr Haus darin, können für Abwasserleitungen strengere Anforderungen gelten.",
+          "factIds": ["n15"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Eckental",
+      "seoTitle": "Rohrsanierung Eckental – Inliner oder Teilreparatur",
+      "metaDescription": "Rohrsanierung in Eckental: Rohr gerissen oder eingewachsen? 24 h erreichbar. Was der Markt vor Baubeginn sehen will und was im Ortskern gilt.",
+      "intro": [
+        "In Unterschöllenbach erneuern Markt und Abwasserverband 2026 den Sammler in der Ortsdurchfahrt mit einem Inliner, an den Ortskanälen genügen überwiegend Reparaturen an einzelnen Stellen. Vor derselben Wahl stehen Eigentümer bei der eigenen Leitung: punktuell ausbessern, von innen auskleiden oder neu verlegen.",
+        "Grundlage ist der Kamerabefund. Danach sagen wir Ihnen, welches Verfahren zu Ihrem Rohr passt und was der Markt Eckental vorher wissen muss."
+      ],
+      "localServiceInfo": [
+        "Wir reparieren, kleiden aus und verlegen Abwasserleitungen in allen Eckentaler Orten, von den Sandsteinhäusern im Ortskern Eschenau bis zu den Wohnstraßen in Brand und Forth. Unser Betrieb ist in der Handwerksrolle eingetragen, die Arbeiten führen eigene Monteure aus.",
+        "Für ein Angebot brauchen wir einen Kamerabefund oder erstellen ihn selbst. Sagen Sie uns, ob über der Leitung Pflaster, Garten oder Kellerboden liegt und ob es Bauunterlagen mit dem Leitungsplan gibt."
+      ],
+      "sections": [
+        {
+          "heading": "Was der Markt Eckental vor dem ersten Spatenstich an der Hausleitung sehen will",
+          "blocks": [
+            {
+              "p": "Wer seine Grundstücksentwässerung herstellt oder ändert, reicht nach der Entwässerungssatzung vorher Unterlagen in doppelter Fertigung beim Markt ein, darunter einen amtlichen Lageplan. Begonnen werden darf erst nach schriftlicher Zustimmung."
+            },
+            {
+              "p": "Den Beginn der Arbeiten, auch größerer Unterhaltungsarbeiten, zeigt der Eigentümer drei Tage vorher schriftlich an und nennt dabei das ausführende Unternehmen. Neue Leitungen dürfen nur mit Zustimmung des Marktes zugeschüttet werden, sonst kann er verlangen, sie wieder freizulegen. Arbeiten an der Anlage sind fachlich geeigneten Unternehmen vorbehalten."
+            },
+            {
+              "p": "Wir sagen Ihnen, welche Unterlagen für Ihr Vorhaben üblich sind, und planen den Termin so, dass die Anzeigefrist eingehalten wird. Ob schon ein Inliner als Änderung gilt, fragen Sie am besten vorab im Rathaus nach."
+            }
+          ],
+          "factIds": ["n16", "n17", "n18", "n19"]
+        },
+        {
+          "heading": "85 Baudenkmäler, 68 Bodendenkmäler: wann in Eckental das Graben eine Erlaubnis braucht",
+          "blocks": [
+            {
+              "p": "Die Denkmalliste des Landesamts für Denkmalpflege führt für Eckental 85 Baudenkmäler und 68 Bodendenkmäler (Stand 27.11.2026). Dazu gehören das Ensemble Ortskern Eschenau, der frühere Straßenmarkt mit zumeist zweigeschossigen Giebelhäusern aus dem 18. Jahrhundert, und als Bodendenkmal der Bereich des früheren Herrschaftssitzes Eschenau mit archäologischen Befunden."
+            },
+            {
+              "p": "Wer Erdarbeiten vornehmen will und weiß oder annehmen muss, dass dort Bodendenkmäler liegen, braucht nach Art. 7 des Bayerischen Denkmalschutzgesetzes eine Erlaubnis. Für eine Leitung im alten Ortskern spricht das dafür, zuerst die Verfahren ohne Graben zu prüfen:"
+            },
+            {
+              "ul": [
+                "**Kurzliner:** dichtet einzelne Risse oder undichte Muffen von innen ab.",
+                "**Schlauchliner:** legt ein neues, fugenloses Rohr in das alte; Hof und Keller bleiben meist geschlossen.",
+                "**Neuverlegung:** nötig, wenn die Leitung eingebrochen ist oder das Gefälle nicht stimmt. Klären Sie dann vorher, ob eine Erlaubnis nötig ist."
+              ]
+            }
+          ],
+          "factIds": ["n21", "n22", "n23", "n24"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Beim Ausheben in Eschenau steht Grundwasser in der Baugrube – darf das in den Kanal?",
+          "a": "Nur mit Erlaubnis. Nach der Entwässerungssatzung des Marktes Eckental kann eine zeitweilige Ableitung von Grundwasser in den Kanal auf Antrag gestattet werden, um eine Baugrube trocken zu halten. Nach Ende der Arbeiten muss sie wieder aufhören. Stellen Sie den Antrag, bevor die Pumpe läuft.",
+          "factIds": ["n25"]
+        },
+        {
+          "q": "Unser Hof in Forth ist frisch gepflastert – geht die Sanierung ohne alles aufzureißen?",
+          "a": "Oft ja. Ist das alte Rohr noch tragfähig, ziehen wir einen Schlauchliner ein, der im Rohr aushärtet. Gearbeitet wird über den Kontrollschacht oder eine Reinigungsöffnung. Ist die Leitung eingebrochen, muss an dieser Stelle geöffnet werden; wo genau, zeigt vorher die Kamera.",
+          "factIds": []
+        },
+        {
+          "q": "Saniert der Markt in Unterschöllenbach meinen Hausanschluss gleich mit?",
+          "a": "Die Arbeiten von Markt und Verband betreffen ihre Kanäle und Schächte, dazu kommen neue Abdeckungen für alle defekten Schächte in der Ortsdurchfahrt. Ob Ihr Anschluss berührt wird, weiß der Markt. Zeigt Ihr eigener Befund Schäden, lässt sich die Reparatur zeitlich mit der Baustelle in der Straße abstimmen.",
+          "factIds": ["f5", "n20"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Eckental",
+      "seoTitle": "WC-Verstopfung Eckental – Tücher, Papier, Hebeanlage",
+      "metaDescription": "WC-Verstopfung in Eckental: Toilette läuft nicht mehr ab? 24 h erreichbar. Was der Rechen am Eschenauer Westkreisel aus dem Kanal holt.",
+      "intro": [
+        "Am Regenüberlaufbecken Eschenau/Westkreisel hat der Abwasserverband Schwabachtal einen Rechen nachgerüstet. Er hält Hygieneartikel im Kanal zurück, damit sie bei Regen nicht in die Steppach gelangen. Was dort hängen bleibt, ist vorher durch Eckentaler Toiletten gegangen.",
+        "Manches kommt gar nicht so weit und bleibt schon im WC-Anschluss oder in der Fallleitung stecken. Dann steigt das Wasser in der Schüssel, statt abzulaufen."
+      ],
+      "localServiceInfo": [
+        "Verstopfte Toiletten machen wir in Mietwohnungen in Eschenau ebenso frei wie in Häusern in Eckenhaid, Forth oder Frohnhof. Zuerst mit der WC-Spirale, die die Keramik schont; sitzt der Pfropfen tiefer, arbeiten wir über eine Revisionsöffnung.",
+        "Sagen Sie uns, ob nur die Toilette betroffen ist oder auch Dusche und Waschbecken gluckern. Steht im Keller eine Hebeanlage, erwähnen Sie bitte, ob sie gerade Alarm gibt."
+      ],
+      "sections": [
+        {
+          "heading": "Feuchttücher im Kanal: was der Abwasserverband Schwabachtal in Eckental beobachtet",
+          "blocks": [
+            {
+              "p": "Nach Angaben des Verbands erreicht feuchtes Toilettenpapier spätestens nach 20 Minuten eine Drossel, eine Pumpe oder ein Messgerät im Kanal, aufgelöst ist es dann noch lange nicht. Auch als biologisch abbaubar beworbene Tücher gehören laut Verband nicht in die Toilette, egal was die Verpackung verspricht. Er schlägt einen einfachen Test vor: Zerfällt Ihr Tuch in Wasser in weniger als 15 Minuten?"
+            },
+            {
+              "p": "Im Hausanschluss ist der Weg kürzer, und keine Pumpe schiebt nach. Tücher, Wattepads und Hygieneartikel verhaken sich an Muffen und Bögen und fangen Papier ein, bis nichts mehr durchgeht."
+            },
+            {
+              "p": "Bei einer solchen Verstopfung ziehen wir den Zopf mit der Spirale heraus, statt ihn tiefer in die Leitung zu drücken. In die Toilette gehören danach wieder nur Ausscheidungen und Toilettenpapier, alles andere in den Restmüll."
+            }
+          ],
+          "factIds": ["n26", "n27"]
+        },
+        {
+          "heading": "Pumpwerk am Sammler Forth, Hebeanlage im Keller: wenn Abwasser in Eckental gehoben wird",
+          "blocks": [
+            {
+              "p": "Nicht überall fließt das Abwasser in Eckental im freien Gefälle. Der Zweckverband Obere Schwabach braucht an einigen Sammlern Pumpwerke und nennt als Beispiel den Sammler Forth. Im Haus ist es ähnlich: Fehlt zum Kanal das natürliche Gefälle, kann der Markt nach seiner Entwässerungssatzung eine Hebeanlage verlangen."
+            },
+            {
+              "p": "Pumpen sind gegen Tücher empfindlich. Feststoffe zerstören nach Erfahrung des Abwasserverbands Schwabachtal die Laufräder von Pumpen oder verstopfen Rohrleitungen. Meldet Ihre Hebeanlage eine Störung, spülen Sie nicht weiter, denn jeder weitere Liter landet im Keller."
+            },
+            {
+              "p": "Und selbst reines Toilettenpapier braucht genug Wasser. Schon im April 2020 bat der Verband, Papier nicht ohne ausreichendes Spülwasser in den Kanal zu geben, weil sonst irgendwann auch die Hausanschlussleitungen verstopfen."
+            }
+          ],
+          "factIds": ["n28", "n29", "n30", "n31"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Eckental Feuchttücher ins Klo werfen, wenn „spülbar“ auf der Packung steht?",
+          "a": "Besser nicht. Der Abwasserverband Schwabachtal schreibt, dass auch Tücher mit dem Hinweis „biologisch abbaubar“ nicht in die Toilette gehören, weil sie sich nicht schnell genug zersetzen. Ein kleiner Eimer mit Deckel neben dem WC ist die einfachste Lösung, auch für Wattepads und Hygieneartikel.",
+          "factIds": ["n27"]
+        },
+        {
+          "q": "Unsere Toilette in Eschenau gluckert, wenn es stark regnet – hat das mit dem Kanal zu tun?",
+          "a": "Gut möglich. Im Gebiet des Abwasserverbands Schwabachtal teilen sich Regen- und Schmutzwasser überwiegend einen Kanal, bei Starkregen füllt er sich schnell. Gluckert es auch bei trockenem Wetter, sitzt eher etwas in Ihrer Fall- oder Grundleitung. Beobachten Sie das ein paar Tage und schildern Sie es uns dann.",
+          "factIds": ["f12"]
+        },
+        {
+          "q": "Im Keller unseres Hauses in Brand läuft die Toilette über, oben ist alles normal – was tun?",
+          "a": "Nicht mehr spülen und oben kein Wasser laufen lassen, denn alles fließt zum tiefsten Punkt. Läuft die Kellertoilette über, steckt der Pfropfen meist in der Grundleitung unterhalb der oberen Zuläufe. Rufen Sie uns dann direkt an; wir reinigen die Leitung vom Kontrollschacht aus.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Eckental",
+      "seoTitle": "Rohrwartung Eckental – für Gastronomie & Vermieter",
+      "metaDescription": "Rohrwartung in Eckental: Küchenleitung oder Mietshaus verstopft oft? 24 h erreichbar. Was die Satzung des Marktes zu Fett und Abscheidern sagt.",
+      "intro": [
+        "Kann in einer Küche in Eckental Fett ins Abwasser gelangen, verlangt die Entwässerungssatzung des Marktes einen Abscheider. Der hält das Fett zurück, doch die Leitungen bis dorthin bleiben Fettstrecken, die sich langsam zusetzen.",
+        "Diese Leitungen reinigen wir in festen Abständen, damit die Küche nicht an einem vollen Samstagabend stillsteht. Das Leeren des Abscheiders übernimmt ein Entsorgungsbetrieb, nicht wir."
+      ],
+      "localServiceInfo": [
+        "Wir warten die Abwasserleitungen von Gaststätten, Bäckereien, Praxen und Mehrfamilienhäusern in Eckental, etwa in Eschenau, Eckenhaid, Brand und Forth. Gereinigt wird meist mit Hochdruck, auf Wunsch mit Kamerakontrolle danach.",
+        "Für einen Plan brauchen wir die Art des Betriebs oder die Zahl der Wohnungen, die Stränge, die schon Ärger gemacht haben, und ein Zeitfenster, in dem gearbeitet werden kann, ohne den Betrieb zu stören."
+      ],
+      "sections": [
+        {
+          "heading": "Fett, Abscheider, Nachweis: was die Eckentaler Satzung Küchenbetrieben vorschreibt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Marktes Eckental ist hier deutlich. Abwasser aus Gewerbebetrieben, das aufschwimmende Öle und Fette enthält, fällt unter das Einleitungsverbot. Wo Fette mit dem Abwasser abgeschwemmt werden können, ist ein Abscheider einzubauen."
+            },
+            {
+              "p": "Der Abscheider muss regelmäßig und bei Bedarf geleert werden, und der Markt kann den Nachweis darüber verlangen. Außerdem behält er sich vor, Abscheider einmal im Jahr, wenn nötig öfter, durch einen Beauftragten prüfen zu lassen."
+            },
+            { "p": "Unsere Wartung setzt an den Rohren an:" },
+            {
+              "ul": [
+                "**Zulauf:** Von Spüle, Kombidämpfer und Bodenablauf bis zum Abscheider spülen wir Fettbeläge mit Hochdruck aus.",
+                "**Ablauf:** Die Leitung hinter dem Abscheider bis zum Kontrollschacht halten wir frei.",
+                "**Leerung des Abscheiders:** übernimmt ein Entsorgungsbetrieb."
+              ]
+            }
+          ],
+          "factIds": ["n32", "n33"]
+        },
+        {
+          "heading": "Gasthäuser in Baudenkmälern, Mietshäuser mit gemeinsamer Fallleitung: Wartung in Eckental",
+          "blocks": [
+            {
+              "p": "Mehrere Eckentaler Gasthäuser arbeiten in Baudenkmälern. Die Denkmalliste nennt etwa das ehemalige Schloss in Eckenhaid, 1711 neu erbaut und heute Gasthaus, und das frühere Bünausche Amtshaus in Forth, seit 1802 Gasthaus. In so alten Häusern wurden Küchenleitungen erst nachträglich eingebaut, sie können lang und verwinkelt sein."
+            },
+            {
+              "p": "In Mehrfamilienhäusern ist es die gemeinsame Fallleitung: Was in einer Küche im dritten Stock hineingerät, setzt sich unten in der Grundleitung ab. Für Hausverwaltungen planen wir die Termine so, dass alle Parteien vorher Bescheid wissen und während der Spülung kein Wasser laufen lassen."
+            },
+            {
+              "p": "Den Abstand zwischen zwei Terminen legen wir nicht nach dem Kalender fest, sondern nach dem, was wir beim zweiten Besuch im Rohr finden."
+            }
+          ],
+          "factIds": ["n34"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben in Eckental eine kleine Gaststätte – reicht es, den Fettabscheider leeren zu lassen?",
+          "a": "Das Leeren hält den Abscheider funktionsfähig, die Zuleitungen aus der Küche reinigt es nicht. Dort setzt sich Fett schon vor dem Abscheider ab. Wir spülen diese Strecke in Abständen, die zu Ihrer Küche passen. Den Nachweis über die Leerung, den der Markt verlangen kann, bekommen Sie vom Entsorgungsbetrieb.",
+          "factIds": ["n32"]
+        },
+        {
+          "q": "Lässt sich die Rohrwartung in unserem Mietshaus in Eckenhaid mit der Zehn-Jahres-Prüfung verbinden?",
+          "a": "Ja. Die Wartung hält die Leitung frei, die Prüfung nach § 12 der Eckentaler Satzung bewertet Bauzustand und Dichtigkeit. Nach einer Spülung ist das Rohr sauber genug für die Kamera, beides passt also in einen Termin. Welche Bestätigung der Markt für die Prüfung annimmt, klären Sie vorher im Rathaus.",
+          "factIds": ["n12"]
+        },
+        {
+          "q": "Unsere Hausverwaltung betreut mehrere Häuser in Brand und Forth – geht ein gemeinsamer Wartungsplan?",
+          "a": "Ja. Wir legen für jedes Haus fest, welche Stränge gespült werden, und fassen nahe gelegene Häuser zu einem Termin zusammen. Melden Mieter dazwischen eine Störung, erreichen Sie uns rund um die Uhr. Nach jedem Termin erhalten Sie eine Aufstellung der gereinigten Leitungen.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Eckental",
+      "seoTitle": "Rohrreinigung Notdienst Eckental – Rückstau im Keller",
+      "metaDescription": "Rohrreinigung Notdienst in Eckental: Abwasser drückt in den Keller? 24 h erreichbar. Wen Sie bei Rückstau aus dem Straßenkanal anrufen.",
+      "intro": [
+        "Am 5. Juni 2021 waren die Feuerwehren aus Eckenhaid, Eschenau und Forth bei Unwettereinsätzen gefordert, im August desselben Jahres spülte Starkregen im Raum Eckental sogar Kanaldeckel heraus. In solchen Stunden drückt Abwasser über tief liegende Abläufe zurück ins Haus.",
+        "Unser Notdienst ist rund um die Uhr telefonisch erreichbar. Am Telefon klären wir mit Ihnen, ob die Ursache in Ihrer Leitung oder im öffentlichen Kanal liegt und was Sie sofort selbst tun können."
+      ],
+      "localServiceInfo": [
+        "Bei einem Rückstau, einer übergelaufenen Toilette oder einem vollen Kontrollschacht kommen wir in ganz Eckental, von Eckenhaid und Unterschöllenbach bis Herpersdorf und Benzendorf.",
+        "Nennen Sie am Telefon Gemeindeteil und Straße, wo das Wasser austritt und ob Nachbarhäuser ebenfalls betroffen sind. Steht Wasser in der Nähe von Steckdosen oder Heizung, schalten Sie die Sicherung für diesen Bereich aus."
+      ],
+      "sections": [
+        {
+          "heading": "Rückstau bei Starkregen in Eckental: was die Satzung dem Hausbesitzer überlässt",
+          "blocks": [
+            {
+              "p": "Im Gebiet des Abwasserverbands Schwabachtal steigt der Abfluss bei Regen sprunghaft. Durch das neue Regenüberlaufbecken am Eschenauer Kreisel fließen bei trockenem Wetter tagsüber etwa 5,5 Liter pro Sekunde, bei Regen 50 bis 100 Liter. Ist der Kanal voll, sucht sich das Wasser den Weg über den tiefsten Ablauf im Haus, wie im Juni und August 2021."
+            },
+            {
+              "p": "Die Entwässerungssatzung des Marktes Eckental legt die Rückstauebene auf die Höhe der Straßenmitte vor dem Grundstück. Gegen Rückstau aus dem Kanal muss sich jeder Anschlussnehmer selbst schützen. Für Rückstauschäden, die sich auch bei ordnungsgemäßem Betrieb des Kanals nicht vermeiden lassen, haftet der Markt nicht."
+            },
+            {
+              "p": "Im Ernstfall gilt: kein Wasser mehr benutzen, Wertsachen aus dem Keller holen, Wasserstand und Schäden fotografieren. Ist Ihre Grundleitung verstopft, machen wir sie frei. Kommt das Wasser dagegen aus dem überlasteten Straßenkanal, ist zuerst der Kanalbetreiber gefragt."
+            }
+          ],
+          "factIds": ["n35", "n36", "n37", "n39", "f13"]
+        },
+        {
+          "heading": "Nachts in Eckental: wer den Straßenkanal betreut und was der Markt danach wissen muss",
+          "blocks": [
+            {
+              "p": "Für die Kanäle des Abwasserverbands Schwabachtal gibt es einen Störungsdienst unter 09131 611878. Die Geschäftsstelle des Verbands in Uttenreuth hat feste Bürozeiten und ist mittwochs geschlossen, bei Störungen ist daher diese Nummer der Weg. Für die Ortskanäle ist der Markt Eckental zuständig."
+            },
+            {
+              "p": "Drückt das Wasser zurück, weil Ihre eigene Leitung verstopft ist, helfen wir. Muss danach wegen Gefahr sofort an der Leitung gebaut werden, verlangt die Satzung, dass der Beginn innerhalb von 24 Stunden schriftlich beim Markt angezeigt wird."
+            },
+            {
+              "p": "Für die Versicherung notieren Sie, wann das Wasser kam und wie hoch es stand. Bewahren Sie beschädigte Gegenstände auf, bis die Versicherung sie gesehen hat oder darauf verzichtet."
+            }
+          ],
+          "factIds": ["f15", "n40", "n7", "n41"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Es regnet stark, und in Eschenau kommt Wasser aus dem Bodenablauf im Keller – wen rufe ich zuerst an?",
+          "a": "Steigt das Wasser nur bei Regen, ist meist der Kanal voll. Nutzen Sie dann kein Wasser mehr im Haus und schließen Sie, falls vorhanden, die Rückstausicherung. Steigt es auch bei trockenem Wetter, liegt es eher an Ihrer Leitung. Dann rufen Sie uns an, wir sind rund um die Uhr erreichbar.",
+          "factIds": []
+        },
+        {
+          "q": "Muss ich die Feuerwehr rufen, wenn in Forth der Keller vollläuft?",
+          "a": "Bei Gefahr für Menschen, bei Wasser an Strom oder Heizung oder wenn der Keller großflächig unter Wasser steht: ja, Notruf 112. Die Feuerwehr pumpt ab, eine Verstopfung im Rohr beseitigt sie nicht. Ist Ihre Grundleitung zu, kümmern wir uns darum, sobald das Wasser abgepumpt ist.",
+          "factIds": []
+        },
+        {
+          "q": "Darf der Markt einen Bodenablauf im Keller verbieten, wenn mein Haus nahe der Schwabach steht?",
+          "a": "Ja, die Entwässerungssatzung sieht das vor: Bei Grundstücken, die von offenen Gewässern überschwemmt werden können, kann der Markt Abläufe unter dem höchsten Wasserstand untersagen. Ob Ihr Grundstück dazu zählt und was für einen bestehenden Ablauf gilt, klären Sie mit dem Markt Eckental.",
+          "factIds": ["n38"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Die Entwässerungssatzung des Marktes liegt nur als gescanntes PDF vor; die Texterkennung hat Umlaute verloren und einzelne Buchstaben falsch gelesen (z. B. „Grundstucksgrenze“, „Ole“, „Ruckstau“). Die EWS-Zitate geben den Text so wieder, wie er im PDF steht. Vor Freigabe einmal mit dem gedruckten Original abgleichen.",
+    "§ 12 Abs. 2 EWS (Prüfung alle zehn Jahre) stammt aus der Fassung vom 06.06.1997; die Änderungssatzungen von 2002, 2007 und 2021 im selben PDF ändern ihn nicht. Beim Markt bestätigen lassen, dass die Frist gilt und angewendet wird und welche Bestätigung er annimmt. Ob der Betrieb als „fachlich geeigneter Unternehmer“ für diese Bestätigung gilt, ist offen; die Seiten versprechen nur den Kamerabefund.",
+    "Grenze zwischen Markt und Eigentümer: Nach § 1 Abs. 3 und § 8 Abs. 1 EWS gehört der Grundstücksanschluss bis zur Grundstücksgrenze zur öffentlichen Anlage; für das Stück zwischen Grenze und Kontrollschacht kann der Markt die Unterhaltung dem Eigentümer übertragen. Die Kanalreinigungsseite verweist dafür ans Rathaus; bitte vom Markt bestätigen lassen.",
+    "Die Ursprungsfassung von § 1 Abs. 1 EWS (1997) nahm Benzendorf, Illhof und Oedhof von der öffentlichen Entwässerung aus; die Änderung vom 26.09.2002 hat das gestrichen. Wie diese Orte heute entwässern, ist nicht belegt und wird nicht genannt.",
+    "RÜB 2 Eschenauer Kreisel: Die Seite „Aufgaben und Technik“ nennt bei Regen 50–100 l/s, die Startseite des Verbands 50–2000 l/s. Verwendet wurde die Unterseite.",
+    "Wasserschutzgebiet Brunnen 4, 5 und 6: Belegt ist nur die Auslegung des Verordnungsentwurfs 2019. Ob die Verordnung inzwischen erlassen ist, war nicht prüfbar (Dokumente des Landratsamts Erlangen-Höchstadt lieferten HTTP 404).",
+    "Die Meldung zu Eckenhaid (Fremdwasser, Sudetenstraße) ist auf eckental.de mit 14.08.2024 datiert, beschreibt aber Arbeiten aus 2023. Aktueller Stand der Maßnahmen unbekannt.",
+    "Die Erreichbarkeitszeiten des Störungsdienstes 09131 611878 veröffentlicht der Verband nicht; der Text sagt deshalb nicht, dass er rund um die Uhr besetzt ist.",
+    "Nicht verwendet, weil nicht abrufbar (HTTP 404): Überschwemmungsgebietsverordnung Schwabach vom 24.08.2023 und Unterlagen zum Baugebiet BG 25 Eschenau auf erlangen-hoechstadt.de.",
+    "Rohrwartung nennt zwei Gasthäuser nur als Baudenkmäler (ehem. Schloss Eckenhaid, ehem. Bünausches Amtshaus Forth) ohne Betriebsnamen und ohne Aussage über deren Leitungen. Bitte prüfen, ob die Nennung gewünscht ist.",
+    "Rohrsanierung: Der Satz „Unser Betrieb ist in der Handwerksrolle eingetragen“ beruht auf der Bestätigung des Inhabers vom 07.12.2026; Kammer und Gewerk für das Impressum fehlen noch."
+  ]
+}

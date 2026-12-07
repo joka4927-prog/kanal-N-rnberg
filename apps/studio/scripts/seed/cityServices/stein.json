@@ -1,0 +1,1039 @@
+{
+  "citySlug": "stein",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Die Stadtwerke Stein decken 60 % des Wasserverbrauchs aus drei eigenen Brunnen, der Rest kommt per Fernwasserleitung aus der Lech-Donau-Region.",
+      "quote": "Noch ist Stein in der komfortablen Lage, 60 % des Wasserverbrauchs mit Wasser aus drei eigenen Brunnen zu decken. Die restliche Menge wird über eine Fernwasserleitung aus der Lech-Donau-Region nach Stein transportiert.",
+      "url": "https://www.stst.de/wasser/wasserqualitaet/",
+      "source": "Stadtwerke Stein: Wasserqualität",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "Die Stadtwerke Stein haben das zentrale Wasserwerk Brackerslohe gebaut.",
+      "quote": "Durch umfangreiche Investitionen, wie den Bau des zentralen Wasserwerks Brackerslohe, sorgen wir dafür, dass Sie jederzeit bestes Trinkwasser aus Ihrer Leitung erhalten.",
+      "url": "https://www.stst.de/wasser/wasserqualitaet/",
+      "source": "Stadtwerke Stein: Wasserqualität",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Das Wasser der Stadtwerke Stein hat rund 17 °dH, Härtebereich hart.",
+      "quote": "Die Gesamthärte des Steiner Trinkwassers beträgt ca. 17° dH und liegt damit im Härtebereich „hart“",
+      "url": "https://www.stst.de/wasser/wasserqualitaet/",
+      "source": "Stadtwerke Stein: Wasserqualität",
+      "reused": true
+    },
+    {
+      "id": "f4",
+      "claim": "Nach der Einteilung der Stadtwerke Stein beginnt der Härtebereich hart über 14 °dH.",
+      "quote": "Hartes Wasser […] über 14° dH",
+      "url": "https://www.stst.de/wasser/wasserqualitaet/",
+      "source": "Stadtwerke Stein: Wasserqualität",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Seit 2013 liefern die Stadtwerke Stein statt zweier Wasserqualitäten (Hoch- und Niederzone) eine einheitliche Qualität.",
+      "quote": "2013 konnten wir als weiteren Meilenstein im Rahmen unseres Wasserversorgungskonzeptes die Zusammenlegung der bis dahin existierenden zwei Wasserqualitäten (Hochzone und Niederzone) auf ein einheitlich sehr gutes Trinkwasserniveau realisieren.",
+      "url": "https://www.stst.de/wasser/wasserqualitaet/",
+      "source": "Stadtwerke Stein: Wasserqualität",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Die EWS verbietet feste Stoffe, die Leitungen verstopfen können, u. a. Küchenabfälle, Hefe, Treber und flüssige Stoffe, die erhärten (§ 15 Abs. 2 Nr. 7).",
+      "quote": "feste Stoffe – auch in zerkleinerter Form – die zu Ablagerungen oder Verstopfungen in Abwasserleitungen führen können oder schwer abbaubar sind, wie […] b) Küchenabfälle, Abfälle aus obst- und gemüseverarbeitenden Betrieben, Schlachtabfälle, […] e) Treber, Hefe, flüssige Stoffe, die erhärten;",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Ab den 1950er Jahren wurden im Hauptort sowie in Unterweihersbuch, Oberweihersbuch und Deutenbach viele Neubaugebiete ausgewiesen.",
+      "quote": "Ab den 1950er Jahren kam es im gesamten Stadtgebiet zur Ausweisung vieler Neubaugebiete. Hiervon waren neben dem Hauptort die Ortsteile Unterweihersbuch, Oberweihersbuch und Deutenbach betroffen.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Stadtentwicklung_und_Wirtschaft/ISEK/00_ISEK_Bericht_Stadt_Stein_200630.pdf",
+      "source": "Stadt Stein: Integriertes Stadtentwicklungskonzept, Bericht (30.06.2020)",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Der Grundstücksanschluss reicht bei Freispiegelkanälen vom Kanal bis zum Kontrollschacht; ohne Schacht endet die private Anlage an der Grenze zum Straßengrund (§ 3).",
+      "quote": "bei Freispiegelkanälen: die Leitungen vom Kanal bis zum Kontrollschacht. Ist entgegen § 9 Abs. 3 Satz 2 EWS kein Kontrollschacht vorhanden, endet die Grundstücksentwässerungsanlage an der Grenze privater Grundstücke zum öffentlichen Straßengrund.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 3",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Der Kontrollschacht ist ein Übergabeschacht für Kontrolle und Wartung und am Ende der Grundstücksentwässerungsanlage zu errichten (§ 3, § 9 Abs. 3).",
+      "quote": "ist ein Übergabeschacht, der zur Kontrolle und Wartung der Anlage dient. […] Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 3 und § 9 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Bis einschließlich des Anstichs am öffentlichen Kanal liegt die Abwasserleitung in der Verantwortung des Grundstückseigentümers.",
+      "quote": "Die Anlagen zur Ableitung des auf einem Grundstück anfallenden Abwassers befinden sich bis einschließlich Anstich an den öffentlichen Kanal im Verantwortungsbereich des jeweiligen Grundstückseigentümers.",
+      "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_allgemeine_Informationen.pdf",
+      "source": "Stadt Stein: Merkblatt Entwässerung – allgemeine Informationen",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Städtische Kanaldeckel dürfen nur von Personen geöffnet werden, die die Stadt dazu ermächtigt hat (§ 11 Abs. 8).",
+      "quote": "Das Öffnen eines städtischen Kanaldeckels sowie das Einsteigen in einen öffentlichen Kanal dürfen nur durch Personen erfolgen, die die Stadt hierzu ermächtigt hat.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 11 Abs. 8",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "In Entwässerungspläne für Stein ist der vorhandene und geplante Baumbestand einzutragen (Stand 15.05.2023).",
+      "quote": "Vorhandener und geplanter Baumbestand ist einzutragen; […] Stand: 15.05.2023",
+      "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_Merkblatt_Einreichung_Entwaesserungsplaenen.pdf",
+      "source": "Stadt Stein: Merkblatt Einreichung von Entwässerungsplänen (Stand 15.05.2023)",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "In Schmutzwasserkanäle nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser, in Mischwasserkanäle beides (§ 14 Abs. 1).",
+      "quote": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden. In Mischwasserkanäle darf sowohl Schmutz- als auch Niederschlagswasser eingeleitet werden.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 14 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Das WWA Nürnberg verweist für den Bebauungsplan Nr. 54 (Frauenwerk-Areal) auf § 55 WHG: neue Bauvorhaben im Trennsystem.",
+      "quote": "Bebauungsplan Nr. 54 „Bildungs- und Kulturcampus im Frauenwerk-Areal“ […] Entsprechend dem § 55 WHG sind neue Bauvorhaben im Trennsystem zu erschließen.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Unsere_Stadt/10.6_WWA_BP.pdf",
+      "source": "Wasserwirtschaftsamt Nürnberg: Stellungnahme zum Bebauungsplan Nr. 54 (12.05.2025)",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Tiefbau und Kanalbau liegen bei Amt IV, dem Stadtbauamt der Stadt Stein.",
+      "quote": "Amt IV - Stadtbauamt […] Tiefbau, Kanalbau",
+      "url": "https://www.stadt-stein.de/rathaus-und-buergerservice/rathaus/aemter-und-aufgaben",
+      "source": "Stadt Stein: Ämter und Aufgaben",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Die Stadt Stein kehrt in Einsätzen über drei Tage (Mittwoch bis Freitag); am dritten Tag die Ortsteile Loch, Gutzberg, Unter- und Oberbüchlein sowie Sichersdorf; Splitt und Laub können zu Verzögerungen führen.",
+      "quote": "Ein Kehreinsatz umfasst in der Regel 3 Tage, von Mittwoch bis Freitag. […] Am 3. Tag werden die Steiner Ortsteile Loch, Gutzberg, Unter- und Oberbüchlein sowie Sichersdorf gekehrt. […] Bei z.B. starkem Regen, größeren Verunreinigungen, wie Splitt im Frühjahr oder Laub im Herbst kann es zu Verzögerungen kommen",
+      "url": "https://www.stadt-stein.de/rathaus-und-buergerservice/ver-und-entsorgung/strassenreinigung",
+      "source": "Stadt Stein: Straßenreinigung",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "In Entwässerungsplänen sind Zisternen samt Überlauf darzustellen.",
+      "quote": "7. Zisternen sind inkl. Überlauf darzustellen.",
+      "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_Merkblatt_Einreichung_Entwaesserungsplaenen.pdf",
+      "source": "Stadt Stein: Merkblatt Einreichung von Entwässerungsplänen (Stand 15.05.2023)",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Die EWS verbietet feste Stoffe wie Schutt, Sand, Kies und Zement im Abwasser (§ 15 Abs. 2 Nr. 7 a).",
+      "quote": "feste Stoffe – auch in zerkleinerter Form – die zu Ablagerungen oder Verstopfungen in Abwasserleitungen führen können oder schwer abbaubar sind, wie a) Schutt, Asche, Müll, Sand, Kies, Schlacke, Faserstoffe, Zement,",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Im Wasserschutzgebiet „Neuwerk“ sind Bodeneingriffe auf die quartären Kiese und Sande beschränkt.",
+      "quote": "Es sind im gesamten Wasserschutzgebiet die Bodeneingriffstiefen auf die quartären Kiese und Sande beschränkt bzw. bis zum Erreichen der Lehrbergschichten begrenzt.",
+      "url": "https://www.nuernberg.de/imperia/md/zentral/dokumente/stadtrecht/325_982__1_.pdf",
+      "source": "Landratsamt Fürth: Verordnung Wasserschutzgebiet „Neuwerk“ vom 15.04.2011 (Abdruck Stadtrecht Nürnberg)",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Zwischen Blumenstraße und Lilienstraße entstand 2024/2025 ein neues Wohnviertel mit 69 Wohneinheiten.",
+      "quote": "In den Jahren 2024 und 2025 errichtete die Deutsche Reihenhaus AG zwischen Blumenstraße und Lilienstraße ein neues Wohnviertel auf 16.500 Quadratmetern Fläche. In dem neuen Viertel entstanden 69 Wohneinheiten",
+      "url": "https://www.stadt-stein.de/stadtentwicklung-und-wirtschaft/stadtentwicklung/aktuelle-bauprojekte",
+      "source": "Stadt Stein: Aktuelle Bauprojekte",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Im städtischen Prüfformular wird die Dichtheit per Kamerabefahrung oder Dichtheitsprüfung nach DIN EN 1610 nachgewiesen; Stempel einer nicht am Bau beteiligten Fachfirma, Plan der Leitungen beifügen.",
+      "quote": "Auf Grund der technischen Vorschriften wurde die Dichtheit der Anlage nachgewiesen durch […] Kamerabefahrung […] Dichtheitsprüfung nach DIN EN 1610 […] Unterschrift und Stempel der nicht am Bau beteiligten Fachfirma […] Ein Plan der untersuchten Leitungen ist beizufügen.",
+      "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_Pruefung_wiederkehrend.pdf",
+      "source": "Stadt Stein: Formular wiederkehrende Prüfung der Grundstücksentwässerungsanlage",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Die Niederschrift über Untersuchung und Mängelbeseitigung geht binnen vier Wochen mit Lageplan an die Stadt (§ 12 Abs. 1).",
+      "quote": "Über die durchgeführte Untersuchung und über die Mängelbeseitigung ist der Stadt jeweils innerhalb von vier Wochen eine Niederschrift mit Anlage eines Lageplanes, der die untersuchten und die instandgesetzten Leitungen aufweist, unaufgefordert vorzulegen.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Das Wasserschutzgebiet „Neuwerk“ (VO vom 15.04.2011) schützt die Tiefbrunnen 4 und 6 der Stadtwerke Stein und liegt in den Gemarkungen Stein und Eibach.",
+      "quote": "Vom 15. April 2011 […] Zur Sicherung der öffentlichen Wasserversorgung für die Stadtwerke Stein wird für die Tiefbrunnen 4 und 6 in der Stadt Stein, Gemarkung Stein, und in der Stadt Nürnberg, Gemarkung Eibach, das in § 2 näher umschriebene Wasserschutzgebiet festgesetzt.",
+      "url": "https://www.nuernberg.de/imperia/md/zentral/dokumente/stadtrecht/325_982__1_.pdf",
+      "source": "Landratsamt Fürth: Verordnung Wasserschutzgebiet „Neuwerk“ vom 15.04.2011 (Abdruck Stadtrecht Nürnberg)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "In Wasserschutzgebieten gilt die Schutzgebietsverordnung; ohne eigene Regel: Sichtprüfung alle 5, Druckprobe alle 10 Jahre (§ 12 Abs. 1).",
+      "quote": "Für Anlagen in Wasserschutzgebieten bleiben die Festlegungen in der jeweiligen Schutzgebietsverordnung unberührt. Sofern diese keine Regelungen zur wiederkehrenden Überprüfungspflicht enthalten, ist die Anlage alle 5 Jahre durch Sichtprüfung und alle 10 Jahre durch Druckprobe oder ein anderes, gleichwertiges Verfahren zu überprüfen.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Die VO „Neuwerk“ verlangt für Abwasserleitungen eine wiederkehrende Prüfung: alle 5 Jahre Sichtprüfung, alle 10 Jahre Druckprobe oder gleichwertiges Verfahren (Nr. 3.7).",
+      "quote": "wiederkehrend alle 5 Jahre durch Sichtprüfung und alle 10 Jahre durch Druckprobe oder anderes gleichwertiges Verfahren überprüft",
+      "url": "https://www.nuernberg.de/imperia/md/zentral/dokumente/stadtrecht/325_982__1_.pdf",
+      "source": "Landratsamt Fürth: Verordnung Wasserschutzgebiet „Neuwerk“ vom 15.04.2011 (Abdruck Stadtrecht Nürnberg)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Bei begründetem Verdacht kann die Stadt eine Kamerabefahrung von Anschlusskanälen oder Grundleitungen anordnen (§ 12 Abs. 7).",
+      "quote": "Besteht begründeter Verdacht von schadhaften Anschlusskanälen oder Grundleitungen, hat der Grundstückseigentümer diese auf Anordnung der Stadt auf seine Kosten mittels Kamerabefahrung überprüfen zu lassen, erforderlichenfalls freizulegen.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 12 Abs. 7",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Im Amtsblatt vom 20.11.2025 erinnert die Stadt an die Prüfpflicht nach § 12 EWS, grundsätzlich alle 25 Jahre; das Prüfprotokoll steht unter den Formularen.",
+      "quote": "Die Grundstücksentwässerungsanlagen müssen von Ihren Eigentümern gemäß § 12 der Entwässerungssatzung der Stadt Stein in regelmäßigen Abständen, d.h. grundsätzlich alle 25 Jahre,",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Amtsblatt/Amtsblatt_19_2025.pdf",
+      "source": "Stadt Stein: Amtsblatt Nr. 19/2025 (20.11.2025)",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Für Neu- und Umbauten hat die Stadt eine eigene Niederschrift: DIN EN 1610 mit Wasser oder Luft oder Sichtprüfung mit TV-Kamera, Stempel einer nicht am Bau beteiligten Fachfirma.",
+      "quote": "Niederschrift über die Dichtheitsprüfung der Grundstücksentwässerungsanlagen incl. Grundstücksanschluss bei Neu- und Umbauten […] nach DIN EN 1610 mit Wasser […] nach DIN EN 1610 mit Luft […] durch Sichtprüfung mittels TV-Kamera […] Stempel der nicht am Bau beteiligten Fachfirma",
+      "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_Pruefung_Dichtheit_Neubauten.pdf",
+      "source": "Stadt Stein: Niederschrift Dichtheitsprüfung bei Neu- und Umbauten",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Die Denkmalliste führt für Stein 50 Baudenkmäler (Stand 17.11.2026), darunter Obere Wassergasse 6 (Sandsteinsockel, Fachwerk, im Kern 18. Jh.).",
+      "quote": "Baudenkmäler - Stand 17.11.2026 […] Obere Wassergasse 6. Wohnhaus, zum Fluss hin drei-, rückseitig eingeschossiger Traufseitbau […] Sockelgeschoss aus Sandsteinquadern, Obergeschosse Fachwerk, im Kern 18. Jh. […] Anzahl Baudenkmäler: 50",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_573127.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Stadt Stein (Stand 17.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Erlaubnisfrei sind an und in Baudenkmälern Küchen- und Baderneuerungen ohne Verlust historischer Bauelemente, Grundrissänderung oder erhebliche Eingriffe in Mauerwerk und Boden.",
+      "quote": "(3) Erlaubnisfrei sind […] an und in Baudenkmälern […] Küchen- und Baderneuerungen, die nicht mit einem Verlust historischer Ausstattungs- und Bauelemente, einer Grundrissveränderung oder erheblichen Substanzeingriffen in Mauerwerk und Boden verbunden sind,",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG-6",
+      "source": "Bayerisches Denkmalschutzgesetz, Art. 6",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Ein vorhandener Grundstücksanschluss aus früherer Bebauung muss wiederverwendet werden.",
+      "quote": "Ist aus einer früheren Bebauung des Grundstücks bereits ein Grundstücksanschluss vorhanden, muss dieser wiederverwendet werden.",
+      "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_allgemeine_Informationen.pdf",
+      "source": "Stadt Stein: Merkblatt Entwässerung – allgemeine Informationen",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Baubeginn mindestens 3 Tage vorher schriftlich anzeigen; eine Aufgrabung auf öffentlicher Verkehrsfläche braucht eine verkehrsrechtliche Anordnung.",
+      "quote": "Der Beginn der Bauarbeiten ist der Stadt Stein mind. 3 Tage vorher schriftlich anzuzeigen. Für die Aufgrabung auf öffentlicher Verkehrsfläche ist eine verkehrsrechtliche Anordnung zu beantragen.",
+      "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_allgemeine_Informationen.pdf",
+      "source": "Stadt Stein: Merkblatt Entwässerung – allgemeine Informationen",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Die Kanalhöhen aus der Kanalauskunft sind vor Ort zu prüfen.",
+      "quote": "Die in der Kanalauskunft angegebenen Kanalhöhen sind von Ihnen vor Ort auf ihre Richtigkeit zu prüfen.",
+      "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_allgemeine_Informationen.pdf",
+      "source": "Stadt Stein: Merkblatt Entwässerung – allgemeine Informationen",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Nicht mehr genutzte Anlagen und Anschlüsse sind abzutrennen und dicht zu verschließen; über die Verpressung binnen einer Woche Niederschrift mit Lageplan (§ 13 Abs. 2).",
+      "quote": "Alte, nicht mehr genutzte Grundstücksentwässerungsanlagen, Grundstücksanschlüsse oder Teile hiervon sind von bestehenden Leitungen abzutrennen und luft- und wasserdicht zu verschließen. […] Über die Verpressung ist innerhalb einer Woche nach Beendigung der Arbeiten bei der Stadt eine Niederschrift mit ergänzendem Lageplan vorzulegen.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 13 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Das WWA empfiehlt für das Frauenwerk-Areal, vor Baubeginn den Grundwasserstand zu erkunden.",
+      "quote": "Bebauungsplan Nr. 54 „Bildungs- und Kulturcampus im Frauenwerk-Areal“ […] Vor Baubeginn sollte durch geeignete Untergrunderkundungen abgeklärt werden, wie hoch das Grundwasser ansteht.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Unsere_Stadt/10.6_WWA_BP.pdf",
+      "source": "Wasserwirtschaftsamt Nürnberg: Stellungnahme zum Bebauungsplan Nr. 54 (12.05.2025)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Deutenbach ist der einwohnerstärkste Stadtteil und durch die Hochhaussiedlung am Goethering (Ende der 1960er Jahre) geprägt.",
+      "quote": "Deutenbach, einwohnerstärkster Stadtteil Steins, ist geprägt durch die Ende der 1960er Jahre entstandene Hochhaussiedlung rund um den Goethering.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Stadtentwicklung_und_Wirtschaft/ISEK/00_ISEK_Bericht_Stadt_Stein_200630.pdf",
+      "source": "Stadt Stein: Integriertes Stadtentwicklungskonzept, Bericht (30.06.2020)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Die EWS verbietet Papierabfälle, Textilien sowie Verbands- und Hygienematerial im Abwasser (§ 15 Abs. 2 Nr. 7 d).",
+      "quote": "feste Stoffe – auch in zerkleinerter Form – die zu Ablagerungen oder Verstopfungen in Abwasserleitungen führen können oder schwer abbaubar sind, wie […] d) Papierabfälle, Textilien, Verbands- und Hygienematerial,",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Fehlt ausreichendes Gefälle, kann die Stadt eine Hebeanlage verlangen; sie gehört zur Grundstücksentwässerungsanlage (§ 3, § 9 Abs. 4).",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks (§ 9 Abs. 4). […] Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 3 und § 9 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Das Wasser des Wasserzweckverbands Großweismannsdorf hat 15,4 °dH (Analyse 2026).",
+      "quote": "Gesamthärte: 15,4 °dH […] Trinkwasseranalyse 2026",
+      "url": "https://www.wzv-grossweismannsdorf.de/wasserqualitaet",
+      "source": "Wasserzweckverband Großweismannsdorf: Wasserqualität",
+      "reused": true
+    },
+    {
+      "id": "f40",
+      "claim": "Fünf Stadtteile (Gutzberg, Loch, Sichersdorf, Ober- und Unterbüchlein) beziehen Wasser vom Wasserzweckverband Großweismannsdorf.",
+      "quote": "Die fünf Stadtteile Gutzberg, Loch, Sichersdorf, Oberbüchlein und Unterbüchlein sind Abnehmer des Wasserzweckverbandes Großweismannsdorf.",
+      "url": "https://www.stadt-stein.de/rathaus-und-buergerservice/ver-und-entsorgung/strom-gas-wasser-fernwaerme",
+      "source": "Stadt Stein: Strom, Gas, Wasser, Fernwärme",
+      "reused": true
+    },
+    {
+      "id": "f41",
+      "claim": "Im ISEK-Untersuchungsgebiet gab es 2020 acht Gasthöfe, asiatische, griechische und italienische Restaurants, einen Biergarten und eine Espressobar.",
+      "quote": "Aktuell gibt es im Untersuchungsgebiet acht Gasthöfe, ein asiatisches, drei griechisches sowie zwei italienische Restaurants, einen Biergarten, eine Espressobar und eine Genussmanufaktur",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Stadtentwicklung_und_Wirtschaft/ISEK/00_ISEK_Bericht_Stadt_Stein_200630.pdf",
+      "source": "Stadt Stein: Integriertes Stadtentwicklungskonzept, Bericht (30.06.2020)",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Das Forum Stein hat rund 14.000 m² Verkaufsfläche, 31 Läden und 8 Food- und Gastronomiebereiche.",
+      "quote": "Das Forum Stein wurde 2015 eröffnet und umfasst rund 14.000 m² Verkaufsfläche. Es beinhaltet 31 Ladengeschäfte, 8 Food- und Gastronomiebereiche und 600 Parkplätze.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Stadtentwicklung_und_Wirtschaft/ISEK/00_ISEK_Bericht_Stadt_Stein_200630.pdf",
+      "source": "Stadt Stein: Integriertes Stadtentwicklungskonzept, Bericht (30.06.2020)",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Fetthaltiges Abwasser ist über Fettabscheider abzuleiten; die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen (§ 16 Abs. 1).",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten […] Fette) mitabgeschwemmt werden können, ist das Abwasser über […] Fettabscheider abzuleiten. […] Die Stadt kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 16 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Das erste Gewerbegebiet wurde 1968 in Unterweihersbuch ausgewiesen, 1980 eines in Oberweihersbuch.",
+      "quote": "Im Ortsteil Unterweihersbuch wurde 1968 das erste Gewerbegebiet ausgewiesen. In Oberweihersbuch 1980.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Stadtentwicklung_und_Wirtschaft/ISEK/00_ISEK_Bericht_Stadt_Stein_200630.pdf",
+      "source": "Stadt Stein: Integriertes Stadtentwicklungskonzept, Bericht (30.06.2020)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Gewerbliches oder industrielles Abwasser darf nur mit Genehmigung der Stadt eingeleitet werden (§ 14 Abs. 3).",
+      "quote": "Die Einleitung von gewerblichem oder industriellem (nichthäuslichem) Abwasser ist nur mit Genehmigung der Stadt zulässig. Im Antrag sind Menge und Art der auf dem Grundstück anfallenden Abwässer zu bezeichnen",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 14 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Für private Sammelkanäle gibt es ein eigenes Prüfprotokoll; der gesamte Kanal wird geprüft, die Eigentümer der angeschlossenen Grundstücke unterschreiben.",
+      "quote": "Protokoll über den Zustand der des Sammelkanals gem. § 11 der Entwässerungssatzung der Stadt Stein […] Der gesamte Sammelkanal wurde überprüft. […] Unterschrift (Eigentümer angeschlossener Grundstücke)",
+      "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_Pruefung_wiederkehrend_Sammelkanaele.pdf",
+      "source": "Stadt Stein: Protokoll wiederkehrende Prüfung von Sammelkanälen",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Die Stadt haftet nicht für unvermeidbare Betriebsstörungen, ausdrücklich auch nicht für Rückstauschäden (§ 18 Abs. 1).",
+      "quote": "Die Stadt haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen, die sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung der Entwässerungseinrichtung nicht vermeiden lassen. Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 18 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Die Bauflächen im Frauenwerk-Areal grenzen an das festgesetzte Überschwemmungsgebiet (HQ 100) der Rednitz; größere Hochwasser (HQ extrem) sind möglich.",
+      "quote": "Bebauungsplan Nr. 54 „Bildungs- und Kulturcampus im Frauenwerk-Areal“ […] Die Bauflächen grenzen an das amtlich festgesetzte Überschwemmungsgebiet (HQ 100) der Rednitz, ein Gewässer I. Ordnung. Wir weisen darauf hin, dass es größere Hochwasserereignisse (HQ extrem) geben",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Unsere_Stadt/10.6_WWA_BP.pdf",
+      "source": "Wasserwirtschaftsamt Nürnberg: Stellungnahme zum Bebauungsplan Nr. 54 (12.05.2025)",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Das WWA empfiehlt wegen zunehmender Starkniederschläge erhöhte Hausöffnungen und Keller als dichte Wannen.",
+      "quote": "Bebauungsplan Nr. 54 „Bildungs- und Kulturcampus im Frauenwerk-Areal“ […] Wir empfehlen, vor allem im Hinblick auf zunehmende Starkniederschläge, Hausöffnungen (Kellerschächte, Hauseingänge, Tiefgarageneinfahrten, o. ä.) immer etwas erhöht über Gelände- und Straßenniveau vorzusehen und Keller als dichte Wannen auszubilden.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Unsere_Stadt/10.6_WWA_BP.pdf",
+      "source": "Wasserwirtschaftsamt Nürnberg: Stellungnahme zum Bebauungsplan Nr. 54 (12.05.2025)",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Das Frauenwerk liegt an der Deutenbacher Straße 1; dort tagt der Stadtrat.",
+      "quote": "Die Stadtratsitzungen finden im Frauenwerk, Deutenbacher Straße 1, 90547 Stein statt.",
+      "url": "https://www.stadt-stein.de/rathaus-und-buergerservice/wichtige-einrichtungen/im-notfall",
+      "source": "Stadt Stein: Im Notfall",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Feuerwehr-Notruf 112; Stadt Stein: 0911 6801-0, geöffnet Mo–Fr 8–12 Uhr, Mo zusätzlich 14–18 Uhr.",
+      "quote": "Feuerwehr-Notruf […] 112 […] Stadt Stein […] 0911 6801-0 […] Öffnungszeiten […] Montag bis Freitag: […] 08:00-12:00 Uhr […] Montag zusätzlich: […] 14:00-18:00 Uhr",
+      "url": "https://www.stadt-stein.de/rathaus-und-buergerservice/wichtige-einrichtungen/im-notfall",
+      "source": "Stadt Stein: Im Notfall",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Arbeiten an der Anlage sind drei Tage vorher schriftlich anzuzeigen; bei Gefahr im Verzug binnen 24 Stunden (§ 11 Abs. 1).",
+      "quote": "Der Grundstückseigentümer hat der Stadt den Beginn des Herstellens, des Änderns, […] spätestens drei Tage vorher schriftlich anzuzeigen […] Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 11 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und Entwässerungsanlagen sind der Stadt unverzüglich anzuzeigen (§ 12 Abs. 3).",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich der Stadt anzuzeigen.",
+      "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf",
+      "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 12 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Arbeiten an Grundstücksentwässerungsanlagen und -anschlüssen nur durch Fachfirmen; Anstiche an den öffentlichen Kanal nur unter Aufsicht eines Beauftragten der Stadt.",
+      "quote": "Bauarbeiten an Grundstücksentwässerungsanlagen und Grundstücksanschlüssen dürfen nur durch Fachfirmen ausgeführt werden. Anstiche an den öffentlichen Kanal dürfen nur unter Aufsicht eines Beauftragten der Stadt vorgenommen werden.",
+      "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_allgemeine_Informationen.pdf",
+      "source": "Stadt Stein: Merkblatt Entwässerung – allgemeine Informationen",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Stein",
+      "seoTitle": "Abflussreinigung Stein bei Nürnberg – Kalk & Küchenfett",
+      "metaDescription": "Abflussreinigung in Stein bei Nürnberg: Spüle oder Waschbecken läuft zäh ab? 24 h erreichbar. Hartes Steiner Wasser mit rund 17 °dH im Blick.",
+      "intro": [
+        "Im Versorgungsgebiet der Stadtwerke Stein kommt das Leitungswasser überwiegend aus drei eigenen Brunnen und ist mit rund 17 °dH hart. Kalk setzt sich deshalb in Siphons, Waschbeckenabläufen und Duschrinnen fest, und Fett aus der Küche haftet an dieser rauen Schicht.",
+        "Läuft die Spüle in Eckershof oder das Waschbecken im Bad in Bertelsdorf nur noch zäh ab, öffnen unsere Monteure den Abfluss mit Spirale oder Hochdruck und zeigen Ihnen anschließend, was sich festgesetzt hatte."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen in ganz Stein verstopfte Abflüsse von Küchenspüle, Waschbecken, Dusche und Badewanne, in Wohnungen ebenso wie in Einfamilienhäusern in Unterweihersbuch oder Sichersdorf. Unsere eigenen Monteure arbeiten mit Spirale und Hochdruckspülung und prüfen bei Bedarf mit der Kamera nach.",
+        "Sagen Sie am Telefon, welcher Abfluss betroffen ist, ob nur ein Becken oder mehrere Abläufe gleichzeitig langsam werden und ob Sie weiße Krusten am Ablaufgitter sehen. Daran erkennen wir, ob das Problem im Siphon oder weiter hinten in der Leitung sitzt."
+      ],
+      "sections": [
+        {
+          "heading": "Steiner Leitungswasser mit rund 17 °dH: Kalk in Siphon und Ablauf",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke Stein decken einen großen Teil des Bedarfs aus drei eigenen Brunnen, den Rest liefert eine Fernwasserleitung aus der Lech-Donau-Region. Für die Versorgung haben die Stadtwerke das zentrale Wasserwerk Brackerslohe gebaut."
+            },
+            {
+              "p": "Mit rund 17 °dH liegt das Steiner Wasser im Härtebereich hart, der nach Angabe der Stadtwerke über 14 °dH beginnt. Aus warmem Wasser fällt Kalk besonders leicht aus, etwa im Siphon unter dem Waschbecken, im Duschablauf und am Anschluss der Spülmaschine."
+            },
+            {
+              "p": "Die Kruste allein verstopft den Abfluss selten. Sie macht die Rohrwand aber rau, sodass Haare, Seifenreste und Fett hängen bleiben, bis das Wasser steht."
+            },
+            {
+              "p": "Unsere Monteure lösen solche Ablagerungen mechanisch: mit der Spirale im engen Abflussrohr, mit Hochdruck in der weiterführenden Leitung. Danach sagen wir Ihnen, welches Rohrstück besonders stark verkalkt war und in welchen Abständen eine Reinigung dort sinnvoll ist."
+            }
+          ],
+          "factIds": ["f1", "f2", "f3", "f4"]
+        },
+        {
+          "heading": "Was die Steiner Entwässerungssatzung im Küchenausguss verbietet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Stein zählt feste Stoffe auf, die nicht ins Abwasser dürfen, weil sie Leitungen zusetzen können. Für die Küche zählen vor allem drei Gruppen:"
+            },
+            {
+              "ul": [
+                "**Küchenabfälle:** Essensreste, Kaffeesatz und Schalen gehören in den Abfall, auch wenn sie zerkleinert sind.",
+                "**Stoffe, die erhärten:** Bratfett und Frittieröl werden in der kühleren Leitung fest und verengen das Rohr Schicht für Schicht.",
+                "**Hefe und Treber:** Reste vom Backen oder Bierbrauen kommen nicht in den Ausguss."
+              ]
+            },
+            {
+              "p": "Viele Häuser in Stein stammen aus den Neubaugebieten, die ab den 1950er Jahren im Hauptort und in den Ortsteilen Unterweihersbuch, Oberweihersbuch und Deutenbach ausgewiesen wurden. Küchenleitungen dieser Zeit führen oft über mehrere Bögen zum Fallrohr, und genau dort setzt sich Fett zuerst fest."
+            },
+            {
+              "p": "Steht die Spüle trotzdem, reinigen wir die Leitung bis zum Fallrohr und lösen die Fettschicht von der Rohrwand, statt nur den Pfropfen zu durchstoßen."
+            }
+          ],
+          "factIds": ["f6", "f7"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Früher hatte Stein zwei verschiedene Wasserqualitäten – gilt das für den Kalk im Abfluss noch?",
+          "a": "Nein. Die Stadtwerke Stein haben 2013 die bis dahin getrennte Hochzone und Niederzone zu einer einheitlichen Wasserqualität zusammengelegt. Seitdem kommt im gesamten Versorgungsgebiet der Stadtwerke Wasser derselben Qualität aus dem Hahn, und Kalk im Siphon ist überall ein Thema.",
+          "factIds": ["f5", "f3"]
+        },
+        {
+          "q": "Hilft Essig gegen die Kalkkruste im Steiner Waschbecken-Siphon?",
+          "a": "Gegen dünne Beläge am Ablaufgitter kann Essig helfen. Sitzt der Kalk aber im Siphon oder tiefer im Rohr und hält dort Haare und Fett fest, löst er sich so kaum. Dann entfernen wir die Kruste mechanisch und spülen die Leitung anschließend gründlich nach.",
+          "factIds": []
+        },
+        {
+          "q": "Unser Reihenhaus in Oberweihersbuch ist aus den Sechzigern – warum verstopft gerade die Küche immer wieder?",
+          "a": "In Häusern aus dieser Bauzeit hat die Küchenleitung oft mehrere Bögen, und über Jahrzehnte haben sich darin Fett und Kalk abgelagert. Spülen mit heißem Wasser verschiebt das Problem nur. Wir reinigen die ganze Strecke bis zum Fallrohr und prüfen mit der Kamera, ob der Querschnitt wieder frei ist.",
+          "factIds": ["f7"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Stein",
+      "seoTitle": "Kanalreinigung Stein bei Nürnberg – Grundleitung & Schacht",
+      "metaDescription": "Kanalreinigung in Stein bei Nürnberg: Bodenablauf im Keller läuft über? 24 h erreichbar. Mit der Steiner Regel zu Kontrollschacht und Anstich.",
+      "intro": [
+        "Unter vielen Grundstücken in Stein führt die Grundleitung zu einem Kontrollschacht, den die Entwässerungssatzung am Ende der privaten Anlage vorsieht. Setzt sich die Leitung zwischen Haus und Schacht zu, staut sich das Abwasser zuerst am tiefsten Ablauf im Keller.",
+        "Wir reinigen die Grundleitung vom Haus bis zum Kanal in der Straße mit Hochdruck, Spirale oder Fräse und kontrollieren das Ergebnis mit der Kamera."
+      ],
+      "localServiceInfo": [
+        "In Stein reinigen wir Grund- und Anschlussleitungen von Einfamilienhäusern, Reihenhäusern und Wohnanlagen, etwa in Deutenbach, Unterweihersbuch oder Bertelsdorf. Den Kontrollschacht nutzen wir als Zugang, so muss in der Regel nichts aufgegraben werden.",
+        "Nennen Sie uns am Telefon, wo der Schacht auf Ihrem Grundstück liegt, ob mehrere Abläufe im Untergeschoss betroffen sind und ob es nach Regen schlimmer wird. Liegt ein Entwässerungsplan vor, legen Sie ihn bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Kontrollschacht und Anstich: Wo endet in Stein die Leitung des Eigentümers?",
+          "blocks": [
+            {
+              "p": "Die Steiner Entwässerungssatzung unterscheidet zwei Abschnitte. Der Grundstücksanschluss reicht bei Freispiegelkanälen vom Kanal bis zum Kontrollschacht; fehlt dieser Schacht, endet die private Grundstücksentwässerungsanlage an der Grenze zum öffentlichen Straßengrund."
+            },
+            {
+              "p": "Für die Verantwortung zieht ein Merkblatt der Stadt eine klare Linie: Die Anlagen zur Ableitung des Abwassers liegen bis einschließlich des Anstichs am öffentlichen Kanal beim Grundstückseigentümer. Verstopft das Stück unter dem Gehweg, kümmert sich also ebenfalls der Eigentümer darum."
+            },
+            {
+              "p": "Der Kontrollschacht ist nach Satzung ein Übergabeschacht für Kontrolle und Wartung und damit unser üblicher Zugang. Von dort reinigen wir in Richtung Straße und in Richtung Haus. Ist kein Schacht vorhanden, arbeiten wir über eine Reinigungsöffnung im Keller."
+            },
+            {
+              "p": "Städtische Kanaldeckel öffnen wir nicht: Das dürfen laut Satzung nur Personen, die die Stadt dazu ermächtigt hat."
+            }
+          ],
+          "factIds": ["f8", "f9", "f10", "f11"]
+        },
+        {
+          "heading": "Wurzeln, Fallrohre, Mischwasser: was der Steiner Entwässerungsplan festhält",
+          "blocks": [
+            {
+              "p": "Wer in Stein baut oder umbaut, reicht einen Entwässerungsplan ein. Nach dem Merkblatt der Stadt (Stand 15.05.2023) gehört der vorhandene und geplante Baumbestand hinein."
+            },
+            {
+              "p": "Für die Reinigung ist das nützlich: Wurzeln dringen gern an Muffen alter Grundleitungen ein, und der Plan zeigt, wo Bäume nahe an der Leitung stehen."
+            },
+            {
+              "p": "Ebenso wichtig ist, welcher Kanal vor dem Haus liegt. Die Satzung erlaubt in Schmutzwasserkanälen nur Schmutzwasser, in Regenwasserkanälen nur Niederschlagswasser und in Mischwasserkanälen beides. Für den Bebauungsplan des Bildungs- und Kulturcampus im Frauenwerk-Areal verweist das Wasserwirtschaftsamt Nürnberg in seiner Stellungnahme vom 12.05.2025 auf § 55 WHG: Neue Bauvorhaben werden im Trennsystem erschlossen."
+            },
+            {
+              "p": "Für uns heißt das: Bei getrennten Leitungen reinigen wir Schmutz- und Regenwasserleitung jeweils für sich, und ein Fallrohr vom Dach darf nicht an der falschen Leitung hängen. Bei Mischwasser spülen wir die gemeinsame Grundleitung bis zum Schacht."
+            }
+          ],
+          "factIds": ["f12", "f13", "f14"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bei uns in Eckershof finde ich keinen Kontrollschacht im Garten – können Sie die Grundleitung trotzdem reinigen?",
+          "a": "Ja, meist über eine Reinigungsöffnung im Keller oder über das Fallrohr. Die Steiner Satzung verlangt am Ende der privaten Anlage zwar einen Kontrollschacht, rechnet aber selbst mit Grundstücken ohne Schacht. Mit der Kamera sehen wir, wie die Leitung verläuft und wo die Verstopfung sitzt.",
+          "factIds": ["f9", "f8"]
+        },
+        {
+          "q": "Welches Amt im Steiner Rathaus ist zuständig, wenn der Kanal in der Straße selbst Probleme macht?",
+          "a": "Tiefbau und Kanalbau liegen bei Amt IV, dem Stadtbauamt der Stadt Stein. Sitzt die Störung dagegen in Ihrer eigenen Leitung, die bis zum Anstich am Kanal reicht, sind Sie als Eigentümer gefragt, und wir übernehmen die Reinigung.",
+          "factIds": ["f15", "f10"]
+        },
+        {
+          "q": "Bei uns in Sichersdorf steht eine alte Birke direkt über der Grundleitung – kann die Wurzel das Rohr zusetzen?",
+          "a": "Ja, Wurzeln wachsen durch undichte Muffen ein und bilden im Rohr dichte Bärte. Wir schneiden sie mit der Fräse heraus, spülen nach und zeigen Ihnen die Kamerabilder. Neuere Entwässerungspläne für Stein enthalten den Baumbestand, das hilft beim Finden der Stelle.",
+          "factIds": ["f12"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Stein",
+      "seoTitle": "Hochdruckspülung Stein bei Nürnberg – Sand, Splitt & Laub",
+      "metaDescription": "Hochdruckspülung in Stein bei Nürnberg: Hofablauf oder Grundleitung voller Sand? 24 h erreichbar. Was Splitt, Laub und Zement anrichten.",
+      "intro": [
+        "Im Frühjahr liegt in Stein Splitt auf den Straßen, im Herbst Laub, und die Stadt rechnet bei der Straßenreinigung ausdrücklich mit beidem. Was davon in Hofabläufe und Regenrinnen gelangt, sammelt sich als Sand und Schlamm in der Grundleitung.",
+        "Mit der Hochdruckspülung lösen unsere Monteure Sand, Schlamm und Fettbeläge von der Rohrwand und spülen die Leitung wieder frei."
+      ],
+      "localServiceInfo": [
+        "Wir spülen in Stein Grundleitungen, Hof- und Kellerabläufe sowie Regenleitungen, in Loch und Gutzberg ebenso wie in Oberbüchlein oder im Hauptort. Nach der Spülung zeigt die Kamera, ob die Leitung wieder ihren vollen Querschnitt hat.",
+        "Erzählen Sie uns am Telefon, ob nach Regen Wasser im Hof stehen bleibt, ob Sie eine Zisterne mit Überlauf haben und wie alt die Leitung ungefähr ist. Den Überlauf einer Zisterne prüfen wir bei der Spülung mit."
+      ],
+      "sections": [
+        {
+          "heading": "Splitt im Frühjahr, Laub im Herbst: was Steiner Hofabläufe zusetzt",
+          "blocks": [
+            {
+              "p": "Die Stadt Stein kehrt ihre Straßen in Einsätzen über drei Tage, von Mittwoch bis Freitag. Am dritten Tag kommen die äußeren Ortsteile wie Loch, Gutzberg und Sichersdorf an die Reihe."
+            },
+            {
+              "p": "Bei starkem Regen, Splitt im Frühjahr oder Laub im Herbst kann es laut Stadt zu Verzögerungen kommen. Auf dem eigenen Grundstück landet dasselbe Material in Hofabläufen, Lichtschächten und Regenrinnen."
+            },
+            {
+              "p": "Auch Zisternen spielen in Stein eine Rolle: Das Merkblatt der Stadt zur Einreichung von Entwässerungsplänen verlangt, Zisternen samt Überlauf darzustellen. Ist die Zisterne voll, kann über den Überlauf feiner Sand in die Leitung gelangen."
+            },
+            {
+              "p": "Die Spüldüse zieht sich mit rückwärts gerichteten Strahlen durch die Leitung und schwemmt den Sand zum Schacht. So wird auch eine lange Strecke unter Hof und Einfahrt sauber, ohne dass gegraben werden muss."
+            }
+          ],
+          "factIds": ["f16", "f17"]
+        },
+        {
+          "heading": "Sand und Zement im Abwasser: was die Steiner Satzung dazu regelt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Stein verbietet feste Stoffe, die zu Ablagerungen oder Verstopfungen führen können, und nennt ausdrücklich Schutt, Sand, Kies und Zement. Das betrifft vor allem Baustellen, Renovierungen und das Auswaschen von Werkzeug am Bodenablauf."
+            },
+            {
+              "p": "Nach einem Umbau stecken in Grundleitungen nicht selten ausgehärtete Mörtelreste, Fliesenkleber oder Sandnester. Sie verengen den Querschnitt, bis auch Wasser aus Dusche und Waschmaschine nur noch langsam abläuft."
+            },
+            {
+              "h3": "Wann Wasserstrahl, wann Fräse"
+            },
+            {
+              "p": "Lose Ablagerungen wie Sand und Schlamm löst der Wasserstrahl. Ausgehärteter Zement haftet fest an der Rohrwand, dafür setzen wir die Fräse ein und spülen anschließend nach."
+            },
+            {
+              "p": "Im Wasserschutzgebiet „Neuwerk“ an den Tiefbrunnen der Stadtwerke sind Bodeneingriffe auf die quartären Kiese und Sande beschränkt. Eine verschmutzte Leitung lässt sich dort von innen spülen, ohne in den Boden einzugreifen."
+            }
+          ],
+          "factIds": ["f18", "f19"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir sind ins neue Viertel zwischen Blumenstraße und Lilienstraße gezogen – braucht eine so junge Leitung schon eine Spülung?",
+          "a": "Regelmäßig meist nicht. Das Viertel ist erst 2024 und 2025 entstanden, und in den ersten Jahren gelangen leicht Sand, Mörtel und Reste von Außenarbeiten in Hof- und Regenabläufe. Läuft ein Ablauf langsam, spülen wir die Leitung und prüfen mit der Kamera, ob Baureste darin liegen.",
+          "factIds": ["f20"]
+        },
+        {
+          "q": "Reicht es, wenn die Steiner Kehrmaschine die Straße sauber macht, oder muss ich meinen Hofablauf selbst reinigen?",
+          "a": "Die Stadt kehrt die öffentlichen Straßen, um die Abläufe auf Ihrem Grundstück kümmern Sie sich selbst. Nehmen Sie den Schlammeimer im Hofablauf regelmäßig heraus und leeren Sie ihn. Steht danach trotzdem Wasser, spülen wir die anschließende Leitung frei.",
+          "factIds": ["f16"]
+        },
+        {
+          "q": "Darf ich nach dem Fliesenlegen in Stein den Eimer mit Fugenmörtel im Bodenablauf ausspülen?",
+          "a": "Bitte nicht. Die Steiner Entwässerungssatzung zählt Zement ausdrücklich zu den Stoffen, die nicht ins Abwasser gehören, denn er härtet im Rohr aus. Lassen Sie Reste im Eimer antrocknen und entsorgen Sie sie fest. Ist schon etwas hineingelaufen, entfernen wir es mit Spülung und Fräse.",
+          "factIds": ["f18"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Stein",
+      "seoTitle": "Kanalinspektion Stein bei Nürnberg – Kamera & Lageplan",
+      "metaDescription": "Kanalinspektion in Stein bei Nürnberg: 25-Jahres-Prüfung steht an? 24 h erreichbar. Mit den Fristen im Wasserschutzgebiet Neuwerk.",
+      "intro": [
+        "Grundstückseigentümer in Stein müssen ihre Abwasseranlagen in regelmäßigen Abständen prüfen lassen, grundsätzlich alle 25 Jahre; daran hat die Stadt im Amtsblatt vom 20. November 2025 erinnert. Das passende Prüfprotokoll stellt sie auf ihrer Website bereit.",
+        "Unsere Monteure fahren die Leitungen mit der Kamera ab, dokumentieren den Zustand und halten fest, welche Strecken untersucht wurden, damit der Plan zum Protokoll passt."
+      ],
+      "localServiceInfo": [
+        "Wir untersuchen in Stein Grund- und Anschlussleitungen mit der Kamera, vor der wiederkehrenden Prüfung, nach einem Rohrschaden oder vor einem Hauskauf, in Deutenbach ebenso wie in Oberweihersbuch oder Eckershof. Sie erhalten Aufnahmen und einen schriftlichen Befund.",
+        "Sagen Sie uns beim Anruf, ob die Stadt eine Prüfung angefordert hat, ob Ihr Grundstück im Wasserschutzgebiet liegt und wo sich der Kontrollschacht befindet. Haben Sie das städtische Formular schon, halten Sie es bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Prüfprotokoll der Stadt Stein: Kamerabefahrung oder Prüfung nach DIN EN 1610",
+          "blocks": [
+            {
+              "p": "Im Formular der Stadt für die wiederkehrende Prüfung wird angekreuzt, wie die Dichtheit nachgewiesen wurde: per Kamerabefahrung oder per Dichtheitsprüfung nach DIN EN 1610. Unterschreiben und stempeln muss eine Fachfirma, die nicht am Bau beteiligt war, und ein Plan der untersuchten Leitungen gehört dazu."
+            },
+            {
+              "p": "Die Satzung setzt eine Frist: Die Niederschrift über Untersuchung und Mängelbeseitigung geht innerhalb von vier Wochen unaufgefordert an die Stadt, mit einem Lageplan der untersuchten und instandgesetzten Leitungen."
+            },
+            {
+              "ul": [
+                "**Kamerafahrt:** Wir befahren die Leitungen vom Kontrollschacht oder vom Keller aus und zeichnen die Strecke auf.",
+                "**Lageplan:** Wir halten fest, welche Abschnitte untersucht wurden.",
+                "**Befund:** Risse, Wurzeln oder versetzte Muffen benennen wir mit ihrer Position, damit eine Sanierung gezielt geplant werden kann."
+              ]
+            },
+            {
+              "p": "Ob die Stadt Stein unsere Unterschrift auf dem Formular anerkennt, klären wir vor dem Auftrag mit Ihnen."
+            }
+          ],
+          "factIds": ["f21", "f22"]
+        },
+        {
+          "heading": "Wasserschutzgebiet Neuwerk: kürzere Prüffristen für Steiner Grundstücke",
+          "blocks": [
+            {
+              "p": "Zum Schutz der Tiefbrunnen 4 und 6 der Stadtwerke Stein gilt seit dem 15. April 2011 die Verordnung über das Wasserschutzgebiet „Neuwerk“. Es liegt in der Gemarkung Stein und in der Nürnberger Gemarkung Eibach."
+            },
+            {
+              "p": "Für Grundstücke in Wasserschutzgebieten gehen die Festlegungen der Schutzgebietsverordnung der Steiner Entwässerungssatzung vor. Enthält die Verordnung keine Prüfregel, schreibt die Satzung eine Sichtprüfung alle fünf Jahre und eine Druckprobe oder ein gleichwertiges Verfahren alle zehn Jahre vor."
+            },
+            {
+              "p": "Die Verordnung für Neuwerk nennt für Abwasserleitungen dieselben Abstände. Das ist deutlich häufiger als der Grundsatz von 25 Jahren."
+            },
+            {
+              "p": "Liegt Ihr Haus in diesem Gebiet, übernehmen wir die Kamerafahrt für die Sichtprüfung und dokumentieren den Zustand. Den Nachweis per Druckprobe besprechen wir vor dem Auftrag gesondert mit Ihnen. Legen Sie frühere Prüfberichte bereit, dann vergleichen wir den Zustand mit der letzten Befahrung."
+            }
+          ],
+          "factIds": ["f23", "f24", "f25"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die Stadt Stein hat eine Kamerabefahrung meiner Grundleitung angeordnet – darf sie das überhaupt?",
+          "a": "Ja. Besteht ein begründeter Verdacht auf schadhafte Anschlusskanäle oder Grundleitungen, kann die Stadt nach ihrer Entwässerungssatzung anordnen, dass der Eigentümer die Leitung mit der Kamera befahren lässt. Wir übernehmen die Befahrung und übergeben Ihnen Aufnahmen und Befund für Ihre Antwort an die Stadt.",
+          "factIds": ["f26"]
+        },
+        {
+          "q": "Im Steiner Amtsblatt stand etwas von 25 Jahren – wo finde ich das Formular für die Prüfung?",
+          "a": "Die Stadt hat im Amtsblatt Nr. 19 vom 20. November 2025 auf die Prüfpflicht nach § 12 der Entwässerungssatzung hingewiesen. Das Prüfprotokoll steht auf ihrer Website unter Rathaus und Bürgerservice bei den Formularen. Beim Termin erklären wir Ihnen, welche Angaben die prüfende Firma einträgt.",
+          "factIds": ["f27"]
+        },
+        {
+          "q": "Wir bauen in Bertelsdorf neu – welche Dichtheitsprüfung verlangt die Stadt Stein?",
+          "a": "Für Neu- und Umbauten hat die Stadt eine eigene Niederschrift: Prüfung nach DIN EN 1610 mit Wasser oder Luft oder Sichtprüfung mit der TV-Kamera, gestempelt von einer Fachfirma, die nicht am Bau beteiligt war. Die Kamerafahrt übernehmen wir; ob unser Stempel dafür genügt, klären wir vorher mit Ihnen.",
+          "factIds": ["f28"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Stein",
+      "seoTitle": "Rohrsanierung Stein bei Nürnberg – Kanalsanierung im Altbau",
+      "metaDescription": "Rohrsanierung in Stein bei Nürnberg: Abwasserrohr undicht oder eingebrochen? 24 h erreichbar. Was bei Denkmälern in der Wassergasse gilt.",
+      "intro": [
+        "Wer in Stein einen Grundstücksanschluss erneuert, braucht dafür nach den Regeln der Stadt eine Fachfirma, und den Anstich an den öffentlichen Kanal überwacht ein Beauftragter der Stadt. Das gilt für den Neubau auf altem Grund ebenso wie für die Reparatur eines eingebrochenen Rohrs.",
+        "Wir sanieren private Leitungen mit Schlauchliner oder Kurzliner von innen oder verlegen sie neu; unser Betrieb ist in der Handwerksrolle eingetragen."
+      ],
+      "localServiceInfo": [
+        "Wir erneuern in Stein Grundleitungen, Hausanschlüsse und Abwasserrohre im Gebäude, im Altbau an der Wassergasse ebenso wie in Häusern in Gutzberg oder Unterbüchlein. Vor jeder Sanierung steht eine Kamerafahrt, damit Länge und Lage des Schadens feststehen.",
+        "Nennen Sie uns am Telefon das Baujahr des Hauses, ob es unter Denkmalschutz steht und ob ein Entwässerungsplan oder eine Kanalauskunft der Stadt vorliegt. Gibt es bereits Kamerabilder, erwähnen Sie das gleich."
+      ],
+      "sections": [
+        {
+          "heading": "50 Baudenkmäler in Stein: wann ein neues Abwasserrohr eine Erlaubnis braucht",
+          "blocks": [
+            {
+              "p": "Die Denkmalliste des Landesamts für Denkmalpflege führt für die Stadt Stein 50 Baudenkmäler (Stand 17.11.2026). Dazu zählt etwa das Haus Obere Wassergasse 6, zum Fluss hin dreigeschossig, mit Sockelgeschoss aus Sandsteinquadern und Fachwerk, im Kern aus dem 18. Jahrhundert."
+            },
+            {
+              "p": "Wer ein Baudenkmal verändern will, braucht nach dem Bayerischen Denkmalschutzgesetz eine Erlaubnis. Erlaubnisfrei sind nach Art. 6 Küchen- und Baderneuerungen, solange keine historischen Bauelemente verloren gehen, der Grundriss bleibt und nicht erheblich in Mauerwerk und Boden eingegriffen wird."
+            },
+            {
+              "p": "Für eine neue Abwasserleitung im Denkmal heißt das: Ein Liner wird von innen eingezogen und kommt ohne Aufgraben aus. Muss dagegen der Kellerboden für eine neue Grundleitung geöffnet werden, klären Sie vorher mit der Denkmalbehörde, ob eine Erlaubnis nötig ist."
+            },
+            {
+              "p": "Unsere Kamerabilder helfen bei dieser Abstimmung, weil sie Lage und Länge des Schadens genau zeigen."
+            }
+          ],
+          "factIds": ["f29", "f30"]
+        },
+        {
+          "heading": "Neubau auf altem Steiner Grundstück: der vorhandene Hausanschluss bleibt",
+          "blocks": [
+            {
+              "p": "Ein Merkblatt der Stadt Stein zur Entwässerung legt fest: Gibt es aus einer früheren Bebauung schon einen Grundstücksanschluss, muss er wiederverwendet werden. Wer abreißt und neu baut, schließt also in der Regel an das alte Rohr an."
+            },
+            {
+              "p": "Deshalb lohnt es sich, diesen Anschluss vor dem Neubau mit der Kamera anzusehen. Ist er rissig oder von Wurzeln durchwachsen, sanieren wir ihn mit einem Liner oder erneuern ihn."
+            },
+            {
+              "h3": "Was die Stadt bei Arbeiten am Anschluss verlangt"
+            },
+            {
+              "ul": [
+                "**Anzeige:** Den Beginn der Bauarbeiten meldet der Eigentümer der Stadt mindestens drei Tage vorher schriftlich.",
+                "**Straße:** Für eine Aufgrabung auf öffentlicher Verkehrsfläche ist eine verkehrsrechtliche Anordnung zu beantragen.",
+                "**Kanalhöhen:** Die Höhen aus der Kanalauskunft der Stadt sind vor Ort auf ihre Richtigkeit zu prüfen."
+              ]
+            },
+            {
+              "p": "Diese Schritte stimmen wir mit Ihnen ab, bevor die Baugrube geöffnet wird."
+            }
+          ],
+          "factIds": ["f31", "f32", "f33", "f54"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir legen in Loch eine alte Grundleitung still – was verlangt die Stadt Stein dafür?",
+          "a": "Alte, nicht mehr genutzte Leitungen werden nach der Steiner Entwässerungssatzung abgetrennt und luft- und wasserdicht verschlossen. Gehört ein Grundstücksanschluss dazu, wird er zusätzlich zum Kanal hin verpresst, und die Stadt erhält innerhalb einer Woche eine Niederschrift mit Lageplan. Den neuen Leitungsverlauf planen wir mit Ihnen.",
+          "factIds": ["f34"]
+        },
+        {
+          "q": "Steht das Grundwasser in Stein so hoch, dass eine neue Grundleitung im Wasser liegt?",
+          "a": "Das hängt vom Grundstück ab. Für den Campus im Frauenwerk-Areal hat das Wasserwirtschaftsamt Nürnberg 2025 empfohlen, vor Baubeginn zu erkunden, wie hoch das Grundwasser ansteht. Ein Liner wird von innen eingezogen und braucht keine Baugrube; bei einer Neuverlegung klären wir den Grundwasserstand vor dem Aufgraben.",
+          "factIds": ["f35"]
+        },
+        {
+          "q": "Unser Garten in Deutenbach ist frisch angelegt – lässt sich die Grundleitung ohne Bagger sanieren?",
+          "a": "Oft ja. Ist das alte Rohr noch tragfähig, ziehen wir einen Schlauchliner vom Schacht oder Keller aus ein; bei einzelnen Schadstellen genügt ein Kurzliner. Ob das geht, zeigt die Kamerafahrt vorher. Nur eingebrochene Abschnitte müssen offen neu verlegt werden.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Stein",
+      "seoTitle": "WC-Verstopfung Stein bei Nürnberg – Hochhaus & Hebeanlage",
+      "metaDescription": "WC-Verstopfung in Stein bei Nürnberg: Toilette verstopft oder gluckert? 24 h erreichbar. Hilfe auch für die Hochhäuser am Goethering.",
+      "intro": [
+        "Deutenbach, der einwohnerstärkste Stadtteil von Stein, ist von der Hochhaussiedlung rund um den Goethering aus den späten 1960er Jahren geprägt. In solchen Häusern hängen viele Toiletten an einer gemeinsamen Fallleitung, und eine Verstopfung betrifft rasch auch die Nachbarn.",
+        "Unsere Monteure lösen den Pfropfen mit der WC-Spirale, meist ohne die Toilette abzubauen, und prüfen bei Bedarf die anschließende Leitung."
+      ],
+      "localServiceInfo": [
+        "Wir beheben WC-Verstopfungen in ganz Stein, in Wohnungen am Goethering ebenso wie in Einfamilienhäusern in Oberweihersbuch oder Loch. Sitzt die Ursache tiefer, reinigen wir die Fall- oder Grundleitung gleich mit.",
+        "Sagen Sie uns am Telefon, ob nur Ihre Toilette betroffen ist oder auch Nachbarn Probleme haben, ob das WC im Keller liegt und ob eine Hebeanlage eingebaut ist. Spülen Sie bis dahin bitte nicht mehr nach."
+      ],
+      "sections": [
+        {
+          "heading": "Feuchttücher, Binden, Textilien: was laut Steiner Satzung nicht ins WC gehört",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Stein schließt feste Stoffe aus, die Leitungen verstopfen können, und nennt dabei ausdrücklich Papierabfälle, Textilien sowie Verbands- und Hygienematerial."
+            },
+            {
+              "p": "Im Alltag betrifft das vor allem:"
+            },
+            {
+              "ul": [
+                "**Feuchttücher:** Sie sehen aus wie Toilettenpapier, zerfallen im Wasser aber kaum und verfilzen im Rohr.",
+                "**Hygieneartikel:** Binden, Tampons, Wattestäbchen und Pflaster gehören in den Restmüll.",
+                "**Küchenpapier und Taschentücher:** Sie sind reißfester als Toilettenpapier und bleiben in Bögen hängen."
+              ]
+            },
+            {
+              "p": "In einem Hochhaus wie am Goethering sammeln sich solche Stoffe dort, wo die Anschlussleitung der Wohnung in die gemeinsame Fallleitung mündet. Wir öffnen die Stelle mit der Spirale und ziehen das Material heraus, statt es weiterzuschieben."
+            },
+            {
+              "p": "Wiederholt sich die Verstopfung, schauen wir mit der Kamera nach, ob ein Versatz oder eine Ablagerung im Rohr die Tücher festhält."
+            }
+          ],
+          "factIds": ["f37", "f36"]
+        },
+        {
+          "heading": "Toilette im Steiner Untergeschoss: Hebeanlage und Gefälle zum Kanal",
+          "blocks": [
+            {
+              "p": "Fehlt zum Kanal ein ausreichendes Gefälle, kann die Stadt Stein nach ihrer Entwässerungssatzung den Einbau und Betrieb einer Hebeanlage verlangen. Die Anlage zählt dann zur Grundstücksentwässerung und liegt in der Verantwortung des Eigentümers."
+            },
+            {
+              "p": "Bei einem WC mit Hebeanlage sitzt der Pfropfen häufig in der Zulaufleitung zwischen Toilette und Anlage. Gluckert es, läuft das WC langsam ab oder springt die Pumpe ungewöhnlich oft an, sind das typische Hinweise."
+            },
+            {
+              "p": "Wir reinigen die Leitung vom WC bis zur Anlage und, falls nötig, die Druckleitung zum Kanal. Danach spülen wir gemeinsam mit Ihnen mehrmals, um zu sehen, ob alles wieder normal abläuft."
+            },
+            {
+              "p": "Rückstau aus dem Kanal ist ein eigenes Thema: Bei starkem Regen kann Abwasser im Keller hochdrücken, auch wenn das WC selbst frei ist."
+            }
+          ],
+          "factIds": ["f38"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Im Hochhaus am Goethering kommt bei mir Wasser aus der Toilette, obwohl ich gar nicht gespült habe – woran liegt das?",
+          "a": "Dann sitzt die Verstopfung wahrscheinlich in der gemeinsamen Fallleitung unterhalb Ihrer Wohnung, und das Wasser von oben staut sich bei Ihnen zurück. Informieren Sie die Hausverwaltung und rufen Sie uns an; wir reinigen die Fallleitung vom tiefsten erreichbaren Punkt aus.",
+          "factIds": ["f36"]
+        },
+        {
+          "q": "Unser Gäste-WC in Bertelsdorf liegt im Keller und pumpt das Wasser nach oben – darf da normales Toilettenpapier hinein?",
+          "a": "Ja, Toilettenpapier verträgt eine Hebeanlage für Toiletten. Feuchttücher, Küchenpapier und Hygieneartikel dagegen wickeln sich um bewegliche Teile oder setzen den Zulauf zu. Ist es schon passiert, reinigen wir die Zulaufleitung und prüfen, ob das Wasser wieder frei abläuft.",
+          "factIds": ["f38"]
+        },
+        {
+          "q": "Wir wohnen in Unterbüchlein – setzt sich bei uns auch so viel Kalk und Urinstein im WC ab?",
+          "a": "Auch Unterbüchlein hat hartes Wasser, es kommt dort vom Wasserzweckverband Großweismannsdorf mit 15,4 °dH laut Analyse 2026. Kalk und Urinstein verengen über die Jahre den Abgang der Toilette, sodass Papier leichter hängen bleibt. Wir entfernen die Beläge im Rohr mechanisch.",
+          "factIds": ["f39", "f40"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Stein",
+      "seoTitle": "Rohrwartung Stein bei Nürnberg – Gastronomie & Gewerbe",
+      "metaDescription": "Rohrwartung in Stein bei Nürnberg: Küchenleitung im Lokal setzt sich zu? 24 h erreichbar. Planbare Reinigung für Gasthöfe und Gewerbegebiete.",
+      "intro": [
+        "Seit 1968 gibt es in Unterweihersbuch ein Gewerbegebiet, seit 1980 auch in Oberweihersbuch, und im Ortskern von Stein kochen Gasthöfe und Restaurants täglich für ihre Gäste. Wo viel gespült wird, setzen sich Fett, Speisereste und Kalk in den Leitungen ab.",
+        "Mit einer Reinigung nach festem Plan halten wir diese Leitungen frei, damit Störungen seltener mitten im Betrieb auftreten."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen in Stein regelmäßig die Abwasserleitungen von Gaststätten, Bäckereien, Werkstätten und Wohnanlagen, im Ortskern ebenso wie in den Gewerbegebieten von Unter- und Oberweihersbuch oder in Deutenbach.",
+        "Sagen Sie uns, welche Leitungen betroffen sind, wie oft es bisher Störungen gab und wann der Betrieb ruht. Den Termin legen wir dann so, dass Küche oder Werkstatt möglichst wenig gestört werden."
+      ],
+      "sections": [
+        {
+          "heading": "Gastronomie im Steiner Ortskern und im Forum: Fettabscheider nach Satzung",
+          "blocks": [
+            {
+              "p": "Das Stadtentwicklungskonzept der Stadt Stein von 2020 zählt im untersuchten Kerngebiet acht Gasthöfe, mehrere griechische, italienische und asiatische Restaurants, einen Biergarten und eine Espressobar. Dazu kommt das Forum Stein mit acht Food- und Gastronomiebereichen."
+            },
+            {
+              "p": "Kann Fett mit dem Abwasser abgeschwemmt werden, verlangt die Steiner Entwässerungssatzung einen Fettabscheider. Die Stadt kann den Nachweis über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen."
+            },
+            {
+              "p": "Entleerung und Entsorgung des Abscheiders übernimmt ein Entsorgungsbetrieb. Wir kümmern uns um die Leitungen davor und danach und spülen in festen Abständen die Zuläufe von Spülküche und Bodenabläufen sowie die Leitung vom Abscheider zum Kanal. Bei vielen Gästen, etwa im Biergartensommer, legen wir die Abstände enger."
+            },
+            {
+              "p": "Jeden Einsatz halten wir mit Datum und Befund fest. So haben Sie für Rückfragen eine Übersicht über die Reinigung Ihrer Leitungen."
+            }
+          ],
+          "factIds": ["f41", "f42", "f43"]
+        },
+        {
+          "heading": "Gewerbegebiete in Unter- und Oberweihersbuch: Leitungen von Werkstatt, Lager und Büro",
+          "blocks": [
+            {
+              "p": "Laut Stadtentwicklungskonzept wurde 1968 in Unterweihersbuch das erste Steiner Gewerbegebiet ausgewiesen, 1980 folgte Oberweihersbuch. Gebäude aus der Anfangszeit haben Leitungen, die seit Jahrzehnten Abwasser aus Sozialräumen, Werkstätten und Waschplätzen führen."
+            },
+            {
+              "p": "Für gewerbliches oder industrielles Abwasser verlangt die Entwässerungssatzung eine Genehmigung der Stadt; im Antrag sind Menge und Art des Abwassers anzugeben. Ändert sich die Nutzung einer Halle, lohnt ein Blick auf diese Regel, bevor neue Abläufe angeschlossen werden."
+            },
+            {
+              "p": "Für Betriebe und Hausverwaltungen stellen wir einen Wartungsplan auf:"
+            },
+            {
+              "ul": [
+                "**Bestandsaufnahme:** Kamerafahrt durch Grund- und Sammelleitungen, damit Engstellen bekannt sind.",
+                "**Intervalle:** feste Termine je nach Nutzung, etwa für Kantinenküche, Waschplatz oder Sanitärbereich.",
+                "**Dokumentation:** Datum, gereinigte Strecke und Befund für Ihre Unterlagen."
+              ]
+            },
+            {
+              "p": "So bleiben Rinnen und Abläufe in Werkstatt und Lager frei, und eine verstopfte Leitung legt den Betrieb seltener still. Nach jedem Termin erhalten Sie den Befund schriftlich."
+            }
+          ],
+          "factIds": ["f44", "f45"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Mehrere Häuser in unserer Steiner Straße hängen an einem gemeinsamen Sammelkanal – wer lässt den prüfen und reinigen?",
+          "a": "Für private Sammelkanäle hat die Stadt Stein ein eigenes Protokoll: Der gesamte Sammelkanal wird überprüft, und die Eigentümer der angeschlossenen Grundstücke unterschreiben. Sprechen Sie sich mit den Nachbarn ab; wir reinigen und befahren die gemeinsame Leitung auf Wunsch in einem Termin.",
+          "factIds": ["f46"]
+        },
+        {
+          "q": "Die Stadt Stein will von unserem Restaurant einen Nachweis zum Fettabscheider – was davon können Sie übernehmen?",
+          "a": "Die Entleerung des Abscheiders und den Beleg dafür übernimmt der Entsorgungsbetrieb. Wir reinigen in festen Abständen die Zuläufe aus Küche und Spülbereich und die Leitung zum Kanal und dokumentieren jeden Termin, sodass Sie diesen Teil der Anlage gegenüber der Stadt belegen können.",
+          "factIds": ["f43"]
+        },
+        {
+          "q": "Unser Café im Steiner Ortskern hat ständig Kalk in der Ablaufleitung der Spülmaschine – gehört das in den Wartungsplan?",
+          "a": "Ja. Das Wasser der Stadtwerke Stein ist mit rund 17 °dH hart, und ohne vorgeschaltete Enthärtung lagert sich beim heißen Spülen viel Kalk ab. Wir nehmen die Ablaufleitungen der Spülmaschine in den Plan auf und entfernen Beläge, bevor sie das Rohr verengen.",
+          "factIds": ["f3"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Stein",
+      "seoTitle": "Rohrreinigung Notdienst Stein bei Nürnberg – Keller & Rückstau",
+      "metaDescription": "Rohrreinigung Notdienst in Stein bei Nürnberg: Abwasser steht nachts im Haus? 24 h erreichbar. Hinweise zu Rednitz-Hochwasser und Rückstau.",
+      "intro": [
+        "Drückt in Stein nachts Abwasser aus dem Bodenablauf oder läuft die Toilette über, ist die Stadt für den öffentlichen Kanal zuständig, für die Leitung im Haus aber der Eigentümer. Unser Telefon ist rund um die Uhr besetzt.",
+        "Unsere Monteure suchen die Ursache, öffnen die Leitung mit Spirale oder Hochdruck und sagen Ihnen, ob Sie die Stadt informieren müssen."
+      ],
+      "localServiceInfo": [
+        "Wir nehmen Notfälle aus ganz Stein an, aus dem Hauptort an der Rednitz ebenso wie aus Bertelsdorf, Deutenbach oder Sichersdorf. Ein eigener Monteur kommt zu Ihnen und kümmert sich um Rückstau im Keller, ein übergelaufenes WC oder eine blockierte Grundleitung.",
+        "Nennen Sie am Telefon Ihre Adresse, was überläuft, ob Wasser schon in Wohnräume gelangt ist und ob Strom in der Nähe liegt. Schalten Sie betroffene Stromkreise im Keller ab, wenn Sie gefahrlos an den Sicherungskasten kommen."
+      ],
+      "sections": [
+        {
+          "heading": "Rückstau aus dem Steiner Kanal: was die Satzung zur Haftung sagt",
+          "blocks": [
+            {
+              "p": "Nach der Entwässerungssatzung haftet die Stadt Stein nicht für Schäden aus Betriebsstörungen, die sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung nicht vermeiden lassen. Ausdrücklich genannt sind Schäden durch Rückstau."
+            },
+            {
+              "p": "Gegen Rückstau aus dem Kanal muss sich jedes Haus also selbst schützen. Steht das Wasser schon im Keller, geht es zuerst darum, den Abfluss wieder frei zu bekommen und den Schaden zu begrenzen."
+            },
+            {
+              "h3": "Was im Notfall zuerst zählt"
+            },
+            {
+              "ul": [
+                "**Wasser stoppen:** keine Spülung, keine Waschmaschine und kein Geschirrspüler, solange der Abfluss steht.",
+                "**Ursache eingrenzen:** Kommt das Wasser bei trockenem Wetter, liegt die Verstopfung meist in der eigenen Leitung; bei Starkregen kann der Kanal zurückdrücken.",
+                "**Fotos machen:** Halten Sie Wasserstand und Schäden für die Versicherung fest, bevor aufgeräumt wird."
+              ]
+            },
+            {
+              "p": "Unsere Monteure öffnen die Grundleitung und zeigen Ihnen mit der Kamera, wo die Ursache saß."
+            }
+          ],
+          "factIds": ["f47"]
+        },
+        {
+          "heading": "Häuser nahe der Rednitz: Hochwasser und Starkregen in Stein",
+          "blocks": [
+            {
+              "p": "Für den Bildungs- und Kulturcampus im Frauenwerk-Areal an der Deutenbacher Straße hat das Wasserwirtschaftsamt Nürnberg 2025 festgehalten, dass die Bauflächen an das amtlich festgesetzte Überschwemmungsgebiet der Rednitz grenzen. Es weist außerdem darauf hin, dass es auch größere Hochwasser geben kann."
+            },
+            {
+              "p": "Wegen zunehmender Starkniederschläge empfiehlt das Amt dort, Kellerschächte, Hauseingänge und Tiefgaragenzufahrten etwas erhöht anzulegen und Keller als dichte Wannen auszubilden. Das betrifft einen Neubau, zeigt aber, worauf auch ältere Häuser in Flussnähe achten sollten."
+            },
+            {
+              "p": "Steht nach Starkregen Wasser im Keller und besteht Gefahr für Menschen, ist die Feuerwehr unter 112 der erste Anruf. Ist die Lage sicher und läuft das Wasser nicht ab, reinigen wir Bodenablauf und Grundleitung, damit der Keller wieder entwässern kann. Schlamm und Sand, die das Hochwasser in die Leitung getragen hat, spülen wir anschließend heraus."
+            }
+          ],
+          "factIds": ["f48", "f49", "f50", "f51"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Muss ich der Stadt Stein Bescheid geben, wenn nachts unser Hausanschluss kaputtgeht?",
+          "a": "Ja. Die Steiner Entwässerungssatzung verlangt, Störungen und Schäden an Grundstücksanschlüssen und Entwässerungsanlagen unverzüglich der Stadt anzuzeigen. Müssen wegen Gefahr im Verzug sofort Arbeiten beginnen, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen. Wir dokumentieren den Schaden, damit Sie die Meldung belegen können.",
+          "factIds": ["f53", "f52"]
+        },
+        {
+          "q": "Wann ist das Steiner Rathaus erreichbar, wenn ich wegen eines Schadens am Kanal anrufen will?",
+          "a": "Die Stadt Stein erreichen Sie unter 0911 6801-0; geöffnet ist montags bis freitags von 8 bis 12 Uhr, montags zusätzlich von 14 bis 18 Uhr. Für die Leitung im Haus nehmen wir Ihren Anruf rund um die Uhr an, auch nachts und am Wochenende.",
+          "factIds": ["f51"]
+        },
+        {
+          "q": "Wir wohnen nahe der Rednitz im Steiner Hauptort – was tun, wenn bei Hochwasser der Kellerablauf hochkommt?",
+          "a": "Kommt Wasser aus dem Bodenablauf, weil der Kanal bei Hochwasser oder Starkregen voll ist, bringt Abpumpen wenig, solange der Pegel hoch bleibt. Verschließen Sie den Ablauf, wenn das gefahrlos geht, und rufen Sie uns an; sobald das Wasser fällt, reinigen wir die Leitung von Schlamm.",
+          "factIds": ["f48"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Wasserschutzgebiet „Neuwerk“: Text aus dem Abdruck im Nürnberger Stadtrecht (mit Nachtrag 2015). Aktuelle Fassung, genaue Abgrenzung und Schutzzone beim Landratsamt Fürth prüfen; die Prüffristen der Nr. 3.7 gelten je nach Zone.",
+    "Prüfprotokolle der Stadt Stein verlangen den Stempel einer „nicht am Bau beteiligten Fachfirma“ (bei Neubauten nach § 11 Abs. 3 EWS „fachlich geeigneter Unternehmer“). Ob die Stadt unsere Unterschrift anerkennt, ist offen; die Seiten versprechen sie nicht. Inhaber klären lassen.",
+    "Entwässerungssatzung: verwendet ist die Fassung vom 03.12.2013 (in Kraft 01.01.2014, Datei Entwaesserungssatzung_2014.pdf). Prüfen, ob es eine neuere Fassung oder weitere Änderungssatzungen gibt.",
+    "ISEK-Zahlen zur Gastronomie stammen aus dem Bericht vom 30.06.2020 (Untersuchungsgebiet Hauptort) und können sich geändert haben. Das Eröffnungsjahr des Forum Stein steht im ISEK uneinheitlich (2014/2015); die Seite nennt kein Jahr.",
+    "Überschwemmungsgebiet: Die Aussage des WWA bezieht sich nur auf den Bebauungsplan Nr. 54 (Frauenwerk-Areal). Für einzelne Adressen gilt die amtliche Karte.",
+    "Denkmalschutz: Die zuständige Untere Denkmalschutzbehörde ist nicht genannt (keine Quelle geprüft).",
+    "Wasserhärte Stadtwerke: „ca. 17° dH“ ohne Datum auf der Website; bei der jährlichen Prüfung mit dem aktuellen Analysewert abgleichen.",
+    "Amtsblatt 19/2025 (PDF): Die Textextraktion verliert Ligaturen (z. B. „überprü “). Das Zitat vermeidet diese Wörter, sollte aber beim Quellencheck manuell bestätigt werden.",
+    "VO „Neuwerk“ Nr. 3.7 steht in einer Tabelle; das Zitat ist der zusammenhängende Text der rechten Spalte in der einfachen pdftotext-Ausgabe."
+  ]
+}

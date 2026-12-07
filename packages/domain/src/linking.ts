@@ -1,7 +1,7 @@
 import { distanceKm, groupCitiesByRegion, selectNearbyCities } from './geography'
-import type { BlogPost, City, CityLandingPage, Region, Service } from './model'
+import type { BlogPost, City, CityLandingPage, CityServicePage, Region, Service } from './model'
 import { normalizePath, paths } from './routing'
-import type { SiteModel } from './site'
+import type { PublishedCityServicePage, SiteModel } from './site'
 
 /**
  * Internal linking. Every function returns only links whose target exists in
@@ -51,15 +51,56 @@ export interface ServiceCardText {
 
 /**
  * Service cards name the place in the heading, but the heading is only a link where it
- * describes the target. On a town page the service pages are not about that town, so the
- * link says "Kanalreinigung im Detail" and the place phrase stays with the town page.
+ * describes the target. On a town page the general service pages are not about that town, so
+ * the link says "Kanalreinigung im Detail" and the place phrase stays with the town page. Where
+ * the service has its own page for the town (`local`), the heading is that page's H1 and links to it.
  */
-export function serviceCardText(service: Service, place?: City): ServiceCardText {
+export function serviceCardText(service: Service, place?: City, local?: Pick<CityServicePage, 'h1'>): ServiceCardText {
+  if (place && local) return { heading: local.h1, headingIsLink: true, linkText: `${service.shortTitle} in ${place.name}` }
   return {
     heading: place ? `${service.shortTitle} in ${place.name}` : service.shortTitle,
     headingIsLink: !place || (place.isPrimary && service.shortTitle !== PLACE_KEYWORD),
     linkText: serviceDetailLabel(service),
   }
+}
+
+/** The page of a service for a place: Nürnberg → the general service page, a town → its own page. */
+function placeServiceLink(model: SiteModel, service: Service, place: City): InternalLink | undefined {
+  if (place.isPrimary) {
+    const href = model.serviceHref(service.id)
+    return href ? { href, label: serviceKeywordLabel(model, service) } : undefined
+  }
+  // generated pages only; in production that already means confirmed coverage (quality rule)
+  const local = model.cityServicePage(service.id, place.id)
+  if (!local) return undefined
+  return { href: paths.cityService(service.slug, place.slug), label: local.page.h1 }
+}
+
+/**
+ * The same service in up to `maxResults` nearby places (editorial neighbours of the town first),
+ * each labelled with the H1 of its page: „Kanalreinigung Erlangen“, „Kanalreinigung Nürnberg“.
+ */
+export function nearbyCityServiceLinks(model: SiteModel, entry: PublishedCityServicePage, maxResults = 6): NearbyCityLink[] {
+  const { city, service } = entry
+  const townPage = model.cityPages.find((p) => p.city.id === city.id)?.page
+  const editorialIds = townPage && townPage.nearbyCityIds.length > 0 ? townPage.nearbyCityIds : city.nearbyCityIds
+  return selectNearbyCities({
+    city,
+    editorialIds,
+    allCities: model.content.cities,
+    isEligible: (candidate) => Boolean(placeServiceLink(model, service, candidate)),
+    maxResults,
+  }).map(({ city: target, distanceKm }) => ({ ...(placeServiceLink(model, service, target) as InternalLink), city: target, distanceKm }))
+}
+
+/** The town page („Rohrreinigung Fürth“) and the other services of the town, in service order. */
+export function townServiceLinks(model: SiteModel, city: City, excludeServiceId?: string): InternalLink[] {
+  const town = model.cityHref(city.id)
+  const own = town && !city.isPrimary ? [{ href: town, label: cityLinkLabel(city) }] : []
+  const services = model.cityServicePages
+    .filter((e) => e.city.id === city.id && e.service.id !== excludeServiceId)
+    .map((e) => ({ href: paths.cityService(e.service.slug, city.slug), label: e.page.h1, description: e.service.summary }))
+  return [...own, ...services]
 }
 
 /** Cities that may be linked from a page: generated and (in production) confirmed as served. */
@@ -227,9 +268,13 @@ export function breadcrumbs(model: SiteModel, path: string, currentLabel?: strin
   const normalized = normalizePath(path)
   if (normalized === paths.home()) return []
   const crumbs: Breadcrumb[] = [{ label: 'Startseite', href: paths.home() }]
-  // town pages live at the root (/rohrreinigung-{town}/) but belong to the area directory
+  // town pages live at the root (/rohrreinigung-{town}/) but belong to the area directory;
+  // a service in a town (/kanalreinigung-fuerth/) belongs to its town page
   const areas = model.registry.get(paths.areas())
-  if (model.registry.get(normalized)?.kind === 'city' && areas) crumbs.push({ label: areas.label ?? areas.title, href: areas.path })
+  const current = model.registry.get(normalized)
+  const parent = current?.parentPath ? model.registry.get(current.parentPath) : undefined
+  if ((current?.kind === 'city' || parent?.kind === 'city') && areas) crumbs.push({ label: areas.label ?? areas.title, href: areas.path })
+  if (parent) crumbs.push({ label: parent.label ?? parent.title, href: parent.path })
   const segments = normalized.split('/').filter(Boolean)
   for (let i = 0; i < segments.length; i++) {
     const ancestor = `/${segments.slice(0, i + 1).join('/')}/`

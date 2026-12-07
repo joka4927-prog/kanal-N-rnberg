@@ -1,0 +1,990 @@
+{
+  "citySlug": "forchheim",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f10",
+      "claim": "Küchenrolle, Taschentücher und Feuchttücher führen laut Stadtwerken zu Verstopfungen und lahmgelegten Pumpwerken.",
+      "quote": "Essensreste, Küchenrolle, Taschentücher, abgelaufene Medikamente oder Feuchttücher […] Die Folgen sind: Verstopfungen, lahmgelegte Pumpwerke und Betriebsstörungen an unserer Kläranlage.",
+      "url": "https://www.stadtwerke-forchheim.de/unsere-leistungen/wasser/abwasser/",
+      "source": "Stadtwerke Forchheim: Abwasser",
+      "reused": true
+    },
+    {
+      "id": "f11",
+      "claim": "24-Stunden-Nummer der Stadtwerke für Abwasser: 09191 613-250.",
+      "quote": "24h-Notrufnummern Strom 09191 613-100 Erdgas 09191 613-200 Abwasser 09191 613-250",
+      "url": "https://www.stadtwerke-forchheim.de/service-kontakt/stoerungen-der-versorgung-unsere-notrufnummern/",
+      "source": "Stadtwerke Forchheim: Störungen der Versorgung",
+      "reused": true
+    },
+    {
+      "id": "f12",
+      "claim": "Das Forchheimer Trinkwasser ist praktisch ohne Aufbereitung trinkbar und wird nur desinfiziert; es hat rund 22 °dH und gilt als hart.",
+      "quote": "Es ist praktisch ohne Aufbereitung trinkbar und wird zur Sicherheit lediglich desinfiziert. […] Das Forchheimer Trinkwasser hat einen Härtegrad von ~22°dH und gehört damit in den Härtegrad hart.",
+      "url": "https://www.stadtwerke-forchheim.de/unsere-leistungen/wasser/trinkwasser/",
+      "source": "Stadtwerke Forchheim: Trinkwasser (Website, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Die Stadtwerke zählen verdorbene Speisen, Speisereste, Brat- und Frittierfett und Haare zu den Dingen, die nicht in die Toilette gehören.",
+      "quote": "Das gehört nicht in die Toilette: […] verdorbene Speisen und Speisereste, Brat- und Frittierfett […] Zigarettenkippen, Haare",
+      "url": "https://www.stadtwerke-forchheim.de/unsere-leistungen/wasser/abwasser/",
+      "source": "Stadtwerke Forchheim: Abwasser, Abschnitt „Die Toilette ist kein Abfalleimer!“ (Website, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Die Entwässerungssatzung verbietet feste Stoffe im Kanal, auch zerkleinert, darunter Küchenabfälle und flüssige Stoffe, die erhärten (§ 15 Abs. 2 Nr. 8 EWS).",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie […] Küchenabfälle, […] flüssige Stoffe, die erhärten",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 15 Abs. 2 Nr. 8",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Fehlt der Kontrollschacht, endet der Grundstücksanschluss an der Grenze zum öffentlichen Straßengrund (§ 3 Nr. 7 EWS).",
+      "quote": "Ist entgegen § 9 Abs. 3 Satz 1 EWS kein Kontrollschacht vorhanden, endet der Grundstücksanschluss an der Grenze privater Grundstücke zum öffentlichen Straßengrund.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 3 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Ohne Revisionsschacht an der Grundstücksgrenze kann der Anschlusskanal unter öffentlichem Grund nicht regelmäßig gereinigt und inspiziert werden; bei einer Verstopfung übernehmen die Stadtwerke dann keine Kosten.",
+      "quote": "Wird kein „Revisionsschacht“ an der Grundstücksgrenze vorgesehen, kann der Anschlusskanal auf öffentlichen Grund seitens der Stadt Forchheim nicht in regelmäßigen Abständen gereinigt und inspiziert werden. Im Schadensfall (z. B. bei einer Kanalverstopfung) erfolgt hier keine Kostenübernahme",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Bei Grenzbebauung oder wenig Platz dürfen Zusammenführung der Leitungen und Revisionsschacht auf öffentlichem Grund liegen.",
+      "quote": "Bei geringem Platzbedarf bzw. bei Grenzbebauung kann die Zusammenführung der Grundstücksentwässerungsleitungen sowie der erforderliche Revisionsschacht auch auf öffentlichen Grund platziert werden.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Das Altstadtensemble ist nahezu durchgehend geschlossen und grenzständig bebaut.",
+      "quote": "Der historisch gewachsene Bestand des Altstadtensembles weist nahezu durchgehend einen geschlossenen und grenzständigen Gebietscharakter auf.",
+      "url": "https://www.forchheim.de/fileadmin/Amtliche_Bekanntmachungen/2025/2025-09-12_Bekanntmachung_Krottental_21_Genehmigung_Balkon.pdf",
+      "source": "Stadt Forchheim: Bekanntmachung Baugenehmigung Krottental 21 (Bescheid vom 12.09.2025)",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser (§ 14 Abs. 1 EWS).",
+      "quote": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 14 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Die Kanalauskunft zeigt Mischwasserkanal bzw. Regen-/Schmutzwasserkanal; die Stadtwerke raten, den Plan vor Ort zu prüfen (Schacht- und Geländehöhen, Rohrmaterial und Durchmesser).",
+      "quote": "Es wird dringend angeraten, den erhaltenen Plan vor Ort detailliert zu überprüfen: […] Verlauf des Mischwasserkanals, Regenwasser-/Schmutzwasserkanal […] Schacht-/Geländehöhen […] Rohrmaterial/-durchmesser",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Im Baugebiet Breitweidig/Pfaffensee hängen die Grundstücke am Schmutzwasserkanal, nicht an einem Regenwasserkanal; Niederschlagswasser ist auf dem Grundstück zu bewirtschaften, für Regenwasser aus einem Gewerbegebiet ist ein Wasserrechtsverfahren nötig.",
+      "quote": "Die Grundstücke im Baugebiet Breitweidig/Pfaffensee sind an die öffentliche Schmutzwasserkanalisation, nicht an einen Regenwasserkanal angeschlossen. Auf den Grundstücken anfallendes Niederschlagwasser ist zu bewirtschaften. […] Für die Einleitung von Niederschlagswasser aus einem Gewerbegebiet ist ein Wasserrechtsverfahren",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Die Stadtwerke reinigen die Kanäle mit einem Hochdruckspülwagen, der Feststoffe in der Kanalsohle löst und absaugt.",
+      "quote": "Die Reinigung der Kanäle erfolgt mit einem Hochdruckspülwagen der neuesten Generation. Feststoffe in der Kanalsohle werden so effektiv gelöst und abgesaugt.",
+      "url": "https://www.stadtwerke-forchheim.de/unsere-leistungen/wasser/abwasser/",
+      "source": "Stadtwerke Forchheim: Abwasser (Website, abgerufen 07.12.2026, Text undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Die Satzung verbietet unter anderem Schutt, Asche, Sand, Kies, Faserstoffe und Zement im Kanal, auch zerkleinert (§ 15 Abs. 2 Nr. 8 EWS).",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 15 Abs. 2 Nr. 8",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Abwasser aus der Reinigung oder Sanierung von Gebäudeaußenflächen, Tiefgaragen und Parkhäusern darf nicht eingeleitet werden (§ 15 Abs. 2 Nr. 16 EWS).",
+      "quote": "Abwasser aus der Reinigung oder Sanierung von Gebäudeaußenflächen, Oberflächen von Tiefgaragen, Parkhäusern, Brücken oder anderer Verkehrsbauwerke.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 15 Abs. 2 Nr. 16",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Die Versickerungskarte der Stadtwerke (Stand 05.06.2026) hat eine Kategorie für gute Versickerung wegen Sanden und Kiesen im Untergrund.",
+      "quote": "Kategorie 1 Gute Versickerungsmöglichkeit aufgrund Geologie (Sande und Kiese). […] Stand: 05.06.2026",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Versickerungskarte_mit_Anlagen_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Anlage zur Versickerungskarte (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Grundwasser darf während eines Bauvorhabens nur auf Antrag befristet in die Kanalisation; mit Sedimenten verunreinigtes Grundwasser muss über Absetzbecken oder Sedimentationscontainer vorgereinigt werden.",
+      "quote": "Antrag zur befristeten Einleitung von Grundwasser in die öffentliche Kanalisation im Zuge eines Bauvorhabens […] Mit Sedimenten verunreinigtes Grundwasser ist über ein Absetzbecken/Sedimentationscontainer",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Antrag_voruebergehende_Einleitung_Grundwasser_in_die_oeffentliche_Kanalisation_im_Zuge_eines_Bauvorhabens_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Antrag zur befristeten Einleitung von Grundwasser (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Neue oder geänderte Anlagen sind vor dem Verdecken und vor der Inbetriebnahme von einem nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer zu prüfen und zu bestätigen (§ 11 Abs. 3 EWS).",
+      "quote": "vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen und das Ergebnis durch diesen bestätigen zu lassen",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 11 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Die Dichtigkeitsprüfung erfolgt nach DIN EN 1610 mit Luft oder Wasser; erst nach Abnahme und vorgelegter Prüfung darf die Anlage in Betrieb gehen.",
+      "quote": "Die Prüfung hat nach den Vorgaben der DIN EN 1610 zu erfolgen. Sie kann mit Luft oder Wasser ausgeführt werden. […] Erst nach Abnahme der Grundstücksentwässerungsanlage und vorgelegter Dichtigkeitsprüfung kann diese in Betrieb genommen werden.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Liegen die Prüfergebnisse vier Wochen nach Fertigstellung nicht vor, können die Stadtwerke eine Fachfirma mit der Prüfung der Grundleitungen beauftragen.",
+      "quote": "Falls die Ergebnisse der Dichtigkeitsprüfung spätesten 4 Wochen nach Fertigstellung der Grundstücksentwässerungsanlage nicht bei SWF KU eingegangen sind, können das SWF KU auf Kosten des Bauherrn eine Fachfirma mit der Prüfung der Grundleitungen beauftragen.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Das Trinkwasser stammt aus dem 500 Hektar großen Wasserschutzgebiet Zweng; neun Flachbrunnen fördern 1,6 bis 1,9 Mio. m³ im Jahr.",
+      "quote": "Unser Trinkwasser stammt aus dem 500 Hektar großen Wasserschutzgebiet Zweng […] 9 Flachbrunnen fördern jährlich zwischen 1,6 bis 1,9 Mio m³/Jahr Trinkwasser",
+      "url": "https://www.stadtwerke-forchheim.de/unsere-leistungen/wasser/trinkwasser/",
+      "source": "Stadtwerke Forchheim: Trinkwasser (Website, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Die Versickerungskarte führt eine Kategorie für Grundstücke im Wasserschutzgebiet; dort ist keine Versickerung erlaubt.",
+      "quote": "Kategorie 5 Keine Versickerung erlaubt, da sich Grundstücke im Wasserschutzgebiet befinden.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Versickerungskarte_mit_Anlagen_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Anlage zur Versickerungskarte (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Private Anlagen sind alle 20 Jahre zu prüfen; in Wasserschutzgebieten gelten kürzere Abstände nach der Schutzgebietsverordnung, sonst alle fünf Jahre Sichtprüfung und alle zehn Jahre Druckprobe (§ 12 Abs. 1 EWS).",
+      "quote": "in Abständen von jeweils 20 Jahren ab Inbetriebnahme […] Für Anlagen in Wasserschutzgebieten gelten kürzere Abstände entsprechend den Festlegungen in der jeweiligen Schutzgebietsverordnung; ist dort nichts geregelt ist die Dichtheit wiederkehrend alle fünf Jahre durch Sichtprüfung und alle zehn Jahre durch Druckprobe",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Fachlich geeigneter Unternehmer im Sinne der Satzung: fachkundige Ausführung, u. a. Werkzeuge, Maschinen und Geräte sowie interne Qualitätssicherung (§ 3 Nr. 14 EWS).",
+      "quote": "Fachlich geeigneter Unternehmer ist ein Unternehmer, der geeignet ist, Arbeiten an Grundstücksentwässerungsanlagen fachkundig auszuführen. […] die Verfügbarkeit der benötigten Werkzeuge, Maschinen und Geräte, […] eine interne Qualitätssicherung (Weiterbildung, Kontrollen und Dokumentation).",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 3 Nr. 14",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Die Stadtwerke können verlangen, dass die Bestätigung über die Mängelfreiheit vorgelegt wird (§ 12 Abs. 1 EWS).",
+      "quote": "Das Stadtwerke Forchheim Kommunalunternehmen kann verlangen, dass die Bestätigung über die Mängelfreiheit und über die Nachprüfung bei festgestellten Mängeln vorgelegt werden.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Prüfen die Stadtwerke selbst auf Mängelfreiheit, beginnt die Prüffrist mit Abschluss dieser Prüfung neu (§ 12 Abs. 5 EWS).",
+      "quote": "beginnt die Frist nach Abs. 1 Satz 1 mit Abschluss der Prüfung durch das Stadtwerke Forchheim Kommunalunternehmen neu zu laufen.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 12 Abs. 5",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Für Neubauten und Änderungen an der Grundstücksentwässerung ist bei den Stadtwerken ein Entwässerungsantrag einzureichen.",
+      "quote": "Als Bauherr sind Sie verpflichtet, für Ihren Neubau und bei Änderungen an Ihrer Grundstückentwässerungsanlage einen sogenannten Entwässerungsantrag bei uns einzureichen.",
+      "url": "https://www.stadtwerke-forchheim.de/unsere-leistungen/wasser/abwasser/",
+      "source": "Stadtwerke Forchheim: Abwasser (Website, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Zu den Antragsunterlagen gehören Längsschnitte aller Leitungen im Maßstab 1:100 mit Kellersohlenhöhen und höchster Grundwasseroberfläche.",
+      "quote": "Längsschnitte aller Leitungen mit Darstellung der Entwässerungsgegenstände im Maßstab 1:100, bezogen auf Normal-Null (NN), mit Eintragung der Gelände- und Kanalsohlenhöhen, der maßgeblichen Kellersohlenhöhen, Querschnitte und Gefälle der Kanäle, Schächte, höchste Grundwasseroberfläche.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Die Zustimmung gilt als erteilt, wenn die Stadtwerke sie nicht binnen drei Monaten nach vollständigen Unterlagen schriftlich verweigern (§ 10 Abs. 3 EWS).",
+      "quote": "Die Zustimmung gilt als erteilt, wenn das Stadtwerke Forchheim Kommunalunternehmen nicht innerhalb von drei Monaten nach Zugang der vollständigen Planunterlagen seine Zustimmung schriftlich verweigert.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 10 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Beginn von Herstellung, Änderung oder größeren Unterhaltungsarbeiten ist spätestens drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers (§ 11 Abs. 1 EWS).",
+      "quote": "den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 11 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Arbeiten an Grundstücksentwässerungsanlagen dürfen nur vom SWF KU ausdrücklich zugelassene Unternehmer ausführen; Voraussetzung ist u. a. die Mitgliedschaft in einer Handwerkskammer.",
+      "quote": "Arbeiten an Grundstücksentwässerungsanlagen dürfen nur durch Unternehmer ausgeführt werden, die ausdrücklich vom SWF KU für die Ausführung solcher Arbeiten zugelassen sind. Voraussetzung für die Zulassung ist die Mitgliedschaft in einer Handwerkskammer",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Die Stadt Forchheim ist Untere Denkmalschutzbehörde; die Altstadt ist als „Ensemble Altstadt Forchheim“ (E-4-74-126-8) in die Denkmalliste eingetragen.",
+      "quote": "Die Stadt Forchheim ist als Untere Denkmalschutzbehörde […] für die Erteilung der Erlaubnis sachlich […] zuständig. […] Es ist als „Ensemble Altstadt Forchheim“ unter der Nummer E-4-74-126-8 in die Denkmalliste eingetragen.",
+      "url": "https://www.forchheim.de/fileadmin/Amtliche_Bekanntmachungen/2025/2025-09-12_Bekanntmachung_Krottental_21_Genehmigung_Balkon.pdf",
+      "source": "Stadt Forchheim: Bekanntmachung Baugenehmigung Krottental 21 (Bescheid vom 12.09.2025)",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Wer ein Ensemble verändert, braucht eine Erlaubnis nur, wenn das Gebäude selbst Baudenkmal ist oder das Erscheinungsbild des Ensembles betroffen sein kann (Art. 6 BayDSchG).",
+      "quote": "Wer ein Ensemble verändern will, bedarf der Erlaubnis nur, wenn die Veränderung eine bauliche Anlage betrifft, die für sich genommen ein Baudenkmal ist, oder wenn sie sich auf das Erscheinungsbild des Ensembles auswirken kann.",
+      "url": "https://www.forchheim.de/fileadmin/Amtliche_Bekanntmachungen/2025/2025-09-12_Bekanntmachung_Krottental_21_Genehmigung_Balkon.pdf",
+      "source": "Stadt Forchheim: Bekanntmachung Baugenehmigung Krottental 21 (Bescheid vom 12.09.2025)",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Das öffentliche Kanalnetz ist digital erfasst; für die Richtigkeit übernehmen die Stadtwerke keine Gewähr.",
+      "quote": "Das öffentliche Kanalnetz der Stadt Forchheim wurde digital erfasst - für die Richtigkeit der Aufnahme kann seitens der Stadtwerke Forchheim keine Gewähr übernommen werden.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Die Stadtwerke empfehlen bei einer Erneuerung einen Revisionsschacht möglichst nahe am Gebäude, in dem die Grundleitungen zusammengeführt werden.",
+      "quote": "Wir empfehlen eine Erneuerung der Grundstücksentwässerungsanlage beispielsweise durch Anordnung eines Revisionsschachtes auf die bestehenden Anschlussleitung möglichst nahe am Gebäude und das Zusammenführen der Grundleitungen in den Schacht.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Drainageleitungen dürfen weder an die Grundstücksentwässerung noch an die Kanalisation angeschlossen werden, auch nicht nachträglich.",
+      "quote": "Drainageleitungen dürfen nicht an die Grundstücksentwässerung bzw. an die Kanalisation angeschlossen werden. […] Auch ein nachträglicher Anschluss von Drainageleitungen an die Grundstücksentwässerungsanlage bzw. an die öffentliche Kanalisation wird nicht gestattet.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Bauausführende müssen aktuelle Planauskünfte aller betroffenen Leitungsbetreiber einholen; eine Auskunft gilt vier Wochen, bei verzögertem Baubeginn braucht es eine neue.",
+      "quote": "Bauausführende sind laut technischem Regelwerk dazu verpflichtet, aktuelle Planauskünfte bei allen durch die Maßnahmen betroffenen Leitungsbetreiber zu erheben. […] Ja, Sie benötigen eine neue Planauskunft. Die Auskunft hat eine Gültigkeit von 4 Wochen.",
+      "url": "https://www.stadtwerke-forchheim.de/service-kontakt/haeufige-fragen/",
+      "source": "Stadtwerke Forchheim: Häufige Fragen, Planauskunft (Website, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Kosmetiktücher, Feuchttücher, feuchtes Toilettenpapier, Hygieneartikel, Windeln, Watte, Wattestäbchen, Zahnseide und Pflaster gehören laut Stadtwerken nicht ins WC.",
+      "quote": "Kosmetiktücher, Feuchttücher und feuchtes Toilettenpapier, Damenbinden, Slipeinlagen, Tampons, Kondome, Windeln, Watte und Wattestäbchen, Zahnseide, Pflaster und Mullbinden",
+      "url": "https://www.stadtwerke-forchheim.de/unsere-leistungen/wasser/abwasser/",
+      "source": "Stadtwerke Forchheim: Abwasser, Abschnitt „Die Toilette ist kein Abfalleimer!“ (Website, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Haustierstreu, Vogelsand, Textilien, Putzlappen und Zigarettenkippen gehören laut Stadtwerken nicht ins WC.",
+      "quote": "Haustierstreu und Vogelsand, Textilien, Putzlappen, Zigarettenkippen",
+      "url": "https://www.stadtwerke-forchheim.de/unsere-leistungen/wasser/abwasser/",
+      "source": "Stadtwerke Forchheim: Abwasser, Abschnitt „Die Toilette ist kein Abfalleimer!“ (Website, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Entwässerungsgegenstände unter der Rückstauebene sind grundsätzlich mit automatischer Hebeanlage zu schützen; ein Rückstauverschluss genügt bei WC-Anlagen nur bei kleinem Benutzerkreis und frei verfügbarem WC oberhalb der Rückstauebene.",
+      "quote": "Grundsätzlich sind alle unterhalb der Rückstauebene liegenden Entwässerungsgegenstände gegen Rückstau durch Einbau einer automatisch arbeitenden Hebeanlage zu schützen. […] bei WC-Anlagen der Benutzerkreis klein ist und diesem ein WC oberhalb der Rückstauebene frei zur Verfügung steht",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Eine erforderliche Hebeanlage gehört zur privaten Grundstücksentwässerungsanlage (§ 3 Nr. 8 EWS).",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 3 Nr. 8",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Fehlt ausreichendes Gefälle zum Kanal, können die Stadtwerke Einbau und Betrieb einer Hebeanlage verlangen (§ 9 Abs. 4 EWS).",
+      "quote": "Besteht zum Kanal kein ausreichendes Gefälle, kann das Stadtwerke Forchheim Kommunalunternehmen vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 9 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Rückstauverschlüsse für fäkalienhaltiges Abwasser müssen Typ 3 nach DIN EN 13564-1 sein (fremdbetriebener selbsttätiger Verschluss plus getrennter Notverschluss).",
+      "quote": "Rückstauverschlüsse für fäkalienhaltiges Abwasser sind gem. DIN EN 13564-1 als Typ 3 auszubilden: „ein durch Fremdenergie betriebener selbsttätiger Verschluss und ein Notverschluss, der nicht mit dem selbsttätigen Verschluss kombiniert werden darf“",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Können Öle oder Fette abgeschwemmt werden, muss das Abwasser über einen Fettabscheider laufen; bei Fetten erst oberhalb haushaltsüblicher Mengen (§ 16 EWS).",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten (z. B. Benzin, Öle oder Fette) mitabgeschwemmt werden können, ist das Abwasser über in die Grundstücksentwässerungsanlage eingebaute Leichtflüssigkeits- bzw. Fettabscheider abzuleiten. Dies gilt bei Fetten nur, wenn die haushaltsüblichen Mengen überschritten werden.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 16",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Abscheider sind regelmäßig zu warten; die Stadtwerke können Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen; das Abscheidegut ist schadlos zu entsorgen (§ 16 EWS).",
+      "quote": "Die Abscheider sind nach den allgemein anerkannten Regeln der Technik zu errichten, zu betreiben und regelmäßig zu warten. […] Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen. Das Abscheidegut ist schadlos zu entsorgen.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 16",
+      "reused": false
+    },
+    {
+      "id": "f55",
+      "claim": "Räumgut aus Fettabscheidern sowie gewerbliches Abwasser über 35 °C oder mit aufschwimmenden Ölen und Fetten dürfen nicht eingeleitet werden (§ 15 Abs. 2 Nr. 9 und 12 EWS).",
+      "quote": "Räumgut aus Leichtstoff- und Fettabscheidern […] Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als +35 °C ist, […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 15 Abs. 2 Nr. 9 und 12",
+      "reused": false
+    },
+    {
+      "id": "f56",
+      "claim": "Im Entwässerungsantrag zählen Gaststätten, Bäckereien und Brauereien zu den Vorhaben mit größerer Schwierigkeit und Sonderbauwerken; auch der Einbau eines Fettabscheiders in eine bestehende Anlage ist eine Antragsart.",
+      "quote": "Vorhaben mit größerer Schwierigkeit und Sonderbauwerke […] Gaststätten, Bäckereien, Tankstellen, Brauereien, Werkstätten. Bauliche Anlagen mit Abscheideanlagen […] Einbau von Fettabscheidern, Leichtflüssigkeitsabscheidern, Koalesenzabscheidern, usw. als Einzelmaßnahme in bestehende Grundstücksentwässerungsanlagen",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungsantrag_Stand_260529.pdf",
+      "source": "Stadtwerke Forchheim KU: Formular Entwässerungsantrag (Stand 29.05.2026)",
+      "reused": false
+    },
+    {
+      "id": "f57",
+      "claim": "Die Gestaltungsrichtlinie Kellerwald (Stadtratsbeschluss 28.04.2026) verweist auf die Satzung zur Nutzung des Kellerwaldes beim Annafest; die Kellerwirtschaften sind von 1 bis 25 nummeriert, ein Großteil ist noch in Nutzung.",
+      "quote": "beschlossen vom Stadtrat in seiner Sitzung am 28.04.2026 […] Nutzung des Kellerwaldes im Bereich des Annafestes […] Die Kellerwirtschaften sind von 1-25 nummeriert. Ein Großteil der Kellerwirtschaften ist noch heute in Nutzung.",
+      "url": "https://www.forchheim.de/fileadmin/Stadtrecht/Kellerwald_Gestaltungsrichtlinie.pdf",
+      "source": "Stadt Forchheim, Stadtbauamt: Gestaltungsrichtlinie Kellerwald (Stadtratsbeschluss 28.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f58",
+      "claim": "Im Kellerwald muss Niederschlagswasser auf dem Schankplatz versickern und darf nicht in das öffentliche Kanalnetz; auf die Felsenkeller ist Rücksicht zu nehmen.",
+      "quote": "Das Niederschlagswasser muss auf dem Schankplatz versickern. Es darf nicht auf die öffentliche Verkehrsfläche oder in das öffentliche Abwasserkanalnetz geleitet werden. Bei der Planung der Entwässerung ist Rücksicht auf die untertägigen Felsenkeller zu nehmen.",
+      "url": "https://www.forchheim.de/fileadmin/Stadtrecht/Kellerwald_Gestaltungsrichtlinie.pdf",
+      "source": "Stadt Forchheim, Stadtbauamt: Gestaltungsrichtlinie Kellerwald (Stadtratsbeschluss 28.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f59",
+      "claim": "Öffentliche Kanalschächte dürfen nur von Personen geöffnet oder bestiegen werden, die das SWF KU ermächtigt hat.",
+      "quote": "Das Öffnen eines öffentlichen Kanalschachtdeckels sowie das Einsteigen in einen öffentlichen Kanal dürfen nur durch die Personen erfolgen, die das Stadtwerke Forchheim Kommunalunternehmen hierzu ermächtigt hat.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f60",
+      "claim": "Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerung sind unverzüglich den Stadtwerken anzuzeigen (§ 12 Abs. 3 EWS).",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, […] unverzüglich dem Stadtwerke Forchheim Kommunalunternehmen anzuzeigen.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 12 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f61",
+      "claim": "Muss wegen Gefahr im Verzug sofort gearbeitet werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen (§ 11 Abs. 1 EWS).",
+      "quote": "Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf",
+      "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 11 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f62",
+      "claim": "Das LfU führt Wiesent, Schwedengraben und Trubbach als Risikogewässer in Forchheim und hat dazu ein Beiblatt zu den Hochwasserrisikokarten veröffentlicht (Stand Dezember 2025).",
+      "quote": "Wiesent / Schwedengraben / Trubbach […] Stand: Dezember 2025",
+      "url": "https://www.lfu.bayern.de/gdi/download/beiblatt/474126_Beiblatt_Forchheim_Wiesent.pdf",
+      "source": "Bayerisches Landesamt für Umwelt: Beiblatt zu den Karten des Hochwasserrisikomanagements, Große Kreisstadt Forchheim – Wiesent (Stand Dezember 2025)",
+      "reused": false
+    },
+    {
+      "id": "f63",
+      "claim": "Das LfU führt Regnitz und Regnitz-Altarm als Risikogewässer in Forchheim und hat dazu ein Beiblatt zu den Hochwasserrisikokarten veröffentlicht (Stand Dezember 2025).",
+      "quote": "Regnitz / Regnitz Altarm […] Stand: Dezember 2025",
+      "url": "https://www.lfu.bayern.de/gdi/download/beiblatt/474126_Beiblatt_Forchheim_Regnitz.pdf",
+      "source": "Bayerisches Landesamt für Umwelt: Beiblatt zu den Karten des Hochwasserrisikomanagements, Große Kreisstadt Forchheim – Regnitz (Stand Dezember 2025)",
+      "reused": false
+    },
+    {
+      "id": "f64",
+      "claim": "Flächen unterhalb der Rückstauebene sind so zu entwässern, dass auch der Jahrhundertregen keine Schäden an oder in Gebäuden verursacht.",
+      "quote": "Flächen unterhalb der Rückstauebene müssen so entwässert werden, dass auch der Jahrhundertregen keine Schäden an oder in Gebäuden verursachen kann",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f65",
+      "claim": "Rückstauebene: bei ebenem Gelände die Straßenoberkante an der Anschlussstelle, bei starkem Gefälle in der Regel die Oberkante des nächsten Schachts entgegen der Fließrichtung.",
+      "quote": "Als Rückstauebene gilt bei ebenem Gelände die Straßenoberkante an der Anschlussstelle. Bei Straßenoberflächen mit starkem Gefälle ist in der Regel die Oberkante des entgegen der Fließrichtung des Kanals […] Schachtes die Rückstauebene.",
+      "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf",
+      "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Forchheim",
+      "seoTitle": "Abflussreinigung Forchheim – Küche & Bad bei 22 °dH",
+      "metaDescription": "Abflussreinigung in Forchheim: Spüle oder Dusche läuft zäh ab? 24 h erreichbar. Was die Satzung zu Küchenabfällen sagt.",
+      "intro": [
+        "Das Leitungswasser in Forchheim ist nach Angaben der Stadtwerke praktisch ohne Aufbereitung trinkbar und wird nur desinfiziert. Mit rund 22 °dH bringt es viel Kalk in Spüle, Waschbecken und Dusche, wo er sich mit Fett, Seife und Haaren verbindet.",
+        "Läuft ein Abfluss von Woche zu Woche zäher, hilft meist nur noch mechanische Reinigung. Hier lesen Sie, was die Satzung der Stadtwerke zu Küchenabfällen sagt und wie Spüle und Bad länger frei bleiben."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen verstopfte Siphons und Anschlussleitungen in Küche und Bad, in Wohnungen der Kernstadt ebenso wie in Häusern in Buckenhofen, Kersbach oder Serlbach. Wir arbeiten mit Saugglocke und Spirale, bei festen Belägen auch mit Wasserdruck.",
+        "Sagen Sie uns am Telefon, welcher Abfluss betroffen ist, ob Spül- oder Waschmaschine an derselben Leitung hängen und ob schon ein chemischer Reiniger im Becken steht. Dann bringen wir passendes Werkzeug und Schutzausrüstung mit."
+      ],
+      "sections": [
+        {
+          "heading": "Warum verkalken Siphons in Forchheim so schnell?",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke Forchheim beschreiben ihr Trinkwasser als praktisch ohne Aufbereitung trinkbar; es wird zur Sicherheit lediglich desinfiziert. Der Kalk bleibt also im Wasser. Die Stadtwerke geben derzeit einen Härtegrad von rund 22 °dH an und ordnen ihr Wasser damit als hart ein."
+            },
+            {
+              "p": "Im Abfluss lagert sich dieser Kalk dort ab, wo Wasser lange steht oder langsam fließt: im Siphon, in flach verlegten Rohrstücken unter Dusche und Wanne und an Übergängen zwischen zwei Rohren. Auf der rauen Schicht bleiben Haare, Seifenreste und Fett leichter hängen, und der freie Querschnitt schrumpft."
+            },
+            {
+              "p": "Mit Hausmitteln kommt man an diese Schicht kaum heran. Wir lösen sie mit der Spirale und spülen bei festen Belägen mit Wasserdruck nach. Danach zeigen wir Ihnen, an welcher Stelle sich der Kalk gesammelt hatte, damit Sie dort künftig regelmäßig nachsehen können."
+            }
+          ],
+          "factIds": ["f12"]
+        },
+        {
+          "heading": "Küchenabfälle und Bratfett: was die Satzung der Stadtwerke Forchheim verbietet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadtwerke untersagt, feste Stoffe in die Kanalisation zu geben, und zwar ausdrücklich auch in zerkleinerter Form. In der Aufzählung stehen unter anderem Küchenabfälle und flüssige Stoffe, die erhärten. Ein Zerkleinerer unter der Spüle macht Essensreste also nicht zu erlaubtem Abwasser."
+            },
+            {
+              "p": "Auf ihrer Abwasserseite nennen die Stadtwerke außerdem verdorbene Speisen, Speisereste, Brat- und Frittierfett und Haare unter den Dingen, die nicht in die Toilette gehören. Für Spüle und Waschbecken ist das genauso sinnvoll, denn alle Abläufe eines Hauses münden in dieselbe Grundleitung."
+            },
+            {
+              "ul": [
+                "**Pfannenfett** abkühlen lassen, mit Küchenpapier aufnehmen und in den Restmüll geben.",
+                "**Teller und Töpfe** trocken auswischen, bevor sie ins Spülbecken kommen.",
+                "**Haarsieb** in Dusche und Waschbecken einsetzen und nach dem Duschen leeren."
+              ]
+            },
+            {
+              "p": "Ist die Spüle trotzdem schon zäh, holen wir den Belag aus Fett und Kalk mit der Spirale heraus, bevor er das Rohr ganz verschließt."
+            }
+          ],
+          "factIds": ["f14", "f13"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Forchheim einen Küchenabfallzerkleinerer an die Spüle anschließen?",
+          "a": "Für Essensreste bringt er nichts: Die Entwässerungssatzung der Stadtwerke Forchheim verbietet Küchenabfälle im Kanal ausdrücklich auch in zerkleinerter Form. Speisereste gehören in die Biotonne oder den Restmüll. Läuft die Spüle wegen alter Reste schon schlecht ab, reinigen wir die Leitung mechanisch.",
+          "factIds": ["f14"]
+        },
+        {
+          "q": "Wird das Wasser in Forchheim vor der Lieferung enthärtet?",
+          "a": "Nach Angaben der Stadtwerke nicht: Außer einer Desinfektion wird das Wasser nicht aufbereitet, und sein Härtegrad liegt derzeit bei rund 22 °dH. Schrauben Sie den Siphon im Bad deshalb ab und zu ab und spülen Sie ihn aus, bevor sich eine feste Kruste bildet.",
+          "factIds": ["f12"]
+        },
+        {
+          "q": "In unserer Wohnung in Burk laufen Spüle und Spülmaschine gleichzeitig nicht ab – woran liegt das?",
+          "a": "Meist teilen sich beide den Anschluss unter der Spüle. Sitzt dort ein Pfropf aus Fett und Speiseresten, drückt das Wasser der Maschine zurück ins Becken. Schalten Sie die Maschine ab und rufen Sie uns an; wir reinigen den gemeinsamen Anschluss bis zur Fallleitung."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Forchheim",
+      "seoTitle": "Kanalreinigung Forchheim – Grundleitung bis zum Schacht",
+      "metaDescription": "Kanalreinigung in Forchheim: Rückstau aus dem Bodenablauf? 24 h erreichbar. Was gilt, wenn Ihr Haus keinen Kontrollschacht hat.",
+      "intro": [
+        "Steigt in einem Forchheimer Keller Wasser aus dem Bodenablauf, sitzt das Hindernis meist in der Grundleitung unter dem Haus oder im Anschluss zur Straße. Dort sammeln sich Schlamm, Fett und Papier, in älteren Leitungen auch Wurzeln.",
+        "Wer diesen Abschnitt reinigen lässt, hängt in Forchheim oft am Kontrollschacht. Diese Seite zeigt, was gilt, wenn er fehlt, welcher Kanal vor Ihrem Grundstück liegt und wie wir die Leitung wieder frei bekommen."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Grundleitungen und Hausanschlüsse mit Hochdruck und fräsen Wurzeln heraus, im Altstadthaus ohne Vorgarten genauso wie im Einfamilienhaus in Reuth, Sigritzau oder Burk. Wir setzen dort an, wo die Leitung zugänglich ist: am Kontrollschacht oder an einer Reinigungsöffnung im Keller.",
+        "Sagen Sie uns beim Anruf, ob es im Hof einen Schacht gibt, wo die Reinigungsöffnung liegt und ob nur der Keller oder auch höhere Stockwerke betroffen sind. Ein Foto vom offenen Schacht zeigt uns schon viel."
+      ],
+      "sections": [
+        {
+          "heading": "Haus ohne Kontrollschacht: wo in Forchheim Ihre Leitung endet",
+          "blocks": [
+            {
+              "p": "Fehlt der Kontrollschacht, endet der Grundstücksanschluss nach der Entwässerungssatzung an der Grenze zwischen Privatgrund und öffentlichem Straßengrund. In der Altstadt kommt das oft vor: Die Stadt beschreibt das Ensemble als nahezu durchgehend geschlossen und grenzständig bebaut, viele Häuser stehen also direkt an der Grenze."
+            },
+            {
+              "p": "In ihren Hinweisen zur Kanalauskunft nennen die Stadtwerke die Folge: Ohne Revisionsschacht an der Grundstücksgrenze lässt sich der Anschlusskanal unter öffentlichem Grund nicht regelmäßig reinigen und inspizieren. Kommt es dort zu einer Verstopfung, kommen die Stadtwerke in diesem Fall nicht dafür auf."
+            },
+            {
+              "p": "Für Grundstücke mit Grenzbebauung lassen die Stadtwerke zu, die Leitungen in einem Revisionsschacht auf öffentlichem Grund zusammenzuführen. Bis dahin reinigen wir Ihre Leitung von der Reinigungsöffnung im Keller aus und zeigen mit der Kamera, bis wohin sie frei ist."
+            }
+          ],
+          "factIds": ["f15", "f18", "f16", "f17"]
+        },
+        {
+          "heading": "Mischwasserkanal oder getrennte Leitungen: was vor Forchheimer Grundstücken liegt",
+          "blocks": [
+            {
+              "p": "Im Stadtgebiet liegen sowohl Mischwasserkanäle als auch getrennte Regen- und Schmutzwasserkanäle. Die Satzung trennt streng: In einen Schmutzwasserkanal darf nur Schmutzwasser, in einen Regenwasserkanal nur Niederschlagswasser. Welcher Kanal vor Ihrem Haus verläuft, zeigt die Kanalauskunft der Stadtwerke. Liegen dort zwei Kanäle, muss jede Hausleitung am richtigen hängen."
+            },
+            {
+              "p": "Ein Beispiel ist das Baugebiet Breitweidig/Pfaffensee. Die Grundstücke dort hängen am Schmutzwasserkanal, einen Regenwasserkanal für sie gibt es nicht. Niederschlagswasser muss auf dem Grundstück bewirtschaftet werden."
+            },
+            {
+              "p": "Für die Reinigung ist das wichtig. Wo Hofabläufe und Fallrohre an eine Mischwasserleitung angeschlossen sind, spült jeder Regen Sand und Laub in die Grundleitung. In reinen Schmutzwasserleitungen setzen sich eher Fett und Papier ab. Danach wählen wir Düse und Druck. Hängen Regenrinnen am Mischwasser, sehen wir zusätzlich nach Laubfängen und Hofeinläufen, denn dort beginnt der Sand."
+            }
+          ],
+          "factIds": ["f20", "f19", "f21"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Mein Haus steht in Forchheim direkt an der Grundstücksgrenze – wo soll da ein Revisionsschacht hin?",
+          "a": "Für Grenzbebauung oder wenig Platz lassen die Stadtwerke Forchheim zu, die Leitungen in einem Revisionsschacht auf öffentlichem Grund zusammenzuführen. Klären Sie das vor der Planung mit den Stadtwerken. Wir zeigen Ihnen vorher mit der Kamera, wo Ihre Grundleitungen verlaufen und an welcher Stelle sie zusammenkommen.",
+          "factIds": ["f17"]
+        },
+        {
+          "q": "Unser Betrieb liegt im Baugebiet Breitweidig/Pfaffensee – darf das Dachwasser in den Kanal?",
+          "a": "Nach den Hinweisen der Stadtwerke nicht: Die Grundstücke dort sind an den Schmutzwasserkanal angeschlossen, nicht an einen Regenwasserkanal, und das Niederschlagswasser ist auf dem Grundstück zu bewirtschaften. Für Regenwasser aus einem Gewerbegebiet ist ein Wasserrechtsverfahren bei der Stadt Forchheim zu beantragen.",
+          "factIds": ["f21", "f19"]
+        },
+        {
+          "q": "Woher weiß ich in Forchheim, ob vor meinem Haus ein Misch- oder ein Schmutzwasserkanal liegt?",
+          "a": "Aus der Kanalauskunft der Stadtwerke. Sie zeigt den Verlauf des städtischen Kanals, und die Stadtwerke raten, den Plan vor Ort genau zu prüfen, etwa bei Schachthöhen, Rohrmaterial und Durchmesser. Bei der Reinigung sehen wir am Kontrollschacht, wohin Ihre Leitung läuft, und mit der Kamera, wie sie an den Straßenkanal anschließt.",
+          "factIds": ["f20"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Forchheim",
+      "seoTitle": "Hochdruckspülung Forchheim – Sand & Fett ausspülen",
+      "metaDescription": "Hochdruckspülung in Forchheim: Leitung setzt sich ständig zu? 24 h erreichbar. Sandiger Untergrund und was die Satzung verbietet.",
+      "intro": [
+        "Den öffentlichen Kanal reinigen die Stadtwerke Forchheim mit einem Hochdruckspülwagen, der Feststoffe von der Kanalsohle löst und absaugt. Die Leitungen auf Ihrem Grundstück gehören nicht dazu.",
+        "Setzen sich Grundleitung, Küchenstrang oder Hofablauf immer wieder zu, holt eine Hochdruckspülung Sand, Fett und Schlamm von der ganzen Rohrwand. Hier lesen Sie, woher in Forchheim der Sand kommt und was laut Satzung gar nicht erst in die Leitung darf."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Grundleitungen, Fallrohre und Hofabläufe mit Wasserdruck, in der Kernstadt ebenso wie in Kersbach, Buckenhofen oder Sigritzau. Druck und Düse stellen wir auf Material und Alter des Rohrs ein, bei sehr alten Leitungen sehen wir vorher mit der Kamera nach.",
+        "Sagen Sie uns am Telefon, wo der Schacht oder die Reinigungsöffnung liegt und ob am Haus vor Kurzem gebaut wurde. Nach Bauarbeiten können Sand, Mörtel oder Zementreste in der Leitung liegen."
+      ],
+      "sections": [
+        {
+          "heading": "Sand und Kies im Forchheimer Untergrund: wie Sediment in die Grundleitung kommt",
+          "blocks": [
+            {
+              "p": "Die Versickerungskarte der Stadtwerke Forchheim, Stand Juni 2026, weist Flächen aus, auf denen der Untergrund aus Sanden und Kiesen besteht und Regenwasser gut versickert. Für den Garten ist das ein Vorteil. Für eine alte Grundleitung heißt es: Wo eine Muffe undicht oder ein Rohr gerissen ist, kann feiner Sand mit eindringendem Wasser ins Rohr gelangen und sich in Bögen und Senken absetzen."
+            },
+            {
+              "p": "Auch Baustellen bringen Sediment. Wer während der Bauzeit Grundwasser in die Kanalisation ableiten will, stellt bei den Stadtwerken einen eigenen Antrag; mit Sedimenten verunreinigtes Grundwasser muss vorher über ein Absetzbecken oder einen Sedimentationscontainer laufen."
+            },
+            {
+              "p": "Liegt dennoch Sand im Rohr, schiebt die Düse ihn Stück für Stück zum Schacht, wo er herausgeholt wird. Danach steht der volle Querschnitt wieder zur Verfügung."
+            }
+          ],
+          "factIds": ["f25", "f26"]
+        },
+        {
+          "heading": "Schutt, Zement, Fassadenwasser: was laut Forchheimer Satzung nicht in den Kanal darf",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadtwerke zählt feste Stoffe auf, die nicht in die Kanalisation gelangen dürfen, auch nicht zerkleinert: unter anderem Schutt, Asche, Sand, Kies, Faserstoffe und Zement. Ebenso ausgeschlossen ist Abwasser aus der Reinigung oder Sanierung von Gebäudeaußenflächen, Tiefgaragen und Parkhäusern."
+            },
+            {
+              "ul": [
+                "**Zementschlämme** vom Fliesenlegen oder Verputzen gehören nicht in den Bodenablauf.",
+                "**Sand vom Hof** gelangt über Hofeinläufe ohne Schlammfang direkt in die Grundleitung.",
+                "**Waschwasser von Fassade oder Tiefgarage** darf nach der Satzung nicht in den Kanal."
+              ]
+            },
+            {
+              "p": "Manches landet trotzdem im Rohr. Die Hochdruckspülung löst Sand, Fett und weiche Beläge; was schon hart geworden ist, etwa abgebundener Zement, tragen wir mit der Fräse ab und spülen anschließend nach. Vorher prüfen wir mit der Kamera, ob das Rohr die Bearbeitung verträgt. Je früher wir spülen, desto weniger muss gefräst werden."
+            }
+          ],
+          "factIds": ["f23", "f24"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Spült der Wagen der Stadtwerke Forchheim auch die Leitung auf meinem Grundstück?",
+          "a": "Nein. Mit ihrem Hochdruckspülwagen reinigen die Stadtwerke die öffentlichen Kanäle und saugen gelöste Feststoffe ab. Grundleitung, Kontrollschacht und Hofabläufe auf Ihrem Grundstück spülen wir für Sie; auf Wunsch zeigt eine Kamerafahrt danach, in welchem Zustand die Leitung ist.",
+          "factIds": ["f22"]
+        },
+        {
+          "q": "Wir haben in Kersbach das Bad neu gefliest – kann Zementschlamm im Abfluss die Leitung zusetzen?",
+          "a": "Ja, Zement bindet im Rohr ab und wird hart. Die Forchheimer Entwässerungssatzung führt Zement unter den Stoffen, die nicht in den Kanal dürfen. Ist trotzdem etwas im Abfluss gelandet, melden Sie sich bald: Solange der Belag weich ist, spült ihn der Wasserstrahl heraus, später hilft nur die Fräse.",
+          "factIds": ["f23"]
+        },
+        {
+          "q": "Darf ich in Forchheim die Hausfassade mit dem Hochdruckreiniger waschen und das Wasser in den Hofablauf leiten?",
+          "a": "Nach der Entwässerungssatzung der Stadtwerke nicht: Abwasser aus der Reinigung oder Sanierung von Gebäudeaußenflächen darf nicht in die Entwässerungseinrichtung. Fragen Sie vorher bei den Stadtwerken nach, wie es aufzufangen ist. Hat sich der Hofablauf schon mit Schmutz zugesetzt, spülen wir ihn frei.",
+          "factIds": ["f24"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Forchheim",
+      "seoTitle": "Kanalinspektion Forchheim – Neubau-Abnahme & Prüffrist",
+      "metaDescription": "Kanalinspektion in Forchheim: Neubau, Hauskauf oder Prüffrist? 24 h erreichbar. Mit den Regeln für Grundstücke im Wasserschutzgebiet.",
+      "intro": [
+        "Eine neue Grundleitung darf in Forchheim erst in Betrieb gehen, wenn die Anlage abgenommen und die Dichtigkeitsprüfung vorgelegt ist. So steht es in den allgemeinen Hinweisen, die die Stadtwerke ihrer Kanalauskunft beilegen.",
+        "Auch ältere Leitungen haben Prüftermine, und auf Grundstücken im Wasserschutzgebiet sind die Abstände kürzer. Mit der Kamera sehen Sie vorher, ob Risse, Wurzeln oder verschobene Muffen in der Leitung stecken."
+      ],
+      "localServiceInfo": [
+        "Wir befahren Grundleitungen und Hausanschlüsse mit der Kamera und übergeben Aufnahmen mit Entfernungsangaben und einen Bericht. Das gilt für Neubauten genauso wie für ältere Häuser in Kersbach, Buckenhofen, Reuth oder der Altstadt.",
+        "Machen Sie Kontrollschacht und Reinigungsöffnungen vor dem Termin frei. Sagen Sie uns, ob Sie den Befund für einen Hauskauf, vor einer Sanierung oder zur Vorbereitung einer vorgeschriebenen Prüfung brauchen; danach richten wir die Dokumentation aus."
+      ],
+      "sections": [
+        {
+          "heading": "Neubau in Forchheim: Prüfung vor dem Zuschütten und Dichtheit nach DIN EN 1610",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung verlangt, dass eine neue oder geänderte Grundstücksentwässerung zweimal geprüft wird: bevor die Leitungen verdeckt werden und noch einmal vor der Inbetriebnahme. Prüfen und bestätigen muss das ein fachlich geeigneter Unternehmer, der nicht an der Bauausführung beteiligt war."
+            },
+            {
+              "p": "In ihren allgemeinen Hinweisen zur Kanalauskunft ergänzen die Stadtwerke: Die Dichtigkeitsprüfung richtet sich nach DIN EN 1610 und kann mit Luft oder Wasser erfolgen. Ohne Abnahme und vorgelegtes Prüfprotokoll bleibt die neue Anlage außer Betrieb. Sind die Ergebnisse vier Wochen nach Fertigstellung nicht eingegangen, können die Stadtwerke selbst eine Fachfirma mit der Prüfung der Grundleitungen beauftragen."
+            },
+            {
+              "p": "Eine Kamerafahrt vor dem Zuschütten zeigt, ob Gefälle, Verbindungen und Anschlüsse stimmen. Fehler lassen sich dann noch im offenen Graben beheben, statt später unter Pflaster oder Bodenplatte."
+            }
+          ],
+          "factIds": ["f27", "f28", "f29"]
+        },
+        {
+          "heading": "Grundstücke im Wasserschutzgebiet: kürzere Prüffristen nach der Forchheimer Satzung",
+          "blocks": [
+            {
+              "p": "Das Forchheimer Trinkwasser stammt nach Angaben der Stadtwerke aus neun Flachbrunnen im 500 Hektar großen Wasserschutzgebiet Zweng. In ihrer Versickerungskarte haben Grundstücke im Wasserschutzgebiet eine eigene Kategorie: Dort ist keine Versickerung erlaubt."
+            },
+            {
+              "p": "Private Leitungen sind nach der Satzung sonst alle 20 Jahre ab Inbetriebnahme zu prüfen. Für Anlagen in Wasserschutzgebieten gelten kürzere Abstände nach der jeweiligen Schutzgebietsverordnung. Regelt diese nichts, ist die Dichtheit alle fünf Jahre durch Sichtprüfung und alle zehn Jahre durch Druckprobe oder ein gleichwertiges Verfahren nachzuweisen."
+            },
+            {
+              "p": "Ob Ihr Grundstück betroffen ist, erfahren Sie bei den Stadtwerken. Mit unserer Kamera sehen Sie vorab, ob die Leitung sichtbare Schäden hat. Die förmliche Bestätigung für die Stadtwerke ist ein eigener Schritt, den ein fachlich geeigneter Unternehmer im Sinne der Satzung ausstellt."
+            }
+          ],
+          "factIds": ["f30", "f31", "f32"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wer gilt in Forchheim als fachlich geeigneter Unternehmer für die Leitungsprüfung?",
+          "a": "Die Entwässerungssatzung beschreibt ihn als Betrieb, der Arbeiten an Grundstücksentwässerungsanlagen fachkundig ausführen kann. Dazu gehören eine qualifizierte technische Leitung, geschultes Personal, die nötigen Geräte, Kenntnis der Normen und eine interne Qualitätssicherung. Unsere Kamerainspektion zeigt Ihnen vor der Prüfung, ob Mängel zu erwarten sind.",
+          "factIds": ["f33"]
+        },
+        {
+          "q": "Wir kaufen ein Haus in Buckenhofen – wonach sollten wir beim Kanal fragen?",
+          "a": "Fragen Sie nach der letzten Bestätigung über die Mängelfreiheit der Abwasserleitungen, denn die Stadtwerke Forchheim können verlangen, dass sie vorgelegt wird. Fehlt sie oder ist sie alt, zeigt eine Kamerafahrt vor dem Kauf, ob Grundleitung und Hausanschluss Risse, Wurzeln oder Versätze haben.",
+          "factIds": ["f34"]
+        },
+        {
+          "q": "Beginnt die Prüffrist neu, wenn die Stadtwerke Forchheim selbst geprüft haben?",
+          "a": "Ja. Prüfen die Stadtwerke Ihre Grundstücksentwässerung oder den von Ihnen zu unterhaltenden Anschluss selbst auf Mängelfreiheit, läuft die Frist nach der Satzung ab dem Abschluss dieser Prüfung neu. Heben Sie das Ergebnis deshalb bei Ihren Hausunterlagen auf, zusammen mit älteren Kameraberichten.",
+          "factIds": ["f35"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Forchheim",
+      "seoTitle": "Rohrsanierung Forchheim – Antrag, Liner & Denkmalschutz",
+      "metaDescription": "Rohrsanierung in Forchheim: Rohr gerissen oder undicht? 24 h erreichbar. Mit Entwässerungsantrag und Regeln für das Altstadt-Ensemble.",
+      "intro": [
+        "Soll in Forchheim eine Abwasserleitung auf dem Grundstück erneuert oder umgelegt werden, wollen die Stadtwerke vorher einen Entwässerungsantrag sehen, und der Baubeginn ist schriftlich anzumelden. In der Altstadt kommt der Denkmalschutz hinzu.",
+        "Hier lesen Sie, welche Unterlagen gebraucht werden, wer zustimmen muss und wann ein Schlauchliner ohne Graben in Frage kommt. Am Anfang steht immer die Kamera, denn sie zeigt, ob Reparieren, Auskleiden oder Neuverlegen passt."
+      ],
+      "localServiceInfo": [
+        "Wir reparieren, kleiden aus oder verlegen Abwasserleitungen neu, je nachdem, was die Kamera zeigt. Das betrifft Fachwerkhäuser in der Altstadt ebenso wie Häuser in Burk, Reuth oder Serlbach.",
+        "Erzählen Sie uns beim ersten Anruf, wann das Haus gebaut wurde, ob es unter Denkmalschutz steht und ob bereits eine Kanalauskunft der Stadtwerke vorliegt. Dann planen wir Kamerafahrt, Verfahren und die nötigen Unterlagen gemeinsam mit Ihnen."
+      ],
+      "sections": [
+        {
+          "heading": "Entwässerungsantrag und Baubeginn: was die Stadtwerke Forchheim vor der Sanierung brauchen",
+          "blocks": [
+            {
+              "p": "Für Neubauten und für Änderungen an der Grundstücksentwässerung verlangen die Stadtwerke einen Entwässerungsantrag. Zu den Plänen gehören nach ihren Hinweisen Längsschnitte aller Leitungen im Maßstab 1:100, in denen unter anderem Kellersohlenhöhen und die höchste Grundwasseroberfläche eingetragen sind."
+            },
+            {
+              "p": "Die Stadtwerke prüfen, ob die Planung der Satzung entspricht. Verweigern sie ihre Zustimmung nicht innerhalb von drei Monaten nach Eingang der vollständigen Unterlagen, gilt sie als erteilt."
+            },
+            {
+              "p": "Den Beginn der Arbeiten, auch größerer Unterhaltungsarbeiten, zeigen Sie spätestens drei Tage vorher schriftlich an und nennen dabei den ausführenden Unternehmer. Ausführen dürfen die Arbeiten nach den Hinweisen der Stadtwerke nur Unternehmer, die sie dafür ausdrücklich zugelassen haben; Voraussetzung ist unter anderem die Mitgliedschaft in einer Handwerkskammer."
+            },
+            {
+              "p": "Wir stellen Ihnen die Kamerabilder und Leitungsdaten zusammen, die für Plan und Antrag gebraucht werden."
+            }
+          ],
+          "factIds": ["f36", "f37", "f38", "f39", "f40"]
+        },
+        {
+          "heading": "Fachwerk und Altstadt-Ensemble: Leitungen sanieren, wo Forchheim unter Denkmalschutz steht",
+          "blocks": [
+            {
+              "p": "Die Forchheimer Altstadt ist als „Ensemble Altstadt Forchheim“ in die Denkmalliste eingetragen, zuständig für Erlaubnisse ist die Stadt als Untere Denkmalschutzbehörde. Ein Schlauchliner, der von innen in die alte Leitung eingezogen wird, lässt Kellerboden und Mauerwerk in der Regel geschlossen. Muss dagegen gegraben oder gestemmt werden, sprechen Sie das vorher mit der Stadt ab."
+            },
+            {
+              "p": "Wo die öffentlichen Kanäle liegen, zeigt die Kanalauskunft der Stadtwerke. Das Netz ist digital erfasst, eine Gewähr für die Richtigkeit übernehmen die Stadtwerke aber nicht. Bei alten Häusern prüfen wir den tatsächlichen Verlauf deshalb mit der Kamera, bevor ein Verfahren feststeht."
+            },
+            {
+              "p": "Steht ohnehin eine Erneuerung an, empfehlen die Stadtwerke, einen Revisionsschacht möglichst nahe am Gebäude zu setzen und die Grundleitungen darin zusammenzuführen. Damit bleibt die Leitung später für Reinigung und Prüfung erreichbar."
+            }
+          ],
+          "factIds": ["f41", "f43", "f44"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Brauche ich in der Forchheimer Altstadt eine Erlaubnis, um die Abwasserleitung zu erneuern?",
+          "a": "Das hängt vom Gebäude ab. Wer ein Ensemble verändert, braucht nach dem Denkmalschutzgesetz eine Erlaubnis, wenn das Haus selbst ein Baudenkmal ist oder das Erscheinungsbild des Ensembles betroffen sein kann. Zuständig ist die Stadt Forchheim als Untere Denkmalschutzbehörde; fragen Sie dort vor dem ersten Spatenstich.",
+          "factIds": ["f42", "f41"]
+        },
+        {
+          "q": "Für die neue Leitung muss in Forchheim gegraben werden – woher wissen wir, wo andere Leitungen liegen?",
+          "a": "Bauausführende müssen nach dem technischen Regelwerk aktuelle Planauskünfte aller betroffenen Leitungsbetreiber einholen, auch bei den Stadtwerken Forchheim. Eine Auskunft gilt vier Wochen; verzögert sich der Baubeginn, braucht es eine neue. Wir graben erst, wenn die Pläne vorliegen.",
+          "factIds": ["f46"]
+        },
+        {
+          "q": "Darf bei der Sanierung in Forchheim die Kellerdrainage an die neue Grundleitung?",
+          "a": "Nein. Nach den Hinweisen der Stadtwerke dürfen Drainageleitungen weder an die Grundstücksentwässerung noch an die öffentliche Kanalisation angeschlossen werden, auch nicht nachträglich. Wir planen die neue Abwasserleitung deshalb ohne Drainageanschluss und zeigen Ihnen, wo die alte Drainage bisher eingebunden war.",
+          "factIds": ["f45"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Forchheim",
+      "seoTitle": "WC-Verstopfung Forchheim – Toilette & Keller-WC",
+      "metaDescription": "WC-Verstopfung in Forchheim: Toilette läuft über? 24 h erreichbar. Was laut Stadtwerken nicht ins WC gehört und was im Keller gilt.",
+      "intro": [
+        "Feuchttücher, Wattestäbchen und Katzenstreu stehen bei den Stadtwerken Forchheim auf der Liste der Dinge, die nicht in die Toilette gehören. Im Haus verfangen sie sich im Anschlussrohr oder in der Fallleitung, und beim nächsten Spülen steigt das Wasser in der Schüssel.",
+        "Liegt das WC im Keller, stellt sich eine zweite Frage: Ist es gegen Rückstau aus dem Kanal gesichert? Was die Stadtwerke dafür vorgeben, steht weiter unten."
+      ],
+      "localServiceInfo": [
+        "Wir lösen WC-Verstopfungen mit Spirale und Wasserdruck und bauen die Keramik nur aus, wenn es nicht anders geht. Unsere Monteure sind in der Altstadt ebenso im Einsatz wie in Sigritzau, Kersbach oder Buckenhofen.",
+        "Sagen Sie uns am Telefon, auf welcher Etage die Toilette liegt, ob andere Abläufe Wasser zurückgeben und ob schon jemand mit Pümpel oder Spirale gearbeitet hat. Steht im Keller eine Hebeanlage, erwähnen Sie das bitte auch."
+      ],
+      "sections": [
+        {
+          "heading": "Feuchttücher, Watte, Katzenstreu: die Toiletten-Liste der Stadtwerke Forchheim",
+          "blocks": [
+            {
+              "p": "Auf ihrer Abwasserseite schreiben die Stadtwerke ausdrücklich auf, was nicht ins WC gehört. Genannt sind Kosmetiktücher, Feuchttücher und feuchtes Toilettenpapier, Damenbinden, Tampons, Windeln, Watte, Wattestäbchen, Zahnseide und Pflaster, außerdem Haustierstreu, Vogelsand, Textilien, Putzlappen und Zigarettenkippen."
+            },
+            {
+              "p": "Die Folgen im öffentlichen Netz beschreiben die Stadtwerke ebenfalls: Verstopfungen, lahmgelegte Pumpwerke und Betriebsstörungen an der Kläranlage. Im Haus beginnt das Problem früher, denn reißfeste Fasern verknoten sich im engen WC-Anschluss zu einem zähen Strang."
+            },
+            {
+              "ul": [
+                "**Ein Eimer mit Deckel neben dem WC** nimmt Tücher und Hygieneartikel auf.",
+                "**Katzenstreu** gehört in den Restmüll, auch wenn die Packung sie als spülbar bezeichnet.",
+                "**Nach einem Fehlwurf** nicht mehrmals nachspülen, sondern das Wasser stehen lassen und anrufen."
+              ]
+            },
+            {
+              "p": "Wir holen den Pfropf mit der Spirale aus dem Anschluss und prüfen danach, ob die Fallleitung frei ist."
+            }
+          ],
+          "factIds": ["f47", "f48", "f10"]
+        },
+        {
+          "heading": "Keller-WC in Forchheim: Hebeanlage oder Rückstauverschluss?",
+          "blocks": [
+            {
+              "p": "Liegt eine Toilette unter der Rückstauebene, sehen die Stadtwerke Forchheim in ihren Hinweisen zur Kanalauskunft grundsätzlich eine automatisch arbeitende Hebeanlage vor. Ein Rückstauverschluss genügt bei WC-Anlagen nur, wenn der Kreis der Nutzer klein ist und ihnen eine Toilette oberhalb der Rückstauebene frei zur Verfügung steht."
+            },
+            {
+              "p": "Die Hebeanlage zählt nach der Entwässerungssatzung zur privaten Grundstücksentwässerungsanlage und liegt damit in der Verantwortung des Eigentümers. Fehlt zum Kanal ausreichend Gefälle, können die Stadtwerke ihren Einbau sogar verlangen."
+            },
+            {
+              "p": "Verstopft ein Keller-WC, reinigen wir die Leitung bis zur Anlage und testen, ob das Wasser danach wieder frei abläuft. Bei einer Toilette im Erdgeschoss oder darüber sitzt der Pfropf dagegen meist im Anschluss oder in der Fallleitung. Eine Kamerafahrt zeigt bei wiederkehrenden Verstopfungen, ob ein Versatz oder ein zu flaches Rohrstück dahintersteckt."
+            }
+          ],
+          "factIds": ["f49", "f50", "f51"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf Katzenstreu in Forchheim ins WC, wenn „spülbar“ auf der Packung steht?",
+          "a": "Die Stadtwerke Forchheim führen Haustierstreu ohne Einschränkung auf ihrer Liste der Dinge, die nicht in die Toilette gehören. Streu quillt im Rohr auf und setzt sich in Bögen fest. Geben Sie sie in den Restmüll; ist schon welche im WC gelandet, spülen wir die Leitung frei.",
+          "factIds": ["f48"]
+        },
+        {
+          "q": "Im Keller unseres Hauses in Burk ist ein zweites WC – reicht dafür ein Rückstauverschluss?",
+          "a": "Nur unter Bedingungen: Die Stadtwerke Forchheim lassen ihn bei WC-Anlagen zu, wenn der Benutzerkreis klein ist und oben ein weiteres WC frei zugänglich ist. Für fäkalienhaltiges Abwasser muss der Verschluss dann Typ 3 nach DIN EN 13564-1 entsprechen, mit fremdbetriebenem selbsttätigem Verschluss und getrenntem Notverschluss. Andernfalls ist eine Hebeanlage vorgesehen.",
+          "factIds": ["f49", "f52"]
+        },
+        {
+          "q": "Was passiert in Forchheim mit Feuchttüchern, die durch die Hausleitung kommen?",
+          "a": "Sie wandern zu Pumpwerken und Kläranlage, wo sie nach Angaben der Stadtwerke Forchheim Verstopfungen und Betriebsstörungen auslösen. Oft bleiben sie aber schon vorher im Hausanschluss oder in der Grundleitung hängen. Dort holen wir sie mit Spirale oder Wasserdruck heraus, bevor das Wasser im Keller zurückstaut.",
+          "factIds": ["f10"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Forchheim",
+      "seoTitle": "Rohrwartung Forchheim – Gastronomie & Kellerwald",
+      "metaDescription": "Rohrwartung in Forchheim: Küchenleitung setzt sich oft zu? 24 h erreichbar. Mit Satzungsregeln zu Fett, Abscheidern und Kellerwald.",
+      "intro": [
+        "Im Forchheimer Kellerwald sind die Kellerwirtschaften von 1 bis 25 nummeriert, und laut Gestaltungsrichtlinie der Stadt ist ein Großteil davon noch heute in Betrieb. Dazu kommen Gaststätten, Bäckereien und Betriebe in der Kernstadt, deren Küchen- und Toilettenleitungen täglich viel aushalten.",
+        "Werden solche Leitungen nach Plan gereinigt, verstopfen sie seltener mitten im Betrieb. Diese Seite zeigt, was die Satzung der Stadtwerke von Betrieben mit Fett im Abwasser verlangt und wie wir die Wartung planen."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Küchenstränge, Toilettenleitungen und Grundleitungen von Gaststätten, Kellerwirtschaften, Praxen und Mehrfamilienhäusern in festen Abständen, in der Kernstadt ebenso wie in Burk, Kersbach oder Buckenhofen. Den Abstand legen wir nach dem ersten Termin fest.",
+        "Nennen Sie uns die Art des Betriebs, die Zahl der Küchen oder Wohnungen und die Stellen, die zuletzt verstopft waren. Hausverwaltungen hilft eine Liste der Objekte mit Angaben zu Schächten und Reinigungsöffnungen."
+      ],
+      "sections": [
+        {
+          "heading": "Fett im Abwasser: was die Forchheimer Entwässerungssatzung von Betrieben verlangt",
+          "blocks": [
+            {
+              "p": "Können mit dem Abwasser Öle oder Fette abgeschwemmt werden, muss es nach der Satzung über einen Fettabscheider laufen, bei Fetten allerdings erst, wenn mehr als haushaltsübliche Mengen anfallen. Die Abscheider sind regelmäßig zu warten, und die Stadtwerke können Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen."
+            },
+            {
+              "p": "Gewerbliches Abwasser, das aufschwimmende Öle und Fette enthält oder wärmer als 35 °C ist, darf nicht in den Kanal, ebenso wenig der Inhalt eines Fettabscheiders. Im Entwässerungsantrag der Stadtwerke stehen Gaststätten, Bäckereien und Brauereien unter den Vorhaben mit größerer Schwierigkeit und Sonderbauwerken."
+            },
+            {
+              "p": "Unser Teil sind die Leitungen: von der Spüle bis zum Abscheider und vom Abscheider bis zum Kanal. Das Leeren des Abscheiders und die Entsorgung des Inhalts übernimmt ein Entsorgungsbetrieb. So bleibt der Zulauf frei, und Fett sammelt sich dort, wo es hingehört."
+            }
+          ],
+          "factIds": ["f53", "f54", "f55", "f56"]
+        },
+        {
+          "heading": "Kellerwald und Annafest: Leitungen warten, bevor die Saison beginnt",
+          "blocks": [
+            {
+              "p": "Für den Kellerwald hat der Stadtrat am 28. April 2026 eine Gestaltungsrichtlinie beschlossen, die auch auf die Satzung zur Nutzung des Kellerwaldes rund um das Annafest verweist. Für Regenwasser ist sie eindeutig: Es muss auf dem Schankplatz versickern; ins Kanalnetz oder auf die Straße darf es nicht."
+            },
+            {
+              "p": "In die Kanäle der Kellerwirtschaften gelangt damit vor allem Abwasser aus Küche, Ausschank und Toiletten. Wer diese Leitungen vor Saisonbeginn spülen lässt, startet mit freien Rohren in die Wochen mit vielen Gästen."
+            },
+            {
+              "p": "Ähnlich planen Hausverwaltungen: In Mehrfamilienhäusern lohnt ein fester Termin für Küchenstränge, bevor sich Fett und Kalk im Fallrohr festsetzen. Nach dem ersten Termin sehen wir, wie schnell sich die Leitung zusetzt, und schlagen danach den nächsten vor. Bei jedem Termin notieren wir, was wir in der Leitung finden."
+            }
+          ],
+          "factIds": ["f57", "f58"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Braucht mein Imbiss in der Forchheimer Innenstadt einen Fettabscheider?",
+          "a": "Nach der Satzung der Stadtwerke dann, wenn mehr Fett ins Abwasser gelangen kann als in einem Haushalt üblich. Wo die Grenze für Ihren Betrieb liegt, klären Sie mit den Stadtwerken; auch der nachträgliche Einbau in eine bestehende Anlage läuft über einen Entwässerungsantrag. Die Leitungen davor und dahinter halten wir frei.",
+          "factIds": ["f53", "f56"]
+        },
+        {
+          "q": "Leert ihr in Forchheim auch den Fettabscheider?",
+          "a": "Nein, das gehört nicht zu unseren Leistungen. Nach der Satzung ist das Abscheidegut schadlos zu entsorgen und darf nicht in den Kanal; das erledigt ein Entsorgungsbetrieb. Wir reinigen die Leitungen vor und hinter dem Abscheider, damit Küche und Grundleitung frei bleiben.",
+          "factIds": ["f54", "f55"]
+        },
+        {
+          "q": "Darf im Kellerwald das Regenwasser vom Schankplatz in den Kanal?",
+          "a": "Nein. Die Gestaltungsrichtlinie der Stadt Forchheim verlangt, dass Niederschlagswasser auf dem Schankplatz versickert und weder auf die öffentliche Fläche noch ins Abwasserkanalnetz gelangt. Bei der Planung ist auf die Felsenkeller darunter Rücksicht zu nehmen. In die Kanäle gehört damit nur das Abwasser aus Küche und Toiletten.",
+          "factIds": ["f58"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Forchheim",
+      "seoTitle": "Rohrreinigung Notdienst Forchheim – Hilfe bei Rückstau",
+      "metaDescription": "Rohrreinigung Notdienst in Forchheim: Abwasser drückt in den Keller? 24 h erreichbar. Mit Störungsnummer der Stadtwerke und Hochwasserkarte.",
+      "intro": [
+        "Drückt in Forchheim nachts Abwasser aus dem Bodenablauf, zählt zuerst eine Frage: Staut es nur in Ihrem Haus, oder ist auch der Kanal in der Straße voll? Für das öffentliche Netz haben die Stadtwerke eine eigene Notrufnummer, die rund um die Uhr erreichbar ist.",
+        "Für die Leitungen auf Ihrem Grundstück sind wir telefonisch 24 Stunden erreichbar. Außerdem lesen Sie hier, was die Hochwasserkarten des Landesamts für Umwelt für Forchheim zeigen."
+      ],
+      "localServiceInfo": [
+        "Unser Team nimmt Ihren Anruf zu jeder Stunde an, ob aus der Altstadt, aus Reuth, Serlbach oder Kersbach. Am Telefon klären wir, was Sie sofort tun können, und besprechen den Einsatz.",
+        "Halten Sie bereit: die genaue Adresse, wo das Wasser austritt, ob Steckdosen oder Geräte im Keller betroffen sind und ob auch auf der Straße Wasser aus einem Schacht drückt. Im letzten Fall ist zusätzlich die Notrufnummer der Stadtwerke gefragt."
+      ],
+      "sections": [
+        {
+          "heading": "Störungsnummer 613-250 oder eigene Leitung: wer bei Rückstau in Forchheim zuständig ist",
+          "blocks": [
+            {
+              "p": "Unter ihren 24-Stunden-Notrufnummern nennen die Stadtwerke Forchheim für Abwasser die 09191 613-250. Tritt Wasser auf der Straße aus einem Kanaldeckel, gehört der Anruf dorthin. Den Deckel selbst anzuheben ist nicht erlaubt: Das bleibt Personen vorbehalten, die die Stadtwerke dazu ermächtigt haben."
+            },
+            {
+              "p": "Stehen dagegen nur Ihre eigenen Abläufe voll, während die Straße trocken bleibt, sucht unser Team die Verstopfung in Hausanschluss und Grundleitung. Stellt sich dabei ein Schaden an Ihrer Anlage heraus, ist er nach der Entwässerungssatzung unverzüglich den Stadtwerken anzuzeigen. Dafür bekommen Sie von uns eine kurze Beschreibung, was wir gefunden haben."
+            },
+            {
+              "p": "Muss eine Leitung wegen Gefahr sofort repariert oder geändert werden, darf die Arbeit ohne Vorlauf beginnen. Die Satzung verlangt dann, den Beginn innerhalb von 24 Stunden schriftlich bei den Stadtwerken anzuzeigen. Wir sagen Ihnen, welche Angaben Sie dafür brauchen."
+            }
+          ],
+          "factIds": ["f11", "f59", "f60", "f61"]
+        },
+        {
+          "heading": "Wiesent, Regnitz, Trubbach: was die Hochwasserkarten für Forchheimer Keller zeigen",
+          "blocks": [
+            {
+              "p": "Das Landesamt für Umwelt führt in Forchheim Wiesent, Schwedengraben und Trubbach sowie Regnitz und Regnitz-Altarm als Risikogewässer. Zu diesen Gewässern gibt es Hochwasserrisikokarten mit einem Beiblatt für die Stadt, Stand Dezember 2025. Wer in Flussnähe wohnt, sieht dort, ob sein Grundstück bei einem Hochwasser betroffen sein könnte."
+            },
+            {
+              "p": "Ein voller Kanal kann Wasser über jeden Ablauf unterhalb der Rückstauebene ins Haus drücken. Für solche Flächen verlangen die Stadtwerke eine Entwässerung, bei der auch ein Jahrhundertregen keine Schäden an oder in Gebäuden verursacht."
+            },
+            {
+              "p": "Steht trotzdem Abwasser im Keller, verwenden Sie kein Wasser mehr im Haus, schalten Sie Geräte im Keller nur ab, wenn Sie dabei trocken stehen, und rufen Sie uns an. Fotos vom Wasserstand helfen später bei der Meldung an die Versicherung. Sobald der Straßenkanal wieder abläuft, machen wir Ihre Leitung frei und prüfen, ob Schlamm zurückgeblieben ist."
+            }
+          ],
+          "factIds": ["f62", "f63", "f64"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Forchheim nachts den Kanaldeckel vor dem Haus öffnen, damit das Wasser abläuft?",
+          "a": "Nein. Öffentliche Kanalschächte dürfen nur Personen öffnen oder besteigen, die die Stadtwerke Forchheim dazu ermächtigt haben. Melden Sie den vollen Schacht unter der Abwasser-Notrufnummer 09191 613-250. Steht das Wasser nur in Ihrem Haus, rufen Sie uns an; wir sind rund um die Uhr erreichbar.",
+          "factIds": ["f59", "f11"]
+        },
+        {
+          "q": "Muss ich einen Schaden an meiner Grundleitung in Forchheim den Stadtwerken melden?",
+          "a": "Ja. Die Entwässerungssatzung verpflichtet Eigentümer, Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerung unverzüglich den Stadtwerken anzuzeigen. Wir halten fest, was wir in der Leitung finden, und auf Wunsch zeigt eine Kamerafahrt die Schadstelle genau. Damit haben Sie die Angaben für die Meldung.",
+          "factIds": ["f60"]
+        },
+        {
+          "q": "Wo liegt in Forchheim die Rückstauebene, wenn unsere Straße steil ist?",
+          "a": "Bei ebenem Gelände gilt nach den Hinweisen der Stadtwerke die Straßenoberkante an der Anschlussstelle. Bei Straßen mit starkem Gefälle ist es in der Regel die Oberkante des nächsten Schachts entgegen der Fließrichtung des Kanals. Abläufe darunter brauchen Schutz vor Rückstau.",
+          "factIds": ["f65"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Zulassung: Laut Muster-Kanalauskunft der Stadtwerke (Stand 05.06.2026) dürfen Arbeiten an Grundstücksentwässerungsanlagen nur Unternehmer ausführen, die das SWF KU ausdrücklich zugelassen hat (u. a. Mitgliedschaft in einer Handwerkskammer). Betrieb fragen, ob diese Zulassung für Forchheim besteht, bevor die Seite „Rohrsanierung Forchheim“ freigegeben wird. Der Text erklärt nur die Regel.",
+    "Bestätigungen nach § 11 Abs. 3 und § 12 EWS stellt ein „fachlich geeigneter Unternehmer“ aus; ob der Betrieb diese Bestätigungen ausstellen darf, ist offen. Die Seiten versprechen sie nicht.",
+    "Wasserschutzgebiet Zweng: Ob und welche bebauten Grundstücke in Forchheim im Wasserschutzgebiet liegen (Versickerungskarte Kategorie 5), ist nicht geprüft; die Seite verweist dafür an die Stadtwerke.",
+    "LfU-Beiblätter Wiesent und Regnitz (Stand Dezember 2025): Die Einwohnerzahlen je Hochwasserereignis wurden nicht übernommen, weil die Tabellenspalten in der Textfassung des PDFs nicht sicher zuzuordnen sind.",
+    "Baugebiet Breitweidig/Pfaffensee: In der Muster-Kanalauskunft steht es im Zusammenhang mit Gewerbe-Regenwasser; dass es ein Gewerbegebiet ist, ist nicht eigens belegt (FAQ spricht von „Betrieb“).",
+    "Texte auf den Stadtwerke-Seiten Abwasser und Trinkwasser (22 °dH, 500 ha, neun Flachbrunnen, Spülwagen) sind undatiert; abgerufen am 07.12.2026.",
+    "Die Muster-Kanalauskunft sagt, das SWF KU stelle den Grundstücksanschluss her (§ 8 Abs. 1 EWS), die Satzung selbst lässt den privaten Teil den Eigentümer herstellen – dieser Widerspruch wurde nicht übernommen.",
+    "Gemeindeteile Buckenhofen, Burk, Kersbach, Reuth, Serlbach, Sigritzau aus Wikipedia (prüfen)."
+  ]
+}

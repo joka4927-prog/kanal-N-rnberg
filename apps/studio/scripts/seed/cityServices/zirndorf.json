@@ -1,0 +1,970 @@
+{
+  "citySlug": "zirndorf",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f6",
+      "claim": "Erstnachweis der Dichtheit: Wasserschutzgebiete bis 31.12.2014, dann alle 10 Jahre; sonstige Grundstücke bis 31.12.2019, dann alle 25 Jahre.",
+      "quote": "Grundstücke in Wasserschutzgebieten erstmalig bis spätestens 31.12.2014. Danach […] wiederkehrend alle 10 Jahre. […] Alle sonstigen Grundstücke erstmalig bis spätestens 31.12.2019. Danach wiederkehrend alle 25",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 12 Abs. 2 (Fassung Januar 2025)",
+      "reused": true
+    },
+    {
+      "id": "f10",
+      "claim": "In Zirndorf und allen Stadtteilen gilt der Härtebereich hart.",
+      "quote": "Das in der Stadt Zirndorf und allen Stadtteilen abgegebene Trinkwasser entspricht dem Härtebereich „hart“",
+      "url": "https://www.stadtwerke-zirndorf.de/wasser/wasseranalyse.html",
+      "source": "Stadtwerke Zirndorf: Wasseranalyse",
+      "reused": true
+    },
+    {
+      "id": "f11",
+      "claim": "Gesamthärte laut Analyse vom 15.07.2025: Versorgungsbereich Weitersdorf 21,4 °dH, Alte Veste 16,5 °dH; Straßenlisten als PDF.",
+      "quote": "für den Versorgungsbereich Weitersdorf 3,82 mmol/l CaCO 3 (21,4° dH) und für den Versorgungsbereich Alte Veste 2,95 mmol/l CaCO 3 ( 16,5° dH).",
+      "url": "https://www.stadtwerke-zirndorf.de/wasser/wasseranalyse.html",
+      "source": "Stadtwerke Zirndorf: Wasseranalyse",
+      "reused": true
+    },
+    {
+      "id": "f14",
+      "claim": "Stadt Zirndorf: 0911 9600-0; die Störungsnummer der Stadtwerke gilt für Strom, Gas, Wasser und Fernwärme.",
+      "quote": "Telefonnummer: 0911 9600-0 […] zentrale Rufnummer für Störungen in allen Versorgungsbereichen von Strom, Gas, Wasser und Fernwärme",
+      "url": "https://www.zirndorf.de/leben-wohnen/gesundheit-soziales/notrufnummern",
+      "source": "Stadt Zirndorf: Notrufnummern",
+      "reused": true
+    },
+    {
+      "id": "f15",
+      "claim": "Die Grundstücksanschlüsse gehören nicht zur städtischen Entwässerungsanlage. Bei Freispiegelkanälen ist der Grundstücksanschluss die Leitung vom Kanal bis zum Kontrollschacht; der Kontrollschacht ist ein Übergabeschacht zur Kontrolle und Wartung.",
+      "quote": "Zur Entwässerungsanlage der Stadt gehören nicht die Grundstücksanschlüsse. […] die Leitungen vom Kanal bis zum Kontrollschacht […] ist ein Übergabeschacht, der zur Kontrolle und Wartung der Anlage dient.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 1 Abs. 3 und § 3 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht vorzusehen; gegen Rückstau aus dem Netz muss sich jeder Anschlussnehmer selbst schützen.",
+      "quote": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht vorzusehen. […] Gegen den Rückstau des Abwassers aus dem Abwassernetz hat sich jeder Anschlussnehmer selbst zu schützen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 9 Abs. 3 und 5 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Eine nötige Hebeanlage gehört zur Grundstücksentwässerungsanlage; fehlt ausreichendes Gefälle zum Kanal, kann die Stadt Einbau und Betrieb einer Hebeanlage verlangen.",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks […] Besteht zum Kanal kein ausreichendes Gefälle, so kann die Stadt vom Grundstückseigentümer den Einbau und Betrieb einer Hebeanlage zur ordnungsgemäßen Entwässerung des Grundstücks verlangen",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 3 und § 9 Abs. 4 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Vor Herstellung oder Änderung der Grundstücksentwässerungsanlage sind der Stadt Unterlagen in doppelter Fertigung einzureichen; begonnen werden darf erst nach schriftlicher Zustimmung.",
+      "quote": "Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird, sind der Stadt folgende Unterlagen in doppelter Fertigung einzureichen […] Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlagen darf erst nach schriftlicher Zustimmung der Stadt begonnen werden.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 10 Abs. 1 und 3 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Beginn von Herstellung, Änderung, größeren Unterhaltungsarbeiten oder Beseitigung ist spätestens drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers.",
+      "quote": "Die Grundstückseigentümer haben der Stadt den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 11 Abs. 1 Satz 1 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Muss wegen Gefahr in Verzug sofort gearbeitet werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "quote": "Muss wegen Gefahr in Verzug mit den Arbeiten sofort begonnen werden, so ist der Beginn innerhalb 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 11 Abs. 1 Satz 2 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Leitungen dürfen nur mit vorheriger Zustimmung der Stadt verdeckt werden; sonst kann die Stadt eine Kanalkamera-Befahrung mit Vorlage der Videoaufzeichnung anordnen.",
+      "quote": "Alle Leitungen dürfen nur mit vorheriger Zustimmung der Stadt verdeckt werden. Die Zustimmung ist rechtzeitig einzuholen. Andernfalls sind sie auf Anordnung der Stadt mit einer Kanalkamera zu befahren und die Videoaufzeichnung der Stadt vorzulegen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 11 Abs. 3 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Grundstücke mit gewerblichem Abwasser: Erstnachweis bis 31.12.2014, danach alle 10 Jahre.",
+      "quote": "Grundstücke mit Ableitung von gewerblichem Abwasser erstmalig bis spätestens 31.12.2014. Danach wiederkehrend alle 10 Jahre.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 12 Abs. 2 Nr. 2 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und Grundstücksentwässerungsanlagen sind der Stadt unverzüglich anzuzeigen.",
+      "quote": "Die Grundstückseigentümer haben Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und etwaigen Vorbehandlungsanlagen unverzüglich der Stadt anzuzeigen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 12 Abs. 4 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Bei begründetem Verdacht auf schadhafte Anschlusskanäle oder Grundleitungen kann die Stadt eine Kamerabefahrung auf Kosten des Eigentümers anordnen.",
+      "quote": "Besteht begründeter Verdacht von schadhaften Anschlusskanälen oder Grundleitungen, dann hat der Grundstückseigentümer auf seine Kosten diese auf Anordnung der Stadt mittels Kamerabefahrung überprüfen zu lassen, erforderlichenfalls freizulegen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 12 Abs. 5 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Nicht mehr genutzte Grundstücksentwässerungsanlagen oder Teile davon sind abzutrennen und luft- und wasserdicht zu verschließen.",
+      "quote": "Alte, nicht mehr genutzte Grundstücksentwässerungsanlagen oder Teile hiervon sind von bestehenden Leitungen abzutrennen und luft- und wasserdicht zu verschließen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 13 Abs. 2 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Die Satzung verbietet, Küchenabfälle und flüssige Stoffe, die erhärten, in den Kanal einzuleiten.",
+      "quote": "b) Küchenabfälle, Abfälle aus obst- und gemüseverarbeitenden Betrieben, Schlachtabfälle, […] f) flüssige Stoffe, die erhärten",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 15 Abs. 2 Nr. 7 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Die Satzung verbietet, Papierabfälle, Textilien, Verbands- und Hygienematerial in den Kanal einzuleiten.",
+      "quote": "d) Papierabfälle, Textilien, Verbands- und Hygienematerial",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 15 Abs. 2 Nr. 7 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Die Satzung verbietet, Schutt, Asche, Sand, Kies und Zement in den Kanal einzuleiten.",
+      "quote": "a) Schutt, Asche, Müll, Sand, Kies, Schlacke, Faserstoffe, Zement",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 15 Abs. 2 Nr. 7 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Abscheider sind einzubauen, wenn Fette über haushaltsübliche Mengen ins Abwasser gelangen können; sie müssen regelmäßig und bei Bedarf geleert werden, die Stadt kann den Nachweis verlangen.",
+      "quote": "sind in die Grundstücksentwässerungsanlage Abscheider einzuschalten und insoweit ausschließlich diese zu benutzen. Dies gilt bei Fetten nur, wenn die haushaltsüblichen Mengen überschritten werden. […] Die Abscheider müssen in regelmäßigen Zeitabständen und bei Bedarf entleert werden. Die Stadt kann den Nachweis der ordnungsgemäßen Entleerung verlangen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 16 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Die Stadt haftet nicht für Schäden aus unvermeidbaren Betriebsstörungen, ausdrücklich auch nicht für Rückstauschäden.",
+      "quote": "Die Stadt haftet unbeschadet des Absatzes 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen, die sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung der Entwässerungseinrichtung nicht vermeiden lassen. Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 18 Abs. 1 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Zu den Kanälen der städtischen Anlage zählen auch Sonderbauwerke wie Regenbecken, Pumpwerke und Regenüberläufe.",
+      "quote": "sind Mischwasserkanäle, Schmutzwasserkanäle oder Regenwasserkanäle einschließlich der Sonderbauwerke wie z. B. Regenbecken, Pumpwerke, Regenüberläufe.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 3 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Abwasser von Freiluftveranstaltungen und aus mobilen Einrichtungen ist genehmigungspflichtig; bei fetthaltigem Abwasser nur mit vorgeschaltetem Fettabscheider.",
+      "quote": "Die Einleitung des bei Freiluftveranstaltungen anfallenden Abwassers ist genehmigungspflichtig. Bei Anfall von fetthaltigem Abwasser wird die Genehmigung nur erteilt, wenn entsprechende Fettabscheidevorrichtungen vorgeschaltet werden. Das Gleiche gilt, bei Einleitung von Abwasser aus mobilen Einrichtungen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 14 Abs. 7 (Fassung Januar 2025)",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Bei Trennsystem sind erdverlegte Schmutzwasserleitungen immer, Regenwasserleitungen nur in Wasserschutzgebieten zu prüfen.",
+      "quote": "Liegt ein Trennsystem vor, sind erdverlegte Schmutzwasserleitungen immer und Regenwasserleitungen nur innerhalb von Wasserschutzgebieten zu untersuchen.",
+      "url": "https://www.zirndorf.de/leben-wohnen/bauen-wohnen/dichtigkeitspruefungen",
+      "source": "Stadt Zirndorf: Dichtigkeitsprüfungen von Abwasserleitungen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Die Dichtigkeitsprüfung erfolgt in Zirndorf in der Regel per TV-Inspektion mit einer Schiebekamera.",
+      "quote": "In der Regel erfolgt die Dichtigkeitsprüfung mittels TV-Inspektion, d.h. durch die augenscheinliche Untersuchung eines Fachmanns mit Hilfe einer Schiebekamera.",
+      "url": "https://www.zirndorf.de/leben-wohnen/bauen-wohnen/dichtigkeitspruefungen",
+      "source": "Stadt Zirndorf: Dichtigkeitsprüfungen von Abwasserleitungen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Die Stadt stellt Karten der Wasserschutzgebiete Zirndorf und Wintersdorf zum Download bereit.",
+      "quote": "Wasserschutzgebiet Zirndorf (grafisch) […] Wasserschutzgebiet Wintersdorf (grafisch)",
+      "url": "https://www.zirndorf.de/leben-wohnen/bauen-wohnen/dichtigkeitspruefungen",
+      "source": "Stadt Zirndorf: Dichtigkeitsprüfungen von Abwasserleitungen, Downloads (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Das städtische Prüfprotokoll unterscheidet Erstprüfung nach DIN EN 1610 für neue Abwasserleitungen und Wiederholungsprüfung nach DIN 1986-30.",
+      "quote": "Erstprüfung nach DIN EN 1610 (Neue Abwasserleitungen) […] Wiederholungsprüfung nach DIN 1986 - 30",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Dichtigkeitspruefung/ProtokollDichtigkeitspruefung-Stand02-2021__1_.pdf",
+      "source": "Stadt Zirndorf: Niederschrift über die Dichtigkeitsprüfung (Stand 02/2021)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Ansprechpartner für das Protokoll ist das Stadtbauamt (Tel. 0911/9600-146 und -149, tiefbau@zirndorf.de); beizulegen ist ein Lageplan oder eine Skizze, weitere Berichte nur auf Nachfrage.",
+      "quote": "Stadtbauamt Tel. 0911/9600-146 /-149 E-Mail: tiefbau@zirndorf.de […] Ein Lageplan oder eine Skizze mit Darstellung aller Leitungen ist beizulegen. Zusätzliche Berichte, etc. sind nur auf Nachfrage einzureichen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Dichtigkeitspruefung/ProtokollDichtigkeitspruefung-Stand02-2021__1_.pdf",
+      "source": "Stadt Zirndorf: Niederschrift über die Dichtigkeitsprüfung (Stand 02/2021)",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Ist die Anlage nicht dicht, ist eine Sanierung einzuleiten und dem Stadtbauamt anzuzeigen; das sanierte Teilstück ist danach erneut auf Dichtigkeit zu prüfen.",
+      "quote": "ansonsten ist eine Sanierung einzuleiten, die dem Stadtbauamt anzuzeigen ist. […] Nach Abschluss einer Sanierung ist das sanierte Teilstück erneut auf Dichtigkeit zu prüfen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Dichtigkeitspruefung/LeitfadenzurUnterstuetzung05-2018.pdf",
+      "source": "Stadt Zirndorf: Leitfaden wiederkehrende Dichtigkeitsprüfungen (Mai 2018)",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Die Stadtwerke weisen darauf hin, die Wasserhärte bei Waschmitteldosierung, Enthärtungsanlagen und Geschirrspülern zu berücksichtigen.",
+      "quote": "Die Stadtwerke Zirndorf GmbH weist darauf hin, dass bei der Dosierung von Waschmitteln, der Einstellung von Enthärtungsanlagen und Geschirrspülern die Härtegrade des Wassers zu berücksichtigen sind.",
+      "url": "https://www.stadtwerke-zirndorf.de/wasser/wasseranalyse.html",
+      "source": "Stadtwerke Zirndorf: Wasseranalyse (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Welche Haushalte der Hochbehälter Alte Veste versorgt, listen die Stadtwerke nach Straßen und Hausnummern (auch für Weiherhof); alle übrigen versorgt der Hochbehälter Turm Weitersdorf.",
+      "quote": "Wenn Sie näher interessiert sind, ob Ihr Haushalt aus dem Hochbehälter Alte Veste versorgt wird, sehen Sie in folgenden PDF mit den genauen Straßen und Hausnummern. […] Alle dort nicht aufgeführten Haushalte sind durch den Hochbehälter Turm Weitersdorf versorgt. […] Wasserversorgung Weiherhof Alte Veste",
+      "url": "https://www.stadtwerke-zirndorf.de/wasser/wasseranalyse.html",
+      "source": "Stadtwerke Zirndorf: Wasseranalyse, Versorgungsbereiche (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Seit der zweiten Jahreshälfte 2025 können die Stadtwerke bis zu einem Viertel des Bedarfs als Fernwasser über die Dillenberggruppe beziehen.",
+      "quote": "Eine Verbindung mit dem Netz des Zweckverbandes zur Wasserversorgung Dillenberggruppe wurde hergestellt; es kann nun zusätzliches Trinkwasser bis zu einem Viertel des Bedarfes von Zirndorf bezogen werden. […] wird aber nun ab der zweiten Jahreshälfte 2025 aktiviert.",
+      "url": "https://www.stadtwerke-zirndorf.de/wasser.html",
+      "source": "Stadtwerke Zirndorf: Wasser, Versorgungssicherheit (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "In Weiherhof wurde vor der Eingemeindung viel Bauland ausgewiesen, zahlreiche Reihen- und Einzelhäuser entstanden; bis 1978 stieg die Einwohnerzahl auf 2867.",
+      "quote": "Weil die Eingemeindung nach Zirndorf verhindert werden sollte, wurde viel Bauland ausgewiesen und zahlreiche Reihen- und Einzelhäuser gebaut. Bis zum Jahre 1978 war die Einwohnerzahl auf 2867 Personen angestiegen.",
+      "url": "https://www.zirndorf.de/unsere-stadt/stadtteile",
+      "source": "Stadt Zirndorf: Stadtteile, Weiherhof (Text Geschichtswerkstatt Zirndorf, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "In Bronnamberg setzte erst ab 1970 eine lebhafte Bautätigkeit ein, mit einer Reihenhaus-Siedlung und vielen freistehenden Häusern.",
+      "quote": "Erst ab 1970 setzte eine lebhafte Bautätigkeit ein. Es entstanden eine Reihenhaus-Siedlung und viele freistehende Häuser.",
+      "url": "https://www.zirndorf.de/unsere-stadt/stadtteile",
+      "source": "Stadt Zirndorf: Stadtteile, Bronnamberg (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Banderbach blieb in den 1970er Jahren vom Bauboom verschont und hat seinen bäuerlichen Kern erhalten.",
+      "quote": "Der Ort blieb in den 1970er Jahren vom Bauboom verschont und konnte seinen bäuerlichen Kern erhalten.",
+      "url": "https://www.zirndorf.de/unsere-stadt/stadtteile",
+      "source": "Stadt Zirndorf: Stadtteile, Banderbach (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Wegen Kanalsanierungsarbeiten wird ab Montag, 07.12.2026 der nördliche Teil der Burgfarrnbacher Straße gesperrt, zunächst zwischen Breslauer Straße und Anwesen Nr. 55/57.",
+      "quote": "Aufgrund geplanter Kanalsanierungsarbeiten muss am Montag, 07.12.2026 der nördliche Teil der Burgfarrnbacher Straße (ohne Gehweg) gesperrt werden. […] Betroffen ist zunächst der Bereich zwischen der Einmündung Breslauer Straße und dem Anwesen NR. 55/57 der Burgfarrnbacher Straße.",
+      "url": "https://www.zirndorf.de/rathaus-service/aktuelles-in-zirndorf/baustellen/1215/vollsperrung-im-noerdlichen-teil-der-burgfarrnbacher-strasse",
+      "source": "Stadt Zirndorf: Vollsperrung im nördlichen Teil der Burgfarrnbacher Straße (04.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "In der westlichen Bachstraße (Altstadt) war wegen der flächigen Belegung mit Ver- und Entsorgungsleitungen nur ein Baumstandort möglich.",
+      "quote": "Aufgrund der flächigen Belegung unterirdischer Ver- und Entsorgungsleitungen im öffentlichen Verkehrsraum ist nur ein Baumstandort möglich.",
+      "url": "https://www.zirndorf.de/rathaus-service/aktuelles-in-zirndorf/baustellen/735/stadtsanierung-altstadt-umgestaltung-der-westlichen-bachstrasse-verzoegerung-der-baustelle",
+      "source": "Stadt Zirndorf: Stadtsanierung Altstadt – Umgestaltung der westlichen Bachstraße (07.02.2025)",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Im Gebiet des Bebauungsplans Weiher (Weiherhof) wird fast vollständig im Mischsystem entwässert; in allen angrenzenden Straßen liegen Mischwasserkanäle.",
+      "quote": "Die bereits genutzten Flächen im Planungsgebiet werden bisher nahezu vollständig im Mischsystem entwässert. In allen an das Plangebiet angrenzenden Straßen befinden sich hierzu entsprechende Mischwasserkanäle",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Bauleitplaene/BP_Weiher_und_Veraenderungssperre/BP_Weiher_-_Begr%C3%BCndung_-_Rechtskraft_23.01.2026__1_.pdf",
+      "source": "Stadt Zirndorf: Bebauungsplan Weiher, Begründung (rechtskräftig 23.01.2026)",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "In der Banderbacher Straße liegt eine bestehende Mischwasserkanalisation.",
+      "quote": "Die Entwässerung des Planungsgebietes kann durch Anschluss an die bestehende Ortsentwässerungsanlage in der Banderbacher Straße (bestehende Mischwasserkanalisation) erfolgen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Bauleitplaene/BP_Bachwiesen/BPBachwiesen-Begruendung-Rechtskraft06-05-2022.pdf",
+      "source": "Stadt Zirndorf: Bebauungsplan Bachwiesen, Begründung (rechtskräftig 06.05.2022)",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Für das Plangebiet Bachwiesen im Kernort westlich der Altstadt können wegen der Hanglage Gefahren durch wild abfließendes Niederschlagswasser nicht ausgeschlossen werden.",
+      "quote": "Der Geltungsbereich befindet sich im Kernort, westlich der Altstadt von Zirndorf […] Aufgrund der Hanglage des Planungsgebietes kann zum aktuellen Zeitpunkt nicht ausgeschlossen werden, dass aus auf der Oberfläche wild abfließendem Niederschlagswasser Gefahren für die Nutzungen bzw. die baulichen Anlagen entstehen können.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Bauleitplaene/BP_Bachwiesen/BPBachwiesen-Begruendung-Rechtskraft06-05-2022.pdf",
+      "source": "Stadt Zirndorf: Bebauungsplan Bachwiesen, Begründung (rechtskräftig 06.05.2022)",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Bei Starkregen fließt das Wasser entlang der Falllinie ab und sammelt sich an Tiefpunkten; die Stadt verweist auf die Hinweiskarte Sturzflut und Oberflächenabfluss des LfU.",
+      "quote": "Das Wasser läuft oberflächlich entlang der Falllinie der örtlichen Gegebenheiten ab. In Tiefpunkten sammelt sich das Wasser und sorgt für kurzzeitige Überflutungen. […] Auskunft gibt die Hinweiskarte Sturzflut und Oberflächenabfluss des Landesamts für Umwelt - LfU",
+      "url": "https://www.zirndorf.de/leben-wohnen/bauen-wohnen/informationen-aus-dem-bauamt/1157/starkregen-ein-wetterphaenomen-unser-zeit",
+      "source": "Stadt Zirndorf, Bauamt: Starkregen – ein Wetterphänomen unserer Zeit (09.10.2026)",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Am Nordrand des Plangebiets Rangaustraße zwischen Bronnamberg und Leichendorf verläuft eine Abwasserdruckleitung der Stadt; für die Einleitung waren ein Pumpwerk und ein Umbau der Druckleitung erforderlich.",
+      "quote": "Der Geltungsbereich befindet sich zwischen den Ortsteilen Bronnamberg und Leichendorf der Stadt Zirndorf. […] Am Nordrand verläuft eine Abwasserdruckleitung der Stadt Zirndorf. […] Hierzu sind die Errichtung eines Pumpwerks und ein Umbau an der bestehenden Druckleitung erforderlich.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Bauleitplaene/BP_Rangaustrasse/BPRangaustrasse-Begruendung-Rechtskraft03.09.2021.pdf",
+      "source": "Stadt Zirndorf: Bebauungsplan Rangaustraße, Begründung (rechtskräftig 03.09.2021)",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Je nach Art des betrieblichen Schmutzwassers kann vor der Einleitung eine abwassertechnische Behandlung erforderlich werden.",
+      "quote": "Je nach Art des aus der betrieblichen Nutzung anfallenden Schmutzwassers kann vor der Einleitung in den Schmutzwasserkanal eine abwassertechnische Behandlung erforderlich werden.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Bauleitplaene/BP_Rangaustrasse/BPRangaustrasse-Begruendung-Rechtskraft03.09.2021.pdf",
+      "source": "Stadt Zirndorf: Bebauungsplan Rangaustraße, Begründung (rechtskräftig 03.09.2021)",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Die bestehenden Gewerbegebiete in Zirndorf sind nahezu vollständig genutzt (Stand 2021).",
+      "quote": "Die bestehenden Gewerbegebiete sind nahezu vollständig genutzt und bieten keine geeigneten Entwicklungsflächen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Bauleitplaene/BP_Rangaustrasse/BPRangaustrasse-Begruendung-Rechtskraft03.09.2021.pdf",
+      "source": "Stadt Zirndorf: Bebauungsplan Rangaustraße, Begründung (rechtskräftig 03.09.2021)",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Die Stadt beschreibt ihre Gaststättenlandschaft als reich und vielfältig.",
+      "quote": "Gastlichkeit steht auf der Zirndorfer Speisekarte ganz oben und so zeichnet die reiche, vielfältige Gaststättenlandschaft die Stadt besonders aus.",
+      "url": "https://www.zirndorf.de/freizeit-erlebnis/gastronomie-uebernachtung/gastronomie",
+      "source": "Stadt Zirndorf: Gastronomie in Zirndorf (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f55",
+      "claim": "Die Zirndorfer Kirchweih findet traditionell an fünf Tagen im August statt.",
+      "quote": "Traditionell findet an fünf Tagen im August die Zirndorfer Kirchweih statt.",
+      "url": "https://www.zirndorf.de/freizeit-erlebnis/veranstaltungen/kirchweih",
+      "source": "Stadt Zirndorf: Kirchweih (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f56",
+      "claim": "Beim Unwetter vom 26. August 2022 nannte die Feuerwehr die Stadt Zirndorf unter den Schwerpunkten; in Unterführungen in Nürnberg und Zirndorf steckten Pkw fest.",
+      "quote": "Gewitter und starke Regenfälle haben am Freitag (26. August 2022) zu Überschwemmungen in Teilen Frankens geführt. […] Als Schwerpunkte nannte die Feuerwehr Großenseebach, die Nürnberger Stadtteile Laufamholz, Südstadt und Röthenbach b. Schweinau, Oberfürberg sowie die Stadt Zirndorf. […] So berichtet die Feuerwehr Nürnberg davon, dass in Unterführungen in Nürnberg und Zirndorf mehrere Pkw feststeckten.",
+      "url": "https://www.infranken.de/lk/nuernberg/nuernberg-unwetter-gewitter-freitagabend-536-einsaetze-art-5529006",
+      "source": "inFranken.de: Über 500 Einsätze nach Gewitter und Starkregen (27.08.2022)",
+      "reused": false
+    },
+    {
+      "id": "f57",
+      "claim": "Von November 2022 bis November 2023 rückten die Feuerwehren im Stadtgebiet 44-mal zur technischen Hilfe nach Unwettern aus.",
+      "quote": "291 Einsätze für die Feuerwehren im Stadtgebiet schlagen in der Zeit von November 2022 bis November 2023 zu Buche. […] Wie im vergangenen Jahr musste auch 2023 vielfach nach Unwettern technische Hilfe geleistet werden. Mit diesem Einsatzstichwort rückten die Wehren im Stadtgebiet insgesamt 44 mal aus.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Jahresbericht/Jahresbericht_2023_von_lmb-Druck_fuer_Homepage.pdf",
+      "source": "Stadt Zirndorf: Zirndorfer Jahresbericht 2023, Feuerwehren",
+      "reused": false
+    },
+    {
+      "id": "f58",
+      "claim": "Bei Starkregen ist das Kanalsystem hydraulisch überlastet, teils tritt Abwasser aus; ein Hochwasser entsteht durch Starkregen in der Regel nicht.",
+      "quote": "Das Kanalsystem ist dann hydraulisch überlastet und kann den Niederschlag nicht mehr aufnehmen; im Gegenteil tritt teilweise das Abwasser aus der Kanalisation. […] Ein Hochwasserereignis entsteht durch ein Starkregenereignis in der Regel nicht.",
+      "url": "https://www.zirndorf.de/leben-wohnen/bauen-wohnen/informationen-aus-dem-bauamt/1157/starkregen-ein-wetterphaenomen-unser-zeit",
+      "source": "Stadt Zirndorf, Bauamt: Starkregen – ein Wetterphänomen unserer Zeit (09.10.2026)",
+      "reused": false
+    },
+    {
+      "id": "f59",
+      "claim": "Flächig überflutete Keller sind Gefahrenbereiche und dürfen nicht betreten werden.",
+      "quote": "Betroffene Personen dürfen Gefahrenbereiche, wie flächig überflutete Keller, nicht betreten.",
+      "url": "https://www.zirndorf.de/leben-wohnen/bauen-wohnen/informationen-aus-dem-bauamt/1157/starkregen-ein-wetterphaenomen-unser-zeit",
+      "source": "Stadt Zirndorf, Bauamt: Starkregen – ein Wetterphänomen unserer Zeit (09.10.2026)",
+      "reused": false
+    },
+    {
+      "id": "f60",
+      "claim": "Die Stadtverwaltung ist Montag bis Freitag 8 bis 12 Uhr und donnerstags 14 bis 18 Uhr erreichbar (Stand Dezember 2026).",
+      "quote": "Wir sind für Sie erreichbar: Montag bis Freitag: 08:00 Uhr bis 12:00 Uhr […] Donnerstag: 14:00 Uhr bis 18:00 Uhr",
+      "url": "https://www.zirndorf.de/leben-wohnen/gesundheit-soziales/notrufnummern",
+      "source": "Stadt Zirndorf: Notrufnummern, Kontakt und Öffnungszeiten (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f61",
+      "claim": "Die Untersuchung der Grundstücksentwässerungsanlage muss durch einen fachlich geeigneten Unternehmer erfolgen, der der Stadt eine Bestätigung vorlegt.",
+      "quote": "durch einen fachlich geeigneten Unternehmer auf Bauzustand, insbesondere Dichtigkeit und Funktionsfähigkeit untersuchen und festgestellte Mängel beseitigen zu lassen. Über die durchgeführten Untersuchungen und über die Mängelbeseitigung ist der Stadt eine Bestätigung des damit beauftragten Unternehmers vorzulegen.",
+      "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf",
+      "source": "Stadt Zirndorf: Entwässerungssatzung, § 12 Abs. 2 (Fassung Januar 2025)",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Zirndorf",
+      "seoTitle": "Abflussreinigung Zirndorf – Kalk in Küche & Bad",
+      "metaDescription": "Abflussreinigung in Zirndorf: Spüle oder Dusche läuft langsam ab? 24 h erreichbar. Mit Tipps zu Wasserhärte und Spülmaschine.",
+      "intro": [
+        "Zirndorfer Leitungswasser ist in allen Stadtteilen hart. In Spüle, Waschbecken und Dusche verbindet sich der Kalk mit Fett, Seife und Haaren zu einem Belag, der den Abfluss Jahr für Jahr enger macht.",
+        "Steht das Wasser im Becken, holen wir den Pfropfen mechanisch heraus, ohne ätzende Mittel. Hier lesen Sie, was die Stadtwerke zur Wasserhärte raten und was die Satzung der Stadt im Ausguss verbietet."
+      ],
+      "localServiceInfo": [
+        "Unsere Monteure reinigen Abflüsse in Küche und Bad in der Kernstadt, in Bronnamberg, Weiherhof und Anwanden. Je nach Lage arbeiten wir mit Handspirale, elektrischer Spirale oder einer Spülung der Anschlussleitung.",
+        "Sagen Sie uns am Telefon, welches Becken betroffen ist, ob die Spülmaschine am selben Ablauf hängt und ob schon ein chemischer Abflussreiniger im Rohr steht. So wissen wir vorher, womit wir es zu tun haben."
+      ],
+      "sections": [
+        {
+          "heading": "16,5 oder 21,4 °dH: wie das Zirndorfer Wasser den Abfluss zusetzt",
+          "blocks": [
+            {
+              "p": "Laut Analyse der Stadtwerke vom Juli 2025 hat das Wasser aus dem Hochbehälter Turm Weitersdorf 21,4 °dH, das aus dem Hochbehälter Alte Veste 16,5 °dH. Je nach Straße kommt bei Ihnen das eine oder das andere aus dem Hahn."
+            },
+            {
+              "p": "Im Abfluss zeigt sich das hinter dem Siphon: Dort wächst eine raue Kalkschicht. An ihr bleiben Fett aus der Pfanne und Haare aus der Dusche hängen, bis nur noch ein schmaler Durchgang übrig ist. Das Wasser läuft erst zögerlich, dann gar nicht mehr ab."
+            },
+            {
+              "p": "Die Stadtwerke weisen ausdrücklich darauf hin, Waschmittel, Enthärtungsanlagen und Geschirrspüler auf die Wasserhärte einzustellen. Vergleichen Sie die Einstellung Ihrer Spülmaschine mit dem Wert Ihres Versorgungsbereichs, das steht in der Bedienungsanleitung. Sitzt der Belag im Rohr schon fest, lösen wir ihn mit der Spirale und harte Krusten mit dem Fräskopf."
+            }
+          ],
+          "factIds": ["f11", "f39"]
+        },
+        {
+          "heading": "Was die Zirndorfer Entwässerungssatzung im Ausguss verbietet",
+          "blocks": [
+            {
+              "p": "§ 15 der Entwässerungssatzung zählt feste Stoffe auf, die Leitungen verstopfen können und deshalb nicht in den Kanal dürfen. Für Küche und Bad sind zwei Punkte wichtig: Küchenabfälle und flüssige Stoffe, die erhärten."
+            },
+            {
+              "ul": [
+                "**Essensreste und Kaffeesatz:** Sie setzen sich im Bogen unter der Spüle ab. Ein Sieb im Ablauf fängt sie auf.",
+                "**Bratfett und Frittieröl:** Flüssig gehen sie hinunter, im kühlen Rohr werden sie fest. Wischen Sie Pfannen vor dem Spülen mit Küchenpapier aus.",
+                "**Gips, Fliesenkleber, Spachtelmasse:** Wer nach dem Renovieren Eimer im Waschbecken auswäscht, gießt Reste hinein, die im Siphon hart werden."
+              ]
+            },
+            {
+              "p": "In Bronnamberg begann die lebhafte Bautätigkeit erst ab 1970, mit einer Reihenhaus-Siedlung und vielen freistehenden Häusern. Die Leitungen dieser Häuser sind teils über 50 Jahre alt. Ältere Rohre sind innen rauer, und Reste haften dort leichter."
+            }
+          ],
+          "factIds": ["f26", "f43"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wie finde ich heraus, ob unser Haus in Zirndorf Wasser aus Weitersdorf oder von der Alten Veste bekommt?",
+          "a": "Die Stadtwerke veröffentlichen auf ihrer Seite zur Wasseranalyse Listen mit allen Straßen und Hausnummern, die der Hochbehälter Alte Veste versorgt, für Zirndorf und für Weiherhof getrennt. Steht Ihre Adresse nicht darauf, kommt Ihr Wasser aus dem Hochbehälter Turm Weitersdorf. Nach diesem Wert stellen Sie Spülmaschine und Enthärtungsanlage ein.",
+          "factIds": ["f40", "f39"]
+        },
+        {
+          "q": "Die Küchenspüle in unserem Bronnamberger Reihenhaus läuft immer langsamer ab – hilft Entkalker?",
+          "a": "Gegen dünne Kalkbeläge ja, gegen einen Pfropfen aus Fett und Essensresten kaum. Läuft auch die Spülmaschine schlecht ab, sitzt die Engstelle meist hinter dem gemeinsamen Anschluss in der Wand. Wir reinigen die Leitung dort mechanisch und zeigen Ihnen danach, was sich abgesetzt hatte.",
+          "factIds": ["f43"]
+        },
+        {
+          "q": "Seit 2025 bezieht Zirndorf auch Fernwasser – ändert das etwas für meinen Abfluss?",
+          "a": "Seit der zweiten Jahreshälfte 2025 können die Stadtwerke bis zu einem Viertel des Bedarfs aus dem Netz der Dillenberggruppe beziehen. Für Ihren Abfluss zählt die Härte, die an Ihrer Adresse ankommt; die jeweils neueste Analyse steht auf der Seite der Stadtwerke. Verstopfungen entstehen trotzdem vor allem durch Fett und Haare, der Kalk hält sie nur fest.",
+          "factIds": ["f41"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Zirndorf",
+      "seoTitle": "Kanalreinigung Zirndorf – Grundleitung bis Straßenkanal",
+      "metaDescription": "Kanalreinigung in Zirndorf: Wasser im Keller oder im Schacht? 24 h erreichbar. Was die Satzung zu Kontrollschacht und Anschluss sagt.",
+      "intro": [
+        "Rund um den Weiher in Weiherhof und an der Banderbacher Straße fließen Schmutz- und Regenwasser in denselben Kanal, das halten Bebauungspläne der Stadt fest. Setzt sich die Grundleitung zwischen Haus und Straße zu, steigt das Wasser zuerst am tiefsten Ablauf im Keller.",
+        "Wir spülen Grundleitung und Anschlusskanal mit Hochdruck frei und fräsen Wurzeln oder Krusten heraus. Hier erfahren Sie, welcher Teil der Leitung nach der Zirndorfer Satzung zu Ihrem Grundstück gehört."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Grundleitungen, Anschlusskanäle und Schächte in der Kernstadt, in Weiherhof, Leichendorf und Wintersdorf. Eingestiegen wird über den Kontrollschacht oder eine Reinigungsöffnung im Keller, aufgegraben wird dafür nicht.",
+        "Erzählen Sie uns beim Anruf, ob im Kontrollschacht Wasser steht, welcher Ablauf zuerst übergelaufen ist und ob weitere Wohnungen betroffen sind. Liegt ein Entwässerungsplan vor, halten Sie ihn bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Kontrollschacht als Grenze: wie die Zirndorfer Satzung die Leitung aufteilt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Zirndorf teilt die private Leitung am Kontrollschacht. Vom Haus bis zum Schacht reicht die Grundstücksentwässerungsanlage. Vom Schacht bis zum Kanal in der Straße verläuft der Grundstücksanschluss."
+            },
+            {
+              "p": "Beide Abschnitte zählen nicht zur städtischen Anlage. Verstopft einer davon, beauftragen Sie als Eigentümer die Reinigung, auch wenn das Rohr schon unter dem Gehweg liegt. Gerade dieser Abschnitt verläuft oft unter Hecken und Bäumen am Grundstücksrand, deren Wurzeln an den Muffen einwachsen."
+            },
+            {
+              "p": "Den Kontrollschacht beschreibt die Satzung als Übergabeschacht für Kontrolle und Wartung, und am Ende jeder Grundstücksentwässerung ist einer vorzusehen. Für uns ist er der wichtigste Zugang: Von dort spülen wir in beide Richtungen, zur Grundleitung unter dem Haus und zum Straßenkanal. Das gelöste Material holen wir am Schacht heraus, statt es in den öffentlichen Kanal zu drücken."
+            }
+          ],
+          "factIds": ["f15", "f16"]
+        },
+        {
+          "heading": "Mischwasser in Weiherhof und an der Banderbacher Straße: was das für Ihre Grundleitung heißt",
+          "blocks": [
+            {
+              "p": "Ein Mischwasserkanal nimmt Abwasser aus Küche und Bad und den Regen von Dächern und Höfen gemeinsam auf. Im Bebauungsplan für das Gebiet am Weiher in Weiherhof (2026) steht, dass die bebauten Flächen dort fast vollständig so entwässern und in allen angrenzenden Straßen Mischwasserkanäle liegen. Auch die Banderbacher Straße hat eine Mischwasserkanalisation."
+            },
+            {
+              "p": "Bei einem Gewitter füllt sich ein solcher Kanal in kurzer Zeit. Gegen Rückstau aus dem Netz muss sich nach der Satzung jeder Anschlussnehmer selbst schützen. Ob bei Ihnen ein Rückstauverschluss eingebaut ist, sehen wir bei der Reinigung und sagen es Ihnen."
+            },
+            {
+              "p": "Läuft das Wasser im Keller auch Stunden nach dem Regen nicht ab, obwohl die Straße längst trocken ist, liegt das Hindernis meist in der eigenen Leitung. Sand, Laub und Fett aus vielen Jahren verengen dann den Querschnitt. Wir spülen bis zum Straßenkanal und prüfen danach, ob das Wasser wieder frei läuft."
+            }
+          ],
+          "factIds": ["f47", "f48", "f16"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wem gehört in Zirndorf das Rohr zwischen Kontrollschacht und Straßenkanal?",
+          "a": "Nach der Entwässerungssatzung ist dieses Stück der Grundstücksanschluss, und er gehört nicht zur städtischen Anlage. Für Reinigung und Unterhalt ist deshalb der Eigentümer zuständig. Verstopft der Anschluss, spülen wir ihn vom Kontrollschacht aus frei, ohne dass die Straße geöffnet werden muss.",
+          "factIds": ["f15"]
+        },
+        {
+          "q": "Im Garten unseres Hauses in Weiherhof ist kein Kontrollschacht zu finden – lässt sich die Leitung trotzdem reinigen?",
+          "a": "Ja, dann führen wir Schlauch oder Spirale über eine Reinigungsöffnung im Keller oder über einen Ablauf ein. Oft liegt der Schacht auch unter Pflaster oder Rasen verborgen. Die Satzung sieht am Ende jeder Grundstücksentwässerung einen Kontrollschacht vor; wird ohnehin gebaut, lohnt es sich, ihn nachzurüsten.",
+          "factIds": ["f16"]
+        },
+        {
+          "q": "Nach Gewittern riecht es an der Banderbacher Straße aus unserem Kellerablauf – woran liegt das?",
+          "a": "Steigt der Wasserstand im Mischwasserkanal, drückt er Luft aus dem Kanal in die Hausleitungen. Ist der Geruchsverschluss eines selten genutzten Bodenablaufs ausgetrocknet, kommt sie dort heraus. Gießen Sie Wasser nach. Riecht es weiter, prüfen wir Grundleitung und Schacht auf Ablagerungen und undichte Stellen.",
+          "factIds": ["f48"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Zirndorf",
+      "seoTitle": "Hochdruckspülung Zirndorf – Sand, Schlamm & Fett lösen",
+      "metaDescription": "Hochdruckspülung in Zirndorf: Hofablauf nach Starkregen voller Schlamm? 24 h erreichbar. Was laut Satzung nicht in den Kanal darf.",
+      "intro": [
+        "Bei Starkregen fließt das Wasser in Zirndorf entlang des Gefälles und sammelt sich an den Tiefpunkten, beschreibt das Bauamt der Stadt. Was es unterwegs mitnimmt, Sand, Erde und Laub, landet im Hofeinlauf und in der Leitung dahinter.",
+        "Mit der Hochdruckspülung bekommen wir diese Ablagerungen wieder heraus, ebenso Fett aus Küchenleitungen und weichen Kalk. Die Düse arbeitet nur mit Wasser und reinigt die ganze Rohrwand."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Leitungen in der Altstadt, in Weinzierlein, Anwanden und Lind, von der Küchenleitung über Hofabläufe bis zum Anschluss am Straßenkanal. Der Schlauch kommt über den Schacht oder eine Reinigungsöffnung in die Leitung.",
+        "Nennen Sie uns am Telefon das ungefähre Baujahr des Hauses und sagen Sie, ob vor Kurzem gebaut, gepflastert oder renoviert wurde. Bauschutt braucht eine andere Düse und manchmal vorher die Fräse."
+      ],
+      "sections": [
+        {
+          "heading": "Sand, Kies, Zement: was die Zirndorfer Satzung aus dem Kanal heraushält",
+          "blocks": [
+            {
+              "p": "§ 15 der Entwässerungssatzung nennt bei den verbotenen festen Stoffen gleich zu Beginn Schutt, Asche, Sand, Kies und Zement. Trotzdem gelangen sie oft in die Leitung, ohne dass es jemand will:"
+            },
+            {
+              "ul": [
+                "**Beim Umbau** über den Bodenablauf im Keller, in den Staub und Mörtelreste gekehrt werden.",
+                "**Am Kellerabgang** über den Ablauf vor der Treppe, in den Erde und Kies aus dem Garten rieseln.",
+                "**Beim Betonieren im Garten** über den Hofeinlauf, wenn Werkzeug und Mischwanne dort abgespritzt werden."
+              ]
+            },
+            {
+              "p": "Sand legt sich als Sohle auf den Rohrboden, Zement bindet dort ab. Lockeren Sand spült die Düse zurück zum Schacht, wo er abgesaugt wird. Hart gewordener Zement wird vorher mit dem Fräskopf abgetragen. Nach Arbeiten am Haus lohnt sich eine Spülung, bevor das Wasser im Keller steht."
+            }
+          ],
+          "factIds": ["f28"]
+        },
+        {
+          "heading": "Hanglage westlich der Zirndorfer Altstadt: Schlamm in Abläufen nach Gewittern",
+          "blocks": [
+            {
+              "p": "Für das Plangebiet Bachwiesen im Kernort, westlich der Altstadt, hält der Bebauungsplan von 2022 fest: Wegen der Hanglage können Gefahren durch wild abfließendes Regenwasser für Gebäude nicht ausgeschlossen werden. Ähnlich geht es vielen Grundstücken, die unterhalb einer Straße oder eines Feldes liegen."
+            },
+            {
+              "p": "Mit dem Wasser kommt feiner Schlamm. Er setzt sich im Hofablauf, im Ablauf vor der Kellertreppe und im Lichtschacht ab, am meisten an den Tiefpunkten, wo das Regenwasser des ganzen Grundstücks zusammenläuft. Trocknet er, wird er fest, und beim nächsten Regen läuft kaum noch etwas durch."
+            },
+            {
+              "p": "Wir spülen Einlauf, Leitung und Schacht durch, solange der Schlamm noch weich ist, und sehen nach, ob Sand bis in die Grundleitung gewandert ist. Ein Schlammeimer im Hofablauf hält Grobes zurück; leeren Sie ihn nach jedem Unwetter."
+            }
+          ],
+          "factIds": ["f49", "f50"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Holt die Hochdruckspülung bei unserem harten Zirndorfer Wasser auch Kalk aus dem Rohr?",
+          "a": "Weichen Belag ja. Zirndorfer Trinkwasser liegt in allen Stadtteilen im Härtebereich hart, entsprechend kalkt es auch in den Abwasserrohren. Ist die Schicht steinhart geworden, fräsen wir sie zuerst ab und spülen danach nach. Ob Kalk oder etwas anderes die Leitung verengt, zeigt im Zweifel die Kamera.",
+          "factIds": ["f10"]
+        },
+        {
+          "q": "Wir haben in Anwanden neu gepflastert, seitdem läuft der Hofeinlauf schlecht ab – woran liegt das?",
+          "a": "Beim Pflastern rutschen leicht Splitt und Fugensand in den Einlauf. Die Satzung der Stadt verbietet, Sand und Kies in den Kanal zu leiten, und in der Leitung bilden sie schnell eine feste Sohle. Wir spülen Einlauf und Leitung bis zum Schacht und holen das Material dort heraus.",
+          "factIds": ["f28"]
+        },
+        {
+          "q": "Wo sehe ich, ob mein Grundstück in Zirndorf an einem Abflussweg für Starkregen liegt?",
+          "a": "Die Stadt verweist auf die Hinweiskarte Sturzflut und Oberflächenabfluss des Bayerischen Landesamts für Umwelt. Sie zeigt, wo sich bei Starkregen Wasser sammelt und auf welchen Wegen es abläuft. Liegt Ihr Hofablauf an so einer Stelle, halten Sie Einlauf und Leitung frei von Schlamm, bevor das nächste Gewitter kommt.",
+          "factIds": ["f50"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Zirndorf",
+      "seoTitle": "Kanalinspektion Zirndorf – Kamera zur Dichtheitsprüfung",
+      "metaDescription": "Kanalinspektion in Zirndorf: Prüfung der Abwasserleitung steht an? 24 h erreichbar. Mit den Regeln für Wasserschutzgebiet und Trennsystem.",
+      "intro": [
+        "In Zirndorf wird die Dichtigkeit privater Abwasserleitungen in der Regel mit einer Schiebekamera untersucht, so beschreibt es die Stadt. Für die meisten Wohngrundstücke war der erste Nachweis bis Ende 2019 fällig, die nächste Prüfung folgt 25 Jahre später.",
+        "Wir fahren Grundleitung und Anschlusskanal mit der Kamera ab und halten jede Auffälligkeit mit Bild und Meterangabe fest. Danach wissen Sie, ob die Leitung in Ordnung ist oder wo etwas zu tun ist."
+      ],
+      "localServiceInfo": [
+        "Wir untersuchen Leitungen in Wintersdorf, Lind, Banderbach und in der Kernstadt, im Haus und auf dem Grundstück. Vor der Kamera spülen wir das Rohr, damit Beläge keine Risse verdecken.",
+        "Halten Sie für das Gespräch bereit, ob Ihr Grundstück im Wasserschutzgebiet liegt, ob Regen- und Schmutzwasser getrennt abfließen und ob ein Entwässerungsplan existiert. Das bestimmt, welche Leitungen die Kamera abfahren muss."
+      ],
+      "sections": [
+        {
+          "heading": "Trennsystem oder Mischsystem: welche Leitungen in Zirndorf in die Prüfung gehören",
+          "blocks": [
+            {
+              "p": "Welche Rohre untersucht werden müssen, hängt davon ab, wie Ihr Grundstück entwässert. Fließen Schmutz- und Regenwasser in einer gemeinsamen Leitung, wird sie vollständig geprüft. Sind die Leitungen getrennt, gilt nach Angaben der Stadt:"
+            },
+            {
+              "ul": [
+                "**Schmutzwasserleitungen** im Erdreich werden immer untersucht.",
+                "**Regenwasserleitungen** kommen nur innerhalb von Wasserschutzgebieten dazu.",
+                "**In Wasserschutzgebieten** verlangt die Satzung außerdem alle zehn Jahre einen neuen Nachweis statt alle 25 Jahre."
+              ]
+            },
+            {
+              "p": "Karten der Schutzgebiete stellt die Stadt für Zirndorf und für Wintersdorf auf ihrer Seite zur Dichtigkeitsprüfung bereit. Ein Blick darauf vor dem Termin zeigt, ob auch die Leitungen von Dachrinne und Hof dazugehören. Bei einem Haus mit großem Garten macht das viele Meter Unterschied. Ob Hof- und Dachleitungen getrennt vom Schmutzwasser verlegt sind, steht meist im Entwässerungsplan aus der Bauakte."
+            }
+          ],
+          "factIds": ["f33", "f35", "f6"]
+        },
+        {
+          "heading": "Wann die Stadt Zirndorf Kamerabilder aus Ihrer Leitung anfordern kann",
+          "blocks": [
+            {
+              "p": "Neben der regelmäßigen Prüfung nennt die Entwässerungssatzung zwei Fälle, in denen die Stadt eine Kamerabefahrung anordnen darf."
+            },
+            { "h3": "Neue Leitung zugeschüttet, bevor die Stadt zugestimmt hat" },
+            {
+              "p": "Leitungen dürfen erst verdeckt werden, wenn die Stadt zugestimmt hat. Fehlt diese Zustimmung, kann sie verlangen, dass die Leitung mit einer Kanalkamera befahren und ihr die Videoaufzeichnung vorgelegt wird."
+            },
+            { "h3": "Begründeter Verdacht auf Schäden" },
+            {
+              "p": "Gibt es Hinweise auf schadhafte Anschlusskanäle oder Grundleitungen, kann die Stadt die Kamerabefahrung auf Kosten des Eigentümers anordnen."
+            },
+            {
+              "p": "In beiden Fällen bekommen Sie von uns die Aufnahmen und einen Bericht, in dem jeder Befund mit seinem Abstand zum Schacht steht. Die Bestätigung über die regelmäßige Prüfung muss nach der Satzung ein fachlich geeigneter Unternehmer ausstellen. Sprechen Sie diesen Punkt bei der Anfrage an, dann klären wir ihn vor dem Termin."
+            }
+          ],
+          "factIds": ["f21", "f24", "f61"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in Wintersdorf liegt im Wasserschutzgebiet – müssen wir öfter prüfen lassen?",
+          "a": "Ja. Für Grundstücke in Wasserschutzgebieten verlangt die Satzung der Stadt den Nachweis alle zehn Jahre. Ob Ihr Haus innerhalb der Grenze liegt, zeigt die Karte zum Wasserschutzgebiet Wintersdorf. Liegt es darin, gehören bei getrennten Leitungen auch die Regenwasserrohre in die Prüfung.",
+          "factIds": ["f6", "f35", "f33"]
+        },
+        {
+          "q": "Wo gebe ich in Zirndorf das Protokoll der Dichtigkeitsprüfung ab?",
+          "a": "Beim Stadtbauamt, Bereich Tiefbau. Das Formular der Stadt nennt die Durchwahlen 0911 9600-146 und -149 und die Adresse tiefbau@zirndorf.de. Beizulegen ist ein Lageplan oder eine Skizze mit allen Leitungen; weitere Berichte verlangt die Stadt nur auf Nachfrage. Bewahren Sie unseren Kamerabericht deshalb gut auf.",
+          "factIds": ["f37"]
+        },
+        {
+          "q": "Wir kaufen ein altes Bauernhaus in Banderbach – was zeigt eine Kamerabefahrung vor dem Notartermin?",
+          "a": "Sie sehen, ob Grundleitung und Anschlusskanal Risse, versetzte Muffen oder eingewachsene Wurzeln haben. Banderbach hat seinen bäuerlichen Ortskern behalten, und in solchen Häusern kennt oft niemand mehr den genauen Verlauf der Rohre. Die Kamera zeigt ihn. Fragen Sie den Verkäufer zusätzlich nach dem letzten Prüfprotokoll.",
+          "factIds": ["f44"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Zirndorf",
+      "seoTitle": "Rohrsanierung Zirndorf – Hausanschluss & Grundleitung",
+      "metaDescription": "Rohrsanierung in Zirndorf: Abwasserrohr undicht oder eingebrochen? 24 h erreichbar. Was die Stadt vor Baubeginn von Ihnen braucht.",
+      "intro": [
+        "Wegen Kanalsanierungsarbeiten ist der nördliche Teil der Burgfarrnbacher Straße seit Montag, 7. Dezember 2026, gesperrt. Dort wird der öffentliche Kanal erneuert, für die privaten Anschlüsse bleiben die Eigentümer zuständig.",
+        "Ist Ihre eigene Leitung undicht, gerissen oder eingebrochen, reparieren wir sie, kleiden sie von innen aus oder verlegen sie neu. Hier steht, was die Zirndorfer Entwässerungssatzung vor und nach so einer Arbeit verlangt."
+      ],
+      "localServiceInfo": [
+        "Wir sanieren Abwasserleitungen in der Nordstadt, in der Altstadt, in Weiherhof und Leichendorf, unter dem Kellerboden ebenso wie im Hof. Mit dem Schlauchliner bleiben Pflaster und Boden meist geschlossen.",
+        "Geben Sie beim Anruf an, wann das Haus gebaut wurde, ob schon Kamerabilder vorliegen und ob die Dichtigkeitsprüfung einen Mangel ergeben hat. Das Protokoll hilft uns bei der Planung."
+      ],
+      "sections": [
+        {
+          "heading": "Weiherhofer Häuser aus den 1970ern: woran man erkennt, dass die Leitung saniert werden muss",
+          "blocks": [
+            {
+              "p": "Weiherhof wuchs vor der Eingemeindung schnell: Viel Bauland wurde ausgewiesen, zahlreiche Reihen- und Einzelhäuser entstanden, und bis 1978 stieg die Einwohnerzahl auf 2867. Die Grundleitungen aus dieser Zeit liegen seit rund 50 Jahren im Boden."
+            },
+            { "p": "Das Alter allein ist kein Grund für eine Sanierung. Entscheidend ist der Befund der Kamera:" },
+            {
+              "ul": [
+                "**Einzelne undichte Muffe:** Ein Kurzliner dichtet die Stelle von innen ab.",
+                "**Risse über viele Meter:** Ein Schlauchliner härtet in der alten Leitung aus und bildet ein neues Rohr ohne Fugen.",
+                "**Eingebrochenes Rohr oder falsches Gefälle:** Die Leitung wird neu verlegt, im Graben oder unter der Kellerdecke."
+              ]
+            },
+            {
+              "p": "Ergibt die Dichtigkeitsprüfung „undicht“, verlangt der Leitfaden der Stadt eine Sanierung, die dem Stadtbauamt anzuzeigen ist. Ist sie abgeschlossen, wird das sanierte Stück noch einmal auf Dichtigkeit geprüft."
+            }
+          ],
+          "factIds": ["f42", "f38"]
+        },
+        {
+          "heading": "Vor dem ersten Spatenstich: was die Stadt Zirndorf bei Arbeiten an der Entwässerung sehen will",
+          "blocks": [
+            {
+              "p": "Wer die Entwässerung seines Grundstücks neu baut oder ändert, hält sich in Zirndorf an diese Schritte aus der Entwässerungssatzung:"
+            },
+            {
+              "ul": [
+                "**Unterlagen einreichen:** Lageplan, Grundrisse und Längsschnitte der Leitungen gehen in doppelter Ausfertigung an die Stadt. Begonnen wird erst nach ihrer schriftlichen Zustimmung.",
+                "**Beginn anzeigen:** Spätestens drei Tage vorher teilt der Eigentümer schriftlich mit, wann die Arbeit startet und welches Unternehmen sie ausführt. Das gilt auch für größere Unterhaltungsarbeiten.",
+                "**Neues prüfen:** Für neue Abwasserleitungen sieht das Prüfprotokoll der Stadt eine Erstprüfung nach DIN EN 1610 vor."
+              ]
+            },
+            {
+              "p": "Für diese Unterlagen liefern wir Ihnen Kamerabilder, Längen, Durchmesser und Material der Leitungen. Den Zeitplan der Arbeiten stimmen wir so mit Ihnen ab, dass die Meldefristen eingehalten werden. Nach der Arbeit fahren wir die Leitung noch einmal mit der Kamera ab, und Sie bekommen die Aufnahmen für Ihre Unterlagen."
+            }
+          ],
+          "factIds": ["f18", "f19", "f36"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die Stadt saniert gerade den Kanal in der Burgfarrnbacher Straße – sollte ich meinen Anschluss jetzt prüfen lassen?",
+          "a": "Ein guter Zeitpunkt ist es. Der Grundstücksanschluss gehört in Zirndorf nicht zur städtischen Anlage, für ihn sind Sie zuständig. Betroffen ist zunächst der Abschnitt zwischen Breslauer Straße und Hausnummer 55/57. Fragen Sie beim Stadtbauamt nach, ob die Arbeiten Ihren Anschluss berühren, und lassen Sie die eigene Leitung mit der Kamera ansehen.",
+          "factIds": ["f45"]
+        },
+        {
+          "q": "Wir haben die alte Waschküche abgerissen – was passiert in Zirndorf mit der Leitung dorthin?",
+          "a": "Nicht mehr genutzte Leitungen müssen nach der Satzung der Stadt abgetrennt und luft- und wasserdicht verschlossen werden. Wir trennen die Leitung an der Abzweigung ab, verschließen sie dicht und dokumentieren die Stelle mit der Kamera. Melden Sie den Beginn der Arbeiten vorher schriftlich bei der Stadt.",
+          "factIds": ["f25", "f19"]
+        },
+        {
+          "q": "In der Zirndorfer Altstadt ist der Anschlusskanal kaputt – muss dafür die Straße aufgerissen werden?",
+          "a": "Nicht unbedingt. Unter den Altstadtstraßen liegen viele Leitungen dicht beieinander; beim Umbau der Bachstraße blieb deshalb nur Platz für einen einzigen Baum. Trägt das alte Rohr noch, ziehen wir einen Schlauchliner vom Schacht aus ein, ganz ohne Graben. Muss doch gegraben werden, braucht es vorher die Zustimmung der Stadt.",
+          "factIds": ["f46", "f18"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Zirndorf",
+      "seoTitle": "WC-Verstopfung Zirndorf – Feuchttücher & Keller-WC",
+      "metaDescription": "WC-Verstopfung in Zirndorf: Toilette läuft über oder gluckert? 24 h erreichbar. Was laut Satzung nicht ins WC gehört.",
+      "intro": [
+        "Hygienematerial, Textilien und Papierabfälle nennt die Zirndorfer Entwässerungssatzung ausdrücklich unter den Stoffen, die nicht in den Kanal gehören. Feuchttücher zählen dazu: Sie zerfallen im Wasser nicht und bleiben im ersten Bogen hinter der Toilette hängen.",
+        "Ist das WC verstopft, holen wir das Hindernis heraus, meist ohne die Toilette abzubauen. Außerdem erfahren Sie hier, was bei einem Keller-WC mit Hebeanlage gilt."
+      ],
+      "localServiceInfo": [
+        "Wir beseitigen verstopfte Toiletten in Wohnungen und Häusern in der Nordstadt, in Weinzierlein, Lind und Anwanden, von der Schüssel bis zur Fallleitung. Gearbeitet wird mit einer WC-Spirale, die die Keramik schont, oder mit Hochdruck.",
+        "Wichtig für uns: in welchem Stockwerk das WC liegt, ob beim Spülen auch Dusche oder Waschbecken gluckern und ob eine Hebeanlage im Keller arbeitet. Steht schon ein chemischer Reiniger in der Schüssel, erwähnen Sie das bitte."
+      ],
+      "sections": [
+        {
+          "heading": "Druckleitung und Pumpwerk an der Rangaustraße: warum Feuchttücher in Zirndorf auch Pumpen treffen",
+          "blocks": [
+            {
+              "p": "Nicht überall fließt Zirndorfs Abwasser im freien Gefälle. Zwischen Bronnamberg und Leichendorf verläuft am Rand des Plangebiets an der Rangaustraße eine Abwasserdruckleitung der Stadt; für die Flächen dort sieht der Bebauungsplan von 2021 ein Pumpwerk vor. Pumpwerke zählt die Entwässerungssatzung zu den Sonderbauwerken des Kanalnetzes."
+            },
+            {
+              "p": "In Pumpen wickeln sich Feuchttücher und Fasern um das Laufrad und legen es still. Bis dahin hängen sie oft schon im WC-Bogen und in der Anschlussleitung fest, wo sich Toilettenpapier längst aufgelöst hätte. Ein Tuch, das heute im Bogen hängen bleibt, fängt morgen Papier auf, bis die Schüssel nicht mehr abläuft."
+            },
+            {
+              "ul": [
+                "**In den Mülleimer:** Feuchttücher, Wattepads, Binden, Tampons, Taschentücher.",
+                "**In die Toilette:** nur Toilettenpapier und was der Körper ausscheidet.",
+                "**Im Bad hilft:** ein kleiner Eimer mit Deckel direkt neben dem WC."
+              ]
+            }
+          ],
+          "factIds": ["f51", "f31", "f27"]
+        },
+        {
+          "heading": "Keller-WC in Zirndorf: wann die Stadt eine Hebeanlage verlangen kann",
+          "blocks": [
+            {
+              "p": "Liegt eine Toilette im Keller tiefer als der Straßenkanal, fehlt ihr das natürliche Gefälle. Für diesen Fall darf die Stadt nach § 9 der Entwässerungssatzung vom Eigentümer eine Hebeanlage verlangen. Die Anlage gehört zur privaten Grundstücksentwässerung, Betrieb und Unterhalt liegen also beim Eigentümer."
+            },
+            {
+              "p": "Verstopft der Zulauf zur Hebeanlage, staut sich das Wasser im Keller-WC, während oben alles normal abläuft. Das Wasser aus den oberen Stockwerken fließt meist im freien Gefälle zum Kanal, nur der Keller hängt an der Anlage. Häufig steckt ein Feuchttuch oder ein Hygieneartikel im Rohr vor dem Sammelbehälter."
+            },
+            {
+              "p": "Wir machen die Leitung zwischen WC und Anlage wieder frei und sehen nach, ob dahinter noch weitere Reste im Rohr liegen. Bis die Leitung gereinigt ist, bleibt die Spülung im Keller aus, sonst läuft die Schüssel über."
+            }
+          ],
+          "factIds": ["f17"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "In unserem Mehrfamilienhaus in der Nordstadt läuft nur das WC im Erdgeschoss über – woran liegt das?",
+          "a": "Dann sitzt die Verstopfung meist unten in der gemeinsamen Fall- oder Grundleitung. Was die oberen Wohnungen hinunterspülen, sucht sich den tiefsten Ausgang, und das ist Ihre Toilette. Bitten Sie alle Parteien, bis zur Reinigung kaum Wasser zu verbrauchen, und informieren Sie die Hausverwaltung.",
+          "factIds": []
+        },
+        {
+          "q": "Darf ich in Zirndorf Katzenstreu oder Taschentücher in die Toilette werfen?",
+          "a": "Nein. Die Entwässerungssatzung verbietet feste Stoffe, die Leitungen verstopfen können, darunter Papierabfälle, Textilien und Hygienematerial. Taschentücher sind reißfester als Toilettenpapier und lösen sich kaum auf. Katzenstreu quillt im Wasser und klumpt im Bogen zusammen. Beides gehört in den Müll.",
+          "factIds": ["f27"]
+        },
+        {
+          "q": "Wir wohnen in Lind im Erdgeschoss, und bei jedem Spülen gluckert die Dusche – ist das schon ein Notfall?",
+          "a": "Noch nicht, aber ein Warnzeichen. Gluckern zeigt, dass Luft und Wasser im gemeinsamen Rohr nicht mehr frei durchkommen. Meist sitzt dort ein beginnender Pfropfen aus Papier oder Feuchttüchern. Lassen Sie die Leitung reinigen, bevor das Wasser in der Dusche aufsteigt.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Zirndorf",
+      "seoTitle": "Rohrwartung Zirndorf – für Gastronomie & Gewerbe",
+      "metaDescription": "Rohrwartung in Zirndorf: Küchen- oder Betriebsleitung setzt sich ständig zu? 24 h erreichbar. Mit den Satzungsregeln für Fett und Gewerbe.",
+      "intro": [
+        "Grundstücke mit gewerblichem Abwasser müssen ihre Leitungen in Zirndorf alle zehn Jahre prüfen lassen, Wohnhäuser nur alle 25 Jahre. Zwischen den Prüfungen entscheidet der Betrieb in Küche, Werkstatt oder Mietshaus, wie schnell sich die Rohre zusetzen.",
+        "Mit einer regelmäßigen Reinigung halten wir die Leitungen von Gaststätten, Betrieben und Wohnanlagen frei, bevor etwas verstopft. Wie oft wir kommen, legen wir nach dem ersten Termin gemeinsam fest."
+      ],
+      "localServiceInfo": [
+        "Wir warten Leitungen für Gaststätten in der Innenstadt, für Werkstätten und Betriebe in den Gewerbegebieten und für Hausverwaltungen mit Wohnanlagen in der Nordstadt und in Weiherhof.",
+        "Nennen Sie uns beim ersten Gespräch die Art des Betriebs oder die Zahl der Wohnungen, welche Stränge zuletzt verstopft waren und ob ein Fettabscheider eingebaut ist. Das Leeren des Abscheiders erledigt ein Entsorgungsbetrieb, wir kümmern uns um die Rohre."
+      ],
+      "sections": [
+        {
+          "heading": "Fett aus Zirndorfer Gaststättenküchen: was § 16 der Satzung vorschreibt",
+          "blocks": [
+            {
+              "p": "Die Stadt Zirndorf wirbt mit einer reichen, vielfältigen Gaststättenlandschaft. In jeder dieser Küchen gelangt weit mehr Fett ins Abwasser als in einem Haushalt."
+            },
+            {
+              "p": "Für diesen Fall verlangt § 16 der Entwässerungssatzung einen Abscheider: Sobald mehr Fett anfällt als haushaltsüblich, wird er eingebaut und benutzt. Geleert wird er regelmäßig und bei Bedarf, und die Stadt kann sich die ordnungsgemäße Leerung nachweisen lassen."
+            },
+            {
+              "p": "Die Leerung selbst übernimmt ein Entsorgungsbetrieb. Wir reinigen die Leitungen davor und dahinter: von Spülbecken, Spülmaschine und Bodenablauf bis zum Abscheider und weiter zum Kanal. Fett, das sich zwischen zwei Leerungen an den Rohrwänden festsetzt, spülen wir mit Hochdruck heraus, bevor der Zulauf zuwächst. Wie oft das nötig ist, hängt von der Zahl der Gerichte am Tag, der Art der Küche und der Größe des Abscheiders ab."
+            }
+          ],
+          "factIds": ["f54", "f29"]
+        },
+        {
+          "heading": "Betriebe in Zirndorfer Gewerbegebieten: Leitungen nach Plan reinigen statt im Störfall",
+          "blocks": [
+            {
+              "p": "Die bestehenden Gewerbegebiete in Zirndorf sind nahezu vollständig genutzt, stellte die Stadt 2021 im Bebauungsplan für die Rangaustraße fest. Für die neuen Flächen dort schreibt der Plan außerdem: Je nach Art des betrieblichen Schmutzwassers kann eine Behandlung nötig sein, bevor es in den Kanal geht."
+            },
+            { "p": "In Betriebsleitungen setzen sich vor allem drei Dinge ab:" },
+            {
+              "ul": [
+                "**Schlamm und Sand** aus Waschplätzen, Hallenrinnen und Werkstattabläufen.",
+                "**Urinstein** in Sanitärräumen mit vielen Nutzern, verstärkt durch das harte Zirndorfer Wasser.",
+                "**Fett** aus Kantinen und Teeküchen, das sich in der Grundleitung sammelt."
+              ]
+            },
+            {
+              "p": "Wir reinigen solche Leitungen in festen Abständen und stimmen die Termine mit Ihren Betriebszeiten ab. Steht die Prüfung nach der Zehn-Jahres-Frist an, ist die Leitung dann schon sauber für die Kamera. So fällt kein Abfluss mitten in der Schicht aus."
+            }
+          ],
+          "factIds": ["f53", "f52", "f22", "f10"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir führen eine Gaststätte in der Zirndorfer Innenstadt – leeren Sie auch unseren Fettabscheider?",
+          "a": "Nein. Leeren und Entsorgen übernimmt ein Entsorgungsbetrieb, und die Leerung muss nachweisbar sein, falls die Stadt danach fragt. Wir reinigen die Leitungen von der Küche bis zum Abscheider und vom Abscheider bis zum Kanal. Beides lässt sich gut auf denselben Tag legen.",
+          "factIds": ["f29"]
+        },
+        {
+          "q": "Unsere Hausverwaltung betreut mehrere Wohnblöcke in der Nordstadt – lohnt sich ein fester Reinigungsplan?",
+          "a": "Wenn dieselben Küchenstränge immer wieder verstopfen, ja. Wir reinigen sie zuerst gründlich und sehen beim nächsten Termin, wie viel sich angesammelt hat. Danach richtet sich der Abstand. Die Mieter bekommen vorher Bescheid, und die Grundleitung reinigen wir beim selben Termin mit.",
+          "factIds": []
+        },
+        {
+          "q": "Wir stehen mit einem Imbisswagen auf der Zirndorfer Kirchweih – darf das Spülwasser in den Kanal?",
+          "a": "Nur mit Genehmigung der Stadt. Für Abwasser von Freiluftveranstaltungen und aus mobilen Einrichtungen verlangt die Entwässerungssatzung eine Genehmigung, bei fetthaltigem Abwasser nur mit vorgeschaltetem Fettabscheider. Die Kirchweih dauert fünf Tage im August; klären Sie die Frage rechtzeitig vorher mit der Stadtverwaltung.",
+          "factIds": ["f32", "f55"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Zirndorf",
+      "seoTitle": "Rohrreinigung Notdienst Zirndorf – Rückstau & Gewitter",
+      "metaDescription": "Rohrreinigung Notdienst in Zirndorf: Abwasser im Keller nach einem Gewitter? 24 h erreichbar. Was Sie der Stadt melden müssen.",
+      "intro": [
+        "Nach dem Gewitter vom 26. August 2022 nannte die Feuerwehr die Stadt Zirndorf unter den Schwerpunkten ihrer Unwettereinsätze; in Unterführungen steckten Autos fest. Bei solchen Regenmengen drückt Abwasser in tief liegenden Kellern nach oben.",
+        "Unser Notdienst ist rund um die Uhr am Telefon. Wir machen verstopfte Leitungen frei und sagen Ihnen ehrlich, wenn das Wasser aus dem vollen Straßenkanal kommt und eine Reinigung im Haus nicht hilft."
+      ],
+      "localServiceInfo": [
+        "Wir sind in allen Zirndorfer Stadtteilen im Einsatz, auch in Leichendorf, Wintersdorf, Banderbach und Bronnamberg. Im Notfall reinigen wir WC, Fallleitung oder Grundleitung, bis das Wasser wieder abläuft.",
+        "Nennen Sie am Telefon die genaue Adresse, die Stelle, an der Wasser austritt, und ob Steckdosen oder Heizung im Keller betroffen sind. Sagen Sie auch, ob das Problem nach einem Gewitter begonnen hat."
+      ],
+      "sections": [
+        {
+          "heading": "Unwetter über Zirndorf: wenn der Kanal das Regenwasser nicht mehr fasst",
+          "blocks": [
+            {
+              "p": "Wie oft das vorkommt, zeigt der Jahresbericht der Stadt: Zwischen November 2022 und November 2023 rückten die Zirndorfer Feuerwehren 44-mal zur technischen Hilfe nach Unwettern aus."
+            },
+            {
+              "p": "Das Bauamt der Stadt beschreibt, was dabei unter der Straße passiert. Der Kanal ist hydraulisch überlastet, nimmt keinen Niederschlag mehr auf, und stellenweise tritt Abwasser aus der Kanalisation aus. Im Haus drückt es dann zuerst an Kellerabläufen, Duschen und Toiletten unterhalb der Straße hoch."
+            },
+            {
+              "ul": [
+                "**Wasser sparen:** Toilette, Dusche und Waschmaschine bleiben aus, bis klar ist, wo es sich staut.",
+                "**Keller nicht betreten:** Flächig überflutete Keller nennt die Stadt ausdrücklich als Gefahrenbereich.",
+                "**Strom beachten:** Sicherungen nur ausschalten, wenn Sie dafür nicht durch Wasser gehen müssen.",
+                "**Anrufen:** Am Telefon klären wir, ob eine Reinigung jetzt hilft oder ob erst der Kanal ablaufen muss."
+              ]
+            }
+          ],
+          "factIds": ["f57", "f58", "f59"]
+        },
+        {
+          "heading": "Schaden am Hausanschluss nach dem Unwetter: was Sie der Stadt Zirndorf melden",
+          "blocks": [
+            {
+              "p": "Stellt sich heraus, dass der eigene Anschluss beschädigt ist, verlangt die Entwässerungssatzung eine unverzügliche Anzeige bei der Stadt. Das gilt für Störungen und Schäden am Grundstücksanschluss ebenso wie an den Leitungen auf dem Grundstück."
+            },
+            {
+              "p": "Muss wegen Gefahr sofort gearbeitet werden, sieht die Satzung vor, den Beginn innerhalb von 24 Stunden schriftlich anzuzeigen. Die Stadtverwaltung erreichen Sie unter 0911 9600-0, montags bis freitags von 8 bis 12 Uhr und donnerstags zusätzlich von 14 bis 18 Uhr."
+            },
+            {
+              "p": "Nachts und am Wochenende halten Sie den Schaden mit Fotos fest und notieren, um welche Uhrzeit und an welcher Stelle das Wasser zuerst stand. Nach dem Einsatz bekommen Sie von uns eine Rechnung, in der jeder Arbeitsschritt einzeln aufgeführt ist. Sie hilft bei der Meldung an die Stadt und bei der Versicherung."
+            }
+          ],
+          "factIds": ["f23", "f20", "f60", "f14"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Nach dem Gewitter steht in Leichendorf Wasser im Keller – kommt das von der Bibert oder aus dem Kanal?",
+          "a": "Riecht es nach Abwasser und kommt es aus Bodenablauf oder Keller-WC, drückt der Kanal zurück. Läuft es über Lichtschacht oder Kellertür herein, ist es Oberflächenwasser. Hochwasser entsteht durch einen Starkregen nach Angaben der Stadt in der Regel nicht. Rufen Sie uns an, wenn Abwasser aus den Abläufen steigt.",
+          "factIds": ["f58"]
+        },
+        {
+          "q": "Zahlt die Stadt Zirndorf, wenn bei Starkregen Abwasser aus dem Straßenkanal in meinen Keller drückt?",
+          "a": "In der Regel nicht. Für Rückstauschäden, die sich auch bei ordnungsgemäßem Kanalbetrieb nicht vermeiden lassen, haftet die Stadt nach ihrer Satzung nicht, und gegen Rückstau muss sich jeder Anschlussnehmer selbst schützen. Ob Ihre Versicherung einspringt, hängt vom Vertrag ab; oft braucht es dafür eine Elementarschadenversicherung.",
+          "factIds": ["f30", "f16"]
+        },
+        {
+          "q": "Unser Keller in Wintersdorf ist nach dem Unwetter wieder trocken, aber der Bodenablauf gluckert – was nun?",
+          "a": "Gluckern nach einem Rückstau deutet oft auf Schlamm oder Sand hin, die in der Grundleitung liegen geblieben sind. Lassen Sie die Leitung spülen und mit der Kamera ansehen, bevor das nächste Gewitter kommt. Dabei sehen wir auch, ob der Kontrollschacht frei ist und das Wasser wieder ungehindert abfließt.",
+          "factIds": []
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Dichtigkeitsprüfung: § 12 Abs. 2 der Zirndorfer Satzung verlangt die Bestätigung eines „fachlich geeigneten Unternehmers“ (Kriterien in § 3). Ob der Betrieb das Protokoll für die Stadt ausstellen kann, muss der Eigentümer klären; die Seite Kanalinspektion verspricht es nicht.",
+    "Burgfarrnbacher Straße: Sperrung wegen Kanalsanierung ab 07.12.2026 laut Baustellenmeldung vom 04.12.2026. Ob die Arbeiten Grundstücksanschlüsse berühren und wann sie enden, ist nicht bekannt; die Seite Rohrsanierung nach Bauende aktualisieren.",
+    "Bebauungsplan Rangaustraße (2021): Pumpwerk und Umbau der Druckleitung waren geplant; ob das Pumpwerk inzwischen gebaut ist, wurde nicht geprüft. Der Text sagt nur, dass der Plan es vorsieht.",
+    "Mischsystem: belegt für das Gebiet des Bebauungsplans Weiher in Weiherhof und für die Banderbacher Straße, nicht für die ganze Stadt. Die Texte nennen nur diese beiden Bereiche.",
+    "Wasserhärte (Analyse 15.07.2025) und Fernwasser der Dillenberggruppe (seit 2. Jahreshälfte 2025): Werte bei der nächsten Analyse der Stadtwerke prüfen.",
+    "Öffnungszeiten der Stadtverwaltung (Stand 07.12.2026) und Kirchweih-Termin (fünf Tage im August) jährlich prüfen.",
+    "Leitungsalter in Weiherhof und Bronnamberg („rund 50 Jahre“, „teils über 50 Jahre“) ist aus den Bauphasen der Stadtteilchronik abgeleitet, nicht gemessen.",
+    "„Nordstadt“ ist kein amtlicher Stadtteil, die Stadt verwendet den Namen aber selbst (Baustellenmeldung „Nordstadt Zirndorf – Neue Mitte“)."
+  ]
+}

@@ -4,6 +4,17 @@ import { isReservedRootSlug, isValidSlug } from './slug'
 /** URL prefix of town landing pages; root page slugs may not start with it. */
 export const CITY_PATH_PREFIX = 'rohrreinigung-'
 
+/**
+ * URL word of a service on its town pages where people search for another word than the service
+ * slug: „Rohrsanierung Fürth“ is searched, „Abwasserrohre erneuern Fürth“ is not.
+ */
+const CITY_SERVICE_PATH_WORD: Readonly<Record<string, string>> = { 'abwasserrohre-erneuern': 'rohrsanierung' }
+
+/** First part of the URL of a service in a town: /{word}-{town}/. */
+export function cityServicePathWord(serviceSlug: string): string {
+  return CITY_SERVICE_PATH_WORD[serviceSlug] ?? serviceSlug
+}
+
 /** The only place where public URLs are built. All paths end with a slash. */
 export const paths = {
   home: () => '/',
@@ -13,18 +24,22 @@ export const paths = {
   areas: () => '/einsatzgebiete/',
   /** Town landing pages live at the root: /rohrreinigung-{town}/ (one domain, one page per town). */
   city: (slug: string) => `/${CITY_PATH_PREFIX}${slug}/`,
+  /** One service in one town at the root: /kanalreinigung-fuerth/ (owner, 2026-12-07). */
+  cityService: (serviceSlug: string, citySlug: string) => `/${cityServicePathWord(serviceSlug)}-${citySlug}/`,
   blog: () => '/ratgeber/',
   post: (slug: string) => `/ratgeber/${slug}/`,
   page: (slug: string) => `/${slug}/`,
 } as const
 
-export type RouteKind = 'home' | 'services' | 'service' | 'emergency' | 'areas' | 'city' | 'blog' | 'post' | 'page'
+export type RouteKind = 'home' | 'services' | 'service' | 'emergency' | 'areas' | 'city' | 'cityService' | 'blog' | 'post' | 'page'
 
 export interface RouteEntry {
   path: string
   kind: RouteKind
   /** CMS document id, if the route is backed by a document. */
   documentId?: string
+  /** Page this one belongs to when the URL does not show it (a service in a town → the town page). */
+  parentPath?: string
   title: string
   /** Short label for breadcrumbs and navigation; defaults to title. */
   label?: string

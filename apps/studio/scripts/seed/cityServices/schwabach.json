@@ -1,0 +1,1066 @@
+{
+  "citySlug": "schwabach",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f5",
+      "claim": "Überwiegend Mischsystem, in Neubaugebieten teilweise Trennsystem.",
+      "quote": "wird der Hauptteil des Abwassers in einem Mischsystem […] In den Neubaugebieten wurde teilweise bereits ein Trenn- […] system angelegt.",
+      "url": "https://www.schwabach.de/images/referate/referat_4/aemterinformationen/Tiefbauamt/Klaeranlage/Flyer_klaeranlage.pdf",
+      "source": "Stadt Schwabach: Flyer „Die Schwabacher Kläranlage“, Stand 12/2011",
+      "reused": true
+    },
+    {
+      "id": "f10",
+      "claim": "Wasserhärte Schwabach Mitte und Süd 14,5 °dH (10/2025).",
+      "quote": "Auszug aus der Trinkwasseranalyse Schwabach Mitte und Süd von 10.2025 […] 14,5 2,57",
+      "url": "https://www.stadtwerke-schwabach.de/Top-Menue/Netze/Wassernetz/Wasseranalyse/2025-Analysewerte-des-Trinkwassers-Mitte-und-Sued.pdf",
+      "source": "Stadtwerke Schwabach: Trinkwasseranalyse Mitte und Süd, 10/2025",
+      "reused": true
+    },
+    {
+      "id": "f11",
+      "claim": "Wasserhärte Schwabach Nord 14,2 °dH (10/2025).",
+      "quote": "Auszug aus der Trinkwasseranalyse Nord von 10.2025 […] Gesamthärte 14,2 mmol/l CaCO3 2,53",
+      "url": "https://www.stadtwerke-schwabach.de/Top-Menue/Netze/Wassernetz/Wasseranalyse/2025-Analysewerte-des-Trinkwassers-Nord.pdf",
+      "source": "Stadtwerke Schwabach: Trinkwasseranalyse Nord, 10/2025",
+      "reused": true
+    },
+    {
+      "id": "f12",
+      "claim": "Wasserhärte Wolkersdorf, Dietersdorf, Ober- und Unterbaimbach 16,1 °dH (02/2025).",
+      "quote": "Unterbaimbach von 02.2025 […] Gesamthärte 16,1 mmol/l CaCO3 2,86",
+      "url": "https://www.stadtwerke-schwabach.de/Top-Menue/Netze/Wassernetz/Wasseranalyse/2025-Analysewerte-des-Trinkwassers-Wolkersdorf.pdf",
+      "source": "Stadtwerke Schwabach: Trinkwasseranalyse Wolkersdorf, 02/2025",
+      "reused": true
+    },
+    {
+      "id": "f13",
+      "claim": "Hart ist Wasser ab mehr als 2,5 mmol/l (14 °dH).",
+      "quote": "Härtebereich hart: mehr als 2,5 Millimol Calciumcarbonat je Liter",
+      "url": "https://www.stadtwerke-schwabach.de/Top-Menue/Netze/Wassernetz/Wasseranalyse.html",
+      "source": "Stadtwerke Schwabach: Wasseranalyse",
+      "reused": true
+    },
+    {
+      "id": "f16",
+      "claim": "Prüfung alle 20 Jahre auf eigene Kosten, auch für den Grundstücksanschluss.",
+      "quote": "in Abständen von jeweils 20 Jahren ab Inbetriebnahme auf eigene Kosten durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 12 Abs. 1 (Stand 12/2017)",
+      "reused": true
+    },
+    {
+      "id": "f19",
+      "claim": "Bei vollgelaufenen Kellern verweist die Stadt auf die 112.",
+      "quote": "Bei akuten Notfällen, zum Beispiel bei vollgelaufenen Kellern, wenden Sie sich bitte an die Integrierte Leitstelle unter der Rufnummer 112.",
+      "url": "https://www.schwabach.de/de/ordnungsamt/einrichtungen-und-sachgebiete-des-ordnungsamts/brand-und-katastrophenschutz/dienstleistungen-des-brand-und-katastrophenschutzes/1027-hochwasserschutz.html",
+      "source": "Stadt Schwabach: Hochwasserschutz",
+      "reused": true
+    },
+    {
+      "id": "f20",
+      "claim": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten.",
+      "quote": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 9 Abs. 3 (Stand 12/2017)",
+      "reused": true
+    },
+    {
+      "id": "f21",
+      "claim": "Die Grundstücksanschlüsse gehören in Schwabach nicht zur öffentlichen Entwässerungseinrichtung.",
+      "quote": "Zur Entwässerungseinrichtung gehören nicht die Grundstücksanschlüsse.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 1 Abs. 4 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Bei Freispiegelkanälen ist der Grundstücksanschluss die Leitung vom Kanal bis zum Kontrollschacht.",
+      "quote": "Grundstücksanschlüsse sind […] bei Freispiegelkanälen: die Leitungen vom Kanal bis zum Kontrollschacht.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 3 Nr. 8 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Der Kanalanstich, das Verbindungsstück am städtischen Kanal, ist Teil des Grundstücksanschlusses.",
+      "quote": "Kanalanstich ist das Verbindungsstück des Grundstücksanschlusses mit dem städtischen Kanal (z. B. Anbohrstück, Abzweig). Der Kanalanstich ist Teil des Grundstückanschlusses.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 3 Nr. 9 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Den Grundstücksanschluss stellt der Grundstückseigentümer her, erneuert und unterhält ihn.",
+      "quote": "Der Grundstücksanschluss wird vom Grundstückseigentümer hergestellt, verbessert, erneuert, geändert und unterhalten sowie stillgelegt und beseitigt",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 8 Abs. 1 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Fehlt der Kontrollschacht, endet der Grundstücksanschluss an der Grenze zum öffentlichen Grund.",
+      "quote": "Ist entgegen § 9 Abs. 3 Satz 1 der EWS kein Kontrollschacht vorhanden, endet der Grundstücksanschluss an der Grenze des privaten Grundstücks zum öffentlichen Grund.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 3 Nr. 8 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "In der südlichen Altstadt rechts der Schwabach reichen tiefe Grundstücke bis an die frühere Stadtmauer, oft mit Binnenhöfen, Gärten und langgestreckten Nebengebäuden.",
+      "quote": "Der Stadtteil rechts der Schwabach weist eine große Zahl repräsentativer Bürgerhäuser auf. Ihre tiefen, an die südliche Mauer grenzenden Grundstücke besitzen oft Binnenhöfe mit Gärten, langgestreckten Nebengebäuden und mächtigen Speicherbauten.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_565000.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Kreisfreie Stadt Schwabach, Ensemble Altstadt Schwabach (Stand 02.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Das Ensemble Altstadt umfasst die Altstadt innerhalb der früheren Stadtbefestigung; vorherrschend ist das fränkische Steilgiebelhaus, meist in Fachwerk.",
+      "quote": "Das Ensemble umfasst die Altstadt innerhalb der ehemaligen Stadtbefestigungsmauern. […] Vorherrschend ist das fränkische Steilgiebelhaus, meist in Fachwerkbauweise.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_565000.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Kreisfreie Stadt Schwabach, Ensemble Altstadt Schwabach (Stand 02.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Fehlt zum Kanal ausreichendes Gefälle, kann die Stadt eine Hebeanlage verlangen.",
+      "quote": "Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 9 Abs. 4 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Eine erforderliche Hebeanlage zählt zur privaten Grundstücksentwässerungsanlage.",
+      "quote": "Grundstücksentwässerungsanlagen sind […] Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 3 Nr. 10 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Feuchttücher verstopfen Kanäle und Pumpen; fällt ein Pumpwerk aus, kann sich Abwasser bis in private Keller zurückstauen.",
+      "quote": "Kanäle und Pumpen im Abwassernetz können verstopfen und müssen kostenintensiv gereinigt werden. Fällt ein Pumpwerk aus, staut sich das Abwasser unter Umständen bis in den privaten Keller zurück.",
+      "url": "https://www.schwabach.de/de/tiefbauamt/allgemeines-aus-dem-tiefbauamt/13072-das-gehoert-nicht-in-die-toilette.html",
+      "source": "Stadt Schwabach, Tiefbauamt: Das gehört nicht in die Toilette",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Haustierstreu nimmt Flüssigkeit auf, verhärtet und verstopft schon nach kurzer Zeit.",
+      "quote": "nimmt Haustierstreu viel Flüssigkeit auf, verhärtet und führt bereits nach kurzer Zeit zu Verstopfungen.",
+      "url": "https://www.schwabach.de/de/tiefbauamt/allgemeines-aus-dem-tiefbauamt/13072-das-gehoert-nicht-in-die-toilette.html",
+      "source": "Stadt Schwabach, Tiefbauamt: Das gehört nicht in die Toilette",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Hygieneartikel wie Windeln, Binden, Tampons und Wattestäbchen gehören laut Stadt in den Hausmüll.",
+      "quote": "wie Windeln, Slipeinlagen, Binden, Tampons, Kondome, Wattestäbchen und Verbandsmaterial gehören in den Hausmüll.",
+      "url": "https://www.schwabach.de/de/tiefbauamt/allgemeines-aus-dem-tiefbauamt/13072-das-gehoert-nicht-in-die-toilette.html",
+      "source": "Stadt Schwabach, Tiefbauamt: Das gehört nicht in die Toilette",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Die Rückstauebene liegt in Schwabach, wenn der Bescheid nichts anderes sagt, in Höhe des geplanten Geländes des Baugrundstücks.",
+      "quote": "Die Rückstauebene liegt - soweit in der Bescheidsauflage nicht anders angegeben - in Höhe des geplanten Geländes des Baugrundstückes",
+      "url": "https://schwabach.de/images/referate/referat_4/downloads/Formulare/Tiefbau/bauantrag_pruefprotokoll_der_dichtigkeitspruefung_mit_merkblatt_-_Kopie.pdf",
+      "source": "Stadt Schwabach, Stadtentwässerung: Merkblatt für die Prüfung der Hausanschlussleitung für Abwasser von Bauvorhaben (Stand August 2011)",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Im Sommer 2022 floss nach langer Trockenheit weniger Wasser durch die Kanalisation; dazu kommen kurz betätigte Toilettenspülungen.",
+      "quote": "Aufgrund der langen Trockenperiode ist der Durchfluss durch die Kanalisation in die Kläranlage nicht wie üblich gewährleistet […] Hinzu kommt, dass viele moderne Toilettenspülungen heutzutage nur kurz betätigt werden, um Wasser zu sparen.",
+      "url": "https://schwabach.de/images/referate/presseamt/stadtblick_2022/stadtblick_aug_sept2022_web.pdf",
+      "source": "Stadt Schwabach: stadtblick Nr. 130, „Strenge Gerüche aus der Kanalisation wegen Trockenheit“ (17.08.2022)",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Die Satzung verbietet, feste Stoffe wie Schutt, Asche, Sand, Kies, Faserstoffe und Zement einzuleiten, auch zerkleinert.",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 15 Abs. 2 Nr. 7 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Gewerbliches Abwasser darf nicht wärmer als 35 °C sein und keine aufschwimmenden Öle und Fette enthalten.",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als +35 °C ist, […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 15 Abs. 2 Nr. 11 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Auch zerkleinerte Küchenabfälle dürfen nicht in den Kanal.",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie […] Küchenabfälle",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 15 Abs. 2 Nr. 7 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Speisereste, Öle und Fette härten beim Abkühlen in den Rohren aus und führen zu Verstopfungen und Gerüchen.",
+      "quote": "Speisereste, Öle und Fette […] härten beim Abkühlen in den Rohren aus und können in der Folge zu Verstopfungen und üblen Geruchsbelästigungen führen.",
+      "url": "https://www.schwabach.de/de/tiefbauamt/allgemeines-aus-dem-tiefbauamt/13072-das-gehoert-nicht-in-die-toilette.html",
+      "source": "Stadt Schwabach, Tiefbauamt: Das gehört nicht in die Toilette",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "In den Abfluss dürfen Toilettenabwasser, Wasser aus Waschmaschine, Spüle und Dusche sowie Putz- und Wischwasser.",
+      "quote": "in den Abfluss dürfen neben dem großen und kleinen Geschäft auch Abwasser aus Waschmaschine, Spüle oder Dusche sowie das Putz- und Wischwasser.",
+      "url": "https://www.schwabach.de/de/tiefbauamt/12961-tba-stew.html",
+      "source": "Stadt Schwabach, Tiefbauamt: Stadtentwässerung",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Die Stadtwerke geben im Kundenzentrum Aufkleber für die Waschmaschine aus, die an die Dosierung nach Wasserhärte erinnern.",
+      "quote": "In unserem Kundenzentrum der Stadtwerke Schwabach GmbH erhalten Sie Aufkleber für Ihre Waschmaschine, um daran zu erinnern, entsprechend der Wasserhärte das Waschmittel zu dosieren.",
+      "url": "https://www.stadtwerke-schwabach.de/Top-Menue/Netze/Wassernetz/Wasseranalyse.html",
+      "source": "Stadtwerke Schwabach: Wasseranalyse",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Das Prüfprotokoll der Stadt sieht die Sichtprüfung mit TV-Kamera vor, wahlweise mit Wasserstandsfüllung etwa 10 cm über Rohrscheitel.",
+      "quote": "durch Sichtprüfung mittels TV-Kamera […] mit zusätzlicher Wasserstandsfüllung (Wasserstand ca. 10 cm über Rohrscheitel)",
+      "url": "https://www.schwabach.de/images/referate/referat_4/downloads/Tiefbauamt/Protokoll_Wiederkehrende_%C3%9Cberpr%C3%BCfungspflicht.pdf",
+      "source": "Stadt Schwabach, Tiefbauamt: Protokoll über den Zustand der Grundstücksentwässerungsanlage (wiederkehrende Überprüfungspflicht)",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Das Protokoll geht mit dem Entwässerungsplan, auf dem die geprüften Leitungen und Schächte markiert sind, an das Tiefbauamt.",
+      "quote": "Bitte senden Sie dieses Protokoll an das Tiefbauamt Schwabach und legen Sie den Entwässerungsplan mit Markierung der überprüften Leitungen und Schächte bei!",
+      "url": "https://www.schwabach.de/images/referate/referat_4/downloads/Tiefbauamt/Protokoll_Wiederkehrende_%C3%9Cberpr%C3%BCfungspflicht.pdf",
+      "source": "Stadt Schwabach, Tiefbauamt: Protokoll über den Zustand der Grundstücksentwässerungsanlage (wiederkehrende Überprüfungspflicht)",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Im Lageplan werden Leitungen nach Farben gekennzeichnet: Grün ohne Mängel, Rot Schäden, Gelb saniert, Blau nicht befahrbar.",
+      "quote": "Grün: ohne optische Mängel […] Rot: Schäden […] Gelb: sanierte Bereiche (schadlos) […] Blau: keine Befahrung möglich (mit Begründung)",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 12 Abs. 8 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Für Anlagen in Wasserschutzgebieten gelten die Festlegungen der jeweiligen Schutzgebietsverordnung.",
+      "quote": "für Anlagen in Wasserschutzgebieten bleiben die Festlegungen in der jeweiligen Schutzgebietsverordnung unberührt",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 12 Abs. 1 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Am 10.11.2023 setzte die Stadt das Wasserschutzgebiet Brünst/Nord zum Schutz der Brunnen 8, 9 und 10 der Stadtwerke fest.",
+      "quote": "zum Schutz der Brunnen 8, 9 und 10 für die öffentliche Wasserversorgung der Stadtwerke Schwabach GmbH […] (WSGV Brünst / Nord) […] vom 10.11.2023",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/WSGV_Nord.pdf",
+      "source": "Stadt Schwabach: Verordnung über das Wasserschutzgebiet Brünst / Nord vom 10.11.2023",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Am 10.11.2023 setzte die Stadt das Wasserschutzgebiet Obermainbach/Süd zum Schutz der Brunnen 4, 5 und 6 fest.",
+      "quote": "zum Schutz der Brunnen 4, 5 und 6 für die öffentliche Wasserversorgung der Stadtwerke Schwabach GmbH […] (WSGV Obermainbach / Süd) […] vom 10.11.2023",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/WSGV_Sued.pdf",
+      "source": "Stadt Schwabach: Verordnung über das Wasserschutzgebiet Obermainbach / Süd vom 10.11.2023",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Im Wasserschutzgebiet Brünst/Nord gelten für Leitungen mit häuslichem Abwasser: Zone III eingehende Sichtprüfung alle 10 Jahre, Zone II Dichtheitsprüfung alle 5 Jahre.",
+      "quote": "Weitere Schutzzone III […] Engere Schutzzone II […] Abwasserleitungen und Schächte für häusliches Abwasser […] eingehende Sichtprüfung alle 10 Jahre […] Dichtheitsprüfung alle 5 Jahre",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/WSGV_Nord.pdf",
+      "source": "Stadt Schwabach: Verordnung über das Wasserschutzgebiet Brünst / Nord vom 10.11.2023, Anlage 2 Tabelle 1",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Die erstmalige Prüfung war innerhalb von zwei Jahren nach Erlass der Verordnung nachzuweisen.",
+      "quote": "Nachweis der erstmaligen Prüfung nach Erlass dieser Verordnung innerhalb von 2 Jahren",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/WSGV_Nord.pdf",
+      "source": "Stadt Schwabach: Verordnung über das Wasserschutzgebiet Brünst / Nord vom 10.11.2023, Anlage 2 Tabelle 1",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Der maßgebende Lageplan der Schutzzonen (1:5000) liegt bei der Stadt und kann während der Dienststunden eingesehen werden.",
+      "quote": "Für die genaue Grenzziehung ist ein Lageplan im Maßstab 1: 5 000 maßgebend, der bei der Stadt Schwabach niedergelegt ist; er kann dort während der Dienststunden eingesehen werden.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/WSGV_Nord.pdf",
+      "source": "Stadt Schwabach: Verordnung über das Wasserschutzgebiet Brünst / Nord vom 10.11.2023, § 2 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Soll bei Neubau oder Generalsanierung ein vorhandener Grundstücksanschluss weiter genutzt werden, ist er vorher zu überprüfen; ein unabhängiger Sachverständiger protokolliert das Ergebnis.",
+      "quote": "Soll bei einem Neubauvorhaben oder Generalsanierungen eines Gebäudes der bereits von einer früheren Bebauung vorhandene Grundstücksanschluss wiederverwendet werden, ist dieser vor Einreichung der Planunterlagen auf seinen baulichen Zustand gemäß § 11 zu überprüfen. […] Die Untersuchung ist mit ihrem Ergebnis durch einen unabhängigen Sachverständigen zu protokollieren",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 8 Abs. 8 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Bei begründetem Verdacht auf einen schadhaften Anschluss kann die Stadt eine Überprüfung, z. B. per Kanalfernsehuntersuchung, anordnen.",
+      "quote": "Besteht begründeter Verdacht eines schadhaften Grundstücksanschlusses, dann hat der Grundstückseigentümer auf seine Kosten diesen auf Anordnung der Stadt durch geeignete Mittel (z. B. Kanalfernsehuntersuchung) überprüfen und ggf. freilegen und reparieren zu lassen. Das Ergebnis ist der Stadt Schwabach unverzüglich vorzulegen.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 12 Abs. 7 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Die Satzung gilt seit 01.01.2016; bestehende, in den 15 Jahren davor ungeprüfte Anlagen waren spätestens fünf Jahre danach zu prüfen.",
+      "quote": "Diese Satzung tritt am 01.01.2016 in Kraft. […] Anlagen im Sinn des § 12 Abs. 1 Halbsatz 1, die bei Inkrafttreten der Satzung bereits bestehen und bei denen nicht nachgewiesen wird, dass sie in den letzten 15 Jahren vor Inkrafttreten der Satzung nach den zur Zeit der Prüfung geltenden Rechtsvorschriften geprüft wurden, sind spätestens fünf Jahre nach Inkrafttreten der Satzung zu prüfen.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 23 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Ab Ende Oktober 2020 sanierte die Stadt die Kanäle in Unterreichenbach grabenlos mit Inlinern; die Schächte folgten im Frühjahr 2021.",
+      "quote": "Ende Oktober haben die Kanalsanierungsarbeiten im Sanierungsabschnitt Unterreichenbach begonnen. Hierbei handelt es sich um grabenlose Sanierungsverfahren […] Reichenbacher Straße, Reichenbacher Wäldchen, Spitzwegstraße, Uigenauer Weg […] Je nach Witterung werden die Inliner […] Im Frühjahr 2021 folgen dann noch die Schachtsanierungsarbeiten.",
+      "url": "https://www.schwabach.de/images/referate/presseamt/stadtblick_2020/2020-11-10_stadtblick_November_reduziert.pdf",
+      "source": "Stadt Schwabach: stadtblick Nr. 112 (11.11.2020)",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Genehmigungspflichtig sind u. a. Grundstücksentwässerungsanlagen außerhalb von Gebäuden und alle Entwässerungseinrichtungen unter der Rückstauebene, mindestens unter dem Erdgeschossboden.",
+      "quote": "Nach dieser Satzung sind folgende Vorhaben genehmigungspflichtig: […] die Herstellung und Änderung der Grundstücksentwässerungsanlagen außerhalb von Gebäuden mit Anschluss an den städtischen Kanal oder Privatkanal, […] die Herstellung und Änderung der Entwässerungseinrichtungen in Gebäuden unterhalb der Rückstauebene, mindestens jedoch aller Entwässerungseinrichtungen unterhalb des Erdgeschossbodens",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 10 Abs. 5 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f55",
+      "claim": "Mit Herstellung oder Änderung darf erst nach erteilter Genehmigung begonnen werden.",
+      "quote": "Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage darf erst begonnen werden, wenn die Genehmigung nach Abs. 2 erteilt worden ist.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 10 Abs. 3 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f56",
+      "claim": "Der Beginn ist drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers; bei Gefahr im Verzug innerhalb von 24 Stunden.",
+      "quote": "Der Grundstückseigentümer hat der Stadt Schwabach den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen. Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 11 Abs. 1 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f57",
+      "claim": "Vor dem Verdecken prüft ein nicht am Bau beteiligter Unternehmer die Anlage; die Erstprüfung ist eine Wasser- oder Luftprüfung.",
+      "quote": "vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen […] Es handelt sich bei der Erstprüfung um eine Wasser- oder Luftprüfung.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 11 Abs. 4 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f58",
+      "claim": "Arbeiten an der Grundstücksentwässerung dürfen nur fachlich geeignete Unternehmer ausführen; die Stadt kann einen Nachweis verlangen, z. B. das RAL-Gütezeichen Kanalbau.",
+      "quote": "Die Grundstücksentwässerungsanlage sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden. Die Stadt kann den Nachweis der fachlichen Eignung verlangen. […] Gütesicherung Kanalbau RAL-GZ961",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 9 Abs. 7 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f59",
+      "claim": "Baugenehmigung und Entwässerungsgenehmigung sind zwei Verfahren; gebaut werden darf erst, wenn beide vorliegen.",
+      "quote": "Baugenehmigung ist nicht gleich Entwässerungsgenehmigung […] Sie müssen zwei verschiedene Genehmigungsverfahren durchlaufen, um mit Ihrem Projekt beginnen zu können. […] da Sie nur mit dem Bau beginnen dürfen, wenn beide Genehmigungen vorliegen!",
+      "url": "https://schwabach.de/images/referate/referat_4/downloads/Tiefbauamt/Infobroschuere_Grundstuecksentwaesserungsanlagen_2016.pdf",
+      "source": "Stadt Schwabach, Tiefbauamt: Richtlinie zur Genehmigung von Grundstücksentwässerungsanlagen (Stand 06/2016)",
+      "reused": false
+    },
+    {
+      "id": "f60",
+      "claim": "Bei Fettabscheidern und gewerblichem Abwasser bittet das Tiefbauamt, sich direkt an seine Mitarbeiter zu wenden.",
+      "quote": "Bei speziellen Fragen bzgl. Ihrer Entwässerung können Sie sich gerne an unten aufgeführte Mitarbeiter wenden. Dies ist insbesondere bei Fettabscheidern, gewerbliche Abwässer, Ölabscheider, etc. notwendig.",
+      "url": "https://schwabach.de/images/referate/referat_4/downloads/Tiefbauamt/Infobroschuere_Grundstuecksentwaesserungsanlagen_2016.pdf",
+      "source": "Stadt Schwabach, Tiefbauamt: Richtlinie zur Genehmigung von Grundstücksentwässerungsanlagen (Stand 06/2016)",
+      "reused": false
+    },
+    {
+      "id": "f61",
+      "claim": "Kann Fett abgeschwemmt werden, ist ein Fettabscheider vorgeschrieben; er ist regelmäßig zu warten, die Stadt kann Nachweise verlangen; dazu gibt es ein Merkblatt.",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten (z. B. Benzin, Öle oder Fette) mitabgeschwemmt werden können, ist das Abwasser über in die Grundstücksentwässerungsanlage eingebaute Leichtflüssigkeits- bzw. Fettabscheider abzuleiten. Die Abscheider sind nach den allgemein anerkannten Regeln der Technik zu errichten, zu betreiben und regelmäßig zu warten. Die Stadt kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen. […] Siehe hierzu Merkblatt „Fettabscheider“ der Stadt Schwabach.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 16 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f62",
+      "claim": "Abwasser von Kirchweihen und Straßenfesten ist anzeigepflichtig; für fetthaltiges Abwasser aus Geschirrspülmaschinen kann eine Fettabscheidevorrichtung gefordert werden.",
+      "quote": "Die Einleitung des bei Kirchweihen, Stadtteilfesten, Straßenfesten und dergleichen anfallenden Abwassers ist anzeigepflichtig. […] Bei Anfall von fetthaltigem Abwasser aus Geschirrspülmaschinen, etc., kann eine Fettabscheidevorrichtung gefordert werden.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 14 Abs. 8 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f63",
+      "claim": "Räumgut aus Fettabscheidern darf nicht in den Kanal.",
+      "quote": "Räumgut aus Leichtstoff- und Fettabscheidern",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 15 Abs. 2 Nr. 8 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f64",
+      "claim": "Zu den Aufgaben der Stadtentwässerung gehören Öl- und Fettabscheider sowie Industriekontrollen.",
+      "quote": "Öl- und Fettabscheider […] Industriekontrollen",
+      "url": "https://www.schwabach.de/de/tiefbauamt/12961-tba-stew.html",
+      "source": "Stadt Schwabach, Tiefbauamt: Stadtentwässerung",
+      "reused": false
+    },
+    {
+      "id": "f65",
+      "claim": "Rund um den historischen Marktplatz liegen Cafés, Gasthäuser und Lokale in Fachwerkhäusern.",
+      "quote": "Rund um den historischen Marktplatz laden schmucke Fachwerkhäuser, gemütliche Cafés, traditionsreiche Gasthäuser und moderne Lokale zum Verweilen ein.",
+      "url": "https://www.schwabach.de/images/referate/referat_3/downloads/Tourismus/Brosch%C3%BCren/Gastro_2025_online.pdf",
+      "source": "Stadt Schwabach, Tourismus: Gastronomie- und Hotelbroschüre (Stand Juni 2025)",
+      "reused": false
+    },
+    {
+      "id": "f66",
+      "claim": "Im Projekt „Nette Toilette“ öffnen Gastronomen ihre Toiletten kostenlos auch für Passanten.",
+      "quote": "Nette Toilette […] Gastronomen bieten Passanten ihre stillen Örtchen kostenlos zur Benutzung an, auch wenn diese keine Gäste sind.",
+      "url": "https://www.schwabach.de/images/referate/referat_3/downloads/Tourismus/Brosch%C3%BCren/Gastro_2025_online.pdf",
+      "source": "Stadt Schwabach, Tourismus: Gastronomie- und Hotelbroschüre (Stand Juni 2025)",
+      "reused": false
+    },
+    {
+      "id": "f67",
+      "claim": "Der Gewerbepark Schwabach West liegt an der A6 und ist besonders für Produktion, Handwerk und Dienstleistung geeignet.",
+      "quote": "Lage: direkt an der BAB A6 […] Besondere Eignung: Produktion, Handwerk, Dienstleistung",
+      "url": "https://schwabach.de/images/referate/referat_3/downloads/Wirtschaftsfoerderung/2022-07_GE_West_Broschuere.pdf",
+      "source": "Stadt Schwabach, Wirtschaftsförderung: Gewerbepark Schwabach West (Broschüre 07/2022)",
+      "reused": false
+    },
+    {
+      "id": "f68",
+      "claim": "Das Tiefbauamt hat Dienstzeiten Montag bis Freitag 8 bis 12 Uhr, donnerstags zusätzlich 14 bis 17 Uhr.",
+      "quote": "Dienstzeiten […] Donnerstag: […] 14.00 - 17.00 […] Freitag: […] 8.00 - 12.00",
+      "url": "https://www.schwabach.de/de/tiefbauamt/97-tiefbauamt.html",
+      "source": "Stadt Schwabach: Tiefbauamt (Kontakt und Dienstzeiten, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f69",
+      "claim": "Die Stadt rät, die kritische Hochwassermarke über den Hochwassernachrichtendienst zu klären und ebenso die zu erwartenden Grundwasserstände.",
+      "quote": "sollten Sie zunächst die für Sie kritische Hochwassermarke (über www.hnd.bayern.de […] Gleiches gilt für die zu erwartenden Grundwasserstände.",
+      "url": "https://www.schwabach.de/de/ordnungsamt/einrichtungen-und-sachgebiete-des-ordnungsamts/brand-und-katastrophenschutz/dienstleistungen-des-brand-und-katastrophenschutzes/1027-hochwasserschutz.html",
+      "source": "Stadt Schwabach: Hochwasserschutz",
+      "reused": false
+    },
+    {
+      "id": "f70",
+      "claim": "Risikokulisse 2024: Rednitz (Penzendorf bis nördlich Wolkersdorf, 6,5 km), Schwabach (ab westlich Unterreichenbach, 6,7 km) und Schwarzach (bei Penzendorf, 0,8 km), zusammen 14,0 km.",
+      "quote": "Risikokulisse 2024 in der Stadt Schwabach […] Stadtgrenze bei Penzendorf […] Stadtgrenze westlich von Unterreichenbach […] Stadtgrenze östlich von Penzendorf […] Stadtgrenze nördlich von Wolkersdorf Mündung in die Rednitz in Schwabach Mündung in die Rednitz in Penzendorf […] 6,5 km 6,7 km 0,8 km 14,0 km",
+      "url": "https://www.lfu.bayern.de/wasser/hw_risikomanagement_umsetzung/forschreibung_risikokulisse/risikokulisse/doc/rh_sc.pdf",
+      "source": "Bayerisches Landesamt für Umwelt: Gewässerabschnitte mit potenziell signifikantem Hochwasserrisiko, Risikokulisse 2024, Stadt Schwabach",
+      "reused": false
+    },
+    {
+      "id": "f71",
+      "claim": "Zum Kanalnetz gehören knapp 40 Sonderbauwerke mit etwa 13.000 m³ Speichervolumen, die nach jedem Regen überprüft werden (Stand 12/2011).",
+      "quote": "Zum Kanalnetz gehören über 5000 Schachtbauwerke und knapp 40 Sonderbauwerke, die unter der Straße liegen. Alle Sonderbauwerke zusammen haben ein Speichervolumen von etwa 13000 Kubikmetern. […] Nach jedem Regen müssen die Sonderbauwerke auf ihre Funktion überprüft werden.",
+      "url": "https://www.schwabach.de/images/referate/referat_4/aemterinformationen/Tiefbauamt/Klaeranlage/Flyer_klaeranlage.pdf",
+      "source": "Stadt Schwabach: Flyer „Die Schwabacher Kläranlage“, Stand 12/2011",
+      "reused": false
+    },
+    {
+      "id": "f72",
+      "claim": "Die Stadt haftet nicht für Schäden aus unvermeidbaren Betriebsstörungen, ausdrücklich auch nicht für Rückstauschäden.",
+      "quote": "Die Stadt haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen, die sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung der Entwässerungseinrichtung nicht vermeiden lassen. Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 18 Abs. 1 (Stand 12/2017)",
+      "reused": false
+    },
+    {
+      "id": "f73",
+      "claim": "Störungen und Schäden am Grundstücksanschluss und an der Grundstücksentwässerung sind der Stadt unverzüglich anzuzeigen.",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich der Stadt Schwabach anzuzeigen.",
+      "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf",
+      "source": "Entwässerungssatzung der Stadt Schwabach, § 12 Abs. 3 (Stand 12/2017)",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Schwabach",
+      "seoTitle": "Abflussreinigung Schwabach – hartes Wasser, Küche & Bad",
+      "metaDescription": "Abflussreinigung in Schwabach: Spüle oder Dusche läuft langsam? 24 h erreichbar. Mit den Härtewerten der Stadtwerke für Ihren Stadtteil.",
+      "intro": [
+        "Läuft das Spülbecken in Wolkersdorf oder Dietersdorf nur noch zögernd leer, sitzt meist Fett im Siphon, das sich mit Kalk aus dem harten Wasser zu einer festen Schicht verbindet. Im Bad halten Haare und Pflegereste den Ablauf von Waschtisch und Dusche auf.",
+        "Wir reinigen den Abfluss mechanisch, vom Siphon bis in die Anschlussleitung, und sagen Ihnen danach, was den Ablauf verengt hat. So wissen Sie, was in Ihrer Küche künftig besser in die Tonne gehört."
+      ],
+      "localServiceInfo": [
+        "Wir kommen zu Küchen- und Badabflüssen im ganzen Stadtgebiet, in Altbauwohnungen der Altstadt Süd ebenso wie in Häuser in Eichwasen, Forsthof oder Limbach. Gearbeitet wird mit Saugglocke, Spirale und, wenn der Belag tiefer sitzt, mit Wasserdruck, ohne ätzende Mittel.",
+        "Sagen Sie uns beim Anruf, welcher Ablauf betroffen ist, ob Spül- oder Waschmaschine am selben Rohr hängen und ob schon ein Reiniger im Becken steht."
+      ],
+      "sections": [
+        {
+          "heading": "14,5 bis 16,1 °dH: was das Schwabacher Wasser im Küchenabfluss bewirkt",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke Schwabach haben ihr Trinkwasser 2025 neu analysiert. Für die Mitte und den Süden der Stadt nennen sie im Oktober eine Gesamthärte von 14,5 °dH, für Wolkersdorf, Dietersdorf sowie Ober- und Unterbaimbach im Februar 16,1 °dH. Beides liegt im Härtebereich „hart“, der bei mehr als 2,5 Millimol Calciumcarbonat je Liter beginnt."
+            },
+            {
+              "p": "In der Küche merkt man das zuerst an den Geräteanschlüssen. Spülmaschine und Spüle teilen sich oft einen Siphon. Dort treffen warmes Wasser, Reinigerreste und Fett zusammen und setzen sich beim Abkühlen als harte Kruste ab, bis das Becken nach jedem Spülgang voll steht."
+            },
+            {
+              "p": "Im Kundenzentrum der Stadtwerke gibt es Aufkleber für die Waschmaschine, die an die Dosierung nach Wasserhärte erinnern. Wer nicht überdosiert, schickt auch weniger Rückstände in den Ablauf. Sitzt die Kruste schon fest, lösen wir sie mit der Spirale und spülen nach."
+            }
+          ],
+          "factIds": ["f10", "f12", "f13", "f40"]
+        },
+        {
+          "heading": "Was laut Stadt Schwabach in den Ausguss darf und was nicht",
+          "blocks": [
+            {
+              "p": "Die Stadtentwässerung im Tiefbauamt formuliert es einfach: In den Abfluss gehören Toilettenabwasser, das Wasser aus Waschmaschine, Spüle und Dusche sowie Putz- und Wischwasser. Speisereste, Öle und Fette nennt sie ausdrücklich als Problem, weil sie beim Abkühlen in den Rohren aushärten, zu Verstopfungen führen und riechen."
+            },
+            {
+              "p": "Dazu kommt die Entwässerungssatzung. Sie verbietet, feste Stoffe in den Kanal zu leiten, auch wenn sie zerkleinert sind, und zählt Küchenabfälle ausdrücklich dazu."
+            },
+            {
+              "ul": [
+                "**Pfannen und Teller** vor dem Spülen mit Küchenpapier auswischen.",
+                "**Ein Sieb** im Spülbecken hält Reis, Nudeln und Kaffeesatz zurück.",
+                "**Altes Frittierfett** abkühlen lassen und nicht in die Spüle, sondern in den Müll geben."
+              ]
+            },
+            {
+              "p": "Hat sich trotzdem ein Pfropfen gebildet, holen wir ihn mechanisch heraus. Danach sehen Sie, woraus er bestand, und wissen, worauf Sie achten können."
+            }
+          ],
+          "factIds": ["f39", "f38", "f37"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir wohnen in Unterbaimbach, wo das Wasser härter ist als in der Stadtmitte. Setzt sich unser Abfluss schneller zu?",
+          "a": "Für Ober- und Unterbaimbach nennen die Stadtwerke 16,1 °dH (Februar 2025), etwas mehr als für die Mitte. Kalk allein verstopft selten ein Rohr, er macht die Innenwand aber rau, und dort bleiben Fett und Haare hängen. Läuft ein Becken über Wochen langsamer ab, reinigen wir die Leitung, bevor sie ganz zu ist.",
+          "factIds": ["f12", "f10"]
+        },
+        {
+          "q": "Darf ich in Schwabach einen Küchenabfallzerkleinerer an die Spüle anschließen?",
+          "a": "Die Entwässerungssatzung spricht dagegen: Sie verbietet, feste Stoffe einzuleiten, auch in zerkleinerter Form, und nennt Küchenabfälle beim Namen. Essensreste gehören deshalb in den Müll. Ist schon Brei aus einem Zerkleinerer im Rohr, spülen wir die Leitung frei, bevor er fest wird.",
+          "factIds": ["f37"]
+        },
+        {
+          "q": "Ist das Wasser im Schwabacher Norden weicher als in der Stadtmitte?",
+          "a": "Kaum. Die Stadtwerke nennen für das Versorgungsgebiet Nord in der Analyse vom Oktober 2025 eine Gesamthärte von 14,2 °dH, für Mitte und Süd 14,5 °dH. Beides zählt als hart. Ein Haarsieb in der Dusche und ein Sieb in der Spüle halten den Ablauf trotzdem länger frei.",
+          "factIds": ["f11", "f10"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Schwabach",
+      "seoTitle": "Kanalreinigung Schwabach – Leitung bis zum Straßenkanal",
+      "metaDescription": "Kanalreinigung in Schwabach: Wasser im Kellerablauf? 24 h erreichbar. Laut Satzung reicht Ihr Teil bis zum Anstich am Straßenkanal.",
+      "intro": [
+        "Steigt in Schwabach Wasser im Kellerablauf hoch, während oben noch alles abläuft, sitzt die Verstopfung meist in der Grundleitung unter dem Haus oder im Anschluss zur Straße.",
+        "Für beide Abschnitte sind Sie als Eigentümer zuständig, nicht nur für die Rohre innerhalb Ihres Grundstücks. Wir reinigen sie über Kontrollschacht oder Reinigungsöffnung, bis das Abwasser wieder frei in den städtischen Kanal läuft."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Grundleitungen und Hausanschlüsse in allen Stadtteilen, in den Höfen der Altstadt Süd ebenso wie in Penzendorf, Nasbach oder Schwarzach. Gearbeitet wird mit der Hochdruckdüse und, bei Wurzeln oder harten Krusten, mit dem Fräskopf.",
+        "Hilfreich für das Telefonat: Wo liegt Ihr Kontrollschacht, kommt man an den Deckel heran, und steht darin Wasser? Haben Sie einen Entwässerungsplan aus der Bauakte, legen Sie ihn bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Bis zum Anstich am Straßenkanal: so weit reicht Ihre Leitung in Schwabach",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Schwabach zieht die Grenze weiter draußen, als viele erwarten. Der Grundstücksanschluss, bei Freispiegelkanälen also die Leitung vom Straßenkanal bis zum Kontrollschacht, gehört nicht zur öffentlichen Entwässerungseinrichtung. Sogar der Kanalanstich, das Verbindungsstück direkt am städtischen Kanal, zählt noch dazu."
+            },
+            {
+              "p": "Herstellen, erneuern und unterhalten muss diesen Anschluss der Grundstückseigentümer. Fehlt ein Kontrollschacht, legt die Satzung den Übergang zwischen Hausleitung und Anschluss an die Grenze zum öffentlichen Grund. Beides bleibt in der Hand des Eigentümers."
+            },
+            {
+              "p": "Für die Reinigung heißt das: Eine Verstopfung zwischen Ihrem Schacht und dem Straßenkanal ist in Schwabach Sache des Eigentümers. Wir spülen die Leitung vom Kontrollschacht aus bis zum Anstich und zeigen Ihnen auf Wunsch mit der Kamera, wo das Hindernis saß. Sagen Sie uns beim Anruf, wo der Schacht liegt, dann planen wir den Zugang."
+            }
+          ],
+          "factIds": ["f21", "f22", "f23", "f24", "f25"]
+        },
+        {
+          "heading": "Lange Wege unter Schwabacher Altstadthöfen bis in den Mischkanal",
+          "blocks": [
+            {
+              "p": "Für die südliche Altstadt rechts der Schwabach beschreibt das Landesamt für Denkmalpflege tiefe Grundstücke, die bis an die frühere Stadtmauer reichen, oft mit Binnenhöfen, Gärten und langgestreckten Nebengebäuden. Für die Entwässerung bedeutet ein solcher Zuschnitt meist eine lange Grundleitung mit Bögen, die unter Pflaster und Anbauten zur Straße führt."
+            },
+            {
+              "p": "Am Ende fließt das Abwasser in weiten Teilen der Stadt in einen Mischkanal, der Schmutz- und Regenwasser gemeinsam aufnimmt. Getrennte Kanäle gibt es nur in einem Teil der Neubaugebiete. Hängen Dachrinne und Hofablauf an derselben Grundleitung wie Küche und Bad, gelangen auch Sand und Laub hinein."
+            },
+            {
+              "p": "Solche Strecken reinigen wir abschnittsweise von Zugang zu Zugang. Der Kontrollschacht, den die Satzung am Ende der Grundstücksentwässerung vorschreibt, ist dabei der wichtigste Einstieg. Fehlt er, arbeiten wir über eine Reinigungsöffnung im Keller."
+            }
+          ],
+          "factIds": ["f26", "f5", "f20"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Der Kontrollschacht in unserem Hof in Penzendorf steht voll Wasser. Wer muss sich darum kümmern?",
+          "a": "Steht der Schacht voll, staut es sich meist dahinter, im Anschluss zur Straße. Den hat in Schwabach der Eigentümer zu unterhalten, bis einschließlich des Anstichs am städtischen Kanal. Rufen Sie uns an: Wir spülen die Leitung vom Schacht aus Richtung Straße und sehen auf Wunsch mit der Kamera nach, was den Abfluss blockiert hat.",
+          "factIds": ["f22", "f23", "f24"]
+        },
+        {
+          "q": "Unser altes Haus in Schwabach hat keinen Kontrollschacht. Wo endet dann unsere Leitung?",
+          "a": "Dann zieht die Satzung die Linie an der Grenze zum öffentlichen Grund; ab dort beginnt der Anschluss, der aber ebenfalls beim Eigentümer liegt. Gereinigt wird über eine Reinigungsöffnung im Keller. Steht ohnehin eine Erneuerung an, lohnt es sich, den Schacht nachzurüsten, den die Satzung am Ende der Grundstücksentwässerung verlangt.",
+          "factIds": ["f25", "f20"]
+        },
+        {
+          "q": "Unter dem Gehweg vor unserem Haus in Schwabach wachsen Wurzeln in die Leitung. Ist das noch unsere Strecke?",
+          "a": "Wahrscheinlich ja. Der Grundstücksanschluss reicht in Schwabach vom Kontrollschacht bis zum Straßenkanal und liegt damit oft unter Gehweg oder Fahrbahn. Wurzeln schneiden wir mit dem Fräskopf heraus und spülen danach. Ob die undichte Muffe, durch die sie eingewachsen sind, repariert werden sollte, zeigt anschließend die Kamera.",
+          "factIds": ["f22", "f24"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Schwabach",
+      "seoTitle": "Hochdruckspülung Schwabach – Sand, Fett & Baureste",
+      "metaDescription": "Hochdruckspülung in Schwabach: Rohr nach dem Umbau zäh? 24 h erreichbar. Gegen Mörtel, Sand und Fett, die die Satzung im Kanal verbietet.",
+      "intro": [
+        "Nach einem Umbau in Schwabach liegen in der Grundleitung oft Sand, Mörtel und Reste von Fliesenkleber, und nach trockenen Sommern haften Beläge länger an der Rohrwand.",
+        "Eine Spirale bohrt dort nur einen Durchgang. Die Hochdruckspülung löst den Belag von der ganzen Rohrwand und trägt ihn zum Schacht, wo wir ihn herausholen. Gespült wird nur mit Wasser."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Fallrohre, Grundleitungen und Hausanschlüsse im ganzen Stadtgebiet, von Schwabach West bis Unterreichenbach und Gartenheim. Druck, Wassermenge und Düse richten wir nach Rohrmaterial und Zustand; bei sehr alten Leitungen sehen wir zuerst mit der Kamera nach.",
+        "Nennen Sie uns beim Anruf das ungefähre Baujahr, ob zuletzt gebaut oder renoviert wurde und wo es einen Schacht oder eine Reinigungsöffnung gibt."
+      ],
+      "sections": [
+        {
+          "heading": "Baureste im Rohr: was die Schwabacher Satzung im Kanal verbietet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Schwabach zählt feste Stoffe auf, die nicht in den Kanal gelangen dürfen, ausdrücklich auch in zerkleinerter Form: unter anderem Schutt, Asche, Sand, Kies, Faserstoffe und Zement. Auf Baustellen landen sie trotzdem leicht im Abfluss, etwa wenn Eimer mit Putzwasser oder Fugenmasse im Bodenablauf ausgespült werden."
+            },
+            {
+              "p": "Im Rohr sinkt dieses Material an die tiefste Stelle und wird mit der Zeit hart. Der Querschnitt schrumpft, und beim nächsten größeren Wasserschwall staut es sich."
+            },
+            {
+              "ul": [
+                "**Nach dem Umbau** spülen wir die neue oder geänderte Leitung durch, damit kein Bauschmutz darin bleibt.",
+                "**Bei festem Mörtel** trägt zuerst der Fräskopf ab, danach wird gespült.",
+                "**Vor einer Kamerabefahrung** muss das Rohr sauber sein, sonst verdecken Ablagerungen mögliche Schäden."
+              ]
+            },
+            {
+              "p": "Was wir aus der Leitung lösen, holen wir am Schacht heraus, statt es weiter in den Straßenkanal zu schieben."
+            }
+          ],
+          "factIds": ["f35"]
+        },
+        {
+          "heading": "Trockene Sommer in Schwabach: warum Beläge länger in der Leitung bleiben",
+          "blocks": [
+            {
+              "p": "Im August 2022 erklärte die Leiterin der Schwabacher Kläranlage, dass nach der langen Trockenperiode weniger Wasser als üblich durch die Kanalisation fließt. Hinzu kämen Toilettenspülungen, die zum Wassersparen nur kurz gedrückt werden. Die Kanäle spülen sich dadurch schlechter selbst, Fäkalien bleiben liegen und beginnen zu faulen."
+            },
+            {
+              "p": "In einer Hausleitung mit wenig Gefälle passiert dasselbe im Kleinen: Was nicht mit genug Wasser weitergetragen wird, bleibt auf der Rohrsohle liegen, und Fett aus der Küche bindet weitere Reste."
+            },
+            {
+              "p": "Für Betriebe setzt die Satzung zusätzlich Grenzen: Gewerbliches Abwasser darf nicht wärmer als 35 °C sein und keine aufschwimmenden Öle und Fette enthalten. Was trotzdem an der Rohrwand haften bleibt, lösen wir mit der Hochdruckdüse. Danach fließt das Wasser wieder über den vollen Querschnitt ab, auch wenn im Sommer wenig nachkommt."
+            }
+          ],
+          "factIds": ["f34", "f36"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben in Limbach gerade das Bad renoviert, jetzt läuft im Keller alles langsamer. Kann das am Bauschmutz liegen?",
+          "a": "Gut möglich. Fliesenkleber, Fugenmasse und Putzwasser geraten bei Renovierungen leicht in den Ablauf und setzen sich in der Grundleitung ab, obwohl die Schwabacher Satzung solche Stoffe im Kanal verbietet. Wir spülen die Leitung, holen den Schmutz am Schacht heraus und prüfen, ob das Wasser danach wieder frei läuft.",
+          "factIds": ["f35"]
+        },
+        {
+          "q": "Im Sommer riecht es in unserer Straße in Schwabach nach Kanal. Liegt das an unserer Leitung?",
+          "a": "Nicht unbedingt. Die Stadt hat 2022 erklärt, dass bei langer Trockenheit weniger Wasser durch die Kanäle fließt und Abwasser schon dort zu faulen beginnt. Riecht es dagegen nur bei Ihnen im Haus, etwa aus dem Kellerablauf, kann ein Belag in Ihrer Leitung oder ein ausgetrockneter Geruchsverschluss die Ursache sein. Das klären wir vor Ort.",
+          "factIds": ["f34"]
+        },
+        {
+          "q": "Unser Fachwerkhaus in der Schwabacher Altstadt ist sehr alt. Hält die Leitung eine Hochdruckspülung aus?",
+          "a": "Intakte Rohre vertragen eine passend eingestellte Spülung. Bei sehr alten Leitungen, Rissen oder versetzten Muffen fahren wir zuerst mit der Kamera durch und wählen Druck und Düse danach. Nennen Sie uns beim Anruf das ungefähre Baujahr und sagen Sie, ob die Leitung schon einmal repariert wurde."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Schwabach",
+      "seoTitle": "Kanalinspektion Schwabach – Kanalprüfung per TV-Kamera",
+      "metaDescription": "Kanalinspektion in Schwabach: Kanalprüfung fällig? 24 h erreichbar. Mit dem Protokoll des Tiefbauamts und den Fristen im Wasserschutzgebiet.",
+      "intro": [
+        "In Schwabach endet eine Kanalprüfung nicht beim Blick ins Rohr: Das Tiefbauamt erwartet ein Protokoll und einen Entwässerungsplan, auf dem jede geprüfte Leitung und jeder Schacht markiert ist.",
+        "Wir fahren mit der Kamera durch Ihre Leitungen, zeichnen jede Auffälligkeit mit Meterangabe auf und erklären Ihnen den Befund. Ob Pflichtprüfung, Hauskauf oder eine Leitung, die immer wieder verstopft: Danach wissen Sie, in welchem Zustand das Rohr ist."
+      ],
+      "localServiceInfo": [
+        "Wir untersuchen Hausleitungen, Grundleitungen und Anschlüsse im ganzen Stadtgebiet, etwa in Wolkersdorf, Obermainbach, Vogelherd oder der Altstadt Nord. Vorher reinigen wir das Rohr, damit Ablagerungen keine Risse verdecken.",
+        "Halten Sie beim Anruf bereit, wann das Haus gebaut oder die Leitung zuletzt geprüft wurde, ob ein Entwässerungsplan vorliegt und ob das Grundstück in einem Wasserschutzgebiet liegt."
+      ],
+      "sections": [
+        {
+          "heading": "Kanalprüfung in Schwabach: was das Tiefbauamt im Protokoll sehen will",
+          "blocks": [
+            {
+              "p": "Nach der Entwässerungssatzung ist die nächste Prüfung 20 Jahre nach Inbetriebnahme fällig, danach wieder im selben Abstand, und sie schließt den Grundstücksanschluss ein. Für das Ergebnis hält das Tiefbauamt ein eigenes Formular bereit. Als Prüfart steht dort die Sichtprüfung mit der TV-Kamera, wahlweise ergänzt um eine Wasserstandsfüllung etwa zehn Zentimeter über dem Rohrscheitel."
+            },
+            {
+              "p": "Das Protokoll geht zusammen mit dem Entwässerungsplan an das Tiefbauamt, auf dem die geprüften Leitungen und Schächte markiert sind. Die Satzung gibt die Farben vor:"
+            },
+            {
+              "ul": [
+                "**Grün** für Leitungen ohne optische Mängel",
+                "**Rot** für Schäden",
+                "**Gelb** für sanierte, schadlose Bereiche",
+                "**Blau** für Abschnitte, die sich nicht befahren ließen, mit Begründung"
+              ]
+            },
+            {
+              "p": "Unsere Aufnahmen zeigen jede Auffälligkeit mit Entfernungsangabe, sodass sie sich in den Plan übertragen lässt. Welche Nachweise die Stadt für Ihr Grundstück verlangt, klären wir vor dem Termin mit Ihnen."
+            }
+          ],
+          "factIds": ["f16", "f41", "f42", "f43"]
+        },
+        {
+          "heading": "Wasserschutzgebiete in Schwabach: kürzere Fristen rund um Brünst und Obermainbach",
+          "blocks": [
+            {
+              "p": "Am 10. November 2023 hat die Stadt Schwabach neue Wasserschutzgebiete für die Brunnen der Stadtwerke festgesetzt: Brünst/Nord für die Brunnen 8, 9 und 10 und Obermainbach/Süd für die Brunnen 4, 5 und 6. Die Entwässerungssatzung lässt die Regeln solcher Schutzgebietsverordnungen ausdrücklich unberührt."
+            },
+            {
+              "p": "Für Abwasserleitungen und Schächte mit häuslichem Abwasser legt die Verordnung Brünst/Nord diese Prüfungen fest:"
+            },
+            {
+              "ul": [
+                "**Weitere Schutzzone III:** eingehende Sichtprüfung alle 10 Jahre",
+                "**Engere Schutzzone II:** Dichtheitsprüfung alle 5 Jahre",
+                "**Erstmalige Prüfung:** Nachweis innerhalb von zwei Jahren nach Erlass der Verordnung"
+              ]
+            },
+            {
+              "p": "Ob Ihr Grundstück in einer Zone liegt, zeigt der Lageplan im Maßstab 1:5.000, den die Stadt während der Dienststunden zur Einsicht bereithält. Die Kamerabefahrung zeigt Ihnen, wie es um die Leitung steht, bevor die nächste Frist abläuft. Die Aufnahmen bleiben bei Ihnen und lassen sich der Stadt vorlegen."
+            }
+          ],
+          "factIds": ["f44", "f45", "f46", "f47", "f48", "f49"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir kaufen in Schwabach ein altes Haus, reißen es ab und bauen neu. Muss der alte Kanalanschluss geprüft werden?",
+          "a": "Ja, wenn Sie ihn weiter nutzen wollen. Die Satzung verlangt, einen vorhandenen Grundstücksanschluss bei Neubau oder Generalsanierung vor Einreichung der Planunterlagen auf seinen baulichen Zustand zu überprüfen; das Ergebnis protokolliert ein unabhängiger Sachverständiger. Unsere Kamerabefahrung zeigt Ihnen vorher, ob sich die Weiternutzung lohnt.",
+          "factIds": ["f50"]
+        },
+        {
+          "q": "Unsere Leitung in Schwabach wurde noch nie geprüft. Haben wir eine Frist verpasst?",
+          "a": "Möglicherweise. Die Satzung gilt seit dem 1. Januar 2016. Anlagen, die damals schon bestanden und in den 15 Jahren davor nicht geprüft worden waren, sollten spätestens fünf Jahre nach Inkrafttreten geprüft sein. Holen Sie die Kanalprüfung deshalb bald nach; wir beginnen mit Reinigung und Kamerabefahrung.",
+          "factIds": ["f52"]
+        },
+        {
+          "q": "Die Stadt Schwabach verlangt, dass wir unseren Hausanschluss untersuchen lassen. Was bedeutet das?",
+          "a": "Besteht ein begründeter Verdacht, dass ein Grundstücksanschluss schadhaft ist, kann die Stadt nach der Satzung anordnen, ihn zu überprüfen, zum Beispiel mit einer Kanalfernsehuntersuchung, und das Ergebnis unverzüglich vorzulegen. Wir befahren den Anschluss mit der Kamera und dokumentieren, ob und wo er beschädigt ist.",
+          "factIds": ["f51"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Schwabach",
+      "seoTitle": "Rohrsanierung Schwabach – Inliner, Austausch & Antrag",
+      "metaDescription": "Rohrsanierung in Schwabach: Rohr gerissen oder undicht? 24 h erreichbar. Inliner oder neues Rohr, und wann die Stadt vorher genehmigen muss.",
+      "intro": [
+        "Verstopft in Schwabach dieselbe Grundleitung immer wieder oder zeigt die Kamera Risse und versetzte Muffen, hilft Reinigen allein nicht mehr.",
+        "Dann wird das Rohr saniert: von innen mit einem Schlauchliner, durch den Austausch eines kurzen Stücks oder mit einer neuen Leitung. Wir zeigen Ihnen den Befund, erklären, welches Verfahren passt, und planen die Schritte, die die Stadt vor Baubeginn erwartet."
+      ],
+      "localServiceInfo": [
+        "Wir sanieren und erneuern Abwasserleitungen auf Grundstücken im ganzen Stadtgebiet, vom Fachwerkhaus in der Altstadt Süd bis zum Einfamilienhaus in Uigenau oder Schwarzach. Am Anfang steht immer eine Kamerabefahrung, damit Sie sehen, wo der Schaden liegt.",
+        "Sagen Sie uns beim Anruf, ob schon Aufnahmen vorliegen, was über der Leitung liegt, etwa Pflaster, Garten oder Kellerboden, und ob ohnehin ein Umbau geplant ist."
+      ],
+      "sections": [
+        {
+          "heading": "Inliner statt Bagger: so saniert Schwabach seine eigenen Kanäle",
+          "blocks": [
+            {
+              "p": "Ab Ende Oktober 2020 hat das Tiefbauamt im Sanierungsabschnitt Unterreichenbach öffentliche Kanäle grabenlos saniert, unter anderem in der Reichenbacher Straße, der Spitzwegstraße und am Uigenauer Weg. Eingebaut wurden Inliner, die Schächte folgten im Frühjahr 2021."
+            },
+            {
+              "p": "Dasselbe Prinzip gibt es für private Leitungen. Ein harzgetränkter Schlauch wird in das gereinigte alte Rohr eingezogen und härtet dort aus. Hof, Garten und Kellerboden bleiben in der Regel geschlossen."
+            },
+            {
+              "p": "In der Altstadt ist das besonders wertvoll. Das Landesamt für Denkmalpflege führt sie als Ensemble innerhalb der früheren Stadtbefestigung, geprägt vom fränkischen Steilgiebelhaus, meist in Fachwerk. Wo alte Böden und Höfe nicht geöffnet werden sollen, ist der Weg von innen oft die schonendere Wahl."
+            },
+            {
+              "p": "Ist das Rohr eingebrochen oder stimmt das Gefälle nicht, hilft kein Liner. Dann tauschen wir das Stück aus oder verlegen die Leitung neu."
+            }
+          ],
+          "factIds": ["f53", "f27"]
+        },
+        {
+          "heading": "Genehmigung, Anzeige, Erstprüfung: der Ablauf bei der Stadt Schwabach",
+          "blocks": [
+            {
+              "p": "Wer in Schwabach die Grundstücksentwässerung herstellt oder ändert, braucht vorher eine Genehmigung der Stadt und darf erst danach beginnen. Genehmigungspflichtig sind nach der Satzung unter anderem Leitungen außerhalb von Gebäuden mit Anschluss an den städtischen Kanal und alle Entwässerungseinrichtungen im Gebäude unter der Rückstauebene, mindestens aber unter dem Erdgeschossboden. Ob Ihr Vorhaben darunterfällt, sagt die Stadtentwässerung."
+            },
+            {
+              "ul": [
+                "**Vor dem Start:** Den Beginn zeigt der Eigentümer spätestens drei Tage vorher schriftlich an, auch bei größeren Unterhaltungsarbeiten, und nennt die ausführende Firma.",
+                "**Bei Gefahr:** Muss sofort gearbeitet werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+                "**Vor dem Verfüllen:** Eine Firma, die nicht am Bau beteiligt war, prüft die Leitungen mit Wasser oder Luft.",
+                "**Eignung:** Die Stadt kann einen Nachweis der fachlichen Eignung verlangen; als erbracht gilt er etwa mit dem RAL-Gütezeichen Kanalbau."
+              ]
+            },
+            {
+              "p": "Wir legen die Termine so, dass die Prüfung stattfinden kann, solange die Leitung noch offen liegt."
+            }
+          ],
+          "factIds": ["f54", "f55", "f56", "f57", "f58"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die Stadt hat 2020 die Kanäle in unserer Straße in Unterreichenbach saniert. Ist damit auch unser Hausanschluss neu?",
+          "a": "Nicht automatisch. Der Grundstücksanschluss gehört in Schwabach nicht zur städtischen Einrichtung, sondern wird vom Eigentümer hergestellt und erneuert. Ob Ihr Anschluss bei den Arbeiten mitbehandelt wurde, weiß das Tiefbauamt. Wie es um ihn steht, zeigt eine Kamerabefahrung vom Kontrollschacht aus.",
+          "factIds": ["f21", "f24", "f53"]
+        },
+        {
+          "q": "Wir bauen den Keller unseres Hauses in Schwabach zur Einliegerwohnung um. Braucht das neue Bad eine Genehmigung?",
+          "a": "Sehr wahrscheinlich. Die Satzung macht neue oder geänderte Entwässerungseinrichtungen unter der Rückstauebene genehmigungspflichtig, mindestens alles unter dem Erdgeschossboden, und ein Kellerbad liegt fast immer darunter. Stellen Sie den Antrag früh. Wir verlegen die Leitungen danach so, dass sie vor dem Estrich geprüft werden können.",
+          "factIds": ["f54"]
+        },
+        {
+          "q": "Wir haben die Baugenehmigung für unseren Anbau in Schwabach. Gilt die auch für die neuen Abwasserrohre?",
+          "a": "Nein. In Schwabach laufen zwei getrennte Verfahren: Die Baugenehmigung kommt von der Bauordnung, die Entwässerungsgenehmigung von der Stadtentwässerung. Laut Richtlinie der Stadt dürfen Sie erst bauen, wenn beide vorliegen. Planen Sie die Anträge deshalb früh ein; wir richten die Rohrarbeiten danach aus.",
+          "factIds": ["f59"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Schwabach",
+      "seoTitle": "WC-Verstopfung Schwabach – Keller-WC & Hebeanlage",
+      "metaDescription": "WC-Verstopfung in Schwabach: Toilette läuft nicht ab? 24 h erreichbar. Mit dem, was die Stadt zu Feuchttüchern und Keller-WCs sagt.",
+      "intro": [
+        "Steigt das Wasser in der Schüssel und sinkt nur langsam, hängt die Verstopfung meist im Geruchsverschluss oder im Anschlussrohr direkt dahinter. Drücken Sie dann nicht weiter auf die Spülung, sonst läuft die Schüssel über.",
+        "Unsere Monteure lösen den Pfropfen mit der WC-Spirale oder spülen das Rohr frei. Hängt Ihr WC an einer Hebeanlage, sagen Sie uns das bitte vorher, damit wir die passende Ausrüstung mitbringen."
+      ],
+      "localServiceInfo": [
+        "Wir beheben verstopfte Toiletten in Wohnungen und Häusern im ganzen Stadtgebiet, ob in Schwabach Ost, Falbenholz oder am Hochgericht. Gereinigt wird über die Schüssel oder, wenn der Pfropfen tiefer sitzt, über eine Revisionsöffnung in der Leitung.",
+        "Sagen Sie uns beim Anruf, ob nur ein WC betroffen ist oder ob auch andere Abläufe gluckern, in welchem Stockwerk die Toilette liegt und ob eine Hebeanlage eingebaut ist."
+      ],
+      "sections": [
+        {
+          "heading": "Feuchttücher und Katzenstreu: was die Stadtentwässerung Schwabach aus dem WC heraushalten will",
+          "blocks": [
+            {
+              "p": "Auf ihrer Seite „Das gehört nicht in die Toilette“ beschreibt die Stadt Schwabach, was Feuchttücher im Netz anrichten: Kanäle und Pumpen verstopfen und müssen aufwendig gereinigt werden. Fällt ein Pumpwerk aus, kann sich das Abwasser bis in private Keller zurückstauen."
+            },
+            {
+              "p": "Zwei Dinge hebt die Stadt besonders hervor. Haustierstreu saugt viel Flüssigkeit auf, verhärtet und verstopft schon nach kurzer Zeit. Hygieneartikel wie Windeln, Binden, Tampons und Wattestäbchen gehören in den Hausmüll."
+            },
+            {
+              "ul": [
+                "**Ein Eimer mit Deckel** neben der Toilette nimmt Tücher und Hygieneartikel auf.",
+                "**Katzenstreu** gehört in den Müll, nicht ins WC.",
+                "**Ist es schon passiert**, spülen Sie nicht nach, sondern rufen Sie uns an."
+              ]
+            },
+            {
+              "p": "Einen Zopf aus Feuchttüchern ziehen wir mit der Spirale aus dem Anschlussrohr. Danach läuft die Toilette wieder frei ab, und Sie sehen, was das Rohr verschlossen hat."
+            }
+          ],
+          "factIds": ["f30", "f31", "f32"]
+        },
+        {
+          "heading": "Toilette im Keller: was die Rückstauebene in Schwabach für Sie bedeutet",
+          "blocks": [
+            {
+              "p": "Nach dem Merkblatt der Stadt liegt die Rückstauebene, wenn der Bescheid nichts anderes festlegt, in Höhe des Geländes des Grundstücks. Ein WC im Keller liegt damit fast immer darunter."
+            },
+            {
+              "p": "Reicht das Gefälle zum Kanal nicht aus, kann die Stadt eine Hebeanlage verlangen. Sie gehört nach der Entwässerungssatzung zur privaten Grundstücksentwässerung. Feuchttücher und Hygieneartikel setzen auch ihrer Pumpe zu, deshalb gilt im Keller dieselbe Regel wie oben: nur Toilettenpapier ins WC."
+            },
+            {
+              "p": "Ist das Rohr verstopft, das das Keller-WC mit dem Rest des Hauses teilt, reinigen wir es über den Kontrollschacht oder eine Reinigungsöffnung. Bitten Sie alle im Haus, solange nichts zu spülen und kein Wasser laufen zu lassen. So bleibt der Keller trocken, bis die Leitung wieder frei ist. Danach prüfen wir, ob das Wasser an allen Abläufen wieder frei abläuft."
+            }
+          ],
+          "factIds": ["f33", "f28", "f29"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir wohnen im Erdgeschoss in Schwabach Süd. Wenn oben jemand spült, steigt bei uns das Wasser im WC. Was ist da los?",
+          "a": "Dann ist wahrscheinlich nicht Ihre Toilette verstopft, sondern die gemeinsame Fall- oder Grundleitung darunter. Das Wasser von oben findet keinen Weg und kommt am tiefsten Punkt hoch. Sagen Sie Nachbarn und Hausverwaltung Bescheid und rufen Sie uns an; wir reinigen die Leitung über eine Revisionsöffnung."
+        },
+        {
+          "q": "Mir ist in Schwabach Katzenstreu in die Toilette gekippt. Soll ich gleich nachspülen?",
+          "a": "Nein, bitte nicht. Die Stadt Schwabach weist darauf hin, dass Haustierstreu viel Flüssigkeit aufnimmt, verhärtet und schon nach kurzer Zeit verstopft. Jede Spülung schiebt die Masse weiter ins Rohr. Nehmen Sie heraus, was Sie erreichen, und rufen Sie uns an, wenn das Wasser nicht mehr abläuft.",
+          "factIds": ["f31"]
+        },
+        {
+          "q": "Unser Keller-WC in Schwabach hängt an einer Hebeanlage und läuft nicht mehr ab. Was können wir selbst tun?",
+          "a": "Spülen Sie nicht weiter und öffnen Sie die Anlage nicht. Die Hebeanlage gehört in Schwabach zu Ihrer privaten Grundstücksentwässerung. Sagen Sie uns beim Anruf, wo sie steht und ob sie Alarm gibt. Wir reinigen die Leitung zur Anlage und das Rohr dahinter.",
+          "factIds": ["f29"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Schwabach",
+      "seoTitle": "Rohrwartung Schwabach – Gastro am Marktplatz & Gewerbe",
+      "metaDescription": "Rohrwartung in Schwabach: Küche oder Betrieb oft verstopft? 24 h erreichbar. Feste Termine für Gastronomie, Gewerbe und Verwaltungen.",
+      "intro": [
+        "In den Cafés und Gasthäusern rund um den Schwabacher Marktplatz fließt jeden Tag Fett in die Küchenleitungen, oft durch alte Rohre in Fachwerkhäusern. Mit der Zeit wird der Querschnitt enger, bis der Abfluss mitten im Betrieb stockt.",
+        "Bei der Rohrwartung reinigen wir Ihre Leitungen in festen Abständen, bevor es so weit kommt. Den Termin legen Sie fest, etwa vor Öffnung oder am Ruhetag."
+      ],
+      "localServiceInfo": [
+        "Das Angebot richtet sich an Gastronomie in der Altstadt, an Betriebe im Gewerbepark Schwabach West und an Hausverwaltungen mit Wohnanlagen, zum Beispiel in Forsthof Süd oder Eichwasen. Unsere Monteure reinigen mit Spirale und Hochdruck.",
+        "Sagen Sie uns beim ersten Gespräch, um welchen Betrieb oder wie viele Wohnungen es geht, welche Stränge Probleme machen und ob ein Fettabscheider eingebaut ist."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider in Schwabacher Küchen: was die Satzung verlangt und was wir übernehmen",
+          "blocks": [
+            {
+              "p": "Kann mit dem Abwasser Fett abgeschwemmt werden, schreibt die Entwässerungssatzung der Stadt Schwabach einen Fettabscheider vor. Er ist regelmäßig zu warten, und die Stadt kann Nachweise über Eigenkontrolle, Wartung und Entleerung verlangen. Für fetthaltiges Abwasser aus Geschirrspülmaschinen kann sie eine eigene Fettabscheidevorrichtung fordern. Einzelheiten stehen im Merkblatt „Fettabscheider“ der Stadt."
+            },
+            {
+              "p": "Ansprechpartner ist die Stadtentwässerung im Tiefbauamt, zu deren Aufgaben Öl- und Fettabscheider und Industriekontrollen gehören. Das Räumgut aus dem Abscheider darf nach der Satzung nicht in den Kanal. Das Leeren des Abscheiders übernehmen wir nicht."
+            },
+            {
+              "p": "Unser Teil der Wartung sind die Leitungen davor und dahinter:"
+            },
+            {
+              "ul": [
+                "**Zulauf:** von Spüle, Spülmaschine und Bodenablauf bis zum Abscheider",
+                "**Ablauf:** vom Abscheider bis zum Kontrollschacht"
+              ]
+            },
+            {
+              "p": "Sind diese Strecken sauber, läuft das Wasser auch im Hochbetrieb ab."
+            }
+          ],
+          "factIds": ["f61", "f62", "f63", "f64"]
+        },
+        {
+          "heading": "Nette Toilette, Kirchweih, Wohnanlage: wo in Schwabach viele an denselben Rohren hängen",
+          "blocks": [
+            {
+              "p": "Rund um den historischen Marktplatz liegen Cafés, Gasthäuser und Lokale dicht beieinander. Viele von ihnen machen bei der „Netten Toilette“ mit und öffnen ihre WCs kostenlos auch für Passanten, die keine Gäste sind. Mehr Besucher heißt mehr Spülungen, und in den Urinalen setzt sich schneller Urinstein ab."
+            },
+            {
+              "p": "Feste sind ein eigener Fall. Wer bei Kirchweihen, Stadtteil- oder Straßenfesten Abwasser einleitet, muss das nach der Satzung anzeigen. Planen Sie die Reinigung Ihrer Leitungen deshalb vor dem Fest ein und nicht erst danach."
+            },
+            {
+              "p": "In Wohnanlagen ist es der gemeinsame Küchenstrang, an dem viele Haushalte hängen. Für Hausverwaltungen legen wir nach dem ersten Termin fest, welcher Abstand für welche Leitung sinnvoll ist, und halten den Befund jedes Mal fest. So lässt sich nachvollziehen, ob ein Strang ruhiger wird oder mehr Pflege braucht."
+            }
+          ],
+          "factIds": ["f66", "f62", "f65"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir eröffnen ein Café in der Schwabacher Altstadt. Brauchen wir einen Fettabscheider?",
+          "a": "Wenn mit dem Abwasser Fett abgeschwemmt werden kann, ja. Die Satzung verlangt dann einen Abscheider, und die Stadt verweist auf ihr Merkblatt „Fettabscheider“. Das Tiefbauamt bittet, sich bei Fettabscheidern direkt an seine Mitarbeiter zu wenden. Die Leitungen vor und nach dem Abscheider reinigen wir.",
+          "factIds": ["f61", "f60"]
+        },
+        {
+          "q": "Wir bauen eine Halle im Gewerbepark Schwabach West. Ist Rohrwartung dort sinnvoll?",
+          "a": "Der Gewerbepark an der A6 ist für Produktion, Handwerk und Dienstleistung ausgelegt. Gibt es bei Ihnen eine Werkstatt mit Waschplatz, eine Kantine oder viele Sanitärräume, lohnt sich ein fester Reinigungstermin. Den Abstand legen wir nach der ersten Reinigung mit Ihnen fest.",
+          "factIds": ["f67"]
+        },
+        {
+          "q": "Wie oft sollten wir die Küchenleitung unseres Gasthauses am Schwabacher Marktplatz reinigen lassen?",
+          "a": "Eine feste Zahl für alle gibt es nicht. Sie hängt davon ab, wie viel Sie kochen, wie alt die Leitungen sind und ob ein Abscheider eingebaut ist. Beim ersten Termin sehen wir den Belag im Rohr, beim zweiten, wie schnell er nachwächst. Danach legen wir den Abstand fest."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Schwabach",
+      "seoTitle": "Rohrreinigung Notdienst Schwabach – Rückstau im Keller",
+      "metaDescription": "Rohrreinigung Notdienst in Schwabach: Wasser im Keller? 24 h erreichbar. Auch wenn das Tiefbauamt zu hat oder die Rednitz steigt.",
+      "intro": [
+        "Nachts und am Wochenende ist das Tiefbauamt in Schwabach nicht erreichbar; seine Dienstzeiten enden werktags mittags, donnerstags um 17 Uhr.",
+        "Wir sind rund um die Uhr telefonisch erreichbar. Am Telefon klären wir mit Ihnen, ob die Ursache in Ihrer Leitung liegt, was Sie sofort tun können und wann die Feuerwehr der richtige Ansprechpartner ist. Liegt es an Ihrem Rohr, machen sich unsere Monteure auf den Weg."
+      ],
+      "localServiceInfo": [
+        "Wir helfen bei Verstopfung und Rückstau im ganzen Stadtgebiet, in Penzendorf und Wolkersdorf an der Rednitz ebenso wie in Unterreichenbach an der Schwabach. Unsere Monteure arbeiten mit Spirale und Hochdruck.",
+        "Nennen Sie uns beim Anruf die Adresse, welcher Ablauf betroffen ist, ob klares oder schmutziges Wasser steht und ob im Keller Strom führende Geräte stehen."
+      ],
+      "sections": [
+        {
+          "heading": "Wasser im Schwabacher Keller: Rückstau aus dem Kanal oder Verstopfung im Haus?",
+          "blocks": [
+            {
+              "p": "Bei Starkregen muss das Schwabacher Kanalnetz viel Wasser auf einmal aufnehmen. Dazu gehören nach dem Faltblatt der Kläranlage knapp 40 Sonderbauwerke unter der Straße mit zusammen etwa 13.000 Kubikmetern Speichervolumen (Stand 2011). Nach jedem Regen werden sie auf ihre Funktion überprüft."
+            },
+            {
+              "p": "Rückstau aus dem Kanal zeigt sich während oder kurz nach dem Regen und betrifft oft mehrere Häuser. Eine Verstopfung in Ihrer eigenen Leitung zeigt sich auch bei trockenem Wetter, meist zuerst am tiefsten Ablauf."
+            },
+            {
+              "ul": [
+                "**Kein Wasser mehr nutzen:** nicht spülen, nicht duschen, keine Maschine laufen lassen.",
+                "**Keller vollgelaufen:** Die Stadt nennt für diesen Fall die Feuerwehr unter 112.",
+                "**Sitzt die Verstopfung im Haus**, rufen Sie uns an, auch nachts.",
+                "**Schaden am Hausanschluss:** Störungen und Schäden sind der Stadt unverzüglich anzuzeigen."
+              ]
+            }
+          ],
+          "factIds": ["f71", "f19", "f73"]
+        },
+        {
+          "heading": "Rednitz, Schwabach und Schwarzach: Hochwasserrisiko im Stadtgebiet von Schwabach",
+          "blocks": [
+            {
+              "p": "In der Risikokulisse 2024 des Landesamts für Umwelt stehen drei Gewässer im Stadtgebiet: die Rednitz von Penzendorf bis nördlich von Wolkersdorf, die Schwabach ab westlich von Unterreichenbach bis zur Mündung und ein kurzes Stück der Schwarzach bei Penzendorf. Zusammen sind es 14 Kilometer."
+            },
+            {
+              "p": "Die Stadt rät, die für das eigene Haus kritische Hochwassermarke über den Hochwassernachrichtendienst zu klären und ebenso die zu erwartenden Grundwasserstände."
+            },
+            {
+              "p": "Steht Fluss- oder Grundwasser im Keller, ist das kein Fall für die Rohrreinigung, sondern für die Feuerwehr. Kommt dagegen Wasser aus dem Bodenablauf, ohne dass der Fluss über die Ufer getreten ist, liegt es am vollen Kanal oder an Ihrer Leitung. Nach einem Hochwasser sind Grundleitungen oft verschlammt; wir spülen sie frei, damit das Haus wieder sicher entwässert."
+            }
+          ],
+          "factIds": ["f70", "f69"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Am Wochenende läuft in unserem Haus in Schwabach nichts mehr ab. Wen rufen wir an?",
+          "a": "Das Tiefbauamt hat werktags Dienstzeiten, am Wochenende ist es nicht besetzt. Steht der Keller unter Wasser, nennt die Stadt die Feuerwehr unter 112. Ist die Leitung im Haus verstopft, rufen Sie uns an; wir sind rund um die Uhr telefonisch erreichbar.",
+          "factIds": ["f68", "f19"]
+        },
+        {
+          "q": "Müssen wir der Stadt Schwabach melden, wenn unser Hausanschluss beschädigt ist?",
+          "a": "Ja. Störungen und Schäden am Grundstücksanschluss sind der Stadt unverzüglich anzuzeigen. Muss wegen Gefahr sofort gearbeitet werden, ist der Beginn der Arbeiten innerhalb von 24 Stunden schriftlich anzuzeigen. Wir beschreiben Ihnen, was wir vorgefunden und getan haben, damit Sie die Meldung machen können.",
+          "factIds": ["f73", "f56"]
+        },
+        {
+          "q": "Zahlt die Stadt Schwabach, wenn bei Starkregen Wasser aus dem Kanal in unseren Keller drückt?",
+          "a": "In der Regel nicht. Die Satzung schließt die Haftung für Schäden aus Betriebsstörungen aus, die sich auch bei ordnungsgemäßem Betrieb nicht vermeiden lassen, und nennt Rückstau ausdrücklich. Fragen Sie Ihre Gebäudeversicherung, ob Rückstau mitversichert ist. Die Leitungen reinigen wir danach.",
+          "factIds": ["f72"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Ob der Betrieb das RAL-Gütezeichen Kanalbau (RAL-GZ 961) oder einen anderen Eignungsnachweis nach EWS § 9 Abs. 7 hat, ist offen; die Seiten nennen nur die Regel und versprechen keinen Nachweis.",
+    "Die Entwässerungssatzung liegt online mit Stand 12/2017 vor; prüfen, ob es eine neuere Fassung gibt. Das in § 12 genannte Merkblatt mit den Richtlinien für die Prüfungen war online nicht auffindbar.",
+    "Die Prüffristen der Wasserschutzgebietsverordnung Obermainbach/Süd waren nicht als Text auslesbar (Tabelle vermutlich als Bild); verwendet sind nur die Fristen der Verordnung Brünst/Nord. Welche Wohngrundstücke in den Zonen liegen, ist nicht geprüft (Lageplan bei der Stadt).",
+    "Die Zahlen zu Sonderbauwerken und Speichervolumen stammen aus dem Kläranlagen-Faltblatt (Stand 12/2011) und können veraltet sein.",
+    "Dienstzeiten des Tiefbauamts nach der Seite von 2026; vor Veröffentlichung erneut prüfen.",
+    "Der Text der Denkmalliste des BLfD (Ensemble Altstadt, abgerufen 12/2026) kann sich ändern.",
+    "Das Merkblatt zur Rückstauebene stammt von 2011; prüfen, ob es noch gilt.",
+    "Die Teilnahme der Schwabacher Gastronomie an der „Netten Toilette“ beruht auf der Gastro-Broschüre (Stand 06/2025).",
+    "Die Versorgungsbereiche Nord und Mitte/Süd der Stadtwerke (Wasserhärte) sind keinen Stadtteilen zugeordnet; die Seiten nennen nur die Namen der Bereiche."
+  ]
+}

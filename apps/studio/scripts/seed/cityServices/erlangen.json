@@ -1,0 +1,1082 @@
+{
+  "citySlug": "erlangen",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "e5",
+      "claim": "Mehr als jedes vierte Wohngebäude in Erlangen wurde zwischen 1958 und 1972 gebaut (Stand 31.12.2023).",
+      "quote": "Mehr als jedes vierte Wohngebäude ist zwischen […] 1958 und 1972 erbaut worden.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Bauen%20%26%20Planen/Stadtentwicklung/611_b_wohnungsbericht_stadt_erlangen_2024.pdf",
+      "source": "Stadt Erlangen, Wohnungsbericht 2024",
+      "reused": true
+    },
+    {
+      "id": "e8",
+      "claim": "Den Grundstücksanschluss (Leitung vom Kanal bis zum Kontrollschacht) unterhält in Erlangen der Grundstückseigentümer.",
+      "quote": "Grundstücksanschlüsse sind […] bei Freispiegelkanälen: die Leitungen vom Kanal bis zum Kontrollschacht. […] Der Grundstücksanschluss wird vom Grundstückseigentümer hergestellt, verbessert, erneuert, geändert und",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen, Entwässerungssatzung i. d. F. vom 29.09.2022, § 3 und § 8",
+      "reused": true
+    },
+    {
+      "id": "e9",
+      "claim": "Stadtgebiet und Dechsendorf: Härtebereich mittel; südliche Ortsteile (Eltersdorfer Gruppe): hart.",
+      "quote": "Im Versorgungsgebiet der Stadt (Nord, Süd, Mitte) liegt das Trinkwasser im Härtebereich mittel. […] In diesem Versorgungsgebiet liegt das Trinkwasser im Härtebereich hart. […] Dechsendorf gehört zum Versorgungsgebiet des Zweckverbandes zur Wasserversorgung der Seebachgruppe",
+      "url": "https://www.estw.de/de/Energie-Wasser/Wasser/Trinkwasserqualitaet/Wasserhaerte-in-Grenzen/Wasserhaerte-in-Grenzen.html",
+      "source": "Erlanger Stadtwerke, Wasserhärte in Grenzen, Stand 03.02.2026",
+      "reused": true
+    },
+    {
+      "id": "e10",
+      "claim": "Im Gebiet der Eltersdorfer Gruppe gilt seit 2009 eine einheitliche Härte von 17 °dH.",
+      "quote": "konnte im ganzen Versorgungsgebiet eine einheitliche Wasserhärte von 17°dH erreicht werden.",
+      "url": "https://www.estw.de/de/Die-ESTW/Engagement/Natur-Umwelt/Wasserschutzgebiete/Trinkwasser-Enthaertungsanlage/",
+      "source": "Erlanger Stadtwerke, Trinkwasser-Enthärtungsanlage",
+      "reused": true
+    },
+    {
+      "id": "f1",
+      "claim": "Die Erlanger Stadtwerke halten bei ihrem Trinkwasser in der Regel keine Nachbehandlung gegen Kalksteinbildung für nötig (DIN 1988 Teil 7).",
+      "quote": "Nach den technischen Richtlinien (DIN 1988 Teil 7) ist bei unserem Trinkwasser in der Regel keine Wassernachbehandlung zur Vermeidung einer Kalksteinbildung zu empfehlen.",
+      "url": "https://www.estw.de/de/Energie-Wasser/Wasser/Trinkwasserqualitaet/Wasserhaerte-in-Grenzen/Wasserhaerte-in-Grenzen.html",
+      "source": "Erlanger Stadtwerke: Wasserhärte in Grenzen (Stand 03.02.2026)",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "In der Altstadt (72,3 %) und der Markgrafenstadt (69,6 %) sind die meisten Haushalte Einpersonenhaushalte; die kleinen Wohnungen dort werden häufig von Studierenden bewohnt (Stand 2023).",
+      "quote": "Ein überdurchschnittlich hoher Anteil an Einpersonenhaushalte findet sich in den innerstädtischen Bezirken: Altstadt (01) mit 72,3 %, Markgrafenstadt (02) mit 69,6 % […] der häufig von Studierenden bewohnt wird.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Bauen%20%26%20Planen/Stadtentwicklung/611_b_wohnungsbericht_stadt_erlangen_2024.pdf",
+      "source": "Stadt Erlangen: Wohnungsbericht 2024 (Daten Stand 2023)",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Die Erlanger Entwässerungssatzung verbietet unter anderem, Küchenabfälle und Feuchttücher in die Kanalisation zu geben.",
+      "quote": "(2) Dieses Verbot gilt insbesondere für […] Küchenabfälle, Feuchttücher, Schlachtabfälle, Treber, Hefe, flüssige Stoffe die erhärten",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Am Ende jeder Grundstücksentwässerung ist in Erlangen ein Kontrollschacht (Übergabeschacht für Kontrolle und Wartung) vorgeschrieben.",
+      "quote": "Kontrollschacht ist ein Übergabeschacht, der zur Kontrolle und Wartung der Anlage dient. […] (3) Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 3 Nr. 9 und § 9 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Städtische Kanalschächte dürfen nur Personen öffnen, die die Stadt dazu ermächtigt hat.",
+      "quote": "Das Öffnen eines städtischen Kanalschachtes sowie das Einsteigen in einen öffentlichen Kanal darf nur durch Personen erfolgen, welche die Stadt hierzu ermächtigt hat.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 11 Abs. 8",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Der Entwässerungsbetrieb nennt Büchenbach als Beispiel für ein Gebiet mit modifiziertem Mischsystem mit Mulden und Gräben.",
+      "quote": "All das gilt auch für Mulden und Gräben im Bereich von modifizierten Mischsystemen wie beispielsweise in Büchenbach.",
+      "url": "https://erlangen.de/aktuelles/kanalverstopfung-baumaterialien-sicher-lagern",
+      "source": "Stadt Erlangen / EBE: Baumaterialien sicher lagern (Stand 28.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Im modifizierten Mischsystem werden Schmutz- und Niederschlagswasser in getrennten Leitungen abgeführt; Dach- und Wegewasser versickert zum Teil in Mulden und Gräben.",
+      "quote": "Modifiziertes Mischsystem ist ein Entwässerungssystem, bei dem Schmutz- und Niederschlagswasser getrennt voneinander in gesonderten Leitungen abgeführt werden, wobei das weitgehend unverschmutzte Niederschlagswasser der Dachflächen […] vorwiegend in Mulden und Gräben zum Teil versickert",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 3 Nr. 15",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "In Mischwasserkanäle dürfen Schmutz- und Niederschlagswasser gemeinsam eingeleitet werden.",
+      "quote": "In Mischwasserkanäle darf sowohl Schmutz- als auch Niederschlagswasser eingeleitet werden.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 14 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Fehlen Kontrollöffnungen für die Prüfung, ist nach den Hinweisen des Bauaufsichtsamts eine Reinigungsöffnung oder ein Kontrollschacht nachzurüsten.",
+      "quote": "Sollte eine Überprüfung der Grundstücksentwässerungsanlage aufgrund […] Kontrollöffnungen nicht möglich sein, muss nachträglich eine Reinigungsöffnung bzw. ein Kontrollschacht eingebaut werden.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/63_Bauaufsichtsamt/hinweisedichtheitspruefung.pdf",
+      "source": "Stadt Erlangen, Bauaufsichtsamt: Hinweise zur Durchführung von Dichtheitsprüfungen im Wasserschutzgebiet Erlangen-West (Oktober 2016)",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Pläne für Herstellung oder Änderung der Grundstücksentwässerung müssen den Leitungsverlauf und die zu erhaltenden oder neu zu pflanzenden Bäume zeigen.",
+      "quote": "Grundriss- und Flächenpläne im Maßstab 1:100, aus denen der Verlauf der Leitungen […] ersichtlich sind, einschließlich der zu erhaltenden und ggf. neu zu pflanzenden Bäumen",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 10 Abs. 1 Nr. 2",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Die Erlanger Entwässerungssatzung verbietet feste Stoffe in der Kanalisation, auch zerkleinert, etwa Schutt, Asche, Sand, Kies, Faserstoffe und Zement.",
+      "quote": "7. feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement, Kunstharze",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Bei Bauarbeiten an öffentlichen Straßen und Plätzen gelangen laut Entwässerungsbetrieb immer wieder größere Mengen Sand, Kies, Kalk und Zement in die Kanalisation.",
+      "quote": "Bei der Ausführung von Bauarbeiten an öffentlichen Straßen und Plätzen werden immer wieder größere Mengen Sand, Kies, Kalk und Zement in die Kanalisation eingeschwemmt.",
+      "url": "https://erlangen.de/aktuelles/kanalverstopfung-baumaterialien-sicher-lagern",
+      "source": "Stadt Erlangen / EBE: Baumaterialien sicher lagern (Stand 28.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Vor einer Kamerabefahrung ist nach den Hinweisen des Bauaufsichtsamts eine Reinigung der Grundstücksentwässerung durch Hochdruckspülung notwendig.",
+      "quote": "Vor Durchführung einer Kamerabefahrung ist eine Reinigung der Grundstücksentwässerungsanlage durch Hochdruckspülung notwendig.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/63_Bauaufsichtsamt/hinweisedichtheitspruefung.pdf",
+      "source": "Stadt Erlangen, Bauaufsichtsamt: Hinweise zur Durchführung von Dichtheitsprüfungen im Wasserschutzgebiet Erlangen-West (Oktober 2016)",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Wird bei Untersuchung oder Sanierung die öffentliche Kanalisation benutzt, ist das anzeigepflichtig und mit dem Entwässerungsbetrieb abzustimmen.",
+      "quote": "Eine Benutzung der öffentlichen Kanalisation bei der Untersuchung oder Sanierung ist anzeigepflichtig und mit dem Entwässerungsbetrieb der Stadt Erlangen",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/63_Bauaufsichtsamt/hinweisedichtheitspruefung.pdf",
+      "source": "Stadt Erlangen, Bauaufsichtsamt: Hinweise zur Durchführung von Dichtheitsprüfungen im Wasserschutzgebiet Erlangen-West (Oktober 2016)",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Grundstücksentwässerung und Grundstücksanschluss sind in periodischen Abständen nach DIN 1986-30 zu untersuchen; für häusliches Abwasser war die erste Prüfung bis 31.12.2015 fällig.",
+      "quote": "die von ihm zu unterhaltenden Grundstücksentwässerungsanlagen und den Grundstücksanschluss in periodischen Abständen nach den Regeln der Technik insbesondere nach DIN 1986-30 […] Anlagen zur Ableitung von häuslichem Abwasser erstmalig bis spätestens 31.12.2015.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Im Wasserschutzgebiet Erlangen-West erkennt die Stadt nur Dichtheitsprüfungen von Firmen an, die im Güteschutz Kanalbau (Gruppe D) sind, einen Sachkundenachweis der ATV-DWA haben oder den VDP-Kurs beim VDRK bestanden haben.",
+      "quote": "Die Stadt Erlangen erkennt nur Prüfungen von fachlich geeignete Unternehmer an, die […] Kanalbau […] einen gültigen Sachkundenachweis […] einen bestandenen Dichtheitsprüfkurs (VDP) beim VDRK e.V. nachweisen können.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/63_Bauaufsichtsamt/hinweisedichtheitspruefung.pdf",
+      "source": "Stadt Erlangen, Bauaufsichtsamt: Hinweise zur Durchführung von Dichtheitsprüfungen im Wasserschutzgebiet Erlangen-West (Oktober 2016)",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Für das Wasserwerk West ist ein Wasserschutzgebiet in Erlangen, Möhrendorf und Bubenreuth festgesetzt; zur weiteren Schutzzone gehören unter anderem Grundstücke nördlich des Straßenzugs Dechsendorfer Damm – St. Johann – Weisendorfer Straße.",
+      "quote": "für das Wasserwerk West der Stadt Erlangen wird in der Stadt Erlangen und in den Gemeinden Möhrendorf und Bubenreuth (Landkreis Erlangen-Höchstadt) das in § 2 näher umschriebene Schutzgebiet festgesetzt. […] Die weitere Schutzzone umfasst nördlich der Straße Dechsendorfer Damm – St. Johann – Weisendorfer Straße",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/31_Umweltamt/WSG-Erlangen-West-Verordnung.pdf",
+      "source": "Stadt Erlangen: Verordnung über das Wasserschutzgebiet Erlangen, Möhrendorf, Bubenreuth i. d. F. vom 30.03.2015",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Im Wasserschutzgebiet Erlangen-West sind alle erdverlegten Grundstücksentwässerungsleitungen (auch Regenwasserleitungen) an Mischwasserkanälen alle 5 bzw. 10 Jahre auf Dichtheit zu prüfen.",
+      "quote": "Sämtliche in der Erde oder unter Gebäuden verlegte Grundstücksentwässerungsleitungen (auch Regenwasserleitungen), die an einem städtischen Mischwasserkanal angeschlossen sind, müssen gemäß Wasserschutzgebietsverordnung alle 5 bzw. 10 Jahre auf Dichtheit überprüft werden.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/63_Bauaufsichtsamt/hinweisedichtheitspruefung.pdf",
+      "source": "Stadt Erlangen, Bauaufsichtsamt: Hinweise zur Durchführung von Dichtheitsprüfungen im Wasserschutzgebiet Erlangen-West (Oktober 2016)",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Mit einem Formular des Bauaufsichtsamts lässt sich beantragen, den Turnus der wiederkehrenden Druckprüfung von 5 auf 10 Jahre zu verlängern.",
+      "quote": "hiermit beantrage ich den Prüfturnus für die wiederkehrende Druckprüfung der Grundstücksentwässerungsanlage des o.g. Anwesens von 5 Jahre auf 10 Jahre zu verlängern.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/63_Bauaufsichtsamt/63_f_antragverlpruefpflicht_2005.pdf",
+      "source": "Stadt Erlangen, Bauaufsichtsamt: Antrag auf Verlängerung des Prüfintervalls auf 10 Jahre (Formular)",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Zeigt eine Kamerabefahrung vorab bereits einen Schaden, kann auf die Druckprobe verzichtet werden; die Sanierung ist dann sofort einzuleiten.",
+      "quote": "Wurde bei einer vorab durchgeführten Kamerabefahrung bereits ein Schaden am Kanal festgestellt, kann auf die Druckprobe verzichtet werden. Die Sanierungsmaßnahmen sind dann sofort einzuleiten.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/63_Bauaufsichtsamt/hinweisedichtheitspruefung.pdf",
+      "source": "Stadt Erlangen, Bauaufsichtsamt: Hinweise zur Durchführung von Dichtheitsprüfungen im Wasserschutzgebiet Erlangen-West (Oktober 2016)",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Wird die Straße vor dem Grundstück ausgebaut, gilt die Prüfpflicht auch für den Grundstücksanschluss; bei Bestandsgebäuden ist eine optische Inspektion (Kanalfernsehuntersuchung) zu veranlassen.",
+      "quote": "Diese Überprüfungspflicht für den Grundstücksanschluss gilt auch, wenn vor dem Grundstück die öffentliche Straße ausgebaut wird. Bei Bestandsgebäuden ist eine optische Inspektion (Kanalfernsehuntersuchung) zu veranlassen.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 8 Abs. 9",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "In Dechsendorf, Eltersdorf und Tennenlohe liegt mehr als jede zweite Wohnung in einem Ein- oder Zweifamilienhaus; dort sind seit den 1960er-Jahren Einfamilienhausgebiete, teils in dichter Reihenhausbebauung, entstanden.",
+      "quote": "In einigen weiteren Ortsteilen ist mehr als jede zweite Wohnung in einem Ein- oder Zweifamilienhaus (unter anderem Dechsendorf, Eltersdorf oder auch Tennenlohe). Hier sind unter anderem zum Teil seit den 1960er Jahren große Einfamilienhausgebiete, teilweise in dichter Reihenhausbebauung, entstanden.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Bauen%20%26%20Planen/Stadtentwicklung/611_b_wohnungsbericht_stadt_erlangen_2024.pdf",
+      "source": "Stadt Erlangen: Wohnungsbericht 2024 (Daten Stand 2023)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Bei gemeinschaftlich genutzten Kanalleitungen (Reihenhäuser, Wohnanlagen, Garagenhöfe) soll ein Beauftragter der Eigentümergemeinschaft die Prüfung beauftragen.",
+      "quote": "Gemeinschaftlich genutzte Kanalleitungen (Reihenhäuser, Wohnanlagen, Hinterlieger, Garagenhöfe) […] Die Auftragserteilung zur Überprüfung gemeinsam betriebener Kanalleitungen sollte von einem Beauftragten der Eigentümergemeinschaft erfolgen.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/63_Bauaufsichtsamt/hinweisedichtheitspruefung.pdf",
+      "source": "Stadt Erlangen, Bauaufsichtsamt: Hinweise zur Durchführung von Dichtheitsprüfungen im Wasserschutzgebiet Erlangen-West (Oktober 2016)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Als Nachweis der Prüfung verlangt die Satzung vollständige Unterlagen (Protokoll, Entwässerungsplan, digital dokumentierte optische Inspektion, Untersuchungsberichte), die der Eigentümer bis zur nächsten Prüfung aufbewahrt.",
+      "quote": "Für die durchgeführte Untersuchung sind als Nachweis der Mängelfreiheit vollständige Prüfunterlagen (Protokoll, Entwässerungsplan, digital dokumentierte optische Inspektion, Untersuchungsberichte) zu erstellen. Diese sind bis zur nächsten Überprüfung der Grundstücksentwässerungsanlage vom Eigentümer aufzubewahren.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Mit Herstellung oder Änderung der Grundstücksentwässerung darf erst nach Zustimmung der Stadt begonnen werden.",
+      "quote": "(3) Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage darf erst begonnen werden, wenn die Zustimmung nach Abs. 2 erteilt worden ist.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 10 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Grundstücksanschlüsse sollen aus Steinzeug (DIN EN 295), Vollwand-Polypropylen (mind. SN16) oder Beton bzw. Stahlbeton bestehen; andere Materialien sind rechtzeitig zu beantragen.",
+      "quote": "Grundstücksanschlüsse sollen als Steinzeugrohre nach DIN EN 295 oder Vollwandrohre aus Polypropylen (PP) nach DIN EN 1825 (mind. SN16) oder als Betonrohr bzw. bei statischer Erfordernis als Stahlbetonrohr nach DIN EN 1916 […] Abweichende Materialwünsche bitte rechtzeitig beantragen.",
+      "url": "https://erlangen.de/service/bauen-grundstuecksentwaesserung",
+      "source": "Stadt Erlangen, Serviceportal: Grundstücksentwässerung; Entwässerungsantrag",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Muss für einen Grundstücksanschluss die öffentliche Verkehrsfläche aufgegraben werden, ist mindestens 3 Tage vorher eine Aufgrabungsgenehmigung zu beantragen.",
+      "quote": "Ist bei der Ausführung von Grundstücksanschlüssen eine Aufgrabung der öffentlichen Verkehrsflächen notwendig, ist hierfür mindestens 3 Tage vor Beginn der Arbeiten bei der Stadt eine Aufgrabungsgenehmigung zu beantragen.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 8 Abs. 5",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Alterlangen, Sieglitzhof, Forschungszentrum, Eltersdorf und Büchenbach Nord haben einen großen Bestand an Einfamilienhäusern ab den 1960er-Jahren, zum Teil noch von den Erstbeziehenden bewohnt.",
+      "quote": "in den Bezirken Alterlangen (11), Sieglitzhof (22), Forschungszentrum (43), Eltersdorf (50) und Büchenbach Nord (77) […] durch einen großen Bestand an Einfamilienhäusern, die ab den 1960er Jahren entstanden sind und zum Teil noch als Eigenheime von den Erstbeziehenden bewohnt werden.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Bauen%20%26%20Planen/Stadtentwicklung/611_b_wohnungsbericht_stadt_erlangen_2024.pdf",
+      "source": "Stadt Erlangen: Wohnungsbericht 2024 (Daten Stand 2023)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Im Wasserschutzgebiet Erlangen-West dürfen bei der Sanierung nur gewässerunschädliche Verfahren angewendet werden; danach ist der sanierte Teil nach DIN EN 1610 auf Dichtheit zu prüfen.",
+      "quote": "Bei der Sanierung dürfen nur gewässerunschädliche Verfahren angewendet werden. Nach Beendigung der Sanierung ist eine Dichtheitsprüfung nach DIN EN 1610 für den betreffenden Teil der Grundstücksentwässerungsanlage durchzuführen.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/63_Bauaufsichtsamt/hinweisedichtheitspruefung.pdf",
+      "source": "Stadt Erlangen, Bauaufsichtsamt: Hinweise zur Durchführung von Dichtheitsprüfungen im Wasserschutzgebiet Erlangen-West (Oktober 2016)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Für Maßnahmen an Baudenkmälern ohne Baugenehmigung ist immer eine denkmalschutzrechtliche Erlaubnis nötig.",
+      "quote": "Bitte beachten Sie, dass Sie bei Maßnahmen an Baudenkmälern, für die Sie keine Baugenehmigung brauchen, immer eine denkmalschutzrechtliche Erlaubnis benötigen!",
+      "url": "https://erlangen.de/service/1841",
+      "source": "Stadt Erlangen, Serviceportal: Denkmalschutz; Beantragung einer Erlaubnis für Maßnahmen an Bau- und Bodendenkmälern (Stand 16.09.2026)",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Bei Erdarbeiten an Bodendenkmälern ist das Verlegen, Erneuern und Entfernen von Hauseinführungen bei Abwasserleitungen nach Art. 7 Abs. 3 BayDSchG erlaubnisfrei.",
+      "quote": "Erlaubnisfrei sind jedoch die in Art. 7 Abs. 3 BayDSchG geregelten Fällen, darunter zum Beispiel das Verlegen, Erneuern und Entfernen von Hauseinführungen bei Wasser- und Abwasserleitungen",
+      "url": "https://erlangen.de/service/1841",
+      "source": "Stadt Erlangen, Serviceportal: Denkmalschutz; Beantragung einer Erlaubnis für Maßnahmen an Bau- und Bodendenkmälern (Stand 16.09.2026)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Grund-, Quell- und Drainwasser dürfen in Erlangen nicht in die Entwässerungseinrichtung eingeleitet werden.",
+      "quote": "6. Grund-, Quell-, Drainwasser und von unbefestigten Flächen abfließendes Niederschlagswasser",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 15 Abs. 2 Nr. 6",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Fremdwasser ist grundsätzlich unzulässig; vorhandene Drainagen sind abzutrennen, Ausnahmen werden mit dem Bauaufsichtsamt abgestimmt.",
+      "quote": "Fremdwassereinleitungen sind grundsätzlich nicht zulässig. Bei Kanalrückstau kann eine Abwasserversickerung in das Grundwasser erfolgen. Vorhandene Drainagen sind deshalb abzutrennen.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/PDF-Formulare/63_Bauaufsichtsamt/hinweisedichtheitspruefung.pdf",
+      "source": "Stadt Erlangen, Bauaufsichtsamt: Hinweise zur Durchführung von Dichtheitsprüfungen im Wasserschutzgebiet Erlangen-West (Oktober 2016)",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Den Anstich am öffentlichen Kanal stellt der Kanalunterhalt des EBE her; beantragt wird er rechtzeitig, am besten mit der Aufgrabegenehmigung beim Amt für Stadtplanung und Mobilität.",
+      "quote": "Der Anstich an den öffentlichen Kanal ist rechtzeitig, zweckmäßigerweise gemeinsam mit der Aufgrabegenehmigung […] zu beantragen […] Der Anstich am öffentlichen Kanal selbst wird vom Entwässerungsbetrieb der Stadt Erlangen - Kanalunterhalt - hergestellt",
+      "url": "https://erlangen.de/service/bauen-grundstuecksentwaesserung",
+      "source": "Stadt Erlangen, Serviceportal: Grundstücksentwässerung; Entwässerungsantrag",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Feucht- und Küchentücher sind extrem reißfest, verstopfen Kanäle und Abwasserpumpen; die Mitarbeitenden des EBE müssen die Anlagen oft im Notdienst befreien.",
+      "quote": "Feucht- und Küchentücher sind extrem reißfest. Sie führen zu Verstopfungen in Kanälen und Abwasserpumpen. In der Folge müssen die Mitarbeitenden oft im Notdienst die Anlagen von Verstopfungen befreien.",
+      "url": "https://erlangen.de/aktuelles/feuchttuecher-entsorgen",
+      "source": "Stadt Erlangen / EBE: Feuchttücher entsorgen (Stand 28.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Auf dem Weg zum Klärwerk passiert das Erlanger Abwasser 9.737 Schächte, 40 Entlastungsbauwerke und 22 Pumpwerke (Stand 2023).",
+      "quote": "Auf seinem Weg zum Klärwerk passiert das Abwasser dort 9.737 Schächte, 40 Entlastungsbauwerke wie Regenüberlauf- und Regenrückhaltebecken und 22 Pumpwerke.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Eigenbetriebe/EBE/klaerwerk_erlangen_broschuere.pdf",
+      "source": "EBE: Broschüre Klärwerk Erlangen (08/2023)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Fehlt ausreichendes Gefälle zum Kanal, kann die Stadt eine Hebeanlage verlangen.",
+      "quote": "(4) Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 9 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Eine erforderliche Hebeanlage gehört zur Grundstücksentwässerungsanlage des Eigentümers.",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks (§ 9 Abs. 4).",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 3 Nr. 8",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Der EBE zeigt einen meterlangen Zopf aus Tüchern, der unter anderem den Klärvorgang stört.",
+      "quote": "Ein meterlanger Zopf - unter anderem stört er den Klärvorgang (Foto: Entwässerungsbetrieb)",
+      "url": "https://erlangen.de/aktuelles/feuchttuecher-entsorgen",
+      "source": "Stadt Erlangen / EBE: Feuchttücher entsorgen (Stand 28.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "In Sebaldus gehören mehr als 30 % der Wohnungen zu Heimen (Stand 2023).",
+      "quote": "In Sebaldus (32) zählt zudem eine hohe Anzahl an Wohnungen in Heimen zum Wohnungsbestand (mehr als 30 % der Wohnungen in Sebaldus).",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Bauen%20%26%20Planen/Stadtentwicklung/611_b_wohnungsbericht_stadt_erlangen_2024.pdf",
+      "source": "Stadt Erlangen: Wohnungsbericht 2024 (Daten Stand 2023)",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Kann Fett mit dem Abwasser abgeschwemmt werden, ist es über einen Fettabscheider abzuleiten.",
+      "quote": "Soweit mit dem Abwasser Leichtflüssigkeiten (z. B. Benzin, Öle oder Fette) mitabgeschwemmt werden können, ist dieses Abwasser über in die Grundstücksentwässerungsanlage eingebaute Leichtflüssigkeits- bzw. Fettabscheider abzuleiten.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 16 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Abscheider sind regelmäßig und bei Bedarf zu entleeren; die Stadt kann den Nachweis verlangen.",
+      "quote": "(2) Die Abscheider müssen in regelmäßigen Zeitabständen und bei Bedarf entleert werden. Die Stadt kann den Nachweis der ordnungsgemäßen Entleerung verlangen.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 16 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Abwasser aus Gewerbebetrieben mit aufschwimmenden Ölen und Fetten darf nicht eingeleitet werden.",
+      "quote": "11. Abwasser aus Industrie- und Gewerbebetrieben, […] d) das aufschwimmende Öle und Fette enthält,",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 15 Abs. 2 Nr. 11",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Zu den größten gewerblichen Einleitern im Stadtgebiet gehören die Kliniken und die Einrichtungen der FAU (Stand 2023).",
+      "quote": "Zu den größten gewerblichen Einleitern im Stadtgebiet gehören die Kliniken und die Einrichtungen der Friedrich-Alexander-Universität Erlangen-Nürnberg.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Eigenbetriebe/EBE/klaerwerk_erlangen_broschuere.pdf",
+      "source": "EBE: Broschüre Klärwerk Erlangen (08/2023)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Anlagen, die gewerbliches Abwasser ableiten, sind umgehend mit einer Druckprüfung der gesamten Grundstücksentwässerung zu prüfen.",
+      "quote": "1. Anlagen zur Ableitung von gewerblichem Abwasser umgehend mittels Druckprüfung für die gesamte Grundstücksentwässerungsanlage.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 12 Abs. 1 Nr. 1",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Herstellung und Änderung von Entwässerungseinrichtungen für nichthäusliches Abwasser (Gaststätten, Fertigung, Tankstellen u. Ä.) sind genehmigungspflichtig.",
+      "quote": "Herstellung und Änderung sämtlicher Entwässerungseinrichtungen innerhalb von Gebäuden, die gewerbliche, industrielle und ähnliche nichthäusliche Abwässer aufnehmen und ableiten […] (Gaststätten, Fertigung, Tankstellen u.ä.)",
+      "url": "https://erlangen.de/service/bauen-grundstuecksentwaesserung",
+      "source": "Stadt Erlangen, Serviceportal: Grundstücksentwässerung; Entwässerungsantrag",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Anger (4.093) und Röthelheim (3.649) sind die Erlanger Bezirke mit den meisten Wohnungen (Stand 2023).",
+      "quote": "Die größten Bezirke, gemessen an der Anzahl an Wohnungen, sind Anger (40) und Röthelheim (30) mit 4.093 beziehungsweise 3.649 Wohnungen.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Bauen%20%26%20Planen/Stadtentwicklung/611_b_wohnungsbericht_stadt_erlangen_2024.pdf",
+      "source": "Stadt Erlangen: Wohnungsbericht 2024 (Daten Stand 2023)",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Der Entwässerungsbetrieb (EBE) ist zu Bürozeiten erreichbar, montags 08:30–12:00 und 14:00–16:00 Uhr, Telefon 09131 86-2345.",
+      "quote": "Entwässerungsbetrieb (EBE) […] 08:30 - 12:00 Uhr und 14:00 - 16:00 Uhr […] 09131 86 - 2345",
+      "url": "https://erlangen.de/themenseite/informationsservice/eigenbetriebe/ebe",
+      "source": "Stadt Erlangen: EBE – Entwässerungsbetrieb, Kontaktkasten (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und Grundstücksentwässerungsanlagen sind der Stadt unverzüglich anzuzeigen.",
+      "quote": "(3) Die Grundstückseigentümer haben Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und etwaigen Vorbehandlungsanlagen unverzüglich der Stadt anzuzeigen.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 12 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Gegen Rückstau aus dem Kanal muss sich jeder Anschlussnehmer selbst schützen.",
+      "quote": "(5) Gegen den Rückstau des Abwassers aus der Entwässerungseinrichtung hat sich jeder Anschlussnehmer selbst zu schützen.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 9 Abs. 5",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Für unvermeidbare Betriebsstörungen, insbesondere Rückstauschäden, haftet die Stadt nach ihrer Satzung nicht.",
+      "quote": "Die Stadt haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen, die sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung der Entwässerungseinrichtung nicht vermeiden lassen. Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 18 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "In Erlangen gab es in den letzten Jahren immer wieder Starkregen mit großen Schäden; die Stadt rät, bei Unwetter Keller und Tiefgaragen zu meiden und die 112 nur für akute Notfälle zu nutzen.",
+      "quote": "Auch in Erlangen gab es in den letzten Jahren immer wieder Starkregenereignisse, die große Schäden verursacht und den Einsatzkräften viel Arbeit beschert haben. […] jedoch Kellerräume und Tiefgaragen unbedingt meiden. […] die Notrufleitungen (112) ausschließlich für akute Notfälle freizuhalten.",
+      "url": "https://erlangen.de/aktuelles/starkregen-und-sturzfluten",
+      "source": "Stadt Erlangen: Starkregen und Sturzfluten (Stand 07.10.2026)",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Nach einem Gewitter mit Starkregen am Sonntag, 14. Juni 2020, arbeitete die Feuerwehr in Erlangen bis zum Abend mehr als 180 Einsatzstellen ab, meist vollgelaufene Keller in Wohnhäusern.",
+      "quote": "Ein Gewitter mit Starkregen, das am Sonntag in den Morgenstunden über Erlangen gezogen ist […] Bis in die Abendstunden galt es mehr als 180 Einsatzstellen abzuarbeiten, teilt die Feuerwehr mit. […] Bei der Vielzahl von Einsätzen handelte es sich um voll Wasser gelaufene Keller in Wohnhäusern.",
+      "url": "https://www.infranken.de/lk/gem/starkregen-legt-rathaus-lahm-art-5013739",
+      "source": "inFranken.de: Starkregen legt Rathaus lahm (15.06.2020)",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Rückstauebene ist in Erlangen die Höhe der Straßenoberkante an der Anschlussstelle, sofern keine andere Ebene festgesetzt ist.",
+      "quote": "Rückstauebene ist die Höhe der Straßenoberkante an der Anschlussstelle am öffentlichen Kanal, soweit nicht im Einzelfall oder für einzelne Baugebiete oder Stadtteile eine andere Ebene festgesetzt wird.",
+      "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf",
+      "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 3 Nr. 14",
+      "reused": false
+    },
+    {
+      "id": "f55",
+      "claim": "Die bekannten überschwemmungsgefährdeten Gebiete an Regnitz, Schwabach, Aurach und Seebach sind weitgehend unbebaut; größere Hochwasserschäden gab es in den vergangenen Jahren nicht.",
+      "quote": "Erlangen kann als Stadt an Regnitz, Schwabach, Aurach und Seebach grundsätzlich von Hochwasserereignissen betroffen werden. Allerdings sind im Stadtgebiet die bekannten überschwemmungsgefährdeten Gebiete weitgehend unbebaut […] so dass es in den vergangenen Jahren nicht zu größeren Schäden durch Hochwasserereignisse kam.",
+      "url": "https://erlangen.de/aktuelles/hochwasserschutz-in-erlangen",
+      "source": "Stadt Erlangen: Gewässerschutz; Hochwasserschutz in Erlangen (Stand 08.07.2026)",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Erlangen",
+      "seoTitle": "Abflussreinigung Erlangen – Küche & Bad ohne Chemie",
+      "metaDescription": "Abflussreinigung in Erlangen: Spüle oder Dusche läuft nur langsam ab? 24 h erreichbar. Mit der Wasserhärte Ihres Stadtteils laut ESTW.",
+      "intro": [
+        "In der Erlanger Altstadt und der Markgrafenstadt leben in mehr als zwei Dritteln der Haushalte Menschen allein, oft in kleinen Wohnungen übereinander. Viele Küchen und Bäder hängen dort an einem gemeinsamen Strang.",
+        "Wir reinigen Siphon, Anschlussleitung und Küchenstrang mechanisch, mit Spirale oder Spülung statt ätzender Mittel. Auf dieser Seite lesen Sie, was das Erlanger Leitungswasser mit dem Belag im Rohr zu tun hat und was nach der Satzung nicht in den Ausguss gehört."
+      ],
+      "localServiceInfo": [
+        "Abflüsse in Küche und Bad machen wir in ganz Erlangen wieder frei: in kleinen Wohnungen der Markgrafenstadt, in den großen Wohnanlagen am Anger und in Röthelheim ebenso wie im Einfamilienhaus in Dechsendorf. Unsere Monteure arbeiten mit Hand- und Maschinenspirale, bei Fett im Strang mit der Spülung.",
+        "Sagen Sie uns am Telefon, welches Becken betroffen ist, in welchem Stockwerk Sie wohnen und ob die Nachbarn dasselbe bemerken. Haben Sie schon einen Reiniger hineingegossen, erwähnen Sie das bitte, bevor wir anfangen."
+      ],
+      "sections": [
+        {
+          "heading": "Kalk im Abfluss: was die Erlanger Wasserhärte für Spüle und Dusche bedeutet",
+          "blocks": [
+            {
+              "p": "Wie hart Ihr Wasser ist, hängt in Erlangen vom Versorgungsgebiet ab. Im Gebiet der Stadt (Nord, Mitte, Süd) und in Dechsendorf liegt es laut Erlanger Stadtwerken im Härtebereich mittel, in den südlichen Ortsteilen, die die Eltersdorfer Gruppe beliefert, im Bereich hart (Stand Februar 2026)."
+            },
+            {
+              "p": "Eine Enthärtung der Hausinstallation halten die Stadtwerke bei ihrem Wasser in der Regel nicht für nötig. Für den Abfluss zählt etwas anderes: In Dusche und Waschbecken lagert sich Kalk gemeinsam mit Seife als grauer, rauer Film ab, und an einer rauen Rohrwand verfangen sich Haare leichter."
+            },
+            {
+              "ul": [
+                "**Dusche und Waschbecken:** Der Film sitzt meist im Siphon und auf den ersten Metern. Oft genügt hier die Handspirale.",
+                "**Küchenspüle:** Fett und Kalk legen sich als feste Schicht an die Rohrwand. Dann spülen wir die Leitung, statt nur einen Durchgang zu bohren.",
+                "**Waschmaschinenablauf:** Flusen und Waschmittelreste sammeln sich im Bogen hinter dem Gerät."
+              ]
+            },
+            {
+              "p": "Ein Entkalker aus dem Handel löst solche Schichten selten ganz. Nach der mechanischen Reinigung läuft das Wasser wieder frei, und Sie sehen, was im Rohr war."
+            }
+          ],
+          "factIds": ["e9", "f1"]
+        },
+        {
+          "heading": "Altstadt und Markgrafenstadt: viele kleine Haushalte an einem Erlanger Küchenstrang",
+          "blocks": [
+            {
+              "p": "Laut Wohnungsbericht der Stadt sind in der Altstadt gut 72 und in der Markgrafenstadt knapp 70 von 100 Haushalten Einpersonenhaushalte (Stand 2023). Die Wohnungen dort sind häufig klein und oft von Studierenden bewohnt."
+            },
+            {
+              "p": "Für die Rohre heißt das: Viele Küchen geben ihr Abwasser in denselben Strang. Fett und Speisereste aus den oberen Etagen kühlen ab und setzen sich dort fest, wo das Wasser langsamer fließt."
+            },
+            {
+              "h3": "So grenzen wir die Stelle ein"
+            },
+            {
+              "ul": [
+                "**Nur Ihre Spüle läuft langsam:** Der Pfropfen sitzt im Siphon oder in der Leitung bis zur Wand.",
+                "**Auch die Spülmaschine pumpt schlecht ab:** Beide hängen meist am selben Anschluss, und der ist zu.",
+                "**Die Wohnung unter Ihnen meldet Wasser im Becken:** Dann ist der gemeinsame Strang betroffen, und die Hausverwaltung sollte Bescheid wissen."
+              ]
+            },
+            {
+              "p": "Den Strang reinigen wir von einer Revisionsöffnung aus. So wird das Rohr bis zur Grundleitung frei und nicht nur das Stück hinter Ihrer Spüle."
+            }
+          ],
+          "factIds": ["f2"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Erlangen Essensreste in die Spüle geben, wenn ich kräftig nachspüle?",
+          "a": "Nein. Die Entwässerungssatzung der Stadt nennt Küchenabfälle ausdrücklich unter den Stoffen, die nicht in die Kanalisation gehören. Auch viel Wasser ändert daran wenig: Reste und Fett lagern sich im Rohr ab, sobald es kühler wird oder das Gefälle nachlässt. Ein Sieb im Ausguss fängt das meiste auf.",
+          "factIds": ["f3"]
+        },
+        {
+          "q": "Hilft Entkalker aus dem Drogeriemarkt gegen den Belag, wenn ich im Erlanger Süden hartes Wasser habe?",
+          "a": "Für Armaturen ja, für das Abflussrohr kaum. In den südlichen Ortsteilen der Eltersdorfer Gruppe ist das Wasser laut Stadtwerken hart, dort wächst der Belag schneller. Er besteht aber aus Kalk, Seife und Haaren zugleich, und diese Mischung löst sich mechanisch zuverlässiger. Ein Haarsieb in der Dusche verlängert die Zeit bis zur nächsten Reinigung.",
+          "factIds": ["e9"]
+        },
+        {
+          "q": "Reinigen Sie Abflüsse auch draußen in Kriegenbrunn oder Hüttendorf?",
+          "a": "Ja. Wir arbeiten im ganzen Erlanger Stadtgebiet mit allen Ortsteilen, also auch in Kriegenbrunn, Hüttendorf, Kosbach oder Tennenlohe. Nennen Sie uns am Telefon die Adresse und welcher Abfluss betroffen ist. Dann besprechen wir, wie es weitergeht."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Erlangen",
+      "seoTitle": "Kanalreinigung Erlangen – Grundleitung & Anschlusskanal",
+      "metaDescription": "Kanalreinigung in Erlangen: Kellerablauf läuft über? 24 h erreichbar. Warum Ihre Leitung laut Satzung bis zum Straßenkanal reicht.",
+      "intro": [
+        "Läuft in einem Erlanger Haus der Bodenablauf im Keller über, sitzt die Ursache oft in der Grundleitung unter der Bodenplatte oder im Anschlusskanal zur Straße. Nach der städtischen Satzung gehören beide zu Ihrem Teil der Entwässerung, auch das Stück unter dem Gehweg.",
+        "Wir reinigen diese Leitungen vom Kontrollschacht oder einer Reinigungsöffnung aus. Hier lesen Sie, wo Ihre Zuständigkeit endet und was das modifizierte Mischsystem in Büchenbach für Ihr Grundstück bedeutet."
+      ],
+      "localServiceInfo": [
+        "Grundleitungen und Anschlusskanäle spülen wir im ganzen Stadtgebiet frei, etwa in Büchenbach, Frauenaurach, Sieglitzhof oder Steudach. Gearbeitet wird mit der Hochdruckdüse, bei Wurzeln mit dem Fräskopf und danach auf Wunsch mit der Kamera.",
+        "Hilfreich sind am Telefon diese Angaben: Wo liegt der Kontrollschacht, steht darin Wasser, und welche Abläufe sind betroffen? Haben Sie einen Entwässerungsplan, legen Sie ihn bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Kontrollschacht, Anschlusskanal, Straßenkanal: wo Ihre Leitung in Erlangen endet",
+          "blocks": [
+            {
+              "p": "Die Erlanger Entwässerungssatzung schreibt am Ende jeder Grundstücksentwässerung einen Kontrollschacht vor, einen Übergabeschacht für Kontrolle und Wartung. Von dort führt der Grundstücksanschluss bis zum städtischen Kanal."
+            },
+            {
+              "p": "Auch dieses Stück, das oft unter Vorgarten und Gehweg liegt, stellt in Erlangen der Eigentümer her, erneuert und unterhält es. Eine Verstopfung zwischen Schacht und Straße zu beseitigen, ist damit ebenfalls Ihre Aufgabe; erst der Hauptkanal gehört zum Entwässerungsbetrieb der Stadt."
+            },
+            {
+              "p": "Gereinigt wird deshalb von Ihrer Seite aus: vom Kontrollschacht im Hof oder von einer Reinigungsöffnung im Keller. Die Düse zieht sich bis zur Anschlussstelle am Straßenkanal vor und spült Sand, Fett und Papier zurück zum Schacht, wo wir sie absaugen."
+            },
+            {
+              "p": "Ist die Leitung frei, zeigt eine Kamerafahrung auf Wunsch, ob Wurzeln, ein Versatz oder ein Bogen ohne Gefälle die Ursache waren."
+            }
+          ],
+          "factIds": ["f4", "e8"]
+        },
+        {
+          "heading": "Modifiziertes Mischsystem in Büchenbach: zwei Leitungen, Mulden und Gräben",
+          "blocks": [
+            {
+              "p": "In einen Erlanger Mischwasserkanal dürfen Schmutz- und Regenwasser gemeinsam fließen. Daneben gibt es Gebiete mit modifiziertem Mischsystem; der Entwässerungsbetrieb nennt Büchenbach als Beispiel."
+            },
+            {
+              "p": "Dort werden Schmutz- und Niederschlagswasser laut Satzung in getrennten Leitungen abgeführt. Das Wasser von Dächern und Wegen versickert zum Teil in Mulden und Gräben."
+            },
+            {
+              "p": "Für die Reinigung ist das wichtig: Auf solchen Grundstücken liegen zwei Rohre. Ist das Schmutzwasserrohr zu, stauen sich Toilette und Küche; ist die Regenleitung zu, läuft das Wasser am Fallrohr oder in der Mulde über."
+            },
+            {
+              "p": "Vor der Arbeit klären wir deshalb, welches Rohr am Schacht welches ist. Sand und Laub aus der Regenleitung spülen wir zum Schacht und holen sie dort heraus, damit sie nicht in Mulde oder Graben gelangen."
+            }
+          ],
+          "factIds": ["f8", "f6", "f7"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in Frauenaurach hat keinen Kontrollschacht – kann die Grundleitung trotzdem gereinigt werden?",
+          "a": "Meist ja, über eine Reinigungsöffnung im Keller. Für eine spätere Prüfung braucht die Leitung aber einen Zugang: Fehlen Kontrollöffnungen, ist nach den Hinweisen des Erlanger Bauaufsichtsamts eine Reinigungsöffnung oder ein Kontrollschacht nachzurüsten. Wo ein Schacht sinnvoll sitzt, zeigt die Kamerafahrung.",
+          "factIds": ["f9"]
+        },
+        {
+          "q": "Im Garten in Alterlangen stehen alte Bäume über der Grundleitung – was hilft gegen Wurzeln im Rohr?",
+          "a": "Wurzeln wachsen durch undichte Muffen ins Rohr. Wir fräsen sie heraus, spülen nach und zeigen Ihnen mit der Kamera die Stelle, an der sie eindringen; ohne Reparatur wachsen sie nach. Bauen Sie später um, verlangt die Stadt im Entwässerungsantrag Pläne mit dem Leitungsverlauf und den Bäumen, die erhalten oder neu gepflanzt werden.",
+          "factIds": ["f10"]
+        },
+        {
+          "q": "Darf ich in Büchenbach den Kanaldeckel auf der Straße öffnen, um nachzusehen, ob es dort staut?",
+          "a": "Nein. Städtische Kanalschächte dürfen laut Erlanger Satzung nur Personen öffnen, die die Stadt dazu ermächtigt hat. Sehen Sie stattdessen in Ihren eigenen Kontrollschacht. Vermuten Sie das Problem im Straßenkanal, ist der Entwässerungsbetrieb der Stadt Ihr Ansprechpartner.",
+          "factIds": ["f5"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Erlangen",
+      "seoTitle": "Hochdruckspülung Erlangen – Fett, Sand & Schlamm lösen",
+      "metaDescription": "Hochdruckspülung in Erlangen: Fett oder Sand setzt das Rohr zu? 24 h erreichbar. Laut Bauaufsichtsamt nötig vor der Kamerabefahrung.",
+      "intro": [
+        "Nach einem Badumbau, Jahren mit fettigem Spülwasser oder Sand vom Hof liegt in vielen Erlanger Grundleitungen eine Schicht, die keine Spirale ganz entfernt. Die Hochdruckspülung löst sie mit Wasser von der ganzen Rohrwand.",
+        "Für Eigentümer kommt in Erlangen ein zweiter Anlass dazu: Das Bauaufsichtsamt nennt die Spülung als nötigen Schritt vor der Kamerabefahrung der Grundstücksentwässerung. Wie beides zusammenhängt, lesen Sie hier."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Fallrohre, Grundleitungen und Anschlusskanäle in allen Erlanger Stadtteilen, vom Burgberg über Bachfeld bis Kosbach. Die Düse wählen wir nach Rohrmaterial und Ablagerung, den gelösten Schmutz holen wir am Schacht heraus.",
+        "Erzählen Sie uns, was sich abgesetzt haben könnte, etwa Fliesenkleber nach dem Umbau oder Fett aus der Küche, und wo Schacht oder Reinigungsöffnung liegen. Kennen Sie das Baujahr der Leitung, hilft uns auch das."
+      ],
+      "sections": [
+        {
+          "heading": "Sand, Schutt, Zement: was die Erlanger Satzung vom Kanal fernhalten will",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Erlangen verbietet, feste Stoffe in die Kanalisation zu geben, auch zerkleinert. Ausdrücklich genannt sind unter anderem Schutt, Asche, Sand, Kies, Faserstoffe und Zement."
+            },
+            {
+              "p": "Bei Bauarbeiten an Straßen und Plätzen geraten trotzdem immer wieder größere Mengen Sand, Kies, Kalk und Zement in die Kanalisation, berichtet der Entwässerungsbetrieb (Stand April 2026). Im eigenen Haus sind es eher Reste aus dem Putzeimer, Fliesenkleber aus dem Kellerausguss oder Sand, der über den Hofablauf kommt."
+            },
+            {
+              "p": "Im Rohr setzt sich dieses Material dort ab, wo das Wasser langsamer wird: in Bögen, an Abzweigen und vor dem Schacht. Mit jeder Schicht wird der Querschnitt enger, bis Papier hängen bleibt."
+            },
+            {
+              "p": "Die Hochdruckdüse löst Sand und Schlamm, das Wasser trägt beides zum Schacht, wo wir es absaugen. Ist Zement schon hart geworden, trägt zuerst der Fräskopf ihn ab, danach wird gespült."
+            }
+          ],
+          "factIds": ["f11", "f12"]
+        },
+        {
+          "heading": "Erst spülen, dann filmen: die Reihenfolge des Erlanger Bauaufsichtsamts",
+          "blocks": [
+            {
+              "p": "In seinen Hinweisen zur Dichtheitsprüfung (Oktober 2016) schreibt das Bauaufsichtsamt der Stadt, dass vor einer Kamerabefahrung eine Reinigung der Grundstücksentwässerung durch Hochdruckspülung notwendig ist. Ein Belag im Rohr würde Risse und versetzte Muffen verdecken."
+            },
+            {
+              "p": "Wird für Untersuchung oder Sanierung auch die öffentliche Kanalisation benutzt, ist das nach denselben Hinweisen anzeigepflichtig und mit dem Entwässerungsbetrieb abzustimmen. Wir arbeiten in der Regel von Ihrem Grundstück aus; wäre ein Zugang über die Straße nötig, besprechen wir das vor Beginn."
+            },
+            {
+              "h3": "So läuft der Termin ab"
+            },
+            {
+              "ul": [
+                "**Spülen:** Die Düse reinigt die Leitung bis an die Rohrwand, Abzweig für Abzweig.",
+                "**Absaugen:** Sand und Schlamm kommen am Schacht heraus und werden entsorgt.",
+                "**Filmen:** Gleich danach fährt die Kamera durch, solange das Rohr sauber ist.",
+                "**Befund:** Sie bekommen die Aufnahmen und sehen, ob die Leitung in Ordnung ist."
+              ]
+            }
+          ],
+          "factIds": ["f13", "f14"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in Erlangen ist aus den 1960er-Jahren – hält die alte Leitung eine Hochdruckspülung aus?",
+          "a": "Intakte Rohre vertragen eine richtig eingestellte Spülung. Mehr als jedes vierte Erlanger Wohngebäude stammt aus den Jahren 1958 bis 1972 (Stand Ende 2023), in vielen Häusern sind die Leitungen also entsprechend alt. Nennen Sie uns das Baujahr; bei Verdacht auf Scherben oder Risse fährt zuerst die Kamera durch, dann stellen wir Druck und Düse ein.",
+          "factIds": ["e5"]
+        },
+        {
+          "q": "Löst die Spülung auch Kalk und Urinstein in den südlichen Ortsteilen mit hartem Wasser?",
+          "a": "Weiche Beläge löst der Wasserstrahl gut. Im Gebiet der Eltersdorfer Gruppe liegt die Härte seit 2009 einheitlich bei 17 °dH, dort können Kalk und Urinstein feste Schichten bilden. Die tragen wir zuerst mit dem Fräskopf ab und spülen danach nach.",
+          "factIds": ["e10"]
+        },
+        {
+          "q": "Kann ich nach dem Badumbau in Röthelheimpark die Leitung selbst mit dem Gartenschlauch durchspülen?",
+          "a": "An einem kurzen Hofablauf mag das gehen. Liegen Fliesenkleber oder Putzreste in Fall- oder Grundleitung, schiebt der Schlauch sie nur weiter, bis sie sich an der nächsten engen Stelle sammeln. Zement und Sand gehören laut Erlanger Satzung ohnehin nicht in den Kanal; mit der Düse holen wir sie am Schacht heraus.",
+          "factIds": ["f11"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Erlangen",
+      "seoTitle": "Kanalinspektion Erlangen – Dichtheitsprüfung erklärt",
+      "metaDescription": "Kanalinspektion in Erlangen: Prüfung der Abwasserleitung steht an? 24 h erreichbar. Dazu die Fünf-Jahres-Frist im Wasserschutzgebiet West.",
+      "intro": [
+        "Wer in Erlangen ein Haus besitzt, muss Grundleitungen und Anschlusskanal regelmäßig auf Dichtheit und Funktion untersuchen lassen; so steht es in der städtischen Entwässerungssatzung. Im Schutzgebiet des Wasserwerks West gelten zusätzlich kurze Fristen.",
+        "Mit der Kamera sehen wir uns Ihre Leitung an, bevor ein Prüftermin ansteht oder ein Kauf entschieden wird. Was die Stadt für die offizielle Dichtheitsprüfung verlangt und wer sie bescheinigen darf, erklären wir unten."
+      ],
+      "localServiceInfo": [
+        "Hausanschlüsse und Grundleitungen befahren wir in ganz Erlangen mit der Kamera, etwa in Alterlangen, Steinforst, Dechsendorf oder am Burgberg. Vorher spülen wir die Leitung, danach erhalten Sie Bilder und einen Bericht mit Entfernungsangaben.",
+        "Sagen Sie uns, warum Sie die Untersuchung brauchen: Schreiben des Bauaufsichtsamts, Hauskauf, Umbau oder eine Verstopfung, die immer wiederkommt. Legen Sie, wenn vorhanden, den Entwässerungsplan bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Dichtheitsprüfung in Erlangen: was Satzung und Bauaufsichtsamt verlangen",
+          "blocks": [
+            {
+              "p": "Nach § 12 der Erlanger Entwässerungssatzung sind Grundstücksentwässerung und Grundstücksanschluss in periodischen Abständen nach den Regeln der Technik zu untersuchen, insbesondere nach DIN 1986-30. Für Leitungen mit häuslichem Abwasser war die erste Prüfung bis Ende 2015 fällig."
+            },
+            {
+              "p": "Liegt in Ihrer Hausakte kein Prüfprotokoll, ist eine Kamerabefahrung der erste Schritt. Sie zeigt, in welchem Zustand die Leitung ist, bevor ein Prüftermin feststeht."
+            },
+            {
+              "p": "Wer die Prüfung bescheinigen darf, regelt die Stadt genau. In ihren Hinweisen für das Wasserschutzgebiet Erlangen-West erkennt sie nur Prüfungen von Firmen an, die im Güteschutz Kanalbau zur Gruppe D gehören, einen Sachkundenachweis Dichtheitsprüfung der ATV-DWA vorlegen oder den Dichtheitsprüfkurs beim VDRK bestanden haben."
+            },
+            {
+              "p": "Unser Teil ist die Vorbereitung: Leitung reinigen, mit der Kamera befahren, den Befund digital dokumentieren. Für die Bescheinigung gegenüber der Stadt zählt die Qualifikation des Prüfbetriebs; sprechen Sie das vor der Beauftragung an."
+            }
+          ],
+          "factIds": ["f15", "f16"]
+        },
+        {
+          "heading": "Wasserschutzgebiet Erlangen-West: Prüfung alle fünf Jahre, auf Antrag alle zehn",
+          "blocks": [
+            {
+              "p": "Zum Schutz des Wasserwerks West hat die Stadt ein Wasserschutzgebiet festgesetzt, das bis nach Möhrendorf und Bubenreuth reicht. Zur weiteren Schutzzone gehören laut Verordnung unter anderem Grundstücke nördlich des Straßenzugs Dechsendorfer Damm, St. Johann und Weisendorfer Straße."
+            },
+            {
+              "p": "Dort müssen alle Leitungen im Erdreich oder unter Gebäuden, die an einen städtischen Mischwasserkanal angeschlossen sind, alle fünf beziehungsweise zehn Jahre auf Dichtheit geprüft werden, Regenwasserleitungen eingeschlossen. Mit einem Formular des Bauaufsichtsamts lässt sich beantragen, den Turnus der wiederkehrenden Druckprüfung von fünf auf zehn Jahre zu verlängern."
+            },
+            {
+              "p": "Eine Kamerabefahrung vor dem Prüftermin lohnt sich hier besonders. Zeigt sie schon einen Schaden, kann laut den städtischen Hinweisen auf die Druckprobe verzichtet werden; dann ist die Sanierung sofort einzuleiten."
+            },
+            {
+              "p": "Ob Ihr Grundstück im Schutzgebiet liegt, beantwortet das Bauaufsichtsamt, Abteilung Grundstücksentwässerung."
+            }
+          ],
+          "factIds": ["f17", "f18", "f19", "f20"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vor unserem Haus wird die Straße ausgebaut – muss ich in Erlangen den Hausanschluss filmen lassen?",
+          "a": "Ja, so sieht es die Entwässerungssatzung vor. Wird die öffentliche Straße vor dem Grundstück ausgebaut, gilt die Prüfpflicht auch für den Grundstücksanschluss; bei bestehenden Gebäuden ist eine optische Inspektion zu veranlassen, also eine Kanal-TV-Untersuchung. Wir befahren den Anschluss vom Kontrollschacht bis zum Straßenkanal und dokumentieren den Befund.",
+          "factIds": ["f21"]
+        },
+        {
+          "q": "Wir kaufen ein Reihenhaus in Eltersdorf – wer beauftragt die Prüfung der gemeinsamen Leitung?",
+          "a": "Reihenhausgebiete gibt es in Eltersdorf, Dechsendorf und Tennenlohe zum Teil seit den 1960er-Jahren. Bei gemeinsam genutzten Leitungen soll laut den Hinweisen der Stadt ein Beauftragter der Eigentümergemeinschaft den Auftrag erteilen. Vor dem Kauf können Sie den eigenen Abschnitt mit der Kamera befahren lassen und den Befund in die Verhandlung einbringen.",
+          "factIds": ["f22", "f23"]
+        },
+        {
+          "q": "Welche Unterlagen will die Stadt Erlangen nach der Untersuchung der Abwasserleitung sehen?",
+          "a": "Die Satzung verlangt vollständige Prüfunterlagen: Protokoll, Entwässerungsplan, digital dokumentierte optische Inspektion und Untersuchungsberichte. Sie bewahren alles bis zur nächsten Prüfung auf und legen es vor, wenn die Stadt danach fragt. Unsere Aufnahmen und den Bericht erhalten Sie digital, sodass Sie beides in die Hausakte legen können.",
+          "factIds": ["f24"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Erlangen",
+      "seoTitle": "Rohrsanierung Erlangen – Liner, Reparatur, Neuverlegung",
+      "metaDescription": "Rohrsanierung in Erlangen: Grundleitung undicht oder eingebrochen? 24 h erreichbar. Was die Stadt vor Baubeginn und am Straßenkanal verlangt.",
+      "intro": [
+        "In Alterlangen, Sieglitzhof oder Eltersdorf stehen viele Einfamilienhäuser aus den 1960er-Jahren, manche noch von den ersten Eigentümern bewohnt. Wurde dort nie an der Entwässerung gearbeitet, sind Grundleitung und Anschlusskanal so alt wie das Haus.",
+        "Zeigt die Kamera Risse, versetzte Muffen oder eingewachsene Wurzeln, erneuern wir die Leitung: mit Kurzliner, Schlauchliner oder einem neu verlegten Rohr. Hier steht, wozu die Stadt Erlangen vorher ihre Zustimmung geben muss."
+      ],
+      "localServiceInfo": [
+        "Unsere Monteure reparieren, kleiden aus und verlegen Abwasserrohre im ganzen Stadtgebiet, in der Altstadt ebenso wie in Büchenbach, Sieglitzhof oder Tennenlohe. Am Anfang steht immer eine Kamerabefahrung, damit Sie sehen, welches Stück wirklich erneuert werden muss.",
+        "Nennen Sie uns beim Anruf das Baujahr des Hauses, den Befund einer früheren Untersuchung und geplante Umbauten. Liegt die Schadstelle unter Gehweg oder Straße, sagen Sie das bitte gleich dazu."
+      ],
+      "sections": [
+        {
+          "heading": "Vor dem ersten Spatenstich: was die Stadt Erlangen bei neuen Abwasserrohren verlangt",
+          "blocks": [
+            {
+              "p": "Wer die Grundstücksentwässerung neu herstellt oder ändert, reicht in Erlangen vorher Pläne ein. Mit der Arbeit darf laut Satzung erst begonnen werden, wenn die Stadt zugestimmt hat."
+            },
+            {
+              "p": "Ob ein Liner im alten Rohr schon als Änderung zählt, klären Sie am besten vorab mit dem Bauaufsichtsamt. Bei einer neuen Trasse oder einem neuen Anschlusskanal ist der Antrag nötig."
+            },
+            {
+              "p": "Für den Grundstücksanschluss gibt die Stadt das Material vor: Steinzeugrohre nach DIN EN 295, Vollwandrohre aus Polypropylen mit mindestens SN16 oder Beton, bei statischem Bedarf Stahlbeton. Andere Materialwünsche sind rechtzeitig zu beantragen."
+            },
+            {
+              "p": "Muss dafür der Gehweg oder die Straße geöffnet werden, ist mindestens drei Tage vor Beginn eine Aufgrabungsgenehmigung zu beantragen. Diese Schritte planen wir mit Ihnen ein, damit die Baustelle nicht auf ein Papier warten muss."
+            }
+          ],
+          "factIds": ["f25", "f26", "f27"]
+        },
+        {
+          "heading": "Erlanger Einfamilienhäuser der 1960er-Jahre: auskleiden oder neu verlegen?",
+          "blocks": [
+            {
+              "p": "In Alterlangen, Sieglitzhof, Eltersdorf und Büchenbach Nord gibt es laut Wohnungsbericht 2024 einen großen Bestand an Einfamilienhäusern, die ab den 1960er-Jahren entstanden sind. Wurden die Leitungen seitdem nicht erneuert, liegen sie rund sechzig Jahre im Boden."
+            },
+            {
+              "ul": [
+                "**Einzelne Schadstelle:** Ein Kurzliner dichtet eine undichte Muffe oder einen kurzen Riss von innen ab.",
+                "**Schäden auf ganzer Länge:** Ein Schlauchliner bildet ein neues Rohr im alten; Hof und Kellerboden bleiben meist geschlossen.",
+                "**Rohr eingebrochen oder ohne Gefälle:** Dann verlegen wir neu, im Graben oder entlang der Kellerdecke."
+              ]
+            },
+            {
+              "p": "Im Wasserschutzgebiet Erlangen-West nennt das Bauaufsichtsamt zwei Bedingungen: Bei der Sanierung dürfen nur gewässerunschädliche Verfahren eingesetzt werden, und danach ist der sanierte Teil nach DIN EN 1610 auf Dichtheit zu prüfen."
+            },
+            {
+              "p": "Welche Lösung zu Ihrem Rohr passt, besprechen wir anhand der Aufnahmen, bevor Sie etwas beauftragen."
+            }
+          ],
+          "factIds": ["f28", "f29"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in der Erlanger Altstadt ist ein Baudenkmal – brauchen wir für neue Abwasserrohre eine Erlaubnis?",
+          "a": "Für Maßnahmen an Baudenkmälern, die keine Baugenehmigung brauchen, ist laut Stadt immer eine denkmalschutzrechtliche Erlaubnis nötig. Bei Erdarbeiten an Bodendenkmälern nennt sie das Verlegen und Erneuern von Hauseinführungen für Abwasserleitungen dagegen als erlaubnisfreies Beispiel. Fragen Sie die Untere Denkmalschutzbehörde vor Baubeginn; die Kamerabilder helfen bei der Abstimmung.",
+          "factIds": ["f30", "f31"]
+        },
+        {
+          "q": "Im Keller in Büchenbach hängt eine alte Drainage am Kanal – darf sie bei der Sanierung bleiben?",
+          "a": "In der Regel nicht. Die Erlanger Satzung verbietet, Drainwasser in die Kanalisation zu leiten, und die Hinweise des Bauaufsichtsamts verlangen, angeschlossene Drainagen abzutrennen. Ist eine Drainage nachweislich nötig, wird das weitere Vorgehen mit dem Amt abgestimmt. Wenn wir die Grundleitung ohnehin erneuern, lässt sich die Trennung gleich mit einplanen.",
+          "factIds": ["f32", "f33"]
+        },
+        {
+          "q": "Wer verbindet in Erlangen das neue Rohr mit dem Kanal in der Straße?",
+          "a": "Den Anstich am öffentlichen Kanal stellt der Kanalunterhalt des Entwässerungsbetriebs her. Beantragt wird er rechtzeitig, am besten zusammen mit der Aufgrabegenehmigung beim Amt für Stadtplanung und Mobilität. Wir verlegen die Leitung auf Ihrem Grundstück bis zur Anschlussstelle und stimmen den Termin mit Ihnen ab.",
+          "factIds": ["f34"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Erlangen",
+      "seoTitle": "WC-Verstopfung Erlangen – Toilette läuft über, was tun?",
+      "metaDescription": "WC-Verstopfung in Erlangen: Wasser steigt in der Schüssel? 24 h erreichbar. Was Feuchttücher in den 22 Pumpwerken des EBE anrichten.",
+      "intro": [
+        "Feuchttücher sind in Erlangen ein Dauerthema: Der Entwässerungsbetrieb muss Kanäle und Abwasserpumpen immer wieder von ihnen befreien, oft im Notdienst. Im Haus beginnt das Problem früher, meist im Anschluss direkt hinter der Toilette.",
+        "Steht das Wasser in der Schüssel, spülen Sie bitte nicht nach. Wir machen WC, Anschlussleitung und Fallrohr wieder frei und zeigen Ihnen, was die Verstopfung ausgelöst hat."
+      ],
+      "localServiceInfo": [
+        "Verstopfte Toiletten lösen wir in Wohnungen und Häusern in ganz Erlangen, ob in den Wohnanlagen von Rathenau und Schönfeld, in Wohnheimen in Sebaldus oder im Einfamilienhaus in Häusling. Meist arbeiten wir mit der WC-Spirale durch die Schüssel, bei tiefer sitzenden Pfropfen über eine Revisionsöffnung.",
+        "Sagen Sie uns, ob nur ein WC betroffen ist oder auch Dusche und Waschbecken, in welchem Stockwerk es passiert und ob die Toilette im Keller über eine Hebeanlage entwässert."
+      ],
+      "sections": [
+        {
+          "heading": "22 Pumpwerke im Erlanger Netz: was ein Feuchttuch nach dem Spülen anrichtet",
+          "blocks": [
+            {
+              "p": "Auf dem Weg zum Klärwerk passiert das Erlanger Abwasser 22 Pumpwerke (Stand 2023). Feucht- und Küchentücher sind laut Entwässerungsbetrieb extrem reißfest; sie verstopfen Kanäle und Abwasserpumpen, und die Mitarbeitenden müssen die Anlagen oft im Notdienst befreien."
+            },
+            {
+              "p": "Die Stadt hat Feuchttücher ausdrücklich in ihre Entwässerungssatzung aufgenommen. Sie stehen dort in der Liste der Stoffe, die nicht in den Kanal gelangen dürfen, gleich neben Küchenabfällen."
+            },
+            {
+              "p": "Im eigenen Haus beginnt der Ärger früher. Ein Tuch bleibt an einer rauen Stelle im WC-Anschluss hängen, das nächste verfängt sich daran, bis auch Papier nicht mehr durchkommt."
+            },
+            {
+              "ul": [
+                "**Feucht- und Küchentücher:** in den Restmüll, nicht ins WC.",
+                "**Hygieneartikel und Wattestäbchen:** Ein kleiner Eimer mit Deckel neben der Toilette hilft.",
+                "**Essensreste:** auch in kleinen Mengen nicht über die Toilette entsorgen."
+              ]
+            }
+          ],
+          "factIds": ["f36", "f35", "f3"]
+        },
+        {
+          "heading": "WC im Erlanger Keller mit Hebeanlage: wenn das Gefälle zum Kanal fehlt",
+          "blocks": [
+            {
+              "p": "Liegt eine Toilette tiefer als der Kanal in der Straße, fließt das Abwasser nicht von selbst ab. Fehlt das Gefälle, kann die Stadt Erlangen nach ihrer Satzung eine Hebeanlage verlangen, und diese gehört dann zur Grundstücksentwässerung des Eigentümers."
+            },
+            {
+              "p": "Die Anlage sammelt das Abwasser und pumpt es nach oben in die Leitung zum Kanal. Gerät ein Tuch in die Pumpe, kann sie blockieren, und das WC im Keller läuft voll."
+            },
+            {
+              "p": "Bis dahin gilt: im Keller nicht weiter spülen und auch kein Wasser aus Waschmaschine oder Dusche einleiten, solange die Anlage steht."
+            },
+            {
+              "p": "Wir machen WC und Zulauf frei und prüfen, ob die Leitung dahinter durchgängig ist. Sagen Sie uns schon am Telefon, dass eine Hebeanlage im Spiel ist, dann stellen wir uns auf den Zulauf ein."
+            }
+          ],
+          "factIds": ["f37", "f38"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wie lang wird so ein Feuchttuch-Zopf, wie ihn der Erlanger Entwässerungsbetrieb zeigt?",
+          "a": "Auf seiner Seite zeigt der Entwässerungsbetrieb einen meterlangen Zopf, der unter anderem den Klärvorgang stört. In Hausleitungen entstehen kleinere Zöpfe nach demselben Prinzip: Tücher verknoten sich mit Haaren und Papier. Mit der Spirale lösen wir sie und holen sie heraus, statt sie weiter in die Leitung zu schieben.",
+          "factIds": ["f39"]
+        },
+        {
+          "q": "Darf in Erlangen Küchenrolle ins WC, wenn das Toilettenpapier ausgeht?",
+          "a": "Besser nicht. Der Entwässerungsbetrieb nennt Feucht- und Küchentücher ausdrücklich als Ursache von Verstopfungen in Kanälen und Pumpen, weil sie kaum reißen. Im Hausanschluss bleiben sie genauso hängen. Ein Blatt Küchenpapier gehört deshalb in den Restmüll.",
+          "factIds": ["f35"]
+        },
+        {
+          "q": "Im Wohnheim in Sebaldus ist das WC verstopft – wer beauftragt die Reinigung?",
+          "a": "Das entscheidet die Verwaltung des Wohnheims oder der Hausmeister; dort liegen auch die Schlüssel zu Keller und Revisionsöffnungen. In Sebaldus gehören laut Wohnungsbericht mehr als 30 von 100 Wohnungen zu Heimen (Stand 2023). Melden Sie die Verstopfung zuerst dort, dann kann die Verwaltung uns beauftragen.",
+          "factIds": ["f40"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Erlangen",
+      "seoTitle": "Rohrwartung Erlangen – für Gastronomie & Hausverwaltung",
+      "metaDescription": "Rohrwartung in Erlangen: Küchenleitung ständig zu? 24 h erreichbar. Mit den Satzungspflichten zu Fettabscheider und Gewerbeabwasser.",
+      "intro": [
+        "Am Anger und in Röthelheim, den beiden Erlanger Bezirken mit den meisten Wohnungen, teilen sich viele Haushalte wenige Stränge. In Restaurantküchen der Innenstadt kommt das Fett dazu, und Ablagerungen wachsen schneller als im Einfamilienhaus.",
+        "Mit einer geplanten Rohrwartung reinigen wir die Leitungen, bevor ein Strang zugeht. Die Termine stimmen wir so ab, dass Gäste, Patienten oder Mieter möglichst wenig davon merken."
+      ],
+      "localServiceInfo": [
+        "Regelmäßige Reinigung bieten wir Gastronomie, Gewerbe und Hausverwaltungen in ganz Erlangen an: Lokalen in der Altstadt, Betrieben in Tennenlohe und Eltersdorf, Wohnanlagen in Röthelheimpark und Meilwald. Gereinigt wird meist mit Hochdruck, auf Wunsch mit anschließendem Kamerabefund.",
+        "Für die Planung brauchen wir die Art des Betriebs oder die Zahl der Wohnungen, die Stränge mit Problemen und das Datum der letzten Verstopfung. Haben Sie einen Entwässerungsplan, schicken Sie ihn gern vorab."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider-Pflicht in Erlangen: was § 16 der Satzung von Küchenbetrieben verlangt",
+          "blocks": [
+            {
+              "p": "Kann mit dem Abwasser Fett abgeschwemmt werden, ist es nach § 16 der Erlanger Entwässerungssatzung über einen Fettabscheider abzuleiten. Abwasser aus Gewerbebetrieben, das aufschwimmende Öle und Fette enthält, darf nicht in den Kanal."
+            },
+            {
+              "p": "Der Abscheider ist regelmäßig und bei Bedarf zu leeren, und die Stadt kann den Nachweis darüber verlangen. Leeren und Entsorgen übernimmt ein Entsorgungsbetrieb; wir kümmern uns um die Leitungen davor und dahinter."
+            },
+            {
+              "ul": [
+                "**Zulauf:** Zwischen Spüle, Spülmaschine und Abscheider kühlt Fett ab und legt sich an die Rohrwand.",
+                "**Bodenabläufe:** In Küche und Kühlraum setzen sich Siphons mit Resten zu oder trocknen aus.",
+                "**Ablauf:** Auch hinter dem Abscheider können sich Reste absetzen, bis hin zum Anschlusskanal."
+              ]
+            },
+            {
+              "p": "Wie oft wir wiederkommen, richtet sich danach, was wir beim ersten Termin im Rohr finden. Bleibt die Leitung bis zum nächsten Besuch weitgehend sauber, verlängern wir den Abstand."
+            }
+          ],
+          "factIds": ["f41", "f43", "f42"]
+        },
+        {
+          "heading": "Kliniken, Gewerbe, Wohnanlagen: Pflichten für Erlanger Leitungen mit viel Betrieb",
+          "blocks": [
+            {
+              "p": "Zu den größten gewerblichen Einleitern im Stadtgebiet zählt der Entwässerungsbetrieb die Kliniken und die Einrichtungen der Friedrich-Alexander-Universität (Stand 2023). Doch auch kleinere Betriebe haben Pflichten."
+            },
+            {
+              "p": "Anlagen, die gewerbliches Abwasser ableiten, sind laut Satzung umgehend mit einer Druckprüfung der gesamten Grundstücksentwässerung zu prüfen. Wer Küche oder Werkstatt umbaut, braucht vorher eine Genehmigung; die Stadt nennt dafür ausdrücklich Gaststätten, Fertigung und Tankstellen."
+            },
+            {
+              "p": "Für die Prüfung muss die Leitung sauber sein. Eine geplante Wartung lässt sich deshalb gut mit der Kamerabefahrung verbinden."
+            },
+            {
+              "p": "Hausverwaltungen kennen ein anderes Muster: Am Anger zählt die Stadt 4.093 Wohnungen, in Röthelheim 3.649 (Stand 2023). Ein zugesetzter Küchenstrang betrifft dort schnell viele Mieter auf einmal, und mit einer geplanten Reinigung bestimmen Sie den Termin selbst."
+            }
+          ],
+          "factIds": ["f44", "f45", "f46", "f47"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Leeren Sie in Erlangen auch unseren Fettabscheider?",
+          "a": "Nein. Leeren und Entsorgen des Abscheiderinhalts übernimmt ein Entsorgungsbetrieb, und die Stadt kann den Nachweis darüber verlangen. Wir reinigen die Zulaufleitungen von Spülen und Bodenabläufen sowie die Leitung hinter dem Abscheider. Legen Sie beide Termine nah zusammen, dann sind Abscheider und Leitungen zur selben Zeit in Ordnung.",
+          "factIds": ["f42"]
+        },
+        {
+          "q": "Wir verwalten Wohnanlagen in Röthelheim – wie oft sollten die Küchenstränge gereinigt werden?",
+          "a": "Das hängt davon ab, wie schnell sich die Stränge zusetzen. Wir reinigen einmal gründlich, sehen beim nächsten Termin nach und legen danach den Abstand fest. Melden Mieter schon mehrmals im Jahr Verstopfungen, wird er kürzer sein als in einem Haus, in dem es selten Störungen gibt."
+        },
+        {
+          "q": "Unser Betrieb liegt im hart versorgten Erlanger Süden – setzen sich Spülmaschinen- und Urinalabläufe schneller zu?",
+          "a": "Hartes Wasser ist selten die alleinige Ursache. In den südlichen Ortsteilen, die von der Eltersdorfer Gruppe versorgt werden, liegt die Härte seit 2009 einheitlich bei 17 °dH. Zusammen mit Fett, Seife oder Urin bildet sich daraus ein fester Belag. Wir planen die Abstände dort entsprechend kürzer.",
+          "factIds": ["e10"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Erlangen",
+      "seoTitle": "Rohrreinigung Notdienst Erlangen – Rückstau im Keller",
+      "metaDescription": "Rohrreinigung Notdienst in Erlangen: Abwasser im Keller? 24 h erreichbar. Mit den Bürozeiten des EBE und Hinweisen nach Starkregen.",
+      "intro": [
+        "Am Sonntag, 14. Juni 2020, zog morgens ein Gewitter mit Starkregen über Erlangen. Die Feuerwehr arbeitete bis zum Abend mehr als 180 Einsatzstellen ab, bei den meisten ging es um vollgelaufene Keller in Wohnhäusern.",
+        "Ob nach Starkregen oder wegen einer verstopften Grundleitung: Steht Abwasser im Keller, erreichen Sie uns rund um die Uhr am Telefon. Hier lesen Sie, was Sie sofort tun können und wann der Entwässerungsbetrieb der Stadt zuständig ist."
+      ],
+      "localServiceInfo": [
+        "Unser Notdienst nimmt Anrufe aus allen Erlanger Stadtteilen an, aus der Innenstadt ebenso wie aus Kriegenbrunn, Hüttendorf oder Dechsendorf. Unsere Monteure machen verstopfte Grund- und Fallleitungen frei, damit das Wasser wieder abfließt.",
+        "Nennen Sie am Telefon die Adresse, wo das Wasser austritt und seit wann, ob Strom im Keller betroffen ist und wer aufschließen kann. Ist der Kontrollschacht im Hof voll, sagen Sie das gleich dazu."
+      ],
+      "sections": [
+        {
+          "heading": "Straßenkanal oder eigene Leitung: wann in Erlangen der EBE zuständig ist",
+          "blocks": [
+            {
+              "p": "Den Kanal unter der Straße betreibt der Entwässerungsbetrieb der Stadt Erlangen (EBE). Seine Verwaltung ist zu Bürozeiten erreichbar, montags zum Beispiel von 8.30 bis 12 und von 14 bis 16 Uhr, unter 09131 86-2345."
+            },
+            {
+              "p": "Störungen und Schäden am eigenen Grundstücksanschluss sind der Stadt laut Satzung unverzüglich anzuzeigen. Woran Sie erkennen, wo das Problem liegt:"
+            },
+            {
+              "ul": [
+                "**Nur Abläufe im Keller stehen, der Kontrollschacht ist leer:** Die Verstopfung sitzt in Ihrer Grundleitung.",
+                "**Der Kontrollschacht ist voll, die Straße trocken:** Meist ist der Anschlusskanal zu, und der gehört in Erlangen zu Ihrem Grundstück.",
+                "**Straßenabläufe laufen über:** Der öffentliche Kanal ist überlastet; das ist ein Fall für den EBE, bei Gefahr für die 112."
+              ]
+            },
+            {
+              "p": "Nachts und am Wochenende hilft unser Notdienst bei allem, was auf Ihrem Grundstück liegt. Wir spülen vom Kontrollschacht aus und finden heraus, auf welcher Seite es staut."
+            }
+          ],
+          "factIds": ["f48", "f49", "e8"]
+        },
+        {
+          "heading": "Rückstau nach Starkregen in Erlangen: was die Satzung den Eigentümern überlässt",
+          "blocks": [
+            {
+              "p": "Die Stadt Erlangen schreibt in ihrer Entwässerungssatzung, dass sich jeder Anschlussnehmer selbst gegen Rückstau aus dem Kanal schützen muss. Für Rückstauschäden, die sich auch bei ordnungsgemäßem Betrieb des Kanalnetzes nicht vermeiden lassen, haftet sie nicht."
+            },
+            {
+              "p": "Starkregen hat in Erlangen laut Stadt in den letzten Jahren immer wieder große Schäden verursacht, im Juni 2020 vor allem in Kellern von Wohnhäusern. Bei Unwetter rät die Stadt, Keller und Tiefgaragen zu meiden und die 112 nur für akute Notfälle zu wählen."
+            },
+            {
+              "h3": "Was Sie sofort tun können"
+            },
+            {
+              "ul": [
+                "**Kein Wasser nachlaufen lassen:** nicht spülen, keine Wasch- oder Spülmaschine starten.",
+                "**Strom im Keller abschalten,** wenn Wasser an Steckdosen oder Geräte reicht.",
+                "**Fotos machen** vom Wasserstand und von beschädigten Sachen; sie helfen später bei der Versicherung."
+              ]
+            },
+            {
+              "p": "Fließt der Straßenkanal wieder ab und steht es im Keller trotzdem, liegt die Ursache in Ihrer Leitung. Dann spülen wir sie frei und zeigen Ihnen auf Wunsch mit der Kamera, ob ein Schaden dahintersteckt."
+            }
+          ],
+          "factIds": ["f50", "f51", "f52", "f53"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wen rufe ich in Erlangen nachts an, wenn Abwasser aus dem Bodenablauf im Keller kommt?",
+          "a": "Sind Menschen in Gefahr oder steht Wasser an Stromanschlüssen, wählen Sie die 112. Liegt die Ursache in Ihrer Leitung, erreichen Sie uns rund um die Uhr. Schäden am eigenen Anschluss melden Sie dem Entwässerungsbetrieb, sobald er wieder besetzt ist; für den Straßenkanal ist er ohnehin zuständig.",
+          "factIds": ["f49"]
+        },
+        {
+          "q": "Unser Keller in Dechsendorf liegt tiefer als die Straße – ab welcher Höhe droht Rückstau?",
+          "a": "Gefährdet ist alles unterhalb der Rückstauebene. In Erlangen ist das die Höhe der Straßenoberkante an der Anschlussstelle, sofern für ein Baugebiet oder einen Stadtteil keine andere Ebene festgesetzt ist. Bodenabläufe, Duschen und WCs im Keller liegen meist darunter und brauchen deshalb Schutz gegen Rückstau.",
+          "factIds": ["f54"]
+        },
+        {
+          "q": "Drückt bei Hochwasser an der Regnitz auch Wasser in Erlanger Keller?",
+          "a": "Laut Stadt sind die bekannten überschwemmungsgefährdeten Gebiete an Regnitz, Schwabach, Aurach und Seebach weitgehend unbebaut, größere Hochwasserschäden gab es deshalb in den vergangenen Jahren nicht. Häufiger kommt das Wasser bei Starkregen über die Kanalisation oder durch Lichtschächte. Dann hilft es, Abläufe unter der Rückstauebene zu sichern.",
+          "factIds": ["f55"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Dichtheitsprüfung Erlangen: Im Wasserschutzgebiet Erlangen-West erkennt die Stadt nur Prüfungen von Firmen mit Güteschutz Kanalbau (Gruppe D), Sachkundenachweis der ATV-DWA oder VDP-Kurs beim VDRK an (Hinweise des Bauaufsichtsamts, Oktober 2016). Die Satzung (§ 8 Abs. 8/9, § 12 Abs. 1) verlangt allgemein einen „fachlich geeigneten Unternehmer“. Der Inhaber muss sagen, ob der Betrieb eine dieser Qualifikationen hat; bis dahin verspricht die Seite Kanalinspektion keine Bescheinigung, sondern nur Reinigung, Kamerabefahrung und Dokumentation. Erlangen in die Liste der Orte mit Qualifikationspflicht (CLAUDE.md, Open points) aufnehmen.",
+    "Die Hinweise zur Dichtheitsprüfung stammen von Oktober 2016 (Bezeichnung „ATV-DWA“, DVD-Aufzeichnung): beim Bauaufsichtsamt prüfen, ob sie noch gelten.",
+    "Keine Störungs- oder Bereitschaftsnummer des EBE außerhalb der Bürozeiten gefunden. Die Notdienst-Seite nennt die Bürozeiten (montags 8.30–12 und 14–16 Uhr) und 09131 86-2345 aus dem Kontaktkasten der EBE-Seite; das Zitat stammt aus einem strukturierten Kasten und ist für das Prüfskript fragil.",
+    "Grenzen des Wasserschutzgebiets Erlangen-West: Die Seite nennt nur den Straßenzug aus der Verordnung (Dechsendorfer Damm – St. Johann – Weisendorfer Straße), keine Stadtteile. Vor dem Nennen von Stadtteilen den Lageplan der Verordnung prüfen.",
+    "Welche südlichen Ortsteile die Eltersdorfer Gruppe versorgt, nennt die ESTW-Seite nicht einzeln; die Texte sprechen deshalb nur von den südlichen Ortsteilen und nennen Eltersdorf nicht als hartes Versorgungsgebiet.",
+    "Die Materialvorgabe auf erlangen.de nennt für PP-Rohre „DIN EN 1825“ (vermutlich DIN EN 1852 gemeint); der Seitentext lässt die Normnummer für PP deshalb weg.",
+    "Ob ein Schlauchliner im alten Rohr in Erlangen als zustimmungspflichtige Änderung (§ 10 EWS) gilt, ist offen; die Seite Rohrsanierung verweist dazu an das Bauaufsichtsamt.",
+    "Denkmalschutz-Aussagen stammen aus dem allgemeinen BayernPortal-Text auf erlangen.de/service/1841, keine Rechtsberatung; ob einzelne Häuser der Altstadt Baudenkmäler sind, wird nicht behauptet.",
+    "Datum des Unwetters: Der Artikel vom Montag, 15.06.2020, spricht von „Sonntag“; daraus ergibt sich der 14.06.2020.",
+    "Anteil Misch-/Trennsystem im Stadtgebiet bleibt offen (Umwelt- und Gemeinwohlbericht des EBE ist als Bild gespeichert); die Texte nennen nur Büchenbach als Beispiel für das modifizierte Mischsystem.",
+    "Die Recherche endete, weil das gemeinsame Kontingent für die Websuche aufgebraucht war; ein angekündigtes Hochwasserschutzprojekt an der Schwabach (Planfeststellung) wurde deshalb nicht ausgewertet."
+  ]
+}

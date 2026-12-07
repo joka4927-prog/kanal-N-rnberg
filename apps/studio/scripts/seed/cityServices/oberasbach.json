@@ -1,0 +1,1003 @@
+{
+  "citySlug": "oberasbach",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f5",
+      "claim": "Sanierungen verringern das Fremdwasser, vorwiegend Grundwasser; dadurch wird weniger Abwasser zur Kläranlage gepumpt.",
+      "quote": "Durch diese Maßnahmen verringert sich der Anteil des Fremdwassers (vorwiegend Grundwasser) in der städtischen Kanalisation. […] zur Kläranlage gepumpt wird.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Unsere_Stadt/Herzlich_Willkommen/Jahresbericht_2024_FINAL_komplett.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2024, S. 33",
+      "reused": true
+    },
+    {
+      "id": "f10",
+      "claim": "Wasserhärte: 16,6 °dH (infra fürth, Teile von Altenberg) und 14,2 °dH (Dillenberggruppe, übriges Stadtgebiet), beide Härtebereich hart.",
+      "quote": "Der Stadtteil Altenberg wird teilweise mit Trinkwasser der infra fürth gmbh versorgt und der […] 16,6 ° dH […] 14,2 ° dH […] III = hart […] Oberasbach, 09.09.2026",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Ver-_und_Entsorgung/20260910_Trinkwasserbeschaffenheit.pdf",
+      "source": "Stadt Oberasbach: Bekanntmachung über die Trinkwasserbeschaffenheit, 09.09.2026",
+      "reused": true
+    },
+    {
+      "id": "f12",
+      "claim": "Der Bauhof ist für Abwasserbetrieb und Störungsbeseitigung zuständig, Telefon +49 911 376645-10.",
+      "quote": "Abwasserbetrieb und Störungsbeseitigung […] +49 911 376645-10",
+      "url": "https://www.oberasbach.de/buergerservice-politik/rathaus/organisationseinheiten/detail/bauhof-3670",
+      "source": "Stadt Oberasbach: Bauhof",
+      "reused": true
+    },
+    {
+      "id": "f13",
+      "claim": "Die Entwässerungssatzung verbietet feste Stoffe, die zu Ablagerungen oder Verstopfungen führen können, auch zerkleinert; genannt sind u. a. Küchenabfälle und flüssige Stoffe, die erhärten.",
+      "quote": "feste Stoffe – auch in zerkleinerter Form – die zu Ablagerungen oder Verstopfungen in Abwasserleitungen führen können oder schwer abbaubar sind, wie […] Küchenabfälle, Abfälle aus obst- und gemüseverarbeitenden Betrieben, Schlachtabfälle, […] Treber, Hefe, flüssige Stoffe, die erhärten;",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS) vom 23.03.2004, nichtamtliche Fassung gültig ab 01.10.2016, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Die Entwässerungssatzung verbietet ausdrücklich Schutt, Asche, Sand, Kies, Faserstoffe und Zement in der öffentlichen Entwässerungsanlage.",
+      "quote": "Dieses Verbot gilt insbesondere für […] Schutt, Asche, Müll, Sand, Kies, Schlacke, Faserstoffe, Zement",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 15 Abs. 2 Nr. 7 a",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Papierabfälle, Textilien sowie Verbands- und Hygienematerial dürfen nicht in die öffentliche Entwässerungsanlage eingebracht werden.",
+      "quote": "In die öffentliche Entwässerungsanlage dürfen Stoffe nicht eingeleitet oder eingebracht werden, die geeignet sind, […] Papierabfälle, Textilien, Verbands- und Hygienematerial,",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 15 Abs. 1 und Abs. 2 Nr. 7 d",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Können mehr Fette als haushaltsüblich ins Abwasser gelangen, ist ein Abscheider einzubauen; er ist regelmäßig zu warten, die Stadt kann Nachweise über Wartung und Entleerung verlangen.",
+      "quote": "Dies gilt bei Fetten nur, wenn die haushaltsüblichen Mengen überschritten werden. Die Abscheider sind nach den allgemein anerkannten Regeln der Technik zu errichten, zu betreiben und regelmäßig zu warten. Die Stadt kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 16 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "In Mischwasserkanäle dürfen Schmutz- und Niederschlagswasser, in Schmutzwasserkanäle nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser; dafür sind getrennte Leitungen anzulegen.",
+      "quote": "In die Mischwasserkanäle dürfen Schmutzwasser und Niederschlagswasser eingeleitet werden. (2) In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden. Zu diesem Zweck haben die Grundstückseigentümer die entsprechenden Vorkehrungen zu treffen, insbesondere getrennte Entwässerungsleitungen",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 14 Abs. 1–2",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Viele Siedlungen in Oberasbach haben einen Mischkanal, der in weiten Teilen an seiner Kapazitätsgrenze liegt; Starkregen belastet ihn zunehmend (Stand 2009/10).",
+      "quote": "In Oberasbach sind viele Siedlungen mit einem Mischkanal ausgestattet, der in weiten Teilen bereits seine Kapazitätsgrenze erreicht hat. Der Anstieg von Starkregenereignissen führt zu einer zunehmenden Belastung des Kanalsystems.",
+      "url": "https://mobilitaet.bayern.de/assets/stmi/buw/staedtebau/broschuere_oberasbach.pdf",
+      "source": "Stadt Oberasbach: Integriertes Stadtentwicklungskonzept, Broschüre (2009/10)",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Das Regenrückhaltebecken Meißener Straße drosselt das Niederschlagswasser der Linder Siedlung, bevor es in den Asbach (Vorfluter) geleitet wird.",
+      "quote": "Das Regenrückhaltebecken „Meißener Straße“ befindet sich am Verbindungsweg zwischen Albrecht-Dürer-Straße und Langenäckerstraße. Es hat die Aufgabe, das Niederschlagswasser der Linder Siedlung vor der Weiterleitung in den Vorfluter zu drosseln (reduzieren). Dadurch werden die Kleinlebewesen im Asbach",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Unsere_Stadt/Herzlich_Willkommen/Jahresbericht_2024_FINAL_komplett.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2024, S. 34",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Der Bauhof hat 2024 das Rechengut aus dem Abwasserhebewerk entsorgt und zur Müllverbrennung nach Nürnberg gebracht.",
+      "quote": "Die Mitarbeiter vom Bauhof haben das Rechengut, das im Abwasserhebewerk entstanden ist, auch im Jahr 2024 entsorgt und zur Müllverbrennung nach Nürnberg mit den Fahrzeugen vom Bauhof transportiert.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Unsere_Stadt/Herzlich_Willkommen/Jahresbericht_2024_FINAL_komplett.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2024, S. 39 (Bauhof)",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Das Abwasserhebewerk der Stadt liegt an der Rothenburger Straße, nahe der Rednitz (Bekanntmachung Dezember 2025).",
+      "quote": "Das Betretungsverbot im Bereich der ehemaligen Eisenbahnbrücke erstreckt sich in Oberasbach auf das Gebiet nordöstlich des Abwasserhebewerks an der Rothenburger Straße sowie westlich der Rednitz.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Politik/Amtsblatt_Infos_f%C3%BCr_alle_2025-47_Dezember_I.pdf",
+      "source": "Stadt Oberasbach: Infos für alle, Ausgabe 47 (KW 49/2025), S. 8",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Das unterirdische Regenüberlaufbecken RÜB 6 an der Hainbergstraße fasst 620 m³; ein Eigenreinigungssystem verhindert die Verschlammung (Stand 2024).",
+      "quote": "das unterirdische Regenüberlaufbecken (RÜB 6) an der Hainbergstraße besichtigen. Treppen führen in dieses unterirdische Becken mit einem Fassungsvermögen von 620 m³. […] Ein Eigenreinigungssystem verhindert eine Verschlammung.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Unsere_Stadt/Herzlich_Willkommen/Jahresbericht_2024_FINAL_komplett.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2024, S. 31",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Der Bauhof entsorgte 2025 regelmäßig das Schwemmmaterial aus den Sandfängen und reinigte die Regeneinläufe zweimal im Jahr.",
+      "quote": "entsorgten regelmäßig das Schwemmmaterial aus den Sandfängen. […] Die Regeneinläufe wurden zweimal jährlich maschinell und manuell gereinigt sowie überprüft.",
+      "url": "https://www.oberasbach.de/fileadmin/user_upload/20251215_Jahresbericht_2025_FINAL.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2025, S. 30 (Bauhof)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Bei Sturm und Starkregen war der Bauhof 2025 mehrfach im Einsatz; das Abpumpen der Fußgängerunterführung am Bahnhof Oberasbach dauerte fast einen Arbeitstag.",
+      "quote": "Bei extremen Wetterlagen wie Sturm oder Starkregen war der Bauhof mehrfach im Einsatz, um entstandene Schäden umgehend zu beheben. Besonders aufwändig gestalteten sich die Pumparbeiten in der Fußgängerunterführung am Bahnhof Oberasbach, die fast einen gesamten Arbeitstag in Anspruch nahmen.",
+      "url": "https://www.oberasbach.de/fileadmin/user_upload/20251215_Jahresbericht_2025_FINAL.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2025, S. 30 (Bauhof)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Bei Störungen in der Abwasserbeseitigung wurde 2025 mehrfach der städtische Bereitschaftsdienst alarmiert.",
+      "quote": "Bei Störungen in der Abwasserbeseitigung und Verkehrssicherung wurde der Bereitschaftsdienst mehrfach alarmiert.",
+      "url": "https://www.oberasbach.de/fileadmin/user_upload/20251215_Jahresbericht_2025_FINAL.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2025, S. 31 (Bauhof)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Am 21.07. und 01.08.2024 konnte die Kanalisation an mehreren Stellen die Wassermassen nicht fassen; Straßen wurden überflutet, die Bahnunterführung in Unterasbach gesperrt, Wasser lief in Keller (Schreiben der Siedlervereinigung Unterasbach an den Stadtrat vom 01.09.2024).",
+      "quote": "am 21.07. und am 01.08. war es mal wieder so weit, die Kanalisation konnte an verschiedenen Stellen in Oberasbach die Wassermassen nicht fassen, es gab Straßenüberflutungen (die Bahnunterführung in Unterasbach musste gesperrt werden) Wasser lief an verschiedenen Orten in die Keller",
+      "url": "https://www.verband-wohneigentum.de/unterasbach/downloadmime/235648/Stadtrat+-+%C3%9Cberschwemmungen+1.0.pdf",
+      "source": "Siedlervereinigung Unterasbach e. V.: Schreiben „Überschwemmungen in Oberasbach Ende Juli“ an den Stadtrat (01.09.2024)",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Im Bereich Faber-Castell-, Moos- und Farnstraße gibt es laut Siedlervereinigung Unterasbach immer wieder Rückstau im Kanal und Wasser in Kellern; das Problem sei seit den 1990er Jahren bekannt (Schreiben vom 01.09.2024).",
+      "quote": "Beispielhaft sei hier der Bereich Faber-Castel- Str., Moosstr. und Farnstr genannt. Hier tritt das Problem immer wieder auf. […] es gibt einen Rückstau im Kanal. Wasser läuft infolgedessen in den betroffenen Straßen in die Keller […] Da das Problem seit den 1990er Jahren bekannt ist",
+      "url": "https://www.verband-wohneigentum.de/unterasbach/downloadmime/235648/Stadtrat+-+%C3%9Cberschwemmungen+1.0.pdf",
+      "source": "Siedlervereinigung Unterasbach e. V.: Schreiben „Überschwemmungen in Oberasbach Ende Juli“ an den Stadtrat (01.09.2024)",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Für 2026 stehen Haushaltsmittel für die Reinigung von 24 km Kanal und 870 Schächten, die Sanierung von 276 m Kanal DN600 und die Dichtheitsprüfung von 1.240 m Kanal bereit.",
+      "quote": "In diesem Jahr stehen Haushaltsmittel für die Reinigung von 24 Kilometern Kanal und 870 Schächten, zur Sanierung von 276 Metern Kanal DN600 und zur Dichtheitsprüfung von 1.240 Metern Kanal zur Verfügung.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Politik/Mitteilungsblatt_Infos_f%C3%BCr_alle_2026-57_Oktober.pdf",
+      "source": "Stadt Oberasbach: Infos für alle, Ausgabe 57 (KW 41/2026), Aktuelles aus dem Stadtrat",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Nach der Eigenüberwachungsverordnung (EÜV) sind alle öffentlichen Kanäle binnen zehn Jahren mit der Kanal-TV-Kamera zu untersuchen oder auf Dichtheit zu prüfen; unmittelbar vorher werden sie gereinigt.",
+      "quote": "Nach der Eigenüberwachungsverordnung (EÜV) sind alle Kanäle innerhalb von zehn Jahren mittels einer Kanal-TV-Kamera zu untersuchen oder auf Dichtheit zu prüfen. Voraussetzung ist die Reinigung der Kanäle unmittelbar zuvor.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Politik/Mitteilungsblatt_Infos_f%C3%BCr_alle_2026-57_Oktober.pdf",
+      "source": "Stadt Oberasbach: Infos für alle, Ausgabe 57 (KW 41/2026), Aktuelles aus dem Stadtrat",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Der Abwasserkanal in der Hainbergstraße wird seit dem 16. November 2026 mit Inlinern saniert (angekündigt: rund drei Wochen).",
+      "quote": "Im Zuge der Vorarbeiten zur Neuverlegung der Trinkwasserleitungen in der Hainbergstraße wird der dortige Abwasserkanal ab 16. November 2026 mittels Inlinern saniert. Während der ca. drei Wochen andauernden Arbeiten",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Politik/Mitteilungsblatt_Infos_f%C3%BCr_alle_2026-58_Mitteilungsblatt.pdf",
+      "source": "Stadt Oberasbach: Infos für alle, Ausgabe 58 (KW 45/2026), Behinderungen in der Hainbergstraße",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Beim Relining der städtischen Kanäle entsteht ein Rohr-in-Rohr-Verbund; mit Material- und Ausführungsprüfungen verlängert sich die Lebensdauer um weitere 40–50 Jahre (Stand 2024).",
+      "quote": "Auf diese Weise entsteht ein Rohr-in-Rohr-Verbund. Durch die Anwendung eines Qualitätsmanagementsystems mit Material- und Ausführungsprüfungen wird die Lebensdauer der sanierten Kanäle auf weitere 40-50 Jahre verlängert.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Unsere_Stadt/Herzlich_Willkommen/Jahresbericht_2024_FINAL_komplett.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2024, S. 32",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Vor Herstellung oder Änderung der Grundstücksentwässerungsanlage sind der Stadt Pläne einzureichen; begonnen werden darf erst nach schriftlicher Genehmigung.",
+      "quote": "Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird, sind der Stadt folgende Unterlagen in zweifacher, für Gewerbebetriebe in dreifacher Fertigung einzureichen: […] Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlagen darf erst nach schriftlicher Genehmigung der Stadt begonnen werden.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 10 Abs. 1 und 4",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Zu den Unterlagen gehören Lageplan, Grundrisspläne und Längsschnitte der Leitungen außerhalb von Gebäuden, aus denen u. a. Gefälle, Schächte, Kellersohlenhöhen und die höchste Grundwasseroberfläche hervorgehen.",
+      "quote": "Lageplan des zu entwässernden Grundstücks im Maßstab 1:1000 […] Längsschnitte aller Leitungen außerhalb von Gebäuden (Grundleitungen mit den Kontrollschächten) […] aus denen insbesondere die Gelände- und Kanalsohlenhöhen, die maßgeblichen Kellersohlenhöhen, Querschnitte und Gefälle der Kanäle, Schächte, höchste Grundwasseroberfläche zu ersehen sind",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 10 Abs. 1 a–c",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Die Grundstücksentwässerungsanlage und Arbeiten daran dürfen nur fachlich geeignete Unternehmer ausführen.",
+      "quote": "Die Grundstücksentwässerungsanlage sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 9 Abs. 6",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Ist für Entwässerungsarbeiten eine Straßenaufgrabung nötig, ist mindestens fünf Tage vorher beim Tiefbauamt die Genehmigung zu beantragen.",
+      "quote": "So weit bei der Ausführung von Entwässerungsarbeiten eine Straßenaufgrabung notwendig ist, ist hierfür mindestens fünf Tage vor Beginn der Arbeiten bei der Stadt (Tiefbauamt) um Genehmigung nachzusuchen",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 11 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "2025 erteilte die Stadt 90 Aufgrabungsgenehmigungen, u. a. für Kanalanschlüsse und Sanierungsarbeiten (Stand 04.11.2025).",
+      "quote": "Im Jahr 2025 wurden in Oberasbach 90 Aufgrabungsgenehmigungen erteilt (Stand 04.11.2025). […] wie beispielsweise Wasserrohrbrüche, Störungsbeseitigungen jeglicher Art, Kanalanschlüsse, Sanierungsarbeiten oder Kabelanschlüsse.",
+      "url": "https://www.oberasbach.de/fileadmin/user_upload/20251215_Jahresbericht_2025_FINAL.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2025, S. 28",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Anschlusskanal, Grundleitungen und Kontrollschächte sind nach DIN EN 1610 auf Dichtigkeit zu prüfen; die Niederschrift unterschreiben Bauherr und Baufirma, sie ist spätestens bei Inbetriebnahme dem Tiefbauamt vorzulegen.",
+      "quote": "Der Anschlusskanal, die Grundleitungen sowie die Kontrollschächte sind entsprechend DIN EN 1610 einer Dichtigkeitsprüfung zu unterziehen. […] Diese sind vom Bauherrn und von der ausführenden Baufirma zu unterzeichnen und dem Tiefbauamt spätestens bis zur Inbetriebnahme der Grundstücksentwässerungsanlage vorzulegen.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 11 Abs. 7",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Nicht mehr genutzte Anlagen und Anschlüsse sind abzutrennen und dicht zu verschließen; über die Verpressung des Anschlusses ist binnen einer Woche ein Kanal-TV-Protokoll mit Bild des stillgelegten Anstichs vorzulegen.",
+      "quote": "Alte, nicht mehr genutzte Grundstücksentwässerungsanlagen, Grundstücksanschlüsse oder Teile hiervon sind von bestehenden Leitungen abzutrennen und luft- und wasserdicht zu verschließen. […] Über die Verpressung ist innerhalb einer Woche nach Beendigung der Arbeiten bei der Stadt (Tiefbauamt) ein Kanal-TVUntersuchungsprotokoll mit einem Bild des stillgelegten Kanalanstichs",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 13 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Beim Generationswechsel brechen viele neue Eigentümer den Gebäudebestand ab und ersetzen ihn durch einen Neubau (Stadtentwicklungskonzept 2009/10).",
+      "quote": "Bei Generationswechsel in den Quartieren brechen viele neue Eigentümer den Gebäudebestand ab und ersetzen diesen durch einen Neubau.",
+      "url": "https://mobilitaet.bayern.de/assets/stmi/buw/staedtebau/broschuere_oberasbach.pdf",
+      "source": "Stadt Oberasbach: Integriertes Stadtentwicklungskonzept, Broschüre (2009/10)",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Zentrales Thema der Stadtentwicklung sind die Einfamilienhausgebiete der 1950er bis 1970er Jahre; in vielen Gebäuden wohnt noch die erste Generation (Stand 2009/10).",
+      "quote": "Zentrales Thema der Stadtentwicklung in Oberasbach ist der Umgang mit bestehenden Einfamilienhausgebieten der 1950er-1970er Jahre. […] In vielen Gebäuden wohnt noch die erste Generation.",
+      "url": "https://mobilitaet.bayern.de/assets/stmi/buw/staedtebau/broschuere_oberasbach.pdf",
+      "source": "Stadt Oberasbach: Integriertes Stadtentwicklungskonzept, Broschüre (2009/10)",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Grundstücke in Einfamilienhausgebieten der 1960er Jahre sind 850–1.300 m² groß, in Neubaugebieten 300–400 m² (Stand 2009/10).",
+      "quote": "Einfamilienhausgebiet der 1960er Jahre: 850 – 1.300m² (Abb. oben), Neubaugebiet: 300 – 400 m²",
+      "url": "https://mobilitaet.bayern.de/assets/stmi/buw/staedtebau/broschuere_oberasbach.pdf",
+      "source": "Stadt Oberasbach: Integriertes Stadtentwicklungskonzept, Broschüre (2009/10)",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Das Wasserschutzgebiet Rednitztal der infra fürth reicht auch auf Oberasbacher Gebiet; der maßgebliche Lageplan 1:5000 kann u. a. bei der Stadt Oberasbach eingesehen werden.",
+      "quote": "Fürth, Nürnberg, Oberasbach, Stein und Zirndorf das in § 2 näher umschriebene Schutzgebiet festgesetzt. […] Für die exakte Grenzziehung ist ein Lageplan im Maßstab 1 : 5000 maßgebend, der […] bei der Stadt Oberasbach, […] niedergelegt ist; er kann dort während der Dienststunden eingesehen werden.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/31_4_wasserschutzgebietsverordnung_rednitztal_infra.pdf",
+      "source": "Stadt Fürth: Verordnung über das Wasserschutzgebiet Rednitztal der infra fürth gmbh (Ortsrecht 31-4), § 1 und § 2",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Im Wasserschutzgebiet Rednitztal sind neue oder erweiterte Anlagen zum Ableiten von Abwasser nur zulässig, wenn ihre Dichtheit vor Inbetriebnahme per Druckprobe nachgewiesen und alle 5 Jahre wiederkehrend geprüft wird.",
+      "quote": "verboten, ausgenommen Entwässerungsanlagen, deren Dichtheit vor Inbetriebnahme durch Druckprobe nachgewiesen und wiederkehrend alle 5 Jahre durch geeignete Verfahren überprüft wird",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/31_4_wasserschutzgebietsverordnung_rednitztal_infra.pdf",
+      "source": "Stadt Fürth: Verordnung über das Wasserschutzgebiet Rednitztal der infra fürth gmbh (Ortsrecht 31-4), § 3 Nr. 4.7",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Bis 30.09.2007 richteten sich die Abwassergebühren nur nach dem Frischwasser; seitdem gibt es eine Niederschlagswassergebühr. Die Stadt nennt das Abtrennen befestigter Flächen von der Kanalisation als einfachste Sparmethode (Stand 07/2025).",
+      "quote": "Bis zum 30.09.2007 wurden die Abwassergebühren alleine nach dem Frischwasserverbrauch berechnet. […] Die einfachste Methode ist daher, befestigte Flächen von der Kanalisation abzutrennen",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Ver-_und_Entsorgung/20250723_Info_Niederschlagswassergeb%C3%BChr_Stand_07_2025.pdf",
+      "source": "Stadt Oberasbach: Informationen zur Niederschlagswassergebühr (Stand 07/2025)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Auf Grundstücken im Wasserschutzgebiet sind Sickerschächte und Sickeranlagen nicht möglich; erlaubt ist nur die breitflächige Versickerung von Dachwasser über die belebte Bodenzone (Stand 07/2025).",
+      "quote": "Hinweis für Grundstücke im Wasserschutzgebiet: Die Errichtung von Anlagen zur Versickerung oder Versenkung von Abwasser ist verboten. Die Errichtung von Sickerschächten bzw. Sickeranlagen ist somit nicht möglich! Erlaubt ist nur die Versickerung von Dachflächenwasser",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Ver-_und_Entsorgung/20250723_Info_Niederschlagswassergeb%C3%BChr_Stand_07_2025.pdf",
+      "source": "Stadt Oberasbach: Informationen zur Niederschlagswassergebühr (Stand 07/2025)",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Handel, Dienstleistungen, Gastronomie und Handwerk liegen oft direkt neben Wohnbebauung; an der Rothenburger Straße gehen Wohnen und Gewerbe ineinander über; Gastronomie prägt auch den Altort.",
+      "quote": "Der lokale Wirtschaftsraum ist geprägt von Handel, Dienstleistungen, Gastronomie und Handwerk – oft in direkter Nachbarschaft zur Wohnbebauung. […] Entlang der Rothenburger Straße gehen Wohnbebauung und gewerbliche Nutzungen nahtlos in einander über. […] Einzelhandel, Gastronomie und landwirtschaftliche Anwesen prägen den Altort von Oberasbach.",
+      "url": "https://www.oberasbach.de/unsere-stadt/wirtschaft/wirtschaftsstandort",
+      "source": "Stadt Oberasbach: Wirtschaftsstandort Oberasbach",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Die Bachstraße ist Zubringerstraße für das Gewerbegebiet in Unterasbach (Stand 2024).",
+      "quote": "da die Bachstraße auch als Zubringerstraße für das Gewerbegebiet in Unterasbach dient",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Unsere_Stadt/Herzlich_Willkommen/Jahresbericht_2024_FINAL_komplett.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2024, S. 27",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Gewerbliches oder industrielles (nichthäusliches) Abwasser darf nur mit Genehmigung der Stadt eingeleitet werden; im Antrag sind Menge und Art anzugeben.",
+      "quote": "Die Einleitung von gewerblichem oder industriellem (nichthäuslichem) Abwasser ist nur mit Genehmigung der Stadt zulässig. Im Antrag sind Menge und Art der auf dem Grundstück anfallenden Abwässer zu bezeichnen",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 14 Abs. 5",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Calciumgehalt des Wassers: 77,2 mg/l (infra fürth) und 68,4 mg/l (Dillenberggruppe), Stand 09.09.2026.",
+      "quote": "Calcium […] 77,2 mg/l […] 68,4 mg/l",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Ver-_und_Entsorgung/20260910_Trinkwasserbeschaffenheit.pdf",
+      "source": "Stadt Oberasbach: Bekanntmachung über die Trinkwasserbeschaffenheit, 09.09.2026",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Besteht kein natürliches Gefälle zum Kanal, kann die Stadt Einbau und Betrieb einer Hebeanlage verlangen.",
+      "quote": "Besteht zum Kanal kein natürliches Gefälle, so kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 9 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und Grundstücksentwässerungsanlagen sind der Stadt unverzüglich anzuzeigen.",
+      "quote": "Die Grundstückseigentümer haben Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und etwaigen Vorbehandlungsanlagen unverzüglich der Stadt anzuzeigen.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 12 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Muss wegen Gefahr in Verzug sofort mit Arbeiten begonnen werden, ist der Beginn binnen 24 Stunden schriftlich anzuzeigen.",
+      "quote": "Muss wegen Gefahr in Verzug mit den Arbeiten sofort begonnen werden, so ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 11 Abs. 1 Satz 2",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Die Stadt haftet nicht für Schäden aus unvermeidbaren Betriebsstörungen, insbesondere nicht für Rückstauschäden.",
+      "quote": "Die Stadt haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen, die sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung der Entwässerungseinrichtung nicht vermeiden lassen. Abs. 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 18 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Das öffentliche Netz ist so bemessen, dass Abwasser bis zur Straßenoberkante steigen und alle drei Jahre sogar aus den Schächten austreten darf (Stand 2024).",
+      "quote": "wobei das Abwasser bis zur Straßenoberkante aufsteigen und sogar alle drei Jahre aus den Schächten austreten darf.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Unsere_Stadt/Herzlich_Willkommen/Jahresbericht_2024_FINAL_komplett.pdf",
+      "source": "Stadt Oberasbach: Jahresbericht 2024, S. 33",
+      "reused": false
+    },
+    {
+      "id": "f55",
+      "claim": "Bei Entwässerungsarbeiten müssen alle Grundstücksentwässerungsleitungen und der Anschlusskanal gas- und wasserdicht sowie wurzelfest sein.",
+      "quote": "insbesondere müssen alle Grundstücksentwässerungsleitungen und der Anschlusskanal gas- und wasserdicht sowie wurzelfest sein.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 11 Abs. 6",
+      "reused": false
+    },
+    {
+      "id": "f56",
+      "claim": "Grund- und Quellwasser sowie Wasser aus Drainageanlagen dürfen nicht in die öffentliche Entwässerungsanlage eingeleitet werden.",
+      "quote": "Dieses Verbot gilt insbesondere für […] Grund- und Quellwasser sowie Wasser aus Drainageanlagen",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 15 Abs. 2 Nr. 6",
+      "reused": false
+    },
+    {
+      "id": "f57",
+      "claim": "Die Grundstücksentwässerungsanlage reicht bis einschließlich Kontrollschacht; der Eigentümer hat sie herzustellen, zu betreiben und zu unterhalten.",
+      "quote": "Grundstücksentwässerungsanlagen sind die Einrichtungen eines Grundstücks, die dem Ableiten des Abwassers dienen, bis einschließlich des Kontrollschachts. […] vom Grundstückseigentümer mit einer Grundstücksentwässerungsanlage zu versehen, die nach den anerkannten Regeln der Technik herzustellen, zu betreiben, zu unterhalten und zu ändern ist.",
+      "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Rathaus/Satzungen/Entwaesserungssatzung_2016.pdf",
+      "source": "Stadt Oberasbach: Entwässerungssatzung (EWS), nichtamtliche Fassung gültig ab 01.10.2016, § 3 und § 9 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f58",
+      "claim": "Im Stadtzentrum in Altenberg gibt es ein Hotel sowie zahlreiche Restaurants und Cafés; in der Linder Siedlung mehrere Gastronomie-Angebote und ein Hotel.",
+      "quote": "Im Nordosten liegt Altenberg. […] ein Hotel sowie zahlreiche Restaurants und Cafés freuen sich auf Ihren Besuch. […] In der modernen Wohnsiedlung gibt es u.a. eine Apotheke, mehrere Gastronomie-Angebote und ein Business- und Familienhotel.",
+      "url": "https://www.oberasbach.de/unsere-stadt/entdecken/portraet-rundgang",
+      "source": "Stadt Oberasbach: Porträt & Rundgang",
+      "reused": false
+    },
+    {
+      "id": "f59",
+      "claim": "In Neumühle gibt es ein historisch gewachsenes Gewerbegebiet.",
+      "quote": "im historisch interessanten Gewerbegebiet Neumühle findet man beispielsweise einen Hersteller von Teelichtern und Laternen.",
+      "url": "https://www.oberasbach.de/unsere-stadt/entdecken/portraet-rundgang",
+      "source": "Stadt Oberasbach: Porträt & Rundgang",
+      "reused": false
+    },
+    {
+      "id": "f60",
+      "claim": "Kreutles bestand 1930 noch aus sieben Bauernhöfen und einer Gastwirtschaft.",
+      "quote": "Er bestand noch 1930 nur aus sieben Bauernhöfen und einer überaus beliebten Gastwirtschaft.",
+      "url": "https://www.oberasbach.de/unsere-stadt/entdecken/portraet-rundgang",
+      "source": "Stadt Oberasbach: Porträt & Rundgang",
+      "reused": false
+    },
+    {
+      "id": "f61",
+      "claim": "In Rehdorf ist in den vergangenen Jahren nördlich des Asbachs ein Neubaugebiet entstanden.",
+      "quote": "Der sechste Stadtteil im Südwesten Oberasbachs ist in den vergangenen Jahren zur Heimat für viele Bauherrren im Neubaugebiet nördlich des Asbachs geworden.",
+      "url": "https://www.oberasbach.de/unsere-stadt/entdecken/portraet-rundgang",
+      "source": "Stadt Oberasbach: Porträt & Rundgang",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Oberasbach",
+      "seoTitle": "Abflussreinigung Oberasbach – Kalk, Fett & Haare",
+      "metaDescription": "Abflussreinigung in Oberasbach: Spüle oder Dusche läuft langsam ab? 24 h erreichbar. Mit Hinweisen zum harten Wasser aus Dillenberg und Fürth.",
+      "intro": [
+        "In Oberasbach kommt hartes Wasser aus der Leitung, und viele Wohngebiete stammen aus den 1950er bis 1970er Jahren. Beides merkt man zuerst am Abfluss: Das Waschbecken leert sich zögerlich, die Dusche gluckert, aus der Spüle riecht es.",
+        "Wir reinigen Siphon und Anschlussleitung mechanisch, ohne ätzende Mittel. Danach wissen Sie, ob nur ein Pfropfen im Weg war oder ob die Leitung dahinter mehr Pflege braucht."
+      ],
+      "localServiceInfo": [
+        "Ob in Unterasbach, Kreutles oder der Linder Siedlung: Wir öffnen den Siphon, reinigen die Anschlussleitung mit der Spirale und prüfen am Ende mit reichlich Wasser, ob alles frei abläuft.",
+        "Sagen Sie uns am Telefon, welcher Ablauf betroffen ist, ob ein zweiter mitgluckert und ob schon ein chemischer Reiniger im Becken steht. Hilfreich ist auch das ungefähre Baujahr von Haus und Bad."
+      ],
+      "sections": [
+        {
+          "heading": "Hartes Wasser in Altenberg und im restlichen Oberasbach: Warum Abflüsse verkalken",
+          "blocks": [
+            {
+              "p": "Oberasbach kauft sein Wasser bei zwei Versorgern ein. Teile von Altenberg erhalten Wasser der infra fürth mit 16,6 °dH, das übrige Stadtgebiet Wasser der Dillenberggruppe mit 14,2 °dH. Beide fallen in den Härtebereich hart (Bekanntmachung der Stadt vom 9. September 2026)."
+            },
+            {
+              "p": "Wo Wasser im Ablauf stehen bleibt oder verdunstet, bleibt ein Teil des gelösten Kalks zurück. Allein verstopft er einen Abfluss selten. Er macht die Rohrwand aber rau, und daran halten sich Haare, Seifenreste und Fett leichter fest."
+            },
+            {
+              "ul": [
+                "**Bad:** Haare und Seife verbinden sich mit Kalk zu einem zähen Belag im Siphon und im ersten Meter der Leitung.",
+                "**Küche:** Fett haftet an der rauen Wand, Speisereste kleben daran fest, und der Querschnitt wird Monat für Monat enger.",
+                "**Selten genutzte Abläufe:** Im Gästebad oder Keller trocknet das Wasser im Geruchverschluss ein, zurück bleibt eine Kalkkruste."
+              ]
+            },
+            {
+              "p": "Weiche Pfropfen löst die Spirale. Harte Beläge trägt ein Fräskopf ab, lange Küchenleitungen spülen wir anschließend durch."
+            }
+          ],
+          "factIds": ["f10"]
+        },
+        {
+          "heading": "Was die Oberasbacher Entwässerungssatzung im Ausguss verbietet",
+          "blocks": [
+            {
+              "p": "Die Satzung der Stadt untersagt, feste Stoffe einzuleiten, die in Abwasserleitungen zu Ablagerungen oder Verstopfungen führen können, auch zerkleinert. Ausdrücklich genannt sind Küchenabfälle und flüssige Stoffe, die erhärten. Das betrifft den Haushalt mehr, als viele denken."
+            },
+            {
+              "ul": [
+                "**Bratfett und Frittieröl** werden im kühlen Rohr fest. Lassen Sie sie abkühlen und geben Sie sie in den Restmüll.",
+                "**Speisereste und Kaffeesatz** gehören in den Abfall. Durch den Ausguss gespült, sammeln sie sich im Bogen hinter dem Siphon.",
+                "**Spülwasser von Grill und Bräter** sollte erst abkühlen. Das Fett auf der Oberfläche nehmen Sie dann mit Küchenpapier ab."
+              ]
+            },
+            {
+              "p": "Was sich schon festgesetzt hat, holen wir heraus. Danach zeigen wir Ihnen, wo der Belag saß, damit Sie wissen, an welcher Stelle sich das Abfließen künftig zuerst verlangsamt."
+            }
+          ],
+          "factIds": ["f13"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in Kreutles stammt aus den Sechzigern. Sind die Abflussrohre nach so langer Zeit nicht längst zugewachsen?",
+          "a": "Nicht zwangsläufig. Kreutles bestand 1930 noch aus sieben Bauernhöfen, die meisten Häuser dort sind also jünger. In ganz Oberasbach prägen Einfamilienhausgebiete der 1950er bis 1970er Jahre das Bild, oft wohnt noch die erste Generation darin. Rohre aus dieser Zeit können gut funktionieren. Läuft es trotz Reinigung immer wieder langsam, zeigt die Kamera die Ursache.",
+          "factIds": ["f60", "f40"]
+        },
+        {
+          "q": "In Altenberg haben manche Nachbarn anderes Wasser als wir. Macht das für den Abfluss einen Unterschied?",
+          "a": "Kaum. Teile von Altenberg bekommen Wasser der infra fürth mit 16,6 °dH, der Rest der Stadt Wasser der Dillenberggruppe mit 14,2 °dH. Beides gilt als hart, Kalk setzt sich also in jedem Stadtteil ab. Entkalken Sie Siebe und Abdeckungen der Abläufe regelmäßig und lassen Sie selten genutzte Abläufe ab und zu laufen.",
+          "factIds": ["f10"]
+        },
+        {
+          "q": "Darf laut Oberasbacher Satzung das Pfannenfett mit viel heißem Wasser in die Spüle?",
+          "a": "Besser nicht. Die Entwässerungssatzung der Stadt nennt flüssige Stoffe, die erhärten, ausdrücklich unter den Stoffen, die nicht in den Kanal gehören. Heißes Wasser schiebt das Fett nur ein Stück weiter, wo es im kühleren Rohr fest wird. Wischen Sie die Pfanne mit Küchenpapier aus und werfen Sie es in den Restmüll.",
+          "factIds": ["f13"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Oberasbach",
+      "seoTitle": "Kanalreinigung Oberasbach – Grundleitung & Mischkanal",
+      "metaDescription": "Kanalreinigung in Oberasbach: Wasser steigt im Kellerablauf? 24 h erreichbar. Was im Mischkanal der Siedlungen und unter Gärten passiert.",
+      "intro": [
+        "Unter vielen Oberasbacher Häusern fließen Regen und Schmutzwasser durch dieselbe Grundleitung zum Kanal. Setzt sie sich mit Sand, Fett oder Wurzeln zu, staut sich das Wasser zuerst dort, wo es am tiefsten liegt: im Keller.",
+        "Wir reinigen die Leitung vom Kontrollschacht oder von der Reinigungsöffnung aus mit Hochdruck, bei Wurzeln mit der Fräse. Auf Wunsch zeigt danach die Kamera, ob der Weg bis zum Straßenkanal frei ist."
+      ],
+      "localServiceInfo": [
+        "Grundleitungen und Hausanschlüsse reinigen wir in allen Stadtteilen, vom Altort Oberasbach über Unterasbach bis Rehdorf. Steht viel Schlamm im Schacht, nehmen wir ihn mit dem Saugfahrzeug auf.",
+        "Am Telefon helfen uns drei Angaben: Wo steht das Wasser? Gibt es im Hof oder Garten einen Schacht mit Deckel? Stehen Bäume oder Hecken über der Leitung? Ein Entwässerungsplan aus den Bauunterlagen hilft, ist aber kein Muss."
+      ],
+      "sections": [
+        {
+          "heading": "Mischkanal in Oberasbach: Warum der Regen Ihre Grundleitung mitbelastet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung kennt drei Arten von Kanälen. In Mischwasserkanäle dürfen Schmutz- und Regenwasser gemeinsam fließen, in Schmutzwasserkanäle nur Schmutzwasser, in Regenwasserkanäle nur Regen. Wo getrennt wird, braucht auch das Grundstück getrennte Leitungen."
+            },
+            {
+              "p": "Das Stadtentwicklungskonzept von 2009/10 hält fest, dass viele Oberasbacher Siedlungen einen Mischkanal haben, der in weiten Teilen an seiner Kapazitätsgrenze liegt. Zunehmender Starkregen belastet ihn zusätzlich. In der Linder Siedlung wird das Regenwasser über das Rückhaltebecken an der Meißener Straße gesammelt und gedrosselt an den Asbach weitergegeben."
+            },
+            {
+              "p": "Für Ihre Leitung bedeutet ein Mischsystem: Mit jedem Gewitter spült es Sand von Dach, Hof und Einfahrt hinein. Er setzt sich an Bögen und flachen Stellen ab und bremst das Abwasser."
+            },
+            {
+              "p": "Ob in Ihrer Straße ein Misch- oder ein Trennsystem liegt, sehen wir bei der Reinigung am Schacht. Verbindliche Auskunft gibt das Tiefbauamt der Stadt."
+            }
+          ],
+          "factIds": ["f17", "f18", "f19"]
+        },
+        {
+          "heading": "Große Gärten, lange Leitungen: Wurzeln in Oberasbacher Grundleitungen",
+          "blocks": [
+            {
+              "p": "Laut Stadtentwicklungskonzept sind die Grundstücke in Oberasbacher Einfamilienhausgebieten der 1960er Jahre 850 bis 1.300 Quadratmeter groß, in Neubaugebieten 300 bis 400. Entsprechend lang kann der Weg vom Haus zum Straßenkanal sein, und je länger die Leitung durch den Garten führt, desto mehr Bäume und Hecken stehen meist in ihrer Nähe."
+            },
+            {
+              "p": "Bei Entwässerungsarbeiten verlangt die Satzung Leitungen, die gas- und wasserdicht sowie wurzelfest sind. Ältere Steinzeugrohre mit vielen Muffen sind das oft nicht mehr: Feine Wurzeln wachsen durch die Verbindungen und bilden im Rohr ein Geflecht, an dem Papier hängen bleibt."
+            },
+            {
+              "ul": [
+                "**Fräse:** schneidet das Geflecht bis an die Rohrwand zurück.",
+                "**Hochdruck:** spült Wurzelreste und Sand zum Schacht.",
+                "**Kamera:** zeigt, an welcher Muffe die Wurzeln eindringen."
+              ]
+            },
+            {
+              "p": "Mit dem Kamerabefund entscheiden Sie, ob die Reinigung vorerst genügt oder ob die Stelle abgedichtet werden sollte."
+            }
+          ],
+          "factIds": ["f41", "f55"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die Stadt lässt 2026 rund 24 Kilometer Kanal reinigen. Ist meine Grundleitung damit auch sauber?",
+          "a": "Nein. Die Haushaltsmittel der Stadt für 2026 decken die Reinigung von 24 Kilometern öffentlichem Kanal und 870 Schächten. Ihre Grundstücksentwässerungsanlage reicht nach der Satzung bis einschließlich Kontrollschacht, und ihren Betrieb und Unterhalt trägt der Eigentümer. Bei der städtischen Reinigung wird sie also nicht mitgespült.",
+          "factIds": ["f28", "f57"]
+        },
+        {
+          "q": "Aus dem Kellerablauf in Kreutles riecht es nach Kanal, obwohl nichts verstopft ist. Woran liegt das?",
+          "a": "Oft ist der Geruchverschluss ausgetrocknet, weil der Ablauf selten Wasser bekommt. Gießen Sie einen Eimer Wasser nach. Riecht es weiter oder steht Wasser im Schacht, kann sich Schlamm in der Grundleitung abgesetzt haben, der in einer Mischleitung mit jedem Regen nachkommt. Dann reinigen wir die Leitung."
+        },
+        {
+          "q": "Woran erkenne ich, ob mein Haus in Unterasbach an einen Misch- oder an einen Trennkanal angeschlossen ist?",
+          "a": "Ein Hinweis sind zwei getrennte Leitungen oder Schächte auf dem Grundstück, eine für Schmutz- und eine für Regenwasser. Die Entwässerungssatzung verlangt das überall dort, wo Schmutz- und Regenwasserkanäle getrennt verlaufen. Sichere Auskunft gibt das Tiefbauamt. Bei der Reinigung sehen wir es ebenfalls und sagen es Ihnen.",
+          "factIds": ["f17"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Oberasbach",
+      "seoTitle": "Hochdruckspülung Oberasbach – Sand, Schlamm, Bauschutt",
+      "metaDescription": "Hochdruckspülung in Oberasbach: Sand oder Schlamm im Rohr? 24 h erreichbar. Was nach Abriss und Umbau im Hausanschluss liegen bleibt.",
+      "intro": [
+        "In Oberasbachs älteren Wohngebieten wird viel neu gebaut, oft nach einem Generationswechsel. Dabei geraten Sand, Mörtel und Zementschlämme leicht in Leitungen, die nur Abwasser tragen sollen.",
+        "Eine Hochdruckspülung holt diese Ablagerungen aus Grundleitung und Hausanschluss, allein mit Wasser. Fettbeläge aus der Küche und Schlamm nach Starkregen löst sie auf dieselbe Weise."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Leitungen in Alt-Oberasbach, Altenberg, Unterasbach und den übrigen Stadtteilen, vom Fallrohr bis zum Hausanschluss. Den gelösten Schmutz holen wir am Schacht heraus, damit er nicht im Straßenkanal landet.",
+        "Sagen Sie uns beim Anruf, ob am Haus gebaut wurde, wo ein Schacht oder eine Reinigungsöffnung liegt und wie alt die Leitung ungefähr ist. Bei sehr alten oder beschädigten Rohren prüft zuerst die Kamera, ob sie den Druck vertragen."
+      ],
+      "sections": [
+        {
+          "heading": "Abriss und Neubau in Oberasbach: Bauschutt gehört laut Satzung nicht in den Kanal",
+          "blocks": [
+            {
+              "p": "Das Stadtentwicklungskonzept beschreibt, was in den älteren Quartieren geschieht: Beim Generationswechsel brechen viele neue Eigentümer das alte Haus ab und bauen neu. Auf solchen Baustellen gelangt Schmutz leicht in die Leitung, etwa wenn Werkzeug am Hofablauf ausgewaschen wird oder ein Rohrende offen bleibt."
+            },
+            {
+              "p": "Die Entwässerungssatzung der Stadt verbietet ausdrücklich, Schutt, Asche, Sand, Kies, Faserstoffe oder Zement in die öffentliche Anlage einzuleiten. Was in Ihrer Leitung liegen bleibt, wandert beim nächsten Regen Richtung Straßenkanal."
+            },
+            {
+              "p": "Zement und Mörtel binden im Rohr ab, Sand und Kies sammeln sich an Bögen. So gehen wir vor:"
+            },
+            {
+              "ul": [
+                "**Lose Ablagerungen** spült die Düse zum Schacht, dort holen wir sie heraus.",
+                "**Abgebundene Reste** trägt die Fräse ab, danach wird nachgespült.",
+                "**Vor dem Anschluss des Neubaus** zeigt eine Kamerafahrt, ob die weiter genutzte Leitung sauber und unbeschädigt ist."
+              ]
+            }
+          ],
+          "factIds": ["f39", "f14"]
+        },
+        {
+          "heading": "Sandfänge und Regenbecken in Oberasbach: Die Stadt reinigt ihre Anlagen, Ihre Leitung nicht",
+          "blocks": [
+            {
+              "p": "Im städtischen Netz wird Schlamm planmäßig entfernt. Laut Jahresbericht 2025 hat der Bauhof die Regeneinläufe zweimal im Jahr maschinell und von Hand gereinigt und regelmäßig das Schwemmmaterial aus den Sandfängen entsorgt."
+            },
+            {
+              "p": "Das unterirdische Regenüberlaufbecken RÜB 6 an der Hainbergstraße fasst 620 Kubikmeter. Ein Eigenreinigungssystem verhindert dort, dass es verschlammt (Jahresbericht 2024)."
+            },
+            {
+              "p": "Auf den meisten Grundstücken fehlt beides. Manche Hofabläufe haben zwar einen Schlammeimer, doch ist er voll, gelangt der Sand weiter in die Leitung. Was der Regen von Dach, Einfahrt und Terrasse hineinträgt, bleibt liegen, bis es jemand herausspült."
+            },
+            {
+              "p": "Eine Spülung ist deshalb sinnvoll, wenn Hof- oder Kellerablauf nach Regen träger wird, wenn im Schacht eine Sandschicht steht oder wenn die Leitung vor einer Kamerafahrt sauber sein muss."
+            }
+          ],
+          "factIds": ["f23", "f22"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Nach dem Umbau in Unterasbach läuft unser Hofablauf schlecht. Kann da Mörtel drin sein?",
+          "a": "Gut möglich. Auf Baustellen geraten Mörtelwasser und Sand leicht in Abläufe, obwohl die Entwässerungssatzung der Stadt Oberasbach Zement, Sand und Kies im Kanal verbietet. Ist der Mörtel noch weich, spülen wir ihn heraus. Ist er abgebunden, trägt ihn die Fräse ab. Die Kamera zeigt anschließend, ob alles entfernt ist.",
+          "factIds": ["f14"]
+        },
+        {
+          "q": "Im Schacht in unserem Garten in Rehdorf liegt eine Schicht Sand. Woher kommt die?",
+          "a": "Meist von Dach, Hof und Einfahrt: Regen spült feinen Sand in die Abläufe. Im städtischen Netz fängt der Bauhof solches Material in Sandfängen auf und leert sie regelmäßig. Auf dem Grundstück fehlt diese Falle oft. Wir spülen die Leitung frei und holen den Sand am Schacht heraus.",
+          "factIds": ["f23"]
+        },
+        {
+          "q": "Was passiert mit dem Schmutz, den Sie aus unserer Leitung in Altenberg spülen?",
+          "a": "Wir spülen ihn zum Schacht zurück und holen ihn dort heraus, statt ihn in den Straßenkanal weiterzuschieben. Sand und Schlamm dürfen nach der Satzung der Stadt Oberasbach nicht in die öffentliche Anlage, sie würden sich dort ebenso ablagern. Größere Mengen nehmen wir mit dem Saugfahrzeug auf.",
+          "factIds": ["f14"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Oberasbach",
+      "seoTitle": "Kanalinspektion Oberasbach – Kamera-Befund für Neubau",
+      "metaDescription": "Kanalinspektion in Oberasbach: Abriss, Neubau oder Hauskauf geplant? 24 h erreichbar. Mit den Prüfregeln im Wasserschutzgebiet Rednitztal.",
+      "intro": [
+        "Wer in Oberasbach ein älteres Haus abreißt, neu baut oder einen alten Anschluss stilllegt, braucht Nachweise über die Abwasserleitung. Die Stadt verlangt je nach Fall Prüfprotokolle oder Kamerabilder.",
+        "Bei der Kanalinspektion fahren wir mit der Kamera durch Grundleitung und Hausanschluss und halten jeden Befund mit Entfernungsangabe fest. Bericht und Bilder erhalten Sie für Ihre Unterlagen."
+      ],
+      "localServiceInfo": [
+        "Wir untersuchen Leitungen in allen Stadtteilen, vom Neubaugebiet in Rehdorf bis zu den älteren Siedlungen in Unterasbach und Kreutles. Vorher reinigen wir die Leitung, damit Ablagerungen keine Schäden verdecken.",
+        "Sagen Sie uns, wofür Sie den Befund brauchen: Hauskauf, Abriss, Neubau oder eine Aufforderung der Stadt. Davon hängt ab, welche Abschnitte wir befahren und wie wir den Bericht aufbauen."
+      ],
+      "sections": [
+        {
+          "heading": "Abriss und Neubau in Oberasbach: Welche Nachweise das Tiefbauamt erwartet",
+          "blocks": [
+            {
+              "p": "Beim Generationswechsel ersetzen in Oberasbach viele neue Eigentümer das alte Haus durch einen Neubau, so das Stadtentwicklungskonzept. Für die Leitungen hält die Entwässerungssatzung dazu zwei Regeln bereit."
+            },
+            {
+              "h3": "Neue Leitungen: Dichtheitsprüfung vor der Inbetriebnahme"
+            },
+            {
+              "p": "Anschlusskanal, Grundleitungen und Kontrollschächte sind nach DIN EN 1610 auf Dichtheit zu prüfen. Die Niederschrift unterschreiben Bauherr und ausführende Firma, und sie muss spätestens bei Inbetriebnahme beim Tiefbauamt liegen. Klären Sie früh, wer diese Prüfung übernimmt."
+            },
+            {
+              "h3": "Alte Anschlüsse: Kamerabild vom stillgelegten Anstich"
+            },
+            {
+              "p": "Nicht mehr genutzte Leitungen sind abzutrennen und luft- und wasserdicht zu verschließen. Über die Verpressung des alten Anschlusses erwartet die Stadt binnen einer Woche ein Kanal-TV-Protokoll mit einem Bild des stillgelegten Anstichs."
+            },
+            {
+              "p": "Vor dem Abriss lohnt eine Kamerafahrt durch die vorhandene Leitung. Sie zeigt, welche Teile der Neubau weiter nutzen kann und welche stillgelegt werden sollten."
+            }
+          ],
+          "factIds": ["f39", "f37", "f38"]
+        },
+        {
+          "heading": "Wasserschutzgebiet Rednitztal: Kürzere Prüffristen für neue Leitungen in Teilen Oberasbachs",
+          "blocks": [
+            {
+              "p": "Das Wasserschutzgebiet Rednitztal der infra fürth reicht laut Verordnung der Stadt Fürth auch auf Oberasbacher Gebiet. Wer dort Anlagen zum Ableiten von Abwasser neu errichtet oder erweitert, muss ihre Dichtheit vor der Inbetriebnahme mit einer Druckprobe nachweisen und danach alle fünf Jahre prüfen lassen."
+            },
+            {
+              "p": "Die Stadt selbst prüft ihr Netz ebenfalls in festen Abständen. Nach der Eigenüberwachungsverordnung ist jeder öffentliche Kanal binnen zehn Jahren mit der Kamera zu untersuchen oder auf Dichtheit zu prüfen, direkt vorher wird gereinigt. Für 2026 hat die Stadt Mittel für die Dichtheitsprüfung von 1.240 Metern Kanal bereitgestellt."
+            },
+            {
+              "p": "Unsere Kamerafahrt mit Bericht zeigt den Zustand Ihrer eigenen Leitung und ob sie gereinigt oder repariert werden sollte. Ob für den amtlichen Nachweis zusätzlich eine Druckprüfung durch einen dafür zugelassenen Betrieb nötig ist, sagt Ihnen das Tiefbauamt."
+            }
+          ],
+          "factIds": ["f42", "f43", "f29", "f28"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir bauen in Rehdorf nördlich des Asbachs neu. Wann muss die Abwasserleitung geprüft werden?",
+          "a": "Vor der Inbetriebnahme. Die Entwässerungssatzung der Stadt Oberasbach verlangt für Anschlusskanal, Grundleitungen und Kontrollschächte eine Dichtheitsprüfung nach DIN EN 1610, die Niederschrift geht an das Tiefbauamt. Eine Kamerafahrt vor dem Verfüllen des Grabens zeigt zusätzlich, ob Gefälle und Verbindungen stimmen.",
+          "factIds": ["f61", "f37"]
+        },
+        {
+          "q": "Die Stadt Oberasbach filmt ihre Kanäle alle zehn Jahre. Wird meine Leitung dabei mit angeschaut?",
+          "a": "Nein. Die Kamerafahrten nach der Eigenüberwachungsverordnung betreffen das öffentliche Netz. Für die Grundstücksentwässerungsanlage bis einschließlich Kontrollschacht sind Sie als Eigentümer selbst zuständig, auch für ihren Unterhalt. Wann Ihre eigene Untersuchung fällig ist, regelt die Entwässerungssatzung. Wir befahren die Leitung und zeigen Ihnen ihren Zustand.",
+          "factIds": ["f29", "f57"]
+        },
+        {
+          "q": "Woher weiß ich, ob unser Grundstück in Oberasbach im Wasserschutzgebiet Rednitztal liegt?",
+          "a": "Maßgeblich ist der Lageplan im Maßstab 1:5000 zur Schutzgebietsverordnung der Stadt Fürth. Er liegt unter anderem bei der Stadt Oberasbach und kann dort während der Dienststunden eingesehen werden. Liegt Ihr Grundstück im Schutzgebiet, gelten für neue oder erweiterte Abwasserleitungen die Druckprobe vor Inbetriebnahme und die Prüfung alle fünf Jahre.",
+          "factIds": ["f42", "f43"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Oberasbach",
+      "seoTitle": "Rohrsanierung Oberasbach – Inliner & Neuverlegung",
+      "metaDescription": "Rohrsanierung in Oberasbach: Leitung undicht oder eingebrochen? 24 h erreichbar. Was das Tiefbauamt vor dem Aufgraben sehen will.",
+      "intro": [
+        "Im November 2026 hat die Stadt begonnen, den Abwasserkanal in der Hainbergstraße mit Inlinern zu sanieren, statt ihn aufzugraben. Nach demselben Prinzip lässt sich oft auch die Leitung auf Ihrem Grundstück erneuern.",
+        "Wir reparieren einzelne Schadstellen, kleiden ganze Leitungen mit dem Schlauchliner aus oder verlegen sie neu, je nachdem, was die Kamera zeigt. Vor dem Eingriff klären wir mit Ihnen, welche Unterlagen die Stadt dafür sehen will."
+      ],
+      "localServiceInfo": [
+        "Wir sanieren Abwasserleitungen im Altort Oberasbach ebenso wie in Altenberg, Kreutles oder Neumühle. Unsere eigenen Monteure reinigen zuerst, filmen die Leitung und zeigen Ihnen die Schadstelle.",
+        "Für die Einschätzung brauchen wir das ungefähre Baujahr, den Verlauf der Leitung, soweit bekannt, und was über ihr liegt: Rasen, Pflaster, Garage oder Kellerboden. Haben Sie den genehmigten Entwässerungsplan, legen Sie ihn bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Leitung ändern in Oberasbach: Pläne, Genehmigung und Aufgrabung beim Tiefbauamt",
+          "blocks": [
+            {
+              "p": "Bevor eine Grundstücksentwässerungsanlage hergestellt oder geändert wird, verlangt die Satzung der Stadt Unterlagen: Lageplan, Grundrisspläne der Leitungen außerhalb des Gebäudes und Längsschnitte. Aus den Längsschnitten sollen unter anderem Gefälle, Schächte, Kellersohlen und die höchste Grundwasseroberfläche hervorgehen."
+            },
+            {
+              "p": "Begonnen werden darf erst nach schriftlicher Genehmigung der Stadt. Ob ein Inliner in einer bestehenden Leitung schon als Änderung gilt, klären wir vorab mit dem Tiefbauamt."
+            },
+            {
+              "p": "Liegt die Schadstelle im Anschluss unter Gehweg oder Fahrbahn, ist für die Straßenaufgrabung mindestens fünf Tage vor Beginn eine Genehmigung beim Tiefbauamt zu beantragen. 2025 hat die Stadt 90 Aufgrabungsgenehmigungen erteilt, unter anderem für Kanalanschlüsse und Sanierungsarbeiten (Stand 4. November 2025)."
+            },
+            {
+              "p": "Wir planen Kamerafahrt, Unterlagen und Bautermin so, dass die Baustelle nicht auf ein fehlendes Papier warten muss."
+            }
+          ],
+          "factIds": ["f32", "f33", "f35", "f36"]
+        },
+        {
+          "heading": "Inliner wie in der Hainbergstraße: Wann in Oberasbach Auskleiden statt Aufgraben reicht",
+          "blocks": [
+            {
+              "p": "Beim Inliner wird ein Schlauch in die alte Leitung eingezogen, an die Rohrwand gepresst und ausgehärtet. Es entsteht ein Rohr im Rohr. Für die eigenen Kanäle nennt die Stadt im Jahresbericht 2024 dadurch weitere 40 bis 50 Jahre Lebensdauer, bei geprüftem Material und geprüfter Ausführung."
+            },
+            {
+              "p": "Undichte Leitungen lassen Grundwasser hinein. Die Stadt beobachtet das an ihrem Netz: Sanierungen senken den Anteil des Fremdwassers, und es muss weniger Abwasser zur Kläranlage gepumpt werden. Auf dem Grundstück gilt dasselbe im Kleinen."
+            },
+            {
+              "ul": [
+                "**Auskleiden** passt, wenn das alte Rohr noch trägt und nur Risse, Muffen oder Wurzeleinwüchse Probleme machen.",
+                "**Kurzliner** dichten einzelne Stellen ab, etwa eine undichte Verbindung unter der Einfahrt.",
+                "**Neu verlegen** ist nötig, wenn das Rohr eingebrochen ist, das Gefälle nicht stimmt oder der Neubau einen anderen Verlauf braucht."
+              ]
+            }
+          ],
+          "factIds": ["f30", "f31", "f5"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich beim Erneuern der Grundleitung in Kreutles die Hausdrainage gleich mit anschließen?",
+          "a": "Nein. Die Entwässerungssatzung der Stadt Oberasbach verbietet, Grund- und Quellwasser sowie Wasser aus Drainageanlagen in die öffentliche Entwässerungsanlage einzuleiten. Planen Sie die Drainage deshalb getrennt. Bei der Kamerafahrt sehen wir, ob bisher Drainagerohre an der Abwasserleitung hängen, damit Sie das bei der Erneuerung ändern können.",
+          "factIds": ["f56"]
+        },
+        {
+          "q": "Lohnt es sich wegen der Oberasbacher Niederschlagswassergebühr, bei der Sanierung die Regenrinnen vom Kanal zu trennen?",
+          "a": "Das kann sich lohnen. Bis Ende September 2007 richtete sich die Abwassergebühr in Oberasbach nur nach dem Frischwasser, heute zählt für den Regen die angeschlossene befestigte Fläche. Als einfachste Methode zum Sparen nennt die Stadt, Flächen von der Kanalisation abzutrennen. Im Wasserschutzgebiet sind Sickerschächte allerdings nicht erlaubt, dort darf nur Dachwasser über den Boden versickern.",
+          "factIds": ["f44", "f45"]
+        },
+        {
+          "q": "Wer darf laut Oberasbacher Entwässerungssatzung an der Leitung auf meinem Grundstück arbeiten?",
+          "a": "Nur fachlich geeignete Unternehmer, das gilt für die Anlage selbst und für jede Arbeit daran. Muss für den Anschluss die Straße geöffnet werden, braucht es zusätzlich die Genehmigung des Tiefbauamts. Bei uns übernehmen eigene Monteure Reinigung, Kamerafahrt und Erneuerung.",
+          "factIds": ["f34"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Oberasbach",
+      "seoTitle": "WC-Verstopfung Oberasbach – Hilfe auch beim Keller-WC",
+      "metaDescription": "WC-Verstopfung in Oberasbach: Toilette läuft über? 24 h erreichbar. Was am Rechen des Hebewerks an der Rothenburger Straße landet.",
+      "intro": [
+        "Feuchttücher, Binden und Küchenpapier verstopfen in Oberasbach nicht nur Toiletten. Was die Hausleitung passiert, holt der Bauhof später aus dem Rechen des städtischen Abwasserhebewerks und fährt es zur Müllverbrennung nach Nürnberg.",
+        "Steht das Wasser in der Schüssel, lösen wir den Pfropfen mit der WC-Spirale oder über eine Revisionsöffnung, meist ohne die Toilette abzubauen. Bei Toiletten im Keller prüfen wir außerdem, ob Rückstau aus dem Kanal dahintersteckt."
+      ],
+      "localServiceInfo": [
+        "Wir lösen verstopfte Toiletten in allen Oberasbacher Stadtteilen, in der Wohnung in Altenberg ebenso wie im Einfamilienhaus in Unterasbach oder Rehdorf.",
+        "Sagen Sie uns am Telefon, ob nur das WC betroffen ist oder auch Dusche und Waschbecken gluckern, in welchem Stockwerk es liegt und ob eine Hebeanlage eingebaut ist. Spülen Sie bis dahin nicht nach, sonst läuft die Schüssel über."
+      ],
+      "sections": [
+        {
+          "heading": "Am Rechen des Hebewerks an der Rothenburger Straße: Was in Oberasbach nicht ins WC gehört",
+          "blocks": [
+            {
+              "p": "Das städtische Abwasserhebewerk steht an der Rothenburger Straße nahe der Rednitz. Was sich dort am Rechen sammelt, hat der Bauhof laut Jahresbericht 2024 entsorgt und mit eigenen Fahrzeugen zur Müllverbrennung nach Nürnberg gebracht."
+            },
+            {
+              "p": "Die Entwässerungssatzung der Stadt nennt solche Stoffe beim Namen: Papierabfälle, Textilien sowie Verbands- und Hygienematerial dürfen nicht in die öffentliche Anlage. Feuchttücher zerfallen im Wasser kaum und verfilzen mit Papier zu festen Zöpfen, oft schon im WC-Anschluss."
+            },
+            {
+              "ul": [
+                "**Feuchttücher, Wattepads, Binden und Tampons** gehören in einen Eimer mit Deckel neben der Toilette.",
+                "**Küchenpapier und Taschentücher** zerfallen langsamer als Toilettenpapier und kommen in den Restmüll.",
+                "**Katzenstreu** quillt auf und setzt sich in flachen Leitungen ab."
+              ]
+            },
+            {
+              "p": "Hängt ein solcher Zopf schon in der Leitung, zieht ihn die Spirale heraus. Dann sehen Sie auch, was ihn verursacht hat."
+            }
+          ],
+          "factIds": ["f21", "f20", "f15"]
+        },
+        {
+          "heading": "Keller-WC in Oberasbach: Hebeanlage und Rückstau bei Gewitter",
+          "blocks": [
+            {
+              "p": "Liegt eine Toilette tiefer als der Kanal in der Straße, fehlt das natürliche Gefälle. Für diesen Fall kann die Stadt nach ihrer Satzung den Einbau und Betrieb einer Hebeanlage verlangen. Sie hebt das Abwasser an, bevor es zum Kanal fließt."
+            },
+            {
+              "p": "Bei Gewitter kommt ein zweites Problem dazu. Die Siedlervereinigung Unterasbach schrieb dem Stadtrat im September 2024, dass sich der Kanal im Bereich Faber-Castell-, Moos- und Farnstraße immer wieder zurückstaut und Wasser in die Keller läuft. Bekannt sei das seit den 1990er Jahren."
+            },
+            {
+              "p": "Drückt Wasser aus dem Keller-WC nach oben, hilft Pümpeln nicht. Benutzen Sie dann kein Wasser im Haus und rufen Sie an. Wir klären, ob Ihre eigene Leitung verstopft ist oder der Straßenkanal voll. Nur im ersten Fall bringt eine Reinigung etwas."
+            }
+          ],
+          "factIds": ["f50", "f27"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Dürfen ‚spülbare‘ Feuchttücher nach der Oberasbacher Satzung ins Klo?",
+          "a": "Besser nicht. Die Entwässerungssatzung der Stadt Oberasbach schließt Hygienematerial und Textilien im Kanal aus, und Feuchttücher zerfallen viel langsamer als Toilettenpapier. Sie hängen sich in Bögen fest oder landen am Rechen des Hebewerks. Werfen Sie sie in den Restmüll, auch wenn sie als spülbar verkauft werden.",
+          "factIds": ["f15"]
+        },
+        {
+          "q": "Wir wohnen in der Moosstraße. Bei Starkregen blubbert unser Keller-WC. Ist das eine Verstopfung?",
+          "a": "Meist nicht. Laut Siedlervereinigung Unterasbach staut sich der Kanal in diesem Bereich bei Starkregen immer wieder zurück. Das Blubbern kommt dann von Luft und Wasser aus dem Straßenkanal. Benutzen Sie das WC nicht, solange es regnet. Blubbert es auch bei trockenem Wetter, prüfen wir die Leitung.",
+          "factIds": ["f27"]
+        },
+        {
+          "q": "Darf ich im Keller in Oberasbach einfach ein WC ohne Hebeanlage anschließen?",
+          "a": "Das hängt von der Höhe ab. Fehlt das natürliche Gefälle zum Kanal, kann die Stadt Oberasbach nach ihrer Entwässerungssatzung eine Hebeanlage verlangen. Klären Sie das vor dem Umbau mit dem Tiefbauamt. Wir reinigen und filmen die vorhandene Leitung vorher, damit Sie ihren Verlauf und Zustand kennen.",
+          "factIds": ["f50"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Oberasbach",
+      "seoTitle": "Rohrwartung Oberasbach – Gastronomie & Gewerbe",
+      "metaDescription": "Rohrwartung in Oberasbach: Küche oder Betrieb verstopft oft? 24 h erreichbar. Für Altort, Rothenburger Straße und Gewerbe in Unterasbach.",
+      "intro": [
+        "In Oberasbach liegen Gaststätten, Handwerksbetriebe und Läden oft direkt neben Wohnhäusern, im Altort ebenso wie entlang der Rothenburger Straße. Verstopft dort eine Küchen- oder Toilettenleitung, trifft es Betrieb und Nachbarn zugleich.",
+        "Bei der Rohrwartung reinigen wir die Leitungen in festen Abständen, bevor sich Fett, Kalk und Papier zu einem Pfropfen sammeln. So liegt die Arbeit in ruhigen Stunden und nicht mitten im Mittagsgeschäft."
+      ],
+      "localServiceInfo": [
+        "Wir warten Leitungen für Restaurants und Cafés im Stadtzentrum in Altenberg, für Betriebe in den Gewerbegebieten Unterasbach und Neumühle und für Hausverwaltungen mit Mehrfamilienhäusern in allen Stadtteilen.",
+        "Für die Planung brauchen wir die Art des Betriebs oder die Zahl der Wohnungen, die Stränge, die Ärger machen, und wann es zuletzt verstopft war. Gibt es einen Fettabscheider, sagen Sie uns, wo er eingebaut ist."
+      ],
+      "sections": [
+        {
+          "heading": "Gastronomie in Oberasbach: Fett in der Leitung und was die Satzung zum Abscheider sagt",
+          "blocks": [
+            {
+              "p": "Zahlreiche Restaurants und Cafés liegen im Stadtzentrum in Altenberg, mehrere Gastronomie-Angebote in der Linder Siedlung, und auch den Altort prägt laut Stadt die Gastronomie. In jeder dieser Küchen fließt heißes Fett in den Abfluss und wird im kühleren Rohr fest."
+            },
+            {
+              "p": "Die Entwässerungssatzung der Stadt Oberasbach verlangt einen Abscheider, sobald mehr Fett ins Abwasser gelangen kann, als im Haushalt üblich ist. Er ist regelmäßig zu warten, und die Stadt kann Nachweise über Wartung und Entleerung verlangen."
+            },
+            {
+              "ul": [
+                "**Zulauf zum Abscheider:** Hier setzt sich Fett zuerst ab, besonders in Bögen.",
+                "**Leitung hinter dem Abscheider:** Feine Reste lagern sich weiter hinten ab.",
+                "**Bodenabläufe in Küche und Spülbereich:** Siebe und Geruchverschlüsse werden mitgereinigt."
+              ]
+            },
+            {
+              "p": "Wir reinigen diese Leitungen meist mit der Hochdruckspülung. Das Leeren des Abscheiders gehört nicht zu unseren Leistungen."
+            }
+          ],
+          "factIds": ["f58", "f46", "f16"]
+        },
+        {
+          "heading": "Gewerbegebiet Unterasbach und Wohnanlagen: Wartung nach Plan in Oberasbach",
+          "blocks": [
+            {
+              "p": "Die Bachstraße ist laut Jahresbericht 2024 die Zubringerstraße für das Gewerbegebiet in Unterasbach, ein weiteres, historisch gewachsenes Gewerbegebiet liegt in Neumühle. Gewerbliches Abwasser darf nach der Satzung nur mit Genehmigung der Stadt eingeleitet werden."
+            },
+            {
+              "p": "Dazu kommt der Kalk. Das Leitungswasser in Oberasbach ist hart, je nach Versorger enthält es 77,2 oder 68,4 Milligramm Calcium je Liter. In Toiletten und Urinalen, die viele Menschen benutzen, wächst daraus mit der Zeit Urinstein, der den Querschnitt verengt."
+            },
+            {
+              "p": "Für Hausverwaltungen lohnt ein fester Termin, wenn sich im Mehrfamilienhaus dieselbe Küchenstrangleitung immer wieder zusetzt. Nach der ersten gründlichen Reinigung sehen wir beim zweiten Termin, wie schnell sich Belag bildet, und legen danach den Abstand fest."
+            }
+          ],
+          "factIds": ["f47", "f59", "f48", "f49", "f10"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben ein Café in Altenberg. Brauchen wir laut Satzung einen Fettabscheider?",
+          "a": "Das hängt von der Fettmenge ab. Die Entwässerungssatzung der Stadt Oberasbach verlangt einen Abscheider, wenn mehr Fett als haushaltsüblich ins Abwasser gelangen kann. Ob das bei Ihrem Betrieb zutrifft, klären Sie mit dem Tiefbauamt. Die Leitungen davor und dahinter reinigen wir in festen Abständen.",
+          "factIds": ["f16"]
+        },
+        {
+          "q": "Unsere Wohnanlage in der Linder Siedlung hat jeden Winter eine verstopfte Küchenleitung. Lohnt sich ein Wartungsvertrag?",
+          "a": "Wenn dieselbe Leitung regelmäßig zugeht, meist ja. Wir reinigen die Stränge einmal gründlich und sehen beim folgenden Termin, wie viel sich angesammelt hat. Danach richtet sich der Abstand. Ein Aushang im Treppenhaus, dass Fett und Essensreste nicht in die Spüle gehören, verlängert ihn."
+        },
+        {
+          "q": "Unser Betrieb im Gewerbegebiet Neumühle leitet Spülwasser aus der Werkstatt ein. Was müssen wir beachten?",
+          "a": "Nichthäusliches Abwasser darf in Oberasbach nur mit Genehmigung der Stadt in den Kanal, im Antrag sind Menge und Art anzugeben. Klären Sie das mit dem Tiefbauamt. Unabhängig davon reinigen wir die Leitungen Ihres Betriebs regelmäßig, damit sich Schlamm und Beläge nicht festsetzen.",
+          "factIds": ["f59", "f48"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Oberasbach",
+      "seoTitle": "Rohrreinigung Notdienst Oberasbach – 24 h erreichbar",
+      "metaDescription": "Rohrreinigung Notdienst in Oberasbach: Wasser im Keller? 24 h erreichbar. Mit Bauhof-Nummer und dem, was die Unwetter 2024 zeigten.",
+      "intro": [
+        "Am 21. Juli und am 1. August 2024 konnte die Kanalisation in Oberasbach die Wassermassen an mehreren Stellen nicht fassen, und Wasser lief in Keller. Das ist der typische Notfall: Abwasser steigt im Bodenablauf, das Keller-WC läuft über.",
+        "Unser Telefon ist rund um die Uhr besetzt. Wir klären mit Ihnen, ob die eigene Leitung verstopft ist oder der Straßenkanal voll, und was Sie bis zum Einsatz tun können."
+      ],
+      "localServiceInfo": [
+        "Der Notdienst gilt für ganz Oberasbach, von Neumühle bis Rehdorf. Unsere Monteure lösen Verstopfungen mit Spirale und Hochdruck. Rufen Sie auch nachts und am Wochenende an.",
+        "Nennen Sie uns die Adresse, wo das Wasser austritt, ob es geregnet hat und ob Strom oder bewohnte Räume betroffen sind. Steht auch die Straße unter Wasser, sagen Sie es uns: Dann liegt die Ursache eher im öffentlichen Kanal."
+      ],
+      "sections": [
+        {
+          "heading": "Starkregen in Oberasbach: Was die Unwetter 2024 und 2025 gezeigt haben",
+          "blocks": [
+            {
+              "p": "Die Siedlervereinigung Unterasbach hat dem Stadtrat im September 2024 geschildert, was am 21. Juli und am 1. August geschah: Straßen wurden überflutet, die Bahnunterführung in Unterasbach musste gesperrt werden, und an verschiedenen Orten lief Wasser in die Keller."
+            },
+            {
+              "p": "Auch der Jahresbericht 2025 der Stadt nennt mehrere Einsätze des Bauhofs bei Sturm und Starkregen. Besonders aufwendig war das Abpumpen der Fußgängerunterführung am Bahnhof Oberasbach, es dauerte fast einen ganzen Arbeitstag."
+            },
+            {
+              "p": "Dahinter steckt eine Planungsregel: Das öffentliche Netz ist so bemessen, dass Abwasser bis zur Straßenoberkante steigen und alle drei Jahre sogar aus den Schächten austreten darf. Abläufe unterhalb der Straße sind dann nur mit eigenem Rückstauschutz sicher."
+            },
+            {
+              "p": "Ist der Straßenkanal voll, hilft keine Reinigung. Läuft das Wasser nach dem Regen aber nicht ab, kann eine Verstopfung in Ihrer Leitung stecken, und die lösen wir."
+            }
+          ],
+          "factIds": ["f26", "f24", "f54"]
+        },
+        {
+          "heading": "Bauhof, Bereitschaft, Notdienst: Wer in Oberasbach bei welcher Störung hilft",
+          "blocks": [
+            {
+              "p": "Für Störungen im öffentlichen Kanal ist der städtische Bauhof zuständig. Er betreut Abwasserbetrieb und Störungsbeseitigung, Telefon 0911 376645-10. Laut Jahresbericht 2025 wurde bei Störungen in der Abwasserbeseitigung mehrfach der Bereitschaftsdienst der Stadt alarmiert."
+            },
+            {
+              "p": "Liegt die Verstopfung auf Ihrem Grundstück, ist das unser Teil. Wir arbeiten uns mit Spirale oder Hochdruck bis zum Hindernis vor und prüfen danach, ob das Wasser wieder bis zum Schacht abläuft. Im Mehrfamilienhaus brauchen wir außerdem jemanden, der den Keller aufschließt."
+            },
+            {
+              "p": "Schäden und Störungen am Grundstücksanschluss müssen Eigentümer der Stadt nach der Satzung unverzüglich anzeigen. Finden wir beim Einsatz einen solchen Schaden, sagen wir es Ihnen und halten fest, wo er liegt, damit Sie die Meldung machen können. Fotos vom Schaden helfen später auch bei der Versicherung."
+            }
+          ],
+          "factIds": ["f12", "f25", "f51"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Zahlt die Stadt Oberasbach, wenn bei Starkregen Abwasser aus dem Kanal in meinen Keller drückt?",
+          "a": "Nach der Satzung meist nicht. Die Entwässerungssatzung schließt eine Haftung der Stadt für Schäden aus, die durch Rückstau entstehen und sich auch bei ordnungsgemäßem Betrieb nicht vermeiden lassen. Ob Ihre Versicherung zahlt, hängt vom Vertrag ab, häufig von einer Elementarschadenversicherung. Fotografieren Sie den Schaden und melden Sie ihn früh.",
+          "factIds": ["f53"]
+        },
+        {
+          "q": "Muss ich die Stadt Oberasbach informieren, wenn eine eingebrochene Abwasserleitung sofort repariert werden muss?",
+          "a": "Ja. Muss wegen Gefahr in Verzug sofort begonnen werden, verlangt die Entwässerungssatzung, den Beginn spätestens 24 Stunden später schriftlich beim Tiefbauamt anzuzeigen. Ob Ihre Reparatur darunter fällt, beantwortet das Tiefbauamt. Unsere Rechnung führt die Arbeiten einzeln auf, das erleichtert die Meldung.",
+          "factIds": ["f52"]
+        },
+        {
+          "q": "Beim Unwetter musste der Bauhof die Unterführung am Bahnhof Oberasbach leer pumpen. Was tun wir, wenn es bei uns im Keller hochdrückt?",
+          "a": "Nutzen Sie kein Wasser mehr im Haus: nicht spülen, keine Wasch- oder Spülmaschine. Schließen Sie einen vorhandenen Rückstauverschluss von Hand und schalten Sie bei Wasser nahe Steckdosen die Sicherung aus. Rufen Sie uns an. Ist der Straßenkanal übervoll, melden Sie das zusätzlich dem Bauhof der Stadt.",
+          "factIds": ["f24", "f12"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Die Unwetter vom 21.07. und 01.08.2024 sowie die Rückstau-Straßen (Faber-Castell-, Moos-, Farnstraße) stammen aus einem Schreiben der Siedlervereinigung Unterasbach an den Stadtrat (01.09.2024), nicht aus einer amtlichen Quelle. Vor Freigabe beim Tiefbauamt bestätigen lassen oder als Vereinsangabe stehen lassen.",
+    "Wasserschutzgebiet Rednitztal (Verordnung der Stadt Fürth, Ortsrecht 31-4): Welche Oberasbacher Grundstücke darin liegen, ist nur aus dem Lageplan 1:5000 ersichtlich. Die Tabelle der Verordnung ist schwer lesbar; ob die Fünf-Jahres-Prüfung (Nr. 4.7) für alle Schutzzonen außerhalb der Fassungsbereiche gilt, beim Landratsamt Fürth oder der infra fürth prüfen. Die Verordnung betrifft neue und erweiterte Anlagen.",
+    "Hainbergstraße: Inliner-Sanierung angekündigt ab 16.11.2026 für rund drei Wochen. Nach Abschluss den Einleitungssatz („hat begonnen“) in die Vergangenheit setzen.",
+    "Die Zahlen für 2026 (24 km Reinigung, 870 Schächte, 276 m DN600, 1.240 m Dichtheitsprüfung) sind bewilligte Haushaltsmittel laut Stadtratsbericht, keine abgeschlossenen Arbeiten.",
+    "Mischkanal an der Kapazitätsgrenze, Grundstücksgrößen und Generationswechsel stammen aus dem Stadtentwicklungskonzept 2009/10; beim Tiefbauamt fragen, ob die Aussage zum Mischkanal noch gilt.",
+    "Ob ein Inliner in einer bestehenden Grundleitung als „Änderung“ nach § 10 EWS genehmigungspflichtig ist, ist offen (Tiefbauamt). Der Text sagt nur, dass wir das vorab klären.",
+    "Ob der Betrieb die Dichtheitsprüfung nach DIN EN 1610 bzw. die Bestätigung nach § 12 Abs. 2 EWS als „fachlich geeigneter Unternehmer“ ausstellen darf, ist offen (Inhaber). Die Seiten versprechen nur Kamerafahrt und Bericht.",
+    "Die Bauhof-Nummer 0911 376645-10 ist eine Bürozeiten-Nummer; eine Nummer des städtischen Bereitschaftsdienstes für Abwasser ist nicht veröffentlicht (siehe auch Ortsseite).",
+    "Entwässerungssatzung: verwendet ist die nichtamtliche Fassung gültig ab 01.10.2016; vor Freigabe auf spätere Änderungen prüfen (wie bei der Ortsseite).",
+    "Wasserwerte (Härte, Calcium) aus der Bekanntmachung vom 09.09.2026; jährlich neu prüfen. Die Bekanntmachung nennt als Entnahmestelle eine Firma; sie wird bewusst nicht erwähnt.",
+    "Das Abwasserhebewerk an der Rothenburger Straße ist aus einem Betretungsverbot (Infos für alle, Dezember 2025) abgeleitet; dass sein Rechengut zur Müllverbrennung nach Nürnberg geht, steht in den Jahresberichten 2024 und 2025."
+  ]
+}

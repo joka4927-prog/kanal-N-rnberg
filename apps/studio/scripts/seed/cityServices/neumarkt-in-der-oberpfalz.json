@@ -1,0 +1,898 @@
+{
+  "citySlug": "neumarkt-in-der-oberpfalz",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "n2",
+      "claim": "Im April 1945 lagen im historischen Stadtkern 92 Prozent der Bausubstanz in Trümmern.",
+      "quote": "Im historischen Stadtkern von Neumarkt lagen 92 Prozent der Bausubstanz in Trümmern.",
+      "url": "https://www.neumarkt.de/kultur-stadtinfo/stadtgeschichte/die-zerstoerung-neumarkts-im-zweiten-weltkrieg/",
+      "source": "Stadt Neumarkt: Die Zerstörung Neumarkts im Zweiten Weltkrieg",
+      "reused": true
+    },
+    {
+      "id": "n6",
+      "claim": "2006 begann die Stadt, ihr Netz mit Kameras zu untersuchen; repariert wird mit Inlinern.",
+      "quote": "Er erinnert sich, das die Kommune 2006 damit begann, das eigene Netz mit Kameras auf eventuelle Schäden zu untersuchen.",
+      "url": "https://www.nordbayern.de/oberpfalz/neumarkt/kanal-sanierung-ist-teure-hausaufgabe-1.3848691",
+      "source": "nordbayern.de, 26.08.2014",
+      "reused": true
+    },
+    {
+      "id": "n7",
+      "claim": "2014 arbeiteten noch 70 Prozent des Abwassersystems im Mischsystem; Grund sind fehlende Vorfluter auf der europäischen Wasserscheide.",
+      "quote": "Noch 70 Prozent des Abwassersystems der Stadt Neumarkt funktioniert leidlich im Mischsystem […] Doch Neumarkt liegt auf der europäischen Wasserscheide. Mangels Einzugsgebiet sind die wenigen Bäche eher Rinnsale.",
+      "url": "https://www.nordbayern.de/oberpfalz/neumarkt/kanal-sanierung-ist-teure-hausaufgabe-1.3848691",
+      "source": "nordbayern.de, 26.08.2014",
+      "reused": true
+    },
+    {
+      "id": "n10",
+      "claim": "Gesamthärte am 26.05.2026: Quellwasser Fuchsberg 19,8 °dH, Mischwasser Hochbehälter Staufer Berg 14,8 °dH, Frickenhofen 20,9 °dH; hart ab 14 °dH.",
+      "quote": "Gesamthärte 19,8 °dH 14,8 °dH 20,9 °dH […] hart ab 14 °dH",
+      "url": "https://backend.swneumarkt.de/wp-content/uploads/2026/07/2026_Kurzbericht_AnalysewerteTrinkwasser.pdf",
+      "source": "Stadtwerke Neumarkt: Analysewerte des Trinkwassers 2026",
+      "reused": true
+    },
+    {
+      "id": "f1",
+      "claim": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht (Übergabeschacht zur Kontrolle und Wartung) zu errichten; fehlt er, endet der Grundstücksanschluss an der Grenze des öffentlichen Straßengrundes.",
+      "quote": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten. […] ist ein Übergabeschacht, der zur Kontrolle und Wartung der Anlage dient. […] Ist entgegen § 9 Abs. 3 Satz 1 EWS kein Kontrollschacht vorhanden, endet der Grundstücksanschluss an der Grenze des öffentlichen Straßengrundes zu privaten Grundstücken.",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 9 Abs. 3, § 3 Nr. 7 und 9",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden.",
+      "quote": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden.",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 14 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Eigentümer müssen Störungen und Schäden an Grundstücksanschlüssen und Grundstücksentwässerungsanlagen unverzüglich der Stadt anzeigen.",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich der Stadt anzuzeigen.",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 12 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Im Klärwerk werden nahezu alle Schmutzwässer des Stadtgebiets zentral behandelt; das gereinigte Abwasser fließt in die Schwarzach.",
+      "quote": "Nahezu alle Schmutzwässer, die im Stadtgebiet anfallen, werden dort zentral behandelt. […] Das gereinigte Abwasser wird, mit größtem Reinigungserfolg und umweltgerecht, in die Schwarzach entlassen.",
+      "url": "https://www.neumarkt.de/rathaus-buergerservice/aemter-und-dienstleistungen/aemter-staedtische-einrichtungen/bauwesen/klaerwerk/",
+      "source": "Stadt Neumarkt i.d.OPf.: Klärwerk (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Der städtische Bauhof überwacht rund 18.000 Stadtbäume.",
+      "quote": "Mähen, Jäten, Bepflanzen der Grünanlagen, Überwachung von ca. 18.000 Stadtbäumen",
+      "url": "https://www.neumarkt.de/rathaus-buergerservice/aemter-und-dienstleistungen/aemter-staedtische-einrichtungen/bauwesen/bauhof-stadt-neumarkt-idopf/",
+      "source": "Stadt Neumarkt i.d.OPf.: Bauhof (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Stand 2014: Pölling wurde dank des Maierbachs auf Trennsystem umgestellt; in der Hasenheide und im Industriegebiet Stauf-Süd dient der Alte Ludwigskanal als Vorfluter.",
+      "quote": "Immerhin Pölling konnte dank des Maierbachs auf Trennsystem umgestellt werden, in der Hasenheide und im Industriegebiet Stauf-Süd dient der Alte Ludwigs-Kanal als Vorfluter.",
+      "url": "https://www.nordbayern.de/oberpfalz/neumarkt/kanal-sanierung-ist-teure-hausaufgabe-1.3848691",
+      "source": "nordbayern.de: Kanal-Sanierung ist teure Hausaufgabe (26.08.2014)",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Die Satzung verbietet unter anderem infektiöse Stoffe, Medikamente und feste Stoffe wie Schutt, Sand, Faserstoffe, Zement, Mörtel und Küchenabfälle sowie erhärtende Flüssigkeiten im Abwasser.",
+      "quote": "Dieses Verbot gilt insbesondere für […] infektiöse Stoffe, Medikamente […] feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement, Beton, Mörtel, Kunstharze, Teer, Pappe, Dung, Küchenabfälle, Schlachtabfälle, Treber, Hefe, flüssige Stoffe, die erhärten",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 15 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Die Straßenreinigungsverordnung (seit 01.11.2022) verbietet, Steine, Bauschutt, Eis und Schnee u. a. in Abflussrinnen und Kanaleinlaufschächte zu schütten, und verpflichtet, diese bei Bedarf, besonders bei Tauwetter, freizumachen.",
+      "quote": "Klärschlamm, Steine, Bauschutt, Schrott, Gerümpel, Verpackungen, Behältnisse sowie Eis und Schnee […] in Abflussrinnen, Kanaleinlaufschächte, Durchlässe oder offene Abzugsgräben der öffentlichen Straßen zu schütten oder einzuleiten. […] Sie haben ferner bei Bedarf, insbesondere bei Tauwetter, die Abflussrinnen und Kanaleinlaufschächte freizumachen.",
+      "url": "https://www.neumarkt.de/media/6357/221-strassenreinigungs-und-sicherungsverordnung-2022-10-07-strrsvo-text.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Straßenreinigungs- und Sicherungsverordnung vom 24.10.2022 (in Kraft seit 01.11.2022)",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Das Klärwerk hat Bauwerke für Rechen, Sandfang, Belebung, Nachklärung und Schlammbehandlung (Stand UVP-Bericht 2022).",
+      "quote": "Die Bauwerke für Rechen, Sandfang, Belebung, Nachklärung und Schlammbehandlung bestehen in Ihrer ursprünglichen Struktur weiter.",
+      "url": "https://uvp-verbund.de/documents-ige-ng/igc_by/956aec2f-1d17-429a-b813-a99e58845b45/UVP-Bericht.pdf",
+      "source": "UVP-Bericht Klärwerk Neumarkt i.d.OPf. (22.11.2022), UVP-Verbund Bayern",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Die Anlage ist vor dem Verdecken der Leitungen und vor der Inbetriebnahme von einem nicht an der Ausführung beteiligten, fachlich geeigneten Unternehmer zu prüfen; verdeckte Leitungen sind auf Anordnung freizulegen.",
+      "quote": "Der Grundstückseigentümer hat die Grundstücksentwässerungsanlage vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen und das Ergebnis durch diesen bestätigen zu lassen. […] sind sie auf Anordnung der Stadt freizulegen.",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 11 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Laut Stadt (2014) wird bei jedem Neubau eine Dichtigkeitsprüfung verlangt.",
+      "quote": "Eine Dichtigkeitsprüfung verlange die Stadt auch schon bei jedem Neubau, sagt Schmidt.",
+      "url": "https://www.nordbayern.de/oberpfalz/neumarkt/kanal-sanierung-ist-teure-hausaufgabe-1.3848691",
+      "source": "nordbayern.de: Kanal-Sanierung ist teure Hausaufgabe (26.08.2014)",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Fachlich geeignet ist ein Unternehmer u. a. mit qualifizierter technischer Leitung, sachkundigem Personal, den nötigen Geräten, Kenntnis der Normen und interner Qualitätssicherung.",
+      "quote": "ist ein Unternehmer, der geeignet ist, Arbeiten an Grundstücksentwässerungsanlagen fachkundig auszuführen. Voraussetzungen für die fachliche Eignung sind insbesondere - die ausreichende berufliche Qualifikation und Fachkunde der verantwortlichen technischen Leitung, - die Sachkunde des eingesetzten Personals […] - die Verfügbarkeit der benötigten Werkzeuge, Maschinen und Geräte, - die Verfügbarkeit und Kenntnis der entsprechenden Normen und Vorschriften, - eine interne Qualitätssicherung",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 3 Nr. 14",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Arbeiten an Grundstücksentwässerungsanlagen dürfen nur fachlich geeignete Unternehmer ausführen; die Stadt kann den Nachweis verlangen.",
+      "quote": "Die Grundstücksentwässerungsanlagen sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden. Die Stadt kann den Nachweis der fachlichen Eignung verlangen.",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 9 Abs. 6",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Mängel sind unverzüglich zu beseitigen; bei erheblichen Mängeln ist binnen zwei Monaten eine Nachprüfung fällig (verlängerbar auf Antrag); Schutzgebietsverordnungen bleiben unberührt.",
+      "quote": "für Anlagen in Wasserschutzgebieten bleiben die Festlegungen in der jeweiligen Schutzgebietsverordnung unberührt. […] Festgestellte Mängel hat der Grundstückseigentümer unverzüglich beseitigen zu lassen. Bei erheblichen Mängeln ist innerhalb von zwei Monaten nach Ausstellung der Bestätigung eine Nachprüfung durchzuführen; […] Die Frist für die Nachprüfung kann auf Antrag verlängert werden.",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Das Wasserschutzgebiet Miss liegt in Neumarkt, Deining und Sengenthal; die Stadtwerke nutzen dort 4 Brunnenfelder mit 12 Brunnen (Bekanntmachung 2020).",
+      "quote": "im bestehenden Wasserschutzgebiet in der Stadt Neumarkt i.d.OPf., und den Gemeinden Deining und Sengenthal […] Die Stadtwerke Neumarkt Energie GmbH nutzen das Gewinnungsgebiet Miss mit insgesamt 4 Brunnenfeldern und 12 Brunnen zur Trink- und Brauchwassergewinnung.",
+      "url": "https://www.neumarkt.de/media/3715/2020-02-11-_wasserschutzgebiet-miss_neuausweisung_bekanntmachung.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Bekanntmachung Neuausweisung Wasserschutzgebiet Miss (12.02.2020)",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Der Haushalt 2026 enthält Kanalnetzerneuerung und -sanierung (Inliner, Stauraumkanal Wolfsteinstraße, Kurt-Romstöck-Ring) und die Erschließung der Kapellenäcker.",
+      "quote": "Kanalnetzerneuerung bzw. -sanierung (Inlinersanierungen, SRK Wolfsteinstr., Kurt-Romstöck-Ring etc.) […] Stadtteilerschließung (Kapellenäcker, Planungen Flugfeld etc.)",
+      "url": "https://www.neumarkt.de/media/13587/stadt-neumarkt-haushalt-2026.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Haushaltsplan 2026",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Der historische Stadtkern ist als Bodendenkmal mit archäologischen Befunden des Mittelalters und der frühen Neuzeit eingetragen (Stand 07.10.2026).",
+      "quote": "D-3-6734-0086 Archäologische Befunde des Mittelalters und der frühen Neuzeit im historischen Stadtkern von Neumarkt i.d.OPf.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_373147.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Neumarkt i.d.OPf. (Stand 07.10.2026)",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Erdarbeiten, wo Bodendenkmäler zu vermuten sind, brauchen eine Erlaubnis; erlaubnisfrei sind Abwasserleitungen und Hausanschlüsse vollständig in bestehenden Leitungsgräben.",
+      "quote": "Erdarbeiten auf einem Grundstück vornehmen will, obwohl er weiß oder vermutet oder den Umständen nach annehmen muß, daß sich dort Bodendenkmäler befinden, bedarf der Erlaubnis. […] Erlaubnisfrei sind […] Abwasser-, Strom-, Wasserstoff- und Gasversorgungsleitungen einschließlich Leerrohren und Hausanschlüssen vollständig in bestehenden Leitungsgräben",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG-7",
+      "source": "Bayerisches Denkmalschutzgesetz, Art. 7 (gesetze-bayern.de)",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Vor Herstellung oder Änderung der Anlage sind Pläne (u. a. Lageplan 1:1000, Grundrisse 1:100, höchste Grundwasseroberfläche) doppelt einzureichen; begonnen werden darf erst nach Zustimmung der Stadt.",
+      "quote": "sind der Stadt folgende Unterlagen in doppelter Fertigung einzureichen: […] Lageplan des zu entwässernden Grundstücks im Maßstab 1 : 1 000, […] Grundriss- und Flächenpläne im Maßstab 1 : 100 […] höchste Grundwasseroberfläche zu ersehen sind, […] Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage darf erst begonnen werden, wenn die Zustimmung nach Abs. 2 erteilt worden ist.",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 10",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Der Baubeginn ist spätestens drei Tage vorher schriftlich mit Nennung des Unternehmers anzuzeigen; bei Gefahr im Verzug binnen 24 Stunden.",
+      "quote": "spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen. Muss wegen Gefahr in Verzug mit den Arbeiten sofort begonnen werden, so ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 11 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Die Stadt saniert Kanäle mit UV-gehärteten Glasfaserschläuchen, so entsteht ein Rohr im Rohr (Bericht 2014).",
+      "quote": "Mit Kunstharz getränkte Glasfaserschläuche werden in die Kanäle eingezogen und dann mittels UV-Strahlung ausgehärtet. So entsteht ein zweites Rohr im Rohr.",
+      "url": "https://www.nordbayern.de/oberpfalz/neumarkt/kanal-sanierung-ist-teure-hausaufgabe-1.3848691",
+      "source": "nordbayern.de: Kanal-Sanierung ist teure Hausaufgabe (26.08.2014)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Altmedikamente nie in Toilette oder Waschbecken, sondern geschützt in die Restmülltonne; viele Apotheken nehmen sie freiwillig zurück.",
+      "quote": "Nie in die Toilette oder ins Waschbecken geben! Normale Altmedikamente dürfen als Restmüll entsorgt werden. Geben Sie dazu die Altmedikamente vor Zugriff geschützt unten in die Restmülltonne. Das gilt für Tabletten, Cremes, Salben, Zäpfchen und auch für Tropfen und Säfte in der Originalverpackung. […] Viele Apotheken bieten Ihnen dennoch diesen Service freiwillig an.",
+      "url": "https://www.landkreis-neumarkt.de/landkreis-neumarkt/landratsamt/abfallwirtschaft/abfallarten-was-wie-wohin/medikamentenabfaelle/",
+      "source": "Landratsamt Neumarkt i.d.OPf., Abfallwirtschaft: Medikamentenabfälle (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Hygieneartikel, Hygienepapier und -tücher, Watte, Wattestäbchen und Windeln gehören laut Abfall-ABC des Landkreises in die Restmülltonne.",
+      "quote": "Hygienartikel (Tampons, Binden) Restmülltonne Hygienepapier, -tücher Restmülltonne […] Watte, Wattestäbchen Restmülltonne […] Windeln Restmülltonne",
+      "url": "https://www.landkreis-neumarkt.de/landkreis-neumarkt/landratsamt/abfallwirtschaft/abfaelle-von-a-z/",
+      "source": "Landratsamt Neumarkt i.d.OPf., Abfallwirtschaft: Abfälle von A–Z (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Fehlt ausreichendes Gefälle zum Kanal, kann die Stadt eine Hebeanlage verlangen; sie gehört zur Grundstücksentwässerungsanlage.",
+      "quote": "Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen […] Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks (§ 9 Abs. 4).",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 9 Abs. 4 und § 3 Nr. 8",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Kann Fett mitabgeschwemmt werden, ist ein Fettabscheider vorgeschrieben; er ist regelmäßig zu warten, die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten (z.B. Benzin, Öle oder Fette) mitabgeschwemmt werden können, ist das Abwasser über in die Grundstücksentwässerungsanlage eingebaute Leichtflüssigkeits- bzw. Fettabscheider abzuleiten. […] regelmäßig zu warten. Die Stadt kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 16",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Verboten ist Abwasser aus Gewerbebetrieben, das wärmer als 35 °C ist oder aufschwimmende Öle und Fette enthält.",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als + 35 °C ist, […] das aufschwimmende Öle und Fette enthält,",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 15 Abs. 2 Nr. 11",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Speiseabfälle aus Gaststätten und Kantinen dürfen nicht in die Biotonne des Landkreises, sondern gehen an zugelassene Fachbetriebe.",
+      "quote": "Küchen- und Speiseabfälle aus Gaststätten, Einrichtungen zur Gemeinschaftsverpflegung (Kantinen, Heime, Krankenhäuser), Imbisslokalen o.ä. d ürfen nicht über die Biotonne des Landkreises entsorgt werden. Sie sind stattdessen gesondert über zugelassene Fachbetriebe der Speiserestentsorgung zu verwerten.",
+      "url": "https://www.landkreis-neumarkt.de/landkreis-neumarkt/landratsamt/abfallwirtschaft/biotonne-einfuehrung-ab-2026-wichtige-informationen/",
+      "source": "Landratsamt Neumarkt i.d.OPf., Abfallwirtschaft: Biotonne – Einführung 2026 (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "2025 knapp 120.000 Übernachtungen; 3.312 Gewerbebetriebe (Stand März 2026).",
+      "quote": "Auch die Beherbergungsbranche erholte sich rasch und konnte 2025 wieder knapp 120.000 Übernachtungen in unserer schönen Stadt verbuchen. […] Zahl der Gewerbebetriebe (Stand: März 2026) 3.312",
+      "url": "https://www.neumarkt.de/media/13740/zahlenspiegel-2026_a.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Zahlenspiegel 2026/27",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Das Klärwerk lief 2022 mit einer Ist-Belastung von ca. 110.000 EW; das Einzugsgebiet umfasst ca. 47.600 Einwohner.",
+      "quote": "Derzeit wird die Kläranlage mit einer Ist-Belastung von ca. 110.000 EW betrieben. […] An das Klärwerk sind weitere Ortsteile angeschlossen, sodass das Einzugsgebiet ca. 47.600 Einwohner umfasst.",
+      "url": "https://uvp-verbund.de/documents-ige-ng/igc_by/956aec2f-1d17-429a-b813-a99e58845b45/UVP-Bericht.pdf",
+      "source": "UVP-Bericht Klärwerk Neumarkt i.d.OPf. (22.11.2022), UVP-Verbund Bayern",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Am Wertstoffhof Blomenhof (Berliner Ring 17) gibt es den Öli-Eimer für Speisefett und Speiseöl im Tausch.",
+      "quote": "Wertstoffhof Blomenhof Adresse: Berliner Ring 17, 92318 Neumarkt […] Jetzt in Neumarkt: Der Öli Eimer. Damit bekommen Sie Ihr Fett weg. Eimer mitnehmen (Pfand 2€) - daheim mit Speisefett / Speiseöl füllen - am Wertstoffhof kostenlos abgeben und Sie erhalten wieder einen frischen Eimer.",
+      "url": "https://www.landkreis-neumarkt.de/landkreis-neumarkt/landratsamt/abfallwirtschaft/entsorgungseinrichtungen/wertstoffhof-blomenhof/",
+      "source": "Landratsamt Neumarkt i.d.OPf., Abfallwirtschaft: Wertstoffhof Blomenhof (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "2026 wird die Biotonne im Landkreis flächendeckend eingeführt (14-tägig); erlaubt sind u. a. gekochte Speisereste, Käse, Wurst, Fleisch, Fisch, Knochen, Kaffeefilter und Kaffeesatz.",
+      "quote": "wird nun auch im Landkreis Neumarkt im Jahr 2026 die Biotonne flächendeckend eingeführt und 14-tägig geleert. […] Speisereste (Käse, Wurst, Fleisch, Fisch und Knochen) sowie gekochte Speisereste Kaffeefilter und Kaffeesatz",
+      "url": "https://www.landkreis-neumarkt.de/landkreis-neumarkt/landratsamt/abfallwirtschaft/biotonne-einfuehrung-ab-2026-wichtige-informationen/",
+      "source": "Landratsamt Neumarkt i.d.OPf., Abfallwirtschaft: Biotonne – Einführung 2026 (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Um 1850 entstanden die ersten Siedlungen außerhalb der Stadtmauer (Mühlstraße, Mariahilfstraße, Badstraße); nach 1945 wuchs die Stadt nach Westen und Norden und mit Woffenbach und Holzheim zusammen (ISEK 2012).",
+      "quote": "Um 1850 entstanden zuerst im Osten entlang der heutigen Mühlstraße, Mariahilfstraße und Badstraße erste Wohnsiedlungen außerhalb der Stadtmauer. […] nach dem Zweiten Weltkrieg wurde das Siedlungsgebiet nach Westen und Norden erweitert und wuchs mit den bis dahin eigenständigen Gemeinden Woffenbach und Holzheim zusammen.",
+      "url": "https://neumarkt.de/media/1753/integriertes_staedtebauliches_entwicklungskonzept.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Integriertes Städtebauliches Entwicklungskonzept (Juni 2012)",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Nach Starkregen am 01./02.06.2024 gab es im Stadtgebiet rund 41 Einsätze; nach den Unwettern am 27./28.06.2024 waren bis ca. 1:30 Uhr alle Einsatzstellen außer einigen in Sengenthal und Pölling abgearbeitet.",
+      "quote": "Unwettereinsätze am 27./28.06.2024 […] bis auf einige Einsatzstellen in Sengenthal und Pölling - bis circa 1:30 Uhr abgearbeitet werden […] Einsatzgeschehen in Folge starker Regenfälle am 01./02.06.2024 […] quantitative Schwerpunkte des Einsatzgeschehens waren das Stadtgebiet Neumarkt mit rund 41 Einsätzen",
+      "url": "https://kfv-neumarkt.feuerwehren.bayern/media/filer_public/e7/70/e770cb93-4d91-481d-8d86-1245eef715ac/kfv_newsletter_sommer24_hohe_auflosung.pdf",
+      "source": "Kreisfeuerwehrverband Neumarkt i.d.OPf.: Newsletter Sommer 2024",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Die Risikokulisse 2024 des LfU führt den Maierbach westlich von Pölling bis zur Mündung in die Schwarzach im LGS-Park und die Schwarzach ab der Maierbach-Mündung.",
+      "quote": "Risikokulisse 2024 im Landkreis Neumarkt i. d. OPf. […] Maierbach westlich von Pölling, Gemeinde Neumarkt i. d. OPf.. Mündung in die Schwarzach zur Rednitz im LGS-Park in Neumarkt i. d. Oberpfalz […] Schwarzach Einmündung des Maierbachs im LGS-Park in Neumarkt Landkreisgrenze westlich von Gnadenberg",
+      "url": "https://www.lfu.bayern.de/wasser/hw_risikomanagement_umsetzung/fortschreibung_risikokulisse/risikokulisse/doc/nm.pdf",
+      "source": "Bayerisches Landesamt für Umwelt: Risikokulisse 2024, Landkreis Neumarkt i. d. OPf. (Berichtstand 22.12.2024)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "2020 wurde ein Hochwasserrückhaltebecken am Reiterbach (Zulauf zum Maierbach, Pölling) mit bis zu 19.300 m³ bekannt gemacht, nach schadbringenden Hochwassern vor allem der 80er- und 90er-Jahre.",
+      "quote": "Errichtung eines Hochwasserrückhaltebeckens am Reiterbach, Zulaufbach zum Maierbach, Stadtteil Pölling […] nach einer Reihe von schadbringenden Hochwasserereignissen (vor allem in den 80er und 90er Jahren) schrittweise Hochwasserverbesserungsmaßnahmen in Form von Rückhaltebecken durchzuführen. […] Die Örtlichkeit erlaubt ein Rückhaltevolumen bis 19.300 m3.",
+      "url": "https://www.uvp-verbund.de/documents-ige-ng/igc_by/43F97422-8181-42B4-93F4-6963B2BF0E52/Bekanntmachung%20UVP-1.pdf",
+      "source": "Landratsamt Neumarkt i.d.OPf.: Bekanntmachung zum Hochwasserrückhaltebecken Reiterbach (22.01.2020)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Der Haushalt 2026 enthält beim Hochwasserschutz ein Starkregenfrühalarmsystem, Sturzflutrisikomanagement und die Planung Reiterbach.",
+      "quote": "Hochwasserschutz (Starkregenfrühalarmsystem, Sturzflutrisikomanagement, Planung Reiterbach)",
+      "url": "https://www.neumarkt.de/media/13587/stadt-neumarkt-haushalt-2026.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Haushaltsplan 2026",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Der Bauhof (Am Berliner Ring 1, 09181 2638-0) unterhält Straßen und Kanäle und leistet Bereitschaftsdienste; Bürozeiten Mo–Do 8.30–12 und 14–16 Uhr, Fr 8.30–12 Uhr.",
+      "quote": "Unterhalt und Wartung von Straßen, Geh- und Radwegen, Kanälen, Winterdienst […] Bereitschaftsdienste, Beflaggung der Stadt bei besonderen Anlässen […] Telefonzentrale 09181 2638-0 […] Am Berliner Ring 1 […] Montag - Donnerstag 8.30 Uhr - 12.00 Uhr 14.00 Uhr - 16.00 Uhr Freitag 8.30 Uhr - 12.00 Uhr",
+      "url": "https://www.neumarkt.de/rathaus-buergerservice/aemter-und-dienstleistungen/aemter-staedtische-einrichtungen/bauwesen/bauhof-stadt-neumarkt-idopf/",
+      "source": "Stadt Neumarkt i.d.OPf.: Bauhof (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Klärwerk: Telefon 09181 41434; Bürozeiten Mo–Do 7–16 Uhr, Fr 7–12 Uhr, Sa 7–11 Uhr.",
+      "quote": "09181 41434 […] Montag - Mittwoch 7.00 Uhr - 12.00 Uhr 12.30 Uhr - 16.15 Uhr Donnerstag 7.00 Uhr - 12.00 Uhr 12.30 Uhr - 16.00 Uhr Freitag 7.00 Uhr - 12.00 Uhr Samstag 7.00 Uhr - 11.00 Uhr",
+      "url": "https://www.neumarkt.de/rathaus-buergerservice/aemter-und-dienstleistungen/aemter-staedtische-einrichtungen/bauwesen/klaerwerk/",
+      "source": "Stadt Neumarkt i.d.OPf.: Klärwerk (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Feuergefährliche Stoffe wie Benzin oder Öl dürfen nicht eingeleitet werden; gelangen verbotene Stoffe in die Anlage, ist die Stadt sofort zu verständigen.",
+      "quote": "feuergefährliche oder zerknallfähige Stoffe wie Benzin oder Öl […] Wenn Stoffe im Sinn des Abs. 1 in eine Grundstücksentwässerungsanlage oder in die Entwässerungseinrichtung gelangen, ist die Stadt sofort zu verständigen.",
+      "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf",
+      "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 15 Abs. 2 Nr. 1 und Abs. 9",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Beim Starkregen am 1. September 2008 liefen reihenweise Keller voll; vor allem das Kanalsystem im östlichen Stadtgebiet hatte Schwachstellen, der Plan wurde 2009 überarbeitet (Bericht 2021).",
+      "quote": "am 1. September 2008 goss es in Neumarkt wie aus Kübeln und reihenweise liefen Keller voll […] Es zeigte sich, dass vor allem das Kanalsystem im östlichen Stadtgebiet Schwachstellen hatte. Der Plan wurde 2009 überarbeitet.",
+      "url": "https://www.nordbayern.de/oberpfalz/neumarkt/weshalb-laufen-keller-im-neuen-baugebiet-voll-1.11196610",
+      "source": "nordbayern.de, 07.07.2021",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Neumarkt in der Oberpfalz",
+      "seoTitle": "Abflussreinigung Neumarkt i. d. OPf. – Kalk & Küchenfett",
+      "metaDescription": "Abflussreinigung in Neumarkt in der Oberpfalz: Spüle oder Dusche läuft zäh ab? 24 h erreichbar. Mit Tipps zu Öli-Eimer, Biotonne und Kalk.",
+      "intro": [
+        "In einem Woffenbacher Einfamilienhaus steht morgens das Spülwasser im Becken, und im Bad gurgelt der Abfluss der Dusche. Meist sitzt die Ursache nur wenige Meter hinter dem Siphon: Fett aus der Küche, Haare, Seifenreste und Kalk aus hartem Wasser.",
+        "Unsere eigenen Monteure öffnen solche Abflüsse mit der Spirale oder einer Spülung und zeigen Ihnen, was im Rohr saß. Sie erreichen uns rund um die Uhr am Telefon und bekommen dort gleich eine erste Einschätzung."
+      ],
+      "localServiceInfo": [
+        "Wir arbeiten im ganzen Stadtgebiet mit allen Ortsteilen, in der Altstadt ebenso wie in Altenhof, Wolfstein oder Woffenbach. Ob Mietwohnung, Reihenhaus oder Praxis: Wir bringen Spirale, Spülgerät und Kamera mit und arbeiten sauber mit Abdeckung.",
+        "Sagen Sie uns am Telefon, welcher Abfluss betroffen ist, ob mehrere Becken gleichzeitig langsam ablaufen und ob Sie schon Reiniger eingefüllt haben. Mit diesen Angaben planen wir das passende Werkzeug ein."
+      ],
+      "sections": [
+        {
+          "heading": "Hartes Wasser, ältere Leitungen: was Abflüsse in Neumarkt zusetzt",
+          "blocks": [
+            {
+              "p": "Das Wasser der Stadtwerke Neumarkt ist hart. Die Analyse vom Mai 2026 nennt 19,8 °dH für das Quellwasser Fuchsberg, 14,8 °dH für den Hochbehälter Staufer Berg und 20,9 °dH für Frickenhofen; als hart gilt Wasser von 14 °dH an. Kalk setzt sich vor allem dort ab, wo warmes Wasser abfließt. An der rauen Schicht bleiben Haare und Fett leichter hängen."
+            },
+            {
+              "p": "Dazu kommt das Alter der Leitungen. Laut dem Stadtentwicklungskonzept von 2012 entstanden um 1850 die ersten Wohnsiedlungen außerhalb der Stadtmauer, entlang der heutigen Mühlstraße, Mariahilfstraße und Badstraße. Nach dem Zweiten Weltkrieg wuchs die Stadt nach Westen und Norden und mit Woffenbach und Holzheim zusammen. In Häusern aus diesen Jahrzehnten können noch die ursprünglichen Abflussrohre liegen."
+            },
+            {
+              "ul": [
+                "**Spüle:** Fett und Kalk bilden eine zähe Schicht, die wir mit der Spirale lösen oder ausspülen.",
+                "**Dusche und Wanne:** Haare verfangen sich im Kalk am Siphon und im ersten Rohrbogen.",
+                "**Waschmaschine:** Flusen und Kalk setzen den Ablauf langsam zu, bis das Wasser zurückdrückt."
+              ]
+            }
+          ],
+          "factIds": ["n10", "f33"]
+        },
+        {
+          "heading": "Öli-Eimer und Biotonne: wohin Fett und Essensreste in Neumarkt gehören",
+          "blocks": [
+            {
+              "p": "Bratfett und Frittieröl kühlen im Rohr ab, werden fest und halten Essensreste fest. Der Landkreis bietet dafür den Öli-Eimer an: Sie holen ihn am Wertstoffhof Blomenhof am Berliner Ring 17, füllen ihn zu Hause mit Speisefett oder Speiseöl und tauschen ihn dort gegen einen frischen Eimer."
+            },
+            {
+              "p": "Im Jahr 2026 führt der Landkreis Neumarkt außerdem flächendeckend die Biotonne ein, die alle 14 Tage geleert wird. Auch gekochte Speisereste, Käse, Wurst, Fleisch, Fisch und Knochen sowie Kaffeefilter und Kaffeesatz dürfen hinein. Was in der Tonne landet, kann nicht mehr im Siphon der Spüle hängen bleiben."
+            },
+            {
+              "p": "Läuft die Spüle trotzdem schon zäh ab, hilft heißes Wasser nur kurz. Rufen Sie uns an: Wir öffnen den Abfluss, spülen die Leitung bis zum Fallrohr durch und sagen Ihnen, ob noch weitere Stellen betroffen sind."
+            }
+          ],
+          "factIds": ["f31", "f32"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wo bekomme ich in Neumarkt einen Öli-Eimer?",
+          "a": "Am Wertstoffhof Blomenhof, Berliner Ring 17. Sie nehmen dort einen Eimer mit, füllen ihn zu Hause mit altem Speisefett oder Speiseöl und geben ihn voll wieder ab. Dafür bekommen Sie einen frischen Eimer, und das Fett landet nicht im Abfluss der Spüle.",
+          "factIds": ["f31"]
+        },
+        {
+          "q": "Gehört Kaffeesatz in Neumarkt in die Biotonne oder in die Spüle?",
+          "a": "In die Biotonne. Der Landkreis führt sie 2026 flächendeckend ein, und Kaffeefilter und Kaffeesatz stehen ausdrücklich auf der Liste. Im Abfluss verbindet sich Kaffeesatz mit Fett zu einem festen Belag, den man später nur noch mit Spirale oder Spülung herausbekommt.",
+          "factIds": ["f32"]
+        },
+        {
+          "q": "Haben Häuser in Woffenbach oder Holzheim eher alte Abflussrohre?",
+          "a": "Das hängt vom Baujahr Ihres Hauses ab. Laut Stadtentwicklungskonzept wuchsen beide Orte nach dem Zweiten Weltkrieg mit der Stadt zusammen. Werden bei Ihnen öfter mehrere Abflüsse gleichzeitig langsam, schauen wir mit der Kamera in die Leitung und zeigen Ihnen, in welchem Zustand sie ist.",
+          "factIds": ["f33"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Neumarkt in der Oberpfalz",
+      "seoTitle": "Kanalreinigung Neumarkt i. d. OPf. – Grundleitung frei",
+      "metaDescription": "Kanalreinigung in Neumarkt in der Oberpfalz: Grundleitung verstopft? 24 h erreichbar. Mit Kontrollschacht-Regel und Trennsystem in Pölling.",
+      "intro": [
+        "In einem Haus in Stauf läuft bei jedem Spülgang Wasser aus dem Bodenablauf im Keller, und oben gurgeln alle Toiletten. Dann sitzt die Verstopfung meist nicht in einem einzelnen Abfluss, sondern tiefer: in der Grundleitung unter dem Haus oder im Anschluss zur Straße.",
+        "Unsere eigenen Monteure reinigen diese Leitungen mit Hochdruck, lösen feste Ablagerungen und Wurzeln mit der Fräse und prüfen das Ergebnis mit der Kamera. Am Telefon sind wir Tag und Nacht für Sie da."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Grundleitungen und Hausanschlüsse im ganzen Stadtgebiet, auch in Stauf, Lippertshofen und Karhof. Bei Reihenhäusern und Wohnanlagen klären wir vorab, welche Leitung zu welchem Haus gehört, damit wir am richtigen Schacht ansetzen.",
+        "Hilfreich ist am Telefon: Wo steht das Wasser, im Keller, im Hof oder im Erdgeschoss? Gibt es einen Kontrollschacht auf dem Grundstück, und wissen Sie, ob Ihr Haus Schmutz- und Regenwasser getrennt ableitet?"
+      ],
+      "sections": [
+        {
+          "heading": "Warum die Neumarkter Satzung einen Kontrollschacht am Grundstücksende verlangt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Neumarkt schreibt vor, am Ende der Grundstücksentwässerungsanlage einen Kontrollschacht zu errichten. Die Satzung nennt ihn einen Übergabeschacht, der zur Kontrolle und Wartung der Anlage dient. Für eine Reinigung ist er ein guter Zugang: Von hier aus erreichen wir die Grundleitung zum Haus und das Stück zur Straße, ohne im Keller arbeiten zu müssen."
+            },
+            {
+              "p": "Fehlt der Schacht, legt die Satzung eine andere Grenze fest: Der Grundstücksanschluss endet dann an der Grenze des öffentlichen Straßengrundes. Bemerken Sie eine Störung oder einen Schaden am Anschluss, verlangt die Satzung, dass Sie dies der Stadt unverzüglich anzeigen. Unsere Kameraaufnahmen zeigen dabei, wo genau die Stelle liegt."
+            },
+            {
+              "p": "Hinter dem Schacht beginnt der Weg ins Klärwerk, in dem nahezu alle Schmutzwässer des Stadtgebiets zentral behandelt werden, bevor sie gereinigt in die Schwarzach fließen. Ihre Grundleitung ist das erste Stück dieses Weges. Wir spülen sie vom Kontrollschacht oder von einer Reinigungsöffnung im Keller aus frei und zeigen Ihnen mit der Kamera, dass das Wasser wieder ungehindert abläuft."
+            }
+          ],
+          "factIds": ["f1", "f3", "f4"]
+        },
+        {
+          "heading": "Wurzeln, Regenwasser, Ludwigskanal: worauf es bei Neumarkter Hausanschlüssen ankommt",
+          "blocks": [
+            {
+              "p": "Der Bauhof der Stadt überwacht nach eigenen Angaben rund 18.000 Stadtbäume, dazu kommen die Bäume in privaten Gärten. Wo ein Baum nahe an der Leitung steht, finden feine Wurzeln ihren Weg in undichte Muffen und wachsen im feuchten Rohr zu dichten Zöpfen. Spülen allein reicht dann selten: Wir schneiden die Wurzeln mit der Fräse heraus und zeigen Ihnen per Kamera, wo sie eingedrungen sind."
+            },
+            {
+              "p": "Ein zweiter Punkt ist das Entwässerungssystem. Pölling konnte laut einem Bericht von 2014 dank des Maierbachs auf ein Trennsystem umgestellt werden; in der Hasenheide und im Industriegebiet Stauf-Süd dient der Alte Ludwigskanal als Vorfluter. Wo getrennt wird, gilt nach der Satzung: Schmutzwasser nur in den Schmutzwasserkanal, Niederschlagswasser nur in den Regenwasserkanal."
+            },
+            {
+              "p": "Für die Reinigung heißt das: Wir klären vorab, welche Leitung zu welchem Kanal führt, und reinigen beide jeweils für sich. Stellt die Kamera dabei einen Fehlanschluss fest, sehen Sie ihn auf den Aufnahmen."
+            }
+          ],
+          "factIds": ["f6", "f7", "f2"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Ich finde in meinem Garten in Neumarkt keinen Kontrollschacht – wie wird die Leitung dann gereinigt?",
+          "a": "Ohne Schacht endet der Grundstücksanschluss nach der Neumarkter Satzung an der Grenze des öffentlichen Straßengrundes. Wir setzen dann an einer Reinigungsöffnung im Keller oder an einem Fallrohr an, reinigen die Leitung bis zur Straße und orten mit der Kamera, wo das Rohr unter dem Garten verläuft.",
+          "factIds": ["f1"]
+        },
+        {
+          "q": "Vor unserem Haus in Karhof steht ein großer Baum – kann der die Leitung zuwachsen lassen?",
+          "a": "Das kann passieren, wenn eine Muffe undicht ist. Die Wurzeln wachsen durch den Spalt und füllen das Rohr nach und nach. Wir schneiden sie mit der Fräse heraus und zeigen Ihnen per Kamera, an welcher Stelle sie eindringen. Danach entscheiden Sie, ob die Stelle abgedichtet werden soll.",
+          "factIds": []
+        },
+        {
+          "q": "Pölling hat getrennte Kanäle – worauf muss ich bei der Reinigung achten?",
+          "a": "Darauf, dass jede Leitung am richtigen Kanal bleibt. Laut Satzung darf in den Schmutzwasserkanal nur Schmutzwasser, in den Regenwasserkanal nur Niederschlagswasser. Wir reinigen beide Leitungen getrennt, und wenn die Kamera zeigt, dass eine Dachrinne am falschen Rohr hängt, sehen Sie das auf den Aufnahmen.",
+          "factIds": ["f7", "f2"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Neumarkt in der Oberpfalz",
+      "seoTitle": "Hochdruckspülung Neumarkt i. d. OPf. – Sand, Mörtel, Fett",
+      "metaDescription": "Hochdruckspülung in Neumarkt in der Oberpfalz: Sand oder Schlamm im Rohr? 24 h erreichbar. Was laut Stadt nicht in Rohr und Gully darf.",
+      "intro": [
+        "Nach einem Badumbau in Helena läuft das Wasser im Erdgeschoss plötzlich zäh ab, und in der Reinigungsöffnung im Keller liegt grauer Schlamm. Mörtelreste, Fliesenkleber und Sand setzen sich in der Leitung ab und werden mit der Zeit fest wie Stein.",
+        "Mit der Hochdruckspülung lösen unsere Monteure solche Ablagerungen auf der ganzen Rohrlänge und spülen sie aus. Bei harten Krusten setzen wir zusätzlich die Fräse ein, danach prüfen wir mit der Kamera. Anrufen können Sie zu jeder Tages- und Nachtzeit."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Leitungen in der ganzen Stadt mit allen Ortsteilen, auch in Helena, Voggenthal und Rödelberg. Mit langen Schläuchen erreichen wir auch Grundleitungen, die unter Hof und Einfahrt zum Kanal führen.",
+        "Erzählen Sie uns beim Anruf, ob kürzlich gebaut oder renoviert wurde, ob Regenwasser vom Hof in dieselbe Leitung läuft und wo sich Reinigungsöffnungen befinden. Dann wissen wir, welche Düse und welche Schlauchlänge wir mitbringen."
+      ],
+      "sections": [
+        {
+          "heading": "Zement, Mörtel, Sand: was laut Neumarkter Satzung nicht ins Rohr darf",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Neumarkt zählt genau auf, was nicht in die Kanalisation gehört. Dazu gehören feste Stoffe, auch zerkleinert, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement, Beton, Mörtel, Kunstharze und Küchenabfälle, außerdem Flüssigkeiten, die erhärten."
+            },
+            {
+              "p": "Gerade bei Renovierungen gelangen solche Stoffe schnell in den Abfluss: Ein Eimer mit Fliesenkleber wird im Waschbecken ausgespült, Mörtelwasser läuft über den Bodenablauf. Im Rohr bindet das Material ab und bildet Krusten, an denen sich weiterer Schmutz sammelt."
+            },
+            {
+              "p": "Im Neumarkter Klärwerk holen Rechen und Sandfang grobe Stoffe und Sand aus dem Abwasser, bevor es biologisch gereinigt wird. Bis dorthin muss das Material aber erst durch Ihre Hausleitung und den Straßenkanal. Wir spülen Ihre Leitung mit Hochdruck frei und fangen grobe Reste am Schacht ab, wo das möglich ist."
+            }
+          ],
+          "factIds": ["f8", "f10"]
+        },
+        {
+          "heading": "Hof, Gully, Tauwetter: woher der Sand in Neumarkter Leitungen kommt",
+          "blocks": [
+            {
+              "p": "Ein Großteil des Neumarkter Abwassernetzes arbeitet im Mischsystem, 2014 waren es noch 70 Prozent. Der Grund ist die Lage auf der europäischen Wasserscheide, wo es kaum Bäche gibt, die Regenwasser aufnehmen könnten. Im Mischsystem landet mit dem Regen auch alles, was auf Hof, Einfahrt und Dach liegt, in derselben Leitung wie das Schmutzwasser."
+            },
+            {
+              "p": "Die Straßenreinigungsverordnung der Stadt verbietet, Steine, Bauschutt oder Eis und Schnee in Abflussrinnen und Kanaleinlaufschächte zu schütten. Anlieger müssen Rinnen und Einlaufschächte bei Bedarf freimachen, vor allem bei Tauwetter. Was im Winter an Splitt liegen bleibt, spült der nächste Regen sonst in den Hofablauf."
+            },
+            {
+              "p": "Sand und Splitt sammeln sich in Hofabläufen, Bögen und flachen Abschnitten der Grundleitung. Die Hochdruckspülung trägt diese Schicht ab und spült sie zum nächsten Schacht. Anschließend zeigen wir Ihnen mit der Kamera, ob das Rohr wieder frei ist."
+            }
+          ],
+          "factIds": ["n7", "f9"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Der Gully vor unserer Einfahrt in Voggenthal ist voller Splitt – wer macht den frei?",
+          "a": "Die Straßenreinigungsverordnung der Stadt verpflichtet die Anlieger, Abflussrinnen und Kanaleinlaufschächte bei Bedarf freizumachen, besonders bei Tauwetter. Ist dagegen der Hofablauf auf Ihrem Grundstück oder die Leitung dahinter mit Splitt zugesetzt, spülen wir sie mit Hochdruck frei und prüfen danach mit der Kamera.",
+          "factIds": ["f9"]
+        },
+        {
+          "q": "Wir haben in Rödelberg nach dem Fliesenlegen Kleberreste ausgespült – kann das Rohr davon zugehen?",
+          "a": "Ja, Fliesenkleber und Mörtel binden im Rohr ab, und die Neumarkter Satzung verbietet ausdrücklich, sie einzuleiten. Läuft das Wasser seit dem Umbau langsamer, spülen wir die Leitung mit Hochdruck und lösen feste Krusten bei Bedarf mit der Fräse. So kommen die Reste heraus, bevor sie ganz aushärten.",
+          "factIds": ["f8"]
+        },
+        {
+          "q": "Warum sammelt sich in unserer Grundleitung in Neumarkt Sand, obwohl im Haus niemand Sand wegschüttet?",
+          "a": "In weiten Teilen Neumarkts fließen Regen- und Schmutzwasser durch dieselbe Leitung; 2014 arbeiteten noch 70 Prozent des Netzes so. Mit dem Regen gelangen Sand und Splitt von Hof und Einfahrt ins Rohr. Wir spülen die Ablagerungen mit Hochdruck heraus und prüfen mit der Kamera, ob alles frei ist.",
+          "factIds": ["n7"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Neumarkt in der Oberpfalz",
+      "seoTitle": "Kanalinspektion Neumarkt i. d. OPf. – Kamera & Abnahme",
+      "metaDescription": "Kanalinspektion in Neumarkt in der Oberpfalz: Leitung prüfen lassen? 24 h erreichbar. Mit Neubau-Abnahme und Nachprüfung nach Satzung.",
+      "intro": [
+        "Im Neubaugebiet am Stadtrand liegen die Abwasserrohre schon im Graben, und der Bagger soll morgen zuschütten. Vorher will die Stadt wissen, ob die Leitung dicht und richtig verlegt ist. Auch bei älteren Häusern in der Hasenheide oder in Holzheim stellt sich irgendwann die Frage, wie es im Rohr aussieht.",
+        "Unsere Monteure fahren die Leitung mit der Kamera ab, halten Risse, Versätze und Wurzeln im Bild fest und übergeben Ihnen Aufnahmen und Protokoll. Termine vereinbaren Sie telefonisch, unsere Leitung ist rund um die Uhr besetzt."
+      ],
+      "localServiceInfo": [
+        "Wir untersuchen Leitungen im ganzen Stadtgebiet, in der Hasenheide ebenso wie in Holzheim, Lähr oder der Altstadt. Die Kamera fährt vom Kontrollschacht oder von einer Reinigungsöffnung im Keller aus in die Leitung und zeichnet den ganzen Weg auf.",
+        "Sagen Sie uns am Telefon, wofür Sie die Untersuchung brauchen: Neubau, Kauf, Schadenverdacht oder eine Aufforderung der Stadt. Liegt ein Schreiben der Stadt vor, halten Sie es bereit, dann richten wir Aufnahmen und Protokoll danach aus."
+      ],
+      "sections": [
+        {
+          "heading": "Neubau in Neumarkt: Prüfung, bevor die Leitung unter der Erde verschwindet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung verlangt, dass Eigentümer ihre Anlage vor dem Verdecken der Leitungen auf satzungsgemäße Errichtung und vor der Inbetriebnahme auf Mängelfreiheit prüfen lassen. Prüfen muss ein fachlich geeigneter Unternehmer, der nicht selbst am Bau beteiligt war. Sind die Leitungen schon verdeckt, kann die Stadt anordnen, sie freizulegen. Laut einem Zeitungsbericht von 2014 verlangt die Stadt bei jedem Neubau eine Dichtigkeitsprüfung."
+            },
+            {
+              "p": "Was fachliche Eignung heißt, steht ebenfalls in der Satzung: unter anderem eine qualifizierte technische Leitung, sachkundiges Personal, die nötigen Geräte, Kenntnis der Normen und eine interne Qualitätssicherung. Die Stadt kann den Nachweis der Eignung verlangen."
+            },
+            {
+              "p": "Welche Bescheinigung die Stadt für Ihr Vorhaben erwartet, klären Sie bitte vorab mit ihr. Wir untersuchen die Leitung mit der Kamera und dokumentieren ihren Zustand; ob unsere Aufnahmen als Nachweis anerkannt werden, entscheidet die Stadt."
+            }
+          ],
+          "factIds": ["f11", "f12", "f13", "f14"]
+        },
+        {
+          "heading": "Mängel gefunden, Brunnen an der Miss: was nach der Kamerafahrt in Neumarkt gilt",
+          "blocks": [
+            {
+              "p": "Findet die Prüfung Mängel, muss der Eigentümer sie laut Satzung unverzüglich beseitigen lassen. Bei erheblichen Mängeln ist binnen zwei Monaten nach der Bestätigung eine Nachprüfung fällig; die Frist kann auf Antrag verlängert werden. Für Anlagen in Wasserschutzgebieten gelten zusätzlich die Festlegungen der jeweiligen Schutzgebietsverordnung."
+            },
+            {
+              "p": "Ein solches Gebiet liegt rund um die Brunnen an der Miss. Die Stadtwerke gewinnen dort Wasser aus vier Brunnenfeldern mit zwölf Brunnen, und das Schutzgebiet reicht über die Stadt hinaus nach Deining und Sengenthal. Ob Ihr Grundstück dazugehört, erfahren Sie bei der Stadt."
+            },
+            {
+              "p": "Die Stadt geht mit ihrem eigenen Netz ähnlich vor: Seit 2006 untersucht sie die Kanäle mit Kameras, und im Haushalt 2026 stehen Kanalnetzerneuerung und Inlinersanierungen. Wir fahren Ihre Leitung bis zum Anschluss ab, markieren Schäden mit Meterangabe und erklären Ihnen, welche Reparatur dafür in Frage kommt."
+            }
+          ],
+          "factIds": ["f15", "f16", "n6", "f17"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir bauen in den Kapellenäckern – wann muss die Hausleitung geprüft werden?",
+          "a": "Bevor der Graben zugeschüttet wird und noch einmal vor der Inbetriebnahme. So steht es in der Neumarkter Satzung, und prüfen darf nur ein Unternehmen, das nicht selbst verlegt hat. Planen Sie die Kamerafahrt deshalb in Ihren Bauzeitenplan ein und fragen Sie bei der Stadt, welche Bescheinigung erwartet wird.",
+          "factIds": ["f11", "f17"]
+        },
+        {
+          "q": "Unser Haus liegt im Wasserschutzgebiet der Miss-Brunnen – gilt für uns eine andere Prüfung?",
+          "a": "Möglicherweise. Die Neumarkter Satzung sagt ausdrücklich, dass die Festlegungen der jeweiligen Schutzgebietsverordnung unberührt bleiben. Dort können eigene Fristen oder Anforderungen stehen. Fragen Sie bei der Stadt nach, was für Ihr Grundstück gilt; wir untersuchen die Leitung mit der Kamera und dokumentieren ihren Zustand.",
+          "factIds": ["f16", "f15"]
+        },
+        {
+          "q": "Die Kamera hat in unserer Neumarkter Leitung einen größeren Schaden gefunden – wie viel Zeit bleibt?",
+          "a": "Mängel sollen laut Satzung unverzüglich beseitigt werden. Bei erheblichen Mängeln ist binnen zwei Monaten nach der Bestätigung eine Nachprüfung fällig, auf Antrag lässt sich die Frist verlängern. Wir besprechen mit Ihnen anhand der Aufnahmen, welche Reparatur passt, und prüfen danach erneut mit der Kamera.",
+          "factIds": ["f15"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Neumarkt in der Oberpfalz",
+      "seoTitle": "Rohrsanierung Neumarkt i. d. OPf. – Kanalsanierung am Haus",
+      "metaDescription": "Rohrsanierung in Neumarkt in der Oberpfalz: Abwasserrohr undicht? 24 h erreichbar. Mit Zustimmung der Stadt und Regeln für den Altstadtboden.",
+      "intro": [
+        "In einem Haus in der Neumarkter Altstadt zeigt die Kamera einen Riss im Abwasserrohr unter dem Kellerboden, durch den Erde ins Rohr rieselt. Spülen hilft dann nicht mehr, das Rohr selbst muss instand gesetzt werden.",
+        "Unsere Monteure sanieren solche Leitungen mit einem Schlauchliner, setzen kurze Reparaturstücke oder verlegen ein neues Rohr. Anhand der Aufnahmen erklären wir Ihnen vorher, welcher Weg zu Ihrem Rohr passt. Unser Telefon ist 24 Stunden am Tag besetzt."
+      ],
+      "localServiceInfo": [
+        "Wir sanieren Abwasserleitungen in der ganzen Stadt, in der Altstadt ebenso wie in Fuchsberg oder Labersricht. Wo der Boden geschützt ist oder ein Graben schwierig wäre, kommt oft der Schlauchliner in Frage, weil er ohne neuen Graben auskommt.",
+        "Bitte nennen Sie uns am Telefon das Baujahr des Hauses, ob schon Kameraaufnahmen vorliegen und ob die Leitung unter dem Haus, im Hof oder unter der Einfahrt liegt. Pläne der Entwässerungsanlage helfen uns bei der Planung."
+      ],
+      "sections": [
+        {
+          "heading": "Graben im Neumarkter Stadtkern: was im Bodendenkmal für Abwasserleitungen gilt",
+          "blocks": [
+            {
+              "p": "Der historische Stadtkern von Neumarkt ist als Bodendenkmal eingetragen. Die bayerische Denkmalliste führt dort archäologische Befunde des Mittelalters und der frühen Neuzeit. Im April 1945 lagen in diesem Stadtkern 92 Prozent der Bausubstanz in Trümmern; der Boden darunter mit seinen Befunden steht trotzdem unter Schutz."
+            },
+            {
+              "p": "Wer Erdarbeiten plant, obwohl dort Bodendenkmäler zu vermuten sind, braucht nach dem Bayerischen Denkmalschutzgesetz eine Erlaubnis. Erlaubnisfrei sind unter anderem Abwasserleitungen und Hausanschlüsse, die vollständig in bestehenden Leitungsgräben liegen."
+            },
+            {
+              "p": "Für die Sanierung heißt das: Ein Schlauchliner kommt ohne neuen Graben aus, weil er im vorhandenen Rohr aushärtet. Auch ein neues Rohr, das vollständig im alten Leitungsgraben liegt, ist nach dem Gesetz erlaubnisfrei. Soll die Leitung einen neuen Weg nehmen, fragen Sie vorher bei der Unteren Denkmalschutzbehörde nach. Mit der Kamera zeigen wir Ihnen, welcher Weg möglich ist."
+            }
+          ],
+          "factIds": ["f18", "f19", "n2"]
+        },
+        {
+          "heading": "Zustimmung vor dem ersten Spatenstich: was die Stadt Neumarkt bei Rohrerneuerungen verlangt",
+          "blocks": [
+            {
+              "p": "Wer die Grundstücksentwässerungsanlage herstellt oder ändert, reicht nach der Entwässerungssatzung vorher Unterlagen in doppelter Fertigung bei der Stadt ein. Mit der Arbeit darf erst begonnen werden, wenn die Stadt zugestimmt hat. Zu den Unterlagen gehören unter anderem:"
+            },
+            {
+              "ul": [
+                "**Lageplan** des Grundstücks im Maßstab 1 : 1 000",
+                "**Grundriss- und Flächenpläne** im Maßstab 1 : 100",
+                "**Längsschnitte** der Leitungen, aus denen auch die höchste Grundwasseroberfläche hervorgeht"
+              ]
+            },
+            {
+              "p": "Der Beginn der Arbeiten ist spätestens drei Tage vorher schriftlich anzuzeigen, zusammen mit dem ausführenden Unternehmen. Muss wegen Gefahr sofort gearbeitet werden, genügt die schriftliche Anzeige binnen 24 Stunden. Arbeiten an der Anlage dürfen nur fachlich geeignete Unternehmer ausführen."
+            },
+            {
+              "p": "Laut einem Bericht von 2014 saniert die Stadt ihr eigenes Netz ähnlich: Mit Kunstharz getränkte Glasfaserschläuche werden in die Kanäle eingezogen und mit UV-Licht ausgehärtet, so entsteht ein Rohr im Rohr. Für Ihre Unterlagen liefern wir Aufnahmen und Maße aus der Kamerafahrt."
+            }
+          ],
+          "factIds": ["f20", "f21", "f14", "f22"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Reicht in Neumarkt ein Anruf bei der Stadt, bevor wir das alte Abwasserrohr tauschen?",
+          "a": "Nein. Die Neumarkter Satzung verlangt Unterlagen in doppelter Fertigung und die Zustimmung der Stadt, bevor die Arbeit beginnt. Den Beginn zeigen Sie spätestens drei Tage vorher schriftlich an und nennen dabei das ausführende Unternehmen. Bei Gefahr im Verzug reicht die schriftliche Anzeige binnen 24 Stunden.",
+          "factIds": ["f20", "f21"]
+        },
+        {
+          "q": "Unser Haus in der Altstadt wurde nach 1945 neu gebaut – dürfen wir für eine neue Leitung einfach graben?",
+          "a": "Nicht ohne Weiteres. Der Stadtkern ist als Bodendenkmal eingetragen, und Erdarbeiten dort brauchen grundsätzlich eine Erlaubnis. Liegt die neue Leitung vollständig im bestehenden Graben, ist sie nach dem Denkmalschutzgesetz erlaubnisfrei. Oft ist ein Schlauchliner der einfachere Weg, weil dafür gar nicht gegraben werden muss.",
+          "factIds": ["f18", "f19"]
+        },
+        {
+          "q": "Darf in Neumarkt jeder Handwerker ein Abwasserrohr erneuern?",
+          "a": "Die Satzung der Stadt erlaubt Arbeiten an der Grundstücksentwässerungsanlage nur fachlich geeigneten Unternehmen, und die Stadt kann den Nachweis verlangen. Unser Betrieb ist in der Handwerksrolle eingetragen, und die Arbeit machen unsere eigenen Monteure. Wir erklären Ihnen vorher, wie wir sanieren, und dokumentieren das Ergebnis mit der Kamera.",
+          "factIds": ["f14"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Neumarkt in der Oberpfalz",
+      "seoTitle": "WC-Verstopfung Neumarkt i. d. OPf. – Tücher & Hebeanlage",
+      "metaDescription": "WC-Verstopfung in Neumarkt in der Oberpfalz: Toilette läuft über? 24 h erreichbar. Was der Landkreis zu Tüchern und Tabletten rät.",
+      "intro": [
+        "In einer Wohnung in Ischhofen steigt nach dem Spülen das Wasser in der Toilettenschüssel bis knapp unter den Rand und sinkt nur langsam wieder. Häufig stecken Feuchttücher, Wattepads oder Hygieneartikel im Abflussbogen oder kurz dahinter.",
+        "Unsere Monteure öffnen die Verstopfung mit der Spirale, wenn möglich ohne das WC abzubauen, und spülen bei Bedarf die Leitung bis zum Fallrohr. Sie erreichen uns Tag und Nacht am Telefon."
+      ],
+      "localServiceInfo": [
+        "Wir kommen in jede Wohnung und jedes Haus im Stadtgebiet, auch nach Lampertshofen, Ischhofen und Frickenhofen. Bei Toiletten im Keller mit Hebeanlage bringen wir das passende Werkzeug für Zulauf und Druckleitung mit.",
+        "Sagen Sie uns am Telefon, ob nur eine Toilette betroffen ist oder auch Dusche und Waschbecken langsam ablaufen, in welchem Stockwerk das WC liegt und ob schon Wasser übergelaufen ist."
+      ],
+      "sections": [
+        {
+          "heading": "Tücher, Wattestäbchen, Tabletten: was der Landkreis Neumarkt in den Restmüll schickt",
+          "blocks": [
+            {
+              "p": "Das Abfall-ABC des Landkreises Neumarkt ist eindeutig: Hygieneartikel wie Tampons und Binden, Hygienepapier und -tücher, Watte, Wattestäbchen und Windeln gehören in die Restmülltonne. In der Toilette lösen sich diese Dinge nicht auf, sie verhaken sich im Bogen und sammeln weiteres Papier."
+            },
+            {
+              "p": "Auch alte Medikamente gehören nie in Toilette oder Waschbecken. Der Landkreis rät, Tabletten, Salben, Tropfen und Säfte geschützt unten in die Restmülltonne zu geben; viele Apotheken nehmen sie freiwillig zurück. Die Entwässerungssatzung der Stadt verbietet zudem ausdrücklich, Medikamente, infektiöse Stoffe, Faserstoffe oder Küchenabfälle einzuleiten."
+            },
+            {
+              "p": "Im Klärwerk bleiben solche Reste zuerst am Rechen hängen, der grobe Stoffe zurückhält. Doch vorher müssen sie durch Ihre Leitung, und dort stecken sie oft schon im ersten Bogen fest. Wir holen die Verstopfung heraus und sagen Ihnen, was wir gefunden haben."
+            }
+          ],
+          "factIds": ["f24", "f23", "f8", "f10"]
+        },
+        {
+          "heading": "Toilette im Keller: was die Neumarkter Satzung zu Hebeanlagen regelt",
+          "blocks": [
+            {
+              "p": "Ein WC im Keller liegt oft so tief, dass das Abwasser kein ausreichendes Gefälle zum Kanal hat. Dann kann die Stadt nach ihrer Entwässerungssatzung vom Eigentümer den Einbau und Betrieb einer Hebeanlage verlangen. Die Anlage zählt danach zur Grundstücksentwässerungsanlage, also zum Teil des Eigentümers."
+            },
+            {
+              "p": "Typische Zeichen für eine Störung am WC mit Hebeanlage sind:"
+            },
+            {
+              "ul": [
+                "**Wasser steht in der Schüssel,** obwohl die Pumpe läuft.",
+                "**Die Anlage schaltet häufig** ein und aus oder brummt, ohne abzupumpen.",
+                "**Es riecht nach Abwasser** im Kellerraum, oder der Alarm meldet sich."
+              ]
+            },
+            {
+              "p": "Oft sitzt die Ursache im Zulauf oder in der Druckleitung: Tücher und Hygieneartikel setzen die Leitung zu. Wir reinigen Zulauf und Leitungen und zeigen Ihnen, was sie blockiert hat. Soll im Keller ein WC neu entstehen, braucht die Änderung der Anlage nach der Satzung vorher die Zustimmung der Stadt."
+            }
+          ],
+          "factIds": ["f25", "f20"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Im Gäste-WC unserer Doppelhaushälfte in Altenhof steigt das Wasser, wenn oben jemand duscht – woran liegt das?",
+          "a": "Dann ist meist nicht die Toilette selbst verstopft, sondern die gemeinsame Leitung dahinter. Das Wasser aus der Dusche findet keinen Weg und drückt an der tiefsten Stelle hoch, also im WC im Erdgeschoss. Wir öffnen die Leitung mit Spirale oder Spülung und prüfen mit der Kamera, wo das Hindernis saß.",
+          "factIds": []
+        },
+        {
+          "q": "Wir wollen in Frickenhofen ein WC im Keller einbauen – brauchen wir eine Hebeanlage?",
+          "a": "Das hängt vom Gefälle zum Kanal ab. Reicht es nicht, kann die Stadt Neumarkt nach ihrer Satzung den Einbau einer Hebeanlage verlangen. Weil Sie damit die Entwässerungsanlage ändern, reichen Sie vorher Pläne ein und warten die Zustimmung der Stadt ab. Wir prüfen mit der Kamera, wie die vorhandene Leitung liegt.",
+          "factIds": ["f25", "f20"]
+        },
+        {
+          "q": "Auf unseren Feuchttüchern steht „spülbar“ – dürfen die in Neumarkt ins WC?",
+          "a": "Der Landkreis Neumarkt führt Hygienepapier und -tücher in seinem Abfall-ABC unter Restmüll. In der Leitung zerfallen Feuchttücher viel langsamer als Toilettenpapier und verhaken sich gern in Bögen und Pumpen. Werfen Sie sie in den Restmüll; steckt schon eine Ladung im Rohr, holen wir sie heraus.",
+          "factIds": ["f24"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Neumarkt in der Oberpfalz",
+      "seoTitle": "Rohrwartung Neumarkt i. d. OPf. – Gastronomie & Gewerbe",
+      "metaDescription": "Rohrwartung in Neumarkt in der Oberpfalz: Küche oder Betrieb verstopft immer wieder? 24 h erreichbar. Was die Satzung Gaststätten vorschreibt.",
+      "intro": [
+        "In einer Gaststätte in der Neumarkter Altstadt läuft nach dem Mittagsgeschäft das Spülbecken der Küche nur noch schleppend ab, und im Hof riecht es aus dem Schacht. Fett, Stärke und Speisereste setzen Leitungen in Küchen viel schneller zu als in Wohnungen.",
+        "Mit der Rohrwartung reinigen unsere Monteure die Leitungen in festen Abständen, bevor es zur Verstopfung kommt. Den Takt legen wir gemeinsam mit Ihnen fest, nach Betrieb, Leitungsführung und dem, was die Kamera zeigt. Zwischen den Terminen sind wir bei einer Störung rund um die Uhr erreichbar."
+      ],
+      "localServiceInfo": [
+        "Wir betreuen Gaststätten, Hotels, Praxen, Betriebe und Hausverwaltungen im ganzen Stadtgebiet, von der Altstadt über den Technologiepark bis nach Stauf und Woffenbach. Die Termine legen wir so, dass Küche und Betrieb möglichst wenig gestört werden, auch früh am Morgen oder nach Feierabend.",
+        "Für ein erstes Gespräch hilft uns: Art und Größe des Betriebs, wie viele Spülen, Geschirrspüler und Bodenabläufe angeschlossen sind, ob ein Fettabscheider vorhanden ist und wann die Leitungen zuletzt verstopft waren."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider nach § 16: was die Neumarkter Satzung Gaststätten vorschreibt",
+          "blocks": [
+            {
+              "p": "Kann mit dem Abwasser Fett abgeschwemmt werden, verlangt die Entwässerungssatzung der Stadt Neumarkt einen Fettabscheider in der Grundstücksentwässerungsanlage. Der Abscheider ist regelmäßig zu warten, und die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen."
+            },
+            {
+              "p": "Die Satzung verbietet außerdem Abwasser aus Gewerbebetrieben, das wärmer als 35 °C ist oder aufschwimmende Öle und Fette enthält. Heißes Spülwasser löst Fett zwar kurz, weiter hinten im kühleren Rohr setzt es sich aber wieder ab. In einer Großküche passiert das jeden Tag aufs Neue."
+            },
+            {
+              "p": "Speisereste aus der Gastronomie dürfen nicht in die Biotonne des Landkreises, sie gehen an zugelassene Fachbetriebe der Speiserestentsorgung. Den Fettabscheider leert ebenfalls ein Entsorgungsbetrieb. Wir reinigen die Leitungen vor und hinter dem Abscheider, damit Fett und Stärke gar nicht erst festsitzen, und halten jeden Termin schriftlich fest."
+            }
+          ],
+          "factIds": ["f26", "f27", "f28"]
+        },
+        {
+          "heading": "110.000 Einwohnerwerte im Neumarkter Klärwerk: was Betriebe für ihre Leitungen wissen sollten",
+          "blocks": [
+            {
+              "p": "Das Neumarkter Klärwerk lief laut einem Bericht von 2022 mit einer Belastung von etwa 110.000 Einwohnerwerten, obwohl in seinem Einzugsgebiet rund 47.600 Menschen leben. Ein Teil des Unterschieds geht auf Betriebe zurück, deren Abwasser stärker belastet ist als das aus Haushalten. Die Stadt zählte im März 2026 insgesamt 3.312 Gewerbebetriebe und verbuchte 2025 knapp 120.000 Übernachtungen."
+            },
+            {
+              "p": "Dazu kommt das harte Wasser: Die Stadtwerke maßen im Mai 2026 Werte zwischen 14,8 und 20,9 °dH. In Spülmaschinen, Kombidämpfern und Warmwasserleitungen verbindet sich Kalk mit Fett zu einer festen Schicht. Regelmäßige Wartung hält diese Schicht dünn. Wir bieten sie an für:"
+            },
+            {
+              "ul": [
+                "**Gaststätten, Cafés und Hotels:** Küchenleitungen, Bodenabläufe und die Strecke bis zum Fettabscheider",
+                "**Hausverwaltungen:** Fall- und Grundleitungen in Wohnanlagen, mit Protokoll für jede Liegenschaft",
+                "**Praxen, Werkstätten und Büros:** Leitungen mit besonderer Belastung, etwa durch Gips, Schleifstaub oder viele Nutzer"
+              ]
+            }
+          ],
+          "factIds": ["f30", "n10", "f29"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir führen ein Café in der Neumarkter Altstadt – brauchen wir einen Fettabscheider?",
+          "a": "Wenn mit Ihrem Abwasser Fette abgeschwemmt werden können, verlangt die Satzung der Stadt einen Fettabscheider. Was genau für Ihren Betrieb gilt, klären Sie mit der Stadt. Speisereste geben Sie an einen zugelassenen Fachbetrieb, nicht in die Biotonne. Wir halten die Leitungen vor und hinter dem Abscheider in regelmäßigen Abständen frei.",
+          "factIds": ["f26", "f28"]
+        },
+        {
+          "q": "Unsere Hausverwaltung betreut mehrere Häuser in Woffenbach – wie oft sollten die Leitungen dort gereinigt werden?",
+          "a": "Das hängt von Alter, Leitungsführung und Nutzung ab. Bei hartem Wasser wie dem der Stadtwerke Neumarkt setzen sich Fall- und Grundleitungen über die Jahre zu. Wir sehen uns die Leitungen zuerst mit der Kamera an, schlagen einen Takt vor und erstellen nach jedem Termin ein Protokoll pro Haus.",
+          "factIds": ["n10"]
+        },
+        {
+          "q": "Darf das heiße Spülwasser aus unserer Restaurantküche in Neumarkt direkt in den Kanal?",
+          "a": "Die Neumarkter Satzung verbietet Abwasser aus Gewerbebetrieben, das wärmer als 35 °C ist. Heißes Wasser verflüssigt Fett außerdem nur kurz; im kühleren Teil der Leitung setzt es sich wieder ab. Wir sehen uns mit der Kamera an, wo das in Ihren Leitungen passiert, und reinigen diese Stellen regelmäßig.",
+          "factIds": ["f27"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Neumarkt in der Oberpfalz",
+      "seoTitle": "Rohrreinigung Notdienst Neumarkt i. d. OPf. – Tag & Nacht",
+      "metaDescription": "Rohrreinigung Notdienst in Neumarkt in der Oberpfalz: Wasser im Keller? 24 h erreichbar. Mit Nummern von Bauhof und Klärwerk.",
+      "intro": [
+        "Nach einem Wolkenbruch in Pölling drückt Wasser aus dem Bodenablauf in den Keller, oder spät am Abend läuft im Reihenhaus in Höhenberg die Toilette über. In solchen Momenten zählt, dass jemand ans Telefon geht und weiß, was jetzt zu tun ist.",
+        "Bei uns meldet sich rund um die Uhr ein Fachmann, kein Anrufbeantworter. Er sagt Ihnen, was Sie bis zur Ankunft selbst tun können, und schickt einen unserer eigenen Monteure mit Spirale, Spülgerät und Kamera."
+      ],
+      "localServiceInfo": [
+        "Der Notdienst gilt für die ganze Stadt mit allen Ortsteilen, von Pölling und Höhenberg bis Wolfstein und Helena. Nachts und am Wochenende arbeiten wir wie tagsüber: Wir öffnen die Verstopfung, spülen die Leitung frei und zeigen Ihnen, was die Ursache war.",
+        "Am Telefon brauchen wir: Wo steht das Wasser, steigt es noch, sind Strom oder Heizung in der Nähe, und ist nur Ihr Haus betroffen oder auch die Nachbarn? Steht die ganze Straße unter Wasser, liegt das Problem oft im öffentlichen Kanal."
+      ],
+      "sections": [
+        {
+          "heading": "Juni 2024, Maierbach, Reiterbach: Starkregen in Neumarkt und was die Stadt dagegen baut",
+          "blocks": [
+            {
+              "p": "Wie schnell Starkregen in Neumarkt zum Notfall wird, zeigte der Juni 2024. Nach den starken Regenfällen am 1. und 2. Juni zählte der Kreisfeuerwehrverband allein im Stadtgebiet rund 41 Einsätze. Nach den Unwettern am 27. und 28. Juni waren gegen halb zwei in der Nacht alle Einsatzstellen abgearbeitet, bis auf einige in Sengenthal und Pölling."
+            },
+            {
+              "p": "Pölling liegt am Maierbach, den das Landesamt für Umwelt in seiner Risikokulisse 2024 führt: vom Westen Pöllings bis zur Mündung in die Schwarzach im LGS-Park. Auch die Schwarzach selbst steht von dieser Mündung an auf der Liste."
+            },
+            {
+              "p": "2020 machte das Landratsamt das Vorhaben eines Hochwasserrückhaltebeckens am Reiterbach bekannt, einem Zulauf zum Maierbach im Stadtteil Pölling, mit bis zu 19.300 Kubikmetern Rückhaltevolumen. Anlass war eine Reihe schadbringender Hochwasser, vor allem in den 80er- und 90er-Jahren. Drückt bei Ihnen trotzdem Wasser aus Bodenabläufen, rufen Sie uns an: Wir spülen die Leitung frei und prüfen mit der Kamera, ob das Rohr Schaden genommen hat."
+            }
+          ],
+          "factIds": ["f34", "f35", "f36"]
+        },
+        {
+          "heading": "Bauhof, Klärwerk, Satzung: wen Sie in Neumarkt bei einem Kanalproblem informieren",
+          "blocks": [
+            {
+              "p": "Nicht jede Störung liegt im eigenen Haus. Straßen und Kanäle unterhält der Bauhof der Stadt am Berliner Ring 1, Telefonzentrale 09181 2638-0, montags bis donnerstags von 8.30 bis 12 Uhr und von 14 bis 16 Uhr, freitags von 8.30 bis 12 Uhr. Das Klärwerk erreichen Sie unter 09181 41434, montags bis freitags von 7 Uhr an und samstags von 7 bis 11 Uhr."
+            },
+            {
+              "p": "Unter seinen Aufgaben nennt der Bauhof auch Bereitschaftsdienste. Steht Wasser in Wohnräumen oder in der Nähe von Strom, wählen Sie sofort 112."
+            },
+            {
+              "p": "Eigentümer müssen der Stadt nach der Entwässerungssatzung jede Störung und jeden Schaden am Hausanschluss unverzüglich melden. Gelangen Benzin, Öl oder andere feuergefährliche Stoffe in die Leitung, ist die Stadt sofort zu verständigen. Unsere Kamerabilder zeigen dabei, wo die Störung liegt."
+            }
+          ],
+          "factIds": ["f38", "f39", "f3", "f40"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Im Juni 2024 stand bei uns in Pölling Wasser im Keller – lag das an unserer Leitung?",
+          "a": "Nicht unbedingt. Nach den Unwettern Ende Juni 2024 waren einige Einsatzstellen in Pölling um halb zwei in der Nacht noch nicht abgearbeitet. Ist der Kanal in der Straße voll, drückt Wasser auch durch intakte Leitungen zurück. Ob Ihre Leitung zusätzlich verstopft oder beschädigt ist, zeigt eine Kamerafahrt, die wir für Sie übernehmen.",
+          "factIds": ["f34"]
+        },
+        {
+          "q": "Was hat die Stadt im Osten Neumarkts gegen volle Kanäle bei Wolkenbrüchen getan?",
+          "a": "Nach dem Starkregen vom 1. September 2008, als reihenweise Keller vollliefen, zeigten sich vor allem im östlichen Stadtgebiet Schwachstellen im Kanalsystem. Die Stadt hat ihren Plan dafür 2009 überarbeitet; im Haushalt 2026 steht ein Stauraumkanal in der Wolfsteinstraße. Läuft bis dahin Wasser in Ihren Keller, helfen wir Ihnen rund um die Uhr.",
+          "factIds": ["f41", "f17"]
+        },
+        {
+          "q": "Gibt es in Neumarkt eine Warnung, bevor Starkregen kommt?",
+          "a": "Die Stadt führt im Haushalt 2026 beim Hochwasserschutz ein Starkregenfrühalarmsystem und ein Sturzflutrisikomanagement auf. Wann und wie gewarnt wird, gibt die Stadt bekannt. Bis dahin hilft es, Bodenabläufe frei zu halten und bei Gewitterwarnungen Kellerfenster zu schließen. Läuft trotzdem Wasser zurück, erreichen Sie uns jederzeit.",
+          "factIds": ["f37"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Angaben aus nordbayern.de 2014 (Trennsystem Pölling, Vorfluter Hasenheide/Stauf-Süd, Dichtigkeitsprüfung bei jedem Neubau, Liner-Sanierung ab Hasenheide) beim Tiefbau der Stadt bestätigen lassen.",
+    "Keine Nacht- oder Bereitschaftsnummer der Stadt für den Straßenkanal gefunden; der Bauhof nennt Bereitschaftsdienste ohne Nummer. Die Seite verweist bei Gefahr auf 112.",
+    "Text der Schutzgebietsverordnung Miss nicht eingesehen: Prüffristen dort unbekannt, ebenso welche Straßen im Gebiet liegen.",
+    "Ob der Betrieb die Qualifikation für amtliche Dichtheitsnachweise hat, ist offen; die Kanalinspektion-Seite verspricht keine Bescheinigung.",
+    "ISEK (Siedlungsentwicklung Woffenbach/Holzheim) stammt von 2012.",
+    "Baustand des Rückhaltebeckens Reiterbach unklar (Bekanntmachung 2020, Haushalt 2026 nennt „Planung Reiterbach“).",
+    "110.000 EW stammen aus dem UVP-Bericht 2022; dass ein Teil des Unterschieds zu 47.600 Einwohnern auf Betriebe zurückgeht, ist unsere Erläuterung.",
+    "Entwässerungssatzung i. d. F. vom 23.03.2018 ist laut Ortsrecht-Seite weiter gültig (geprüft 07.12.2026).",
+    "Klärwerk-Zeiten sind die von der Stadt genannten Bürozeiten.",
+    "nordbayern.de-Artikel (2014, 2021) sind hinter einer Bezahlschranke; nur der frei lesbare Anfang ist geprüft. Nicht prüfbare Angaben (Beginn der Inliner-Arbeiten in der Hasenheide; Stauraumkanäle Föhrenweg, Lohgraben, Brunnenstraße) wurden am 07.12.2026 entfernt."
+  ]
+}

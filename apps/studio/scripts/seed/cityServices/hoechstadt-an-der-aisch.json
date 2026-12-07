@@ -1,0 +1,872 @@
+{
+  "citySlug": "hoechstadt-an-der-aisch",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Nach der Entwässerungssatzung der Stadt Höchstadt gehören zu den Kanälen Mischwasser-, Schmutzwasser- und Regenwasserkanäle samt Sonderbauwerken wie Schächten, Regenbecken, Pumpwerken und Regenüberläufen.",
+      "quote": "Kanäle sind Mischwasserkanäle, Schmutzwasserkanäle oder Regenwasserkanäle einschließlich der Sonderbauwerke wie z. B. Schächte, Regenbecken, Pumpwerke, Regenüberläufe.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 3 Nr. 2",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser, in Mischwasserkanäle beides eingeleitet werden.",
+      "quote": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden. In Mischwasserkanäle darf sowohl Schmutz- als auch Niederschlagswasser eingeleitet werden.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 14 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Die Stadt bestimmt Zahl, Art, Nennweite und Führung der Grundstücksanschlüsse und an welchen Kanal angeschlossen wird.",
+      "quote": "Die Stadt bestimmt Zahl, Art, Nennweite und Führung der Grundstücksanschlüsse. Sie bestimmt auch, wo und an welchen Kanal anzuschließen ist.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 8 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Fehlt zum Kanal ein ausreichendes Gefälle, kann die Stadt Einbau und Betrieb einer Hebeanlage verlangen.",
+      "quote": "Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 9 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Arbeiten an der Grundstücksentwässerungsanlage dürfen nur fachlich geeignete Unternehmer ausführen; die Stadt kann den Nachweis der Eignung verlangen.",
+      "quote": "Die Grundstücksentwässerungsanlage sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden. Die Stadt kann den Nachweis der fachlichen Eignung verlangen.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 9 Abs. 7",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Vor Herstellung oder Änderung der Grundstücksentwässerung sind der Stadt Unterlagen in doppelter Fertigung einzureichen, u. a. Lageplan 1:1000 und Längsschnitte, aus denen Kellersohlen, Gefälle und höchste Grundwasseroberfläche hervorgehen.",
+      "quote": "Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird, sind der Stadt folgende Unterlagen in doppelter Fertigung einzureichen: a) Lageplan des zu entwässernden Grundstücks im Maßstab 1:1000 […] aus denen insbesondere die Gelände- und Kanalsohlenhöhen, die maßgeblichen Kellersohlenhöhen, Querschnitte und Gefälle der Kanäle, Schächte, höchste Grundwasseroberfläche zu ersehen sind",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 10 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Die Zustimmung der Stadt gilt als erteilt, wenn sie nicht binnen drei Monaten nach Eingang der vollständigen Pläne schriftlich verweigert wird; vorher darf nicht begonnen werden.",
+      "quote": "Die Zustimmung gilt als erteilt, wenn die Stadt nicht innerhalb von drei Monaten nach Zugang der vollständigen Planunterlagen ihre Zustimmung schriftlich verweigert. […] Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage darf erst begonnen werden, wenn die Zustimmung nach Abs. 2 erteilt worden ist oder als erteilt gilt.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 10 Abs. 2 und 3",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Beginn von Herstellung, Änderung oder größeren Unterhaltungsarbeiten ist der Stadt spätestens drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers.",
+      "quote": "Der Grundstückseigentümer hat der Stadt den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 11 Abs. 1 Satz 1",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Muss wegen Gefahr im Verzug sofort gearbeitet werden, ist der Beginn binnen 24 Stunden schriftlich anzuzeigen.",
+      "quote": "Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 11 Abs. 1 Satz 2",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Neue Anlagen sind vor dem Verdecken der Leitungen und vor Inbetriebnahme von einem nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer zu prüfen; Bestätigung und Bestandsplan gehen an die Stadt; verdeckte Leitungen können auf Anordnung freizulegen sein.",
+      "quote": "vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen […] Die Bestätigung einschließlich eines Bestandsplanes der Grundleitungen auf dem Grundstück sind der Stadt vorzulegen. […] Werden die Leitungen vor Durchführung der Prüfung auf satzungsgemäße Errichtung der Grundstücksentwässerungsanlage verdeckt, sind sie auf Anordnung der Gemeinde freizulegen.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 11 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und Grundstücksentwässerungsanlagen sind der Stadt unverzüglich anzuzeigen.",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich der Stadt anzuzeigen.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 12 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Die Stadt haftet nicht für Schäden aus unvermeidbaren Betriebsstörungen, ausdrücklich auch nicht für Rückstauschäden.",
+      "quote": "Die Stadt haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen, die sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung der Entwässerungseinrichtung nicht vermeiden lassen. Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 18 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Küchenabfälle und flüssige Stoffe, die erhärten, dürfen nicht in die Entwässerungseinrichtung eingeleitet werden.",
+      "quote": "Küchenabfälle, Schlachtabfälle, Treber, Hefe, flüssige Stoffe, die erhärten",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Feste Stoffe, auch zerkleinert, wie Schutt, Asche, Sand und Kies dürfen nicht in die Entwässerungseinrichtung eingeleitet werden.",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Das Einleitverbot der Satzung nennt unter anderem Medikamente, Faserstoffe und Pappe.",
+      "quote": "infektiöse Stoffe, Medikamente […] Faserstoffe, Zement, Kunstharze, Teer, Pappe",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 15 Abs. 2 Nr. 2 und 7",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Können Fette oder Öle abgeschwemmt werden, ist ein Abscheider einzubauen, regelmäßig zu warten; die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten (z. B. Benzin, Öle oder Fette) mitabgeschwemmt werden können […] Fettabscheider abzuleiten. Die Abscheider sind nach den allgemein anerkannten Regeln der Technik zu errichten, zu betreiben und regelmäßig zu warten. Die Stadt kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 16",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Abwasser aus Gewerbebetrieben darf nicht wärmer als +35 °C sein und keine aufschwimmenden Öle und Fette enthalten.",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben […] das wärmer als +35 °C ist […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 15 Abs. 2 Nr. 11",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Der Katastrophenschutz der Stadt hat die Pegelstände des Dezemberhochwassers 2023 an der Aisch (Greiendorf, Aischbrücke, Rappoldshofen) erfasst; 2021 gab es eine Hochwasserlage im Stadtgebiet.",
+      "quote": "Hochwasserpegelstände Greiendorf, Aischbrücke und Rappoldshofen des Dezemberhochwasser 2023 an der Aisch […] Der Katastrophenschutz der Stadtverwaltung hat die entsprechenden Pegelhöchststände von Hochwasserereignissen erfasst […] Luftbild des Stadtgebietes Höchstadt während der Hochwasserlage 2021",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Wirtschaft/Klimaanpassungsmanagement/Homepage/Endbericht_KLAK_Hoechstadt_a.d._Aisch_komprimiert.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Klimaanpassungskonzept, Endbericht (beschlossen 26.10.2026), Kapitel 3.1",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Bei extremem Hochwasser sind große Teile des östlichen Gewerbegebiets, des südlichen Gewerbe- und Mischgebiets und kleinere Bereiche der Altstadt gefährdet, teils im HQ100-Bereich oder in festgesetzten Überschwemmungsgebieten; Medbach und Gewerbegebiet Ost mittel, Greiendorf, Gewerbegebiet Etzelskirchen und Weidendorf gering bis mittel empfindlich.",
+      "quote": "In Höchstadt sind insbesondere große Teile des östlichen Gewerbegebiets sowie des südlichen Gewerbe- und Mischgebiets, aber auch kleinere Bereiche der Altstadt, durch extreme Hochwasserereignisse gefährdet (siehe Abbildung 14). Die betroffenen Flächen liegen teilweise innerhalb der Überschwemmungsbereiche eines hundertjährlichen Hochwassers (HQ100) oder in festgesetzten Überschwemmungsgebieten. […] das Gewerbegebiet Ost und Medbach mittel stark. Gering bis mittel ausgeprägt ist die Sensitivität in Greiendorf, im Gewerbegebiet Etzelskirchen und in Weidendorf.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Wirtschaft/Klimaanpassungsmanagement/Homepage/Endbericht_KLAK_Hoechstadt_a.d._Aisch_komprimiert.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Klimaanpassungskonzept, Endbericht (beschlossen 26.10.2026), Hochwasser",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Starkregen-Sensitivität: Gewerbegebiete Etzelskirchen und Ost sowie Mischgebiet Süd mittel bis hoch; Medbach, Höchstadt Mitte, Sterpersdorf, Lappach, Förtschwind und Biengarten gering bis mittel.",
+      "quote": "die Gewerbegebiete Etzelskirchen und Ost sowie das Mischgebiet Süd weisen mittlere bis hohe Werte auf, Gewerbe Ost und die Altstadt mittlere, während Medbach, Höchstadt Mitte, Sterpersdorf, Lappach, Förtschwind und Biengarten gering bis mittel betroffen sind.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Wirtschaft/Klimaanpassungsmanagement/Homepage/Endbericht_KLAK_Hoechstadt_a.d._Aisch_komprimiert.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Klimaanpassungskonzept, Endbericht (beschlossen 26.10.2026), Starkregen",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Starkregen kann in Höchstadt lokal zu Überflutungen und Verschlammungen führen.",
+      "quote": "während Starkregen lokal zu Überflutungen, Verschlammungen und kurzfristigen Sperrungen führen kann",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Wirtschaft/Klimaanpassungsmanagement/Homepage/Endbericht_KLAK_Hoechstadt_a.d._Aisch_komprimiert.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Klimaanpassungskonzept, Endbericht (beschlossen 26.10.2026), Leitbild Mobilität",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Die Altstadt innerhalb der historischen Stadtmauer ist dicht und mehrstöckig bebaut, mit engen Straßenräumen.",
+      "quote": "Fast alle Bereiche der historischen Altstadt innerhalb der historischen Stadtmauer […] Diese Bereiche sind geprägt durch eine historische, dichte, mehrstöckige Bebauung, enge Straßenräume und hohe Versiegelungsgrade",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Wirtschaft/Klimaanpassungsmanagement/Homepage/Endbericht_KLAK_Hoechstadt_a.d._Aisch_komprimiert.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Klimaanpassungskonzept, Endbericht (beschlossen 26.10.2026), Klimatopanalyse",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Im Höchstadter Raum werden wasserundurchlässige Keupertonlagen und verbreitet staunasse Gleye und Pseudogleyböden genannt.",
+      "quote": "wasserundurchlässige Keupertonlagen angegeben. In Verbindung mit diesen Substraten werden Böden als nur mäßig ertragreich charakterisiert; verbreitet werden staunasse Gleye und Pseudogleyböden genannt.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Wirtschaft/Klimaanpassungsmanagement/Homepage/Endbericht_KLAK_Hoechstadt_a.d._Aisch_komprimiert.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Klimaanpassungskonzept, Endbericht (beschlossen 26.10.2026), Naturraum",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Das Klimaanpassungskonzept hält fest, dass Starkregen zu einer Überlastung der Entwässerungssysteme und zu Rückstau in Gebäuden führt.",
+      "quote": "Darüber hinaus führen Starkregenereignisse zu einer Überlastung der Entwässerungssysteme und zu Rückstau in Gebäuden.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Wirtschaft/Klimaanpassungsmanagement/Homepage/Endbericht_KLAK_Hoechstadt_a.d._Aisch_komprimiert.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Klimaanpassungskonzept, Endbericht (beschlossen 26.10.2026), Wirkketten Bauen",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Wasseruntersuchung vom 12.09.2023: Wasser aus einer Mischung der Brunnen 3–11 und 13, kalkabscheidend, Härtebereich hart, 20,0 °dH.",
+      "quote": "Trinkwasser (Mischwasser Brunnen 3-11, 13) nach UV-Anlage […] Das Wasser steht nicht im Kalk-Kohlensäure-Gleichgewicht. Es ist kalkabscheidend. […] dem Härtebereich hart zugeordnet (20,0°dH).",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Wirtschaft/Bauamt/23.09249_TrinkwV_Ortsnetz.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Wasseruntersuchung Ortsnetz, Probe vom 12.09.2023",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Wasseruntersuchung vom 13.04.2022 (Bauhof): kalkabscheidend, Härtebereich hart, 15,8 °dH.",
+      "quote": "Bauhof, Umkleideraum, Waschbecken […] Das Wasser ist kalkabscheidend. […] dem Härtebereich hart zugeordnet (15,8°dH).",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Wirtschaft/Bauamt/22.04240_TrinkwV_ON_HOES.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Wasseruntersuchung Ortsnetz, Probe vom 13.04.2022",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Das Wasserschutzgebiet Uehlfeld I und II der Fernwasserversorgung Franken (Verordnung der Regierung von Mittelfranken vom 28.12.2016) liegt auch in der Stadt Höchstadt; Lagepläne liegen u. a. bei der Stadtverwaltung aus. In der weiteren Schutzzone sind Abwasserleitungen nur zulässig, wenn die Dichtheit vor Inbetriebnahme per Druckprobe nachgewiesen und alle 5 Jahre per Sichtprüfung und alle 10 Jahre per Druckprobe geprüft wird.",
+      "quote": "Wasserschutzgebiet für die Grundwassererschließungsgebiete Uehlfeld I und II des Zweckverbandes Fernwasserversorgung Franken (FWF) in den Gemeinden Markt Uehlfeld, Stadt Höchstadt a. d. Aisch […] bei der Stadtverwaltung Höchstadt a. d. Aisch niedergelegt sind; sie können dort während der Dienststunden eingesehen werden. […] wenn die Dichtheit der Entwässerungsanlagen vor Inbetriebnahme durch Druckprobe nachgewiesen und wiederkehrend alle 5 Jahre durch Sichtprüfung und alle 10 Jahre durch Druckprobe oder anderes gleichwertiges Verfahren überprüft wird",
+      "url": "https://www.regierung.mittelfranken.bayern.de/mam/service/rabl12a_2016.pdf",
+      "source": "Regierung von Mittelfranken: Mittelfränkisches Amtsblatt Nr. 12 a/2016, Wasserschutzgebietsverordnung Uehlfeld I und II vom 28.12.2016, § 3 Nr. 3.7",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Für das Gewinnungsgebiet Höchstadt Nord der städtischen Wasserversorgung gilt seit 08.07.2022 eine vorläufige Anordnung des Landratsamts für einzelne Flurstücke, zusätzlich zur Wasserschutzgebietsverordnung vom 07.07.2016; verboten ist u. a. die Neuverlegung unterirdischer Leitungen.",
+      "quote": "vorläufige Anordnung zur Sicherung der öffentlichen Wasserversorgung der Stadt Höchstadt aus dem Gewinnungsgebiet Höchstadt Nord […] gelten ab dem 08.07.2022 die unter Nr. 3 dieser Allgemeinverfügung aufgelisteten Verbote zusätzlich zu den Verboten, wie sie in § 3 der Wasserschutzgebietsverordnung des Landratsamtes Erlangen-Höchstadt vom 07.07.2016 für die Zone III enthalten sind. […] Der Geltungsbereich besteht aus den Grundstücken mit den Flurnummern 2158 […] 3.1. Die Neuverlegung von unterirdischen Leitungen",
+      "url": "https://www.erlangen-hoechstadt.de/media/11478/amtsblatt_kw27_2022.pdf",
+      "source": "Landratsamt Erlangen-Höchstadt: Amtsblatt KW 27/2022, Allgemeinverfügung vom 28.06.2022",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Für die Sanierung der St 2263 (Bamberger Straße) in Höchstadt war Baubeginn Juli 2024 geplant; die Straßenentwässerung wird erneuert, und die Stadt plante eine Querung für Wasserleitung und Hauskanalanschluss (Projektstand April 2024).",
+      "quote": "Staatsstraße 2263 Deckensanierung Bamberger Str. in Höchstadt […] Projektstand: April 2024 […] Zusätzlich wird in diesem Abschnitt die Straßenentwässerung erneuert. In einem Teilbereich plant die Stadt Höchstadt im Zuge der Straßensanierung eine Querung für Wasserleitung […] Baubeginn ist für Juli 2024 geplant.",
+      "url": "https://stban.bayern.de/mam/strassenbau/projekte/2024-04-09_h%C3%B6chstadt-projektinfo.pdf",
+      "source": "Staatliches Bauamt Nürnberg: Projektinfo St 2263 Deckensanierung Bamberger Straße in Höchstadt (April 2024)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Die ehemalige Stadtbefestigung (Stadtmauer, 14./15. Jh.) ist Baudenkmal, u. a. an Badgasse, Gerbergasse, Hauptstraße und Steinwegstraße; das Haus In der Brannerstatt 2 steht an der Grundstücksgrenze zur Stadtmauer (Denkmalliste Stand 14.10.2026).",
+      "quote": "Am Brauhaus 6; Am Stadttor 1; Badgasse 11 […] Ehem. Stadtbefestigung, Stadtmauer aus Steinquadermauerwerk, in großen Teilen erhalten auf der West- und Nordseite zwischen Schloss und ehem. Pfeifftor am nördlichen Stadtausgang […] In der Brannerstatt 2. Wohnhaus, zweigeschossiger Walmdachbau mit Fachwerkobergeschoss, wohl 2. Hälfte 17. Jh.; an der Grundstücksgrenze Stadtmauer, 14./15. Jh.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_572135.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Baudenkmäler Stadt Höchstadt a.d.Aisch (Stand 14.10.2026)",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Gewerbebetriebe siedelten sich in den letzten Jahren vor allem nach Osten zur Autobahn hin an; eine Leitlinie der Stadtentwicklung ist, die innerstädtische Gastronomie auszubauen.",
+      "quote": "In den letzten Jahren entwickelte sich vor allem die Ansiedlung von Gewerbebetrieben nach Osten zur Autobahn hin mit enormer Dynamik. […] Die innerstädtische Gastronomie ausbauen",
+      "url": "https://www.hoechstadt.de/wirtschaft/wirtschaft-und-entwicklung/stadtentwicklung-infrastruktur-und-verkehr",
+      "source": "Stadt Höchstadt a.d. Aisch: Stadtentwicklung, Infrastruktur und Verkehr",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Fast 841 Firmen mit 5.615 Beschäftigten hatten 2014 ihren Sitz in Höchstadt; die Stadt bewirbt das Gewerbegebiet Aischpark.",
+      "quote": "Fast 841 Firmen mit 5.615 Beschäftigten (Stand 2014) haben ihren Sitz in Höchstadt […] Unser Gewerbegebiet Aischpark bietet eine zentrale Plattform in der Mitte Deutschlands und Europas.",
+      "url": "https://www.hoechstadt.de/willkommen/stadtentwicklung/wirtschaft",
+      "source": "Stadt Höchstadt a.d. Aisch: Wirtschaft – Frankens lebendige Mitte",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Öffnungszeiten der Stadtverwaltung am Marktplatz 5: Mo–Mi 7.30–12.00, Do 7.30–12.00 und 13.00–18.00, Fr 7.30–12.30 Uhr.",
+      "quote": "Marktplatz 5 […] Montag 7.30-12.00 Uhr Dienstag 7.30-12.00 Uhr Mittwoch 7.30-12.00 Uhr Donnerstag 7.30-12.00 und 13.00-18.00 Uhr Freitag 7.30-12.30 Uhr",
+      "url": "https://www.hoechstadt.de/buergerservice-politik/ver-und-entsorgung/wasser-und-abwasser",
+      "source": "Stadt Höchstadt a.d. Aisch: Wasser und Abwasser (Öffnungszeiten der Stadtverwaltung)",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Sobald ein Grundstück angeschlossen ist, sind Anlagen, die nicht in die Entwässerungseinrichtung ableiten, in dem Umfang außer Betrieb zu setzen, in dem das Grundstück über die Einrichtung entsorgt wird.",
+      "quote": "Sobald ein Grundstück an die Entwässerungseinrichtung angeschlossen ist, sind nicht der Ableitung zur Entwässerungseinrichtung dienende Grundstücksentwässerungsanlagen sowie dazugehörige Abwasserbehandlungsanlagen in dem Umfang außer Betrieb zu setzen, in dem das Grundstück über die Entwässerungseinrichtung entsorgt wird.",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 13",
+      "reused": false
+    },
+    {
+      "id": "s4",
+      "claim": "Trinkwasseranalyse 2024: kalkabscheidend, Härtebereich hart, 17,9 °dH.",
+      "quote": "Das Wasser steht nicht im Kalk-Kohlensäure-Gleichgewicht. Es ist […] kalkabscheidend. […] Härtebereich hart zugeordnet (17,9°dH).",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Ver_Entsorgung/24.09502_Ortsnetz_TVO.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch, Trinkwasseruntersuchung Ortsnetz 2024",
+      "reused": true
+    },
+    {
+      "id": "s5",
+      "claim": "Trinkwasseranalyse September 2025, Entnahme Grundschule Süd: kalkabscheidend, hart, 26,1 °dH.",
+      "quote": "Grundschule Süd, Graslitzerstr. 22, Höchstadt […] Härtebereich hart zugeordnet (26,1 °dH).",
+      "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Ver_Entsorgung/Wasser_Abwasser/25.09199_TVO_ON_Grundschule.pdf",
+      "source": "Stadt Höchstadt a.d. Aisch, Trinkwasseruntersuchung Ortsnetz, Probe vom 09.09.2025",
+      "reused": true
+    },
+    {
+      "id": "s6",
+      "claim": "Starkregenereignis in Höchstadt am 17. Juli 2026; Klimaanpassungskonzept am 26.10.2026 vom Stadtrat beschlossen.",
+      "quote": "Der Stadtrat von Höchstadt a.d. Aisch hat in der Sitzung am 26.10.2026 das Klimaanpassungskonzept der Stadt beschlossen. […] wurde durch das jüngste Starkregenereignis am 17. Juli 2026 nochmals deutlich.",
+      "url": "https://www.hoechstadt.de/wirtschaft/wirtschaft-und-entwicklung/klimaanpassung",
+      "source": "Stadt Höchstadt a.d. Aisch, Klimaanpassung",
+      "reused": true
+    },
+    {
+      "id": "s8",
+      "claim": "Kläranlage Höchstadt, Medbacher Weg 12, Telefon 09193 4249.",
+      "quote": "Medbacher Weg 12, 91315 Höchstadt a.d.Aisch 09193/4249",
+      "url": "https://www.hoechstadt.de/buergerservice-politik/ver-und-entsorgung/wasser-und-abwasser",
+      "source": "Stadt Höchstadt a.d. Aisch, Wasser und Abwasser",
+      "reused": true
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Höchstadt an der Aisch",
+      "seoTitle": "Abflussreinigung Höchstadt an der Aisch – Kalk & Küchenfett",
+      "metaDescription": "Abflussreinigung in Höchstadt an der Aisch: Spüle oder Dusche läuft zäh ab? 24 h erreichbar. Mit Blick auf das harte Brunnenwasser der Stadt.",
+      "intro": [
+        "In Höchstadt an der Aisch kommt das Wasser aus den Brunnen der städtischen Versorgung, und es ist hart: Die Untersuchung vom September 2023 ergab 20,0 °dH. Kalk setzt sich deshalb schneller in Siphon, Duschrinne und Spülenablauf fest als in Orten mit weichem Wasser.",
+        "Zusammen mit Seife, Haaren und Fett wird daraus erst ein zäher, später ein harter Belag. Wir reinigen Abflüsse in Küche und Bad mechanisch, von der Altstadt bis in die Ortsteile."
+      ],
+      "localServiceInfo": [
+        "Wir kommen zu verstopften Waschbecken, Duschen, Badewannen und Küchenspülen in der Altstadt, in Höchstadt Mitte und West sowie in Zentbechhofen. Gearbeitet wird mit Saugglocke, Spirale oder Spülung, ohne ätzende Mittel.",
+        "Sagen Sie uns am Telefon, welcher Ablauf betroffen ist und ob weitere Becken langsamer leeren. Erwähnen Sie auch, ob schon ein chemischer Reiniger eingefüllt wurde, damit wir uns und Sie davor schützen."
+      ],
+      "sections": [
+        {
+          "heading": "20 °dH aus städtischen Brunnen: was das harte Höchstadter Wasser im Abfluss anrichtet",
+          "blocks": [
+            {
+              "p": "Laut der städtischen Wasseruntersuchung vom September 2023 stammt das Wasser im Ortsnetz aus mehreren Brunnen, die gemischt eingespeist werden. Mit 20,0 °dH lag es im Härtebereich „hart“. Eine Probe an der Grundschule Süd ergab im September 2025 sogar 26,1 °dH."
+            },
+            {
+              "p": "Der Befund lautet außerdem „kalkabscheidend“: Das Wasser steht nicht im Kalk-Kohlensäure-Gleichgewicht und gibt Kalk ab, vor allem wenn es warm wird. Im Abfluss trifft dieser Kalk auf Seife, Hautfett und Haare."
+            },
+            {
+              "ul": [
+                "**Duschrinne und Wannenablauf:** Kalk und Seifenreste bilden eine graue Schicht, an der sich Haare festhalten.",
+                "**Waschtisch:** Zahnpasta, Rasierschaum und Kalk verengen Ablaufventil und Siphon von innen.",
+                "**Küchenspüle:** Warmes Spülwasser legt Kalk ab, Fett klebt daran fest und härtet im kühleren Rohr aus."
+              ]
+            },
+            {
+              "p": "Läuft ein Becken seit Wochen langsamer ab, bringen Spirale oder Spülung das Rohr wieder auf seinen vollen Querschnitt. Danach zeigen wir Ihnen, wo der Belag saß."
+            }
+          ],
+          "factIds": ["f25", "s5"]
+        },
+        {
+          "heading": "Fett in der Fallleitung der Altstadt: was Höchstadts Satzung für den Küchenausguss verbietet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt vom 1. Juli 2022 zählt in § 15 auf, was nicht in den Kanal gelangen darf. Für die Küche zählen vor allem Küchenabfälle und flüssige Stoffe, die erhärten. Dazu gehört Bratfett, das in der Pfanne flüssig ist und im Rohr fest wird."
+            },
+            {
+              "p": "Innerhalb der alten Stadtmauer wiegt das doppelt. Das Klimaanpassungskonzept beschreibt die Altstadt als dicht und mehrstöckig bebaut, mit engen Straßen. In solchen Häusern führen oft mehrere Küchen in eine gemeinsame Fallleitung, und das Fett der oberen Etagen setzt sich weiter unten ab."
+            },
+            {
+              "p": "Lassen Sie Fett abkühlen und geben Sie es im verschlossenen Glas in den Restmüll. Wischen Sie Pfannen mit Küchenpapier aus, bevor sie ins Becken kommen."
+            },
+            {
+              "p": "Sitzt der Pfropfen trotzdem fest, holen wir ihn mit der Spirale heraus und spülen die Leitung bis zur Fallleitung nach."
+            }
+          ],
+          "factIds": ["f13", "f22"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Warum schwanken die Härtewerte in Höchstadt zwischen 17,9 und 26,1 °dH?",
+          "a": "Die Proben stammen aus verschiedenen Jahren und Zapfstellen: 20,0 °dH im September 2023, 17,9 °dH im Jahr 2024 und 26,1 °dH an der Grundschule Süd im September 2025. Gefördert wird aus mehreren Brunnen. Für den Abfluss ändert das wenig, denn alle drei Werte gelten als hart.",
+          "factIds": ["f25", "s4", "s5"]
+        },
+        {
+          "q": "Wir wohnen in einem Altbau innerhalb der Höchstadter Stadtmauer – warum ist die Küchenleitung so schnell wieder zu?",
+          "a": "In der dicht bebauten Altstadt können Leitungen verwinkelt verlaufen und von mehreren Wohnungen genutzt werden. Jeder Bogen bremst das Wasser, und dort bleibt Fett zuerst hängen. Wir reinigen deshalb nicht nur den Siphon, sondern das ganze Stück bis zur Fallleitung, und sagen Ihnen, wo die Engstelle lag.",
+          "factIds": ["f22"]
+        },
+        {
+          "q": "Hilft in Zentbechhofen ein Abflussreiniger aus der Drogerie gegen den Kalk im Waschbecken?",
+          "a": "Gegen festen Kalkbelag kaum. Chemische Reiniger lösen eher Haare und Fett an der Oberfläche und können Dichtungen angreifen. Gründlicher ist die Mechanik: Die Spirale bricht den Belag auf, die Spülung trägt ihn fort. Ein Haarsieb im Ablauf sorgt danach dafür, dass sich weniger am Kalk festsetzt."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Höchstadt an der Aisch",
+      "seoTitle": "Kanalreinigung Höchstadt an der Aisch – Grundleitung & Schacht",
+      "metaDescription": "Kanalreinigung in Höchstadt an der Aisch: Wasser steigt im Keller hoch? 24 h erreichbar. Mit den drei Kanalarten der städtischen Satzung.",
+      "intro": [
+        "In Höchstadt an der Aisch sammelt die Grundleitung unter Keller und Hof das Abwasser des ganzen Hauses und führt es zum städtischen Kanal. Setzt sie sich mit Schlamm, Fett oder Wurzeln zu, zeigt sich das zuerst am tiefsten Ablauf im Haus.",
+        "Wir machen Grundleitungen und Kontrollschächte mit Hochdruck und Fräse wieder frei, in der Kernstadt wie in den Dörfern. Hier lesen Sie, welche Kanalarten die Stadt unterscheidet und was das für Ihre Leitung bedeutet."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Grundleitungen, die Anschlussleitung auf Ihrem Grundstück und Kontrollschächte, etwa in der Südstadt, in Bösenbechhofen, Nackendorf oder Kieferndorf. Dabei kommen Spüldüse, Fräskopf und auf Wunsch die Kamera zum Einsatz.",
+        "Hilfreich am Telefon: welcher Ablauf zuerst überläuft, wo der Schacht liegt und ob ein Entwässerungsplan aus der Bauakte vorhanden ist. Erwähnen Sie auch Hofabläufe und Regenrinnen, die an der Grundleitung hängen."
+      ],
+      "sections": [
+        {
+          "heading": "Drei Kanalarten in Höchstadt: welche Abläufe in Ihre Grundleitung dürfen",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt vom 1. Juli 2022 kennt Mischwasser-, Schmutzwasser- und Regenwasserkanäle. Zu den Kanälen zählen auch Schächte, Regenbecken, Pumpwerke und Regenüberläufe."
+            },
+            {
+              "p": "Was wohin darf, regelt § 14: In einen Schmutzwasserkanal gehört nur Abwasser aus Küche, Bad und WC, in einen Regenwasserkanal nur Niederschlagswasser. Allein der Mischwasserkanal nimmt beides auf."
+            },
+            {
+              "p": "Für die Reinigung ist das mehr als eine Formalie. Hängt Ihr Haus an einem Mischwasserkanal, laufen Dachrinne, Hofablauf und Toilette oft in dieselbe Grundleitung. Sand vom Hof und Laub vom Dach treffen dann auf Papier und Fett aus dem Haus."
+            },
+            {
+              "p": "Sind Schmutz- und Regenleitung getrennt, fällt eine verstopfte Regenleitung dagegen oft erst auf, wenn der Hof unter Wasser steht. Bevor wir spülen, klären wir deshalb mit Ihnen, welche Leitung an welchem Kanal hängt."
+            }
+          ],
+          "factIds": ["f1", "f2"]
+        },
+        {
+          "heading": "Nennweite, Verlauf und Starkregen: was eine Höchstadter Grundleitung aushalten muss",
+          "blocks": [
+            {
+              "p": "Nach § 8 der Satzung bestimmt die Stadt Zahl, Art, Nennweite und Führung der Grundstücksanschlüsse und legt fest, an welchen Kanal angeschlossen wird. Ihre eigene Leitung auf dem Grundstück muss das Wasser bis dorthin bringen."
+            },
+            {
+              "p": "Engstellen entstehen meist dort, wo sich etwas ändert: an Bögen, Abzweigen und Übergängen zwischen Rohren aus verschiedenen Bauzeiten. Dort bleibt zuerst Grobes liegen, und dahinter wächst die Ablagerung."
+            },
+            {
+              "p": "Das Klimaanpassungskonzept der Stadt hält fest, dass Starkregen die Entwässerungssysteme überlasten und Rückstau in Gebäuden auslösen kann. Eine Grundleitung, die schon halb mit Schlamm gefüllt ist, hat für solche Spitzen keine Reserve."
+            },
+            {
+              "p": "Mit der Hochdruckdüse spülen wir vom Schacht aus bis an die Hauswand, Wurzeln und Verkrustungen trägt der Fräskopf ab. Auf Wunsch zeigt die Kamera danach, ob Bögen oder Muffen Schäden haben."
+            }
+          ],
+          "factIds": ["f3", "f24"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Gehören die Pumpwerke und Regenüberläufe in Höchstadt zu meiner Grundleitung?",
+          "a": "Nein. Pumpwerke, Regenbecken und Regenüberläufe zählt die Entwässerungssatzung zu den städtischen Kanälen. Ihre Verantwortung betrifft die Leitungen und Schächte auf dem Grundstück. Läuft ein Straßenkanal über, ist die Stadt zuständig; für die Kläranlage am Medbacher Weg nennt sie die Nummer 09193 4249.",
+          "factIds": ["f1", "s8"]
+        },
+        {
+          "q": "Die Stadt Höchstadt rechnet bei Starkregen mit überlasteten Kanälen – hilft da eine gereinigte Grundleitung?",
+          "a": "Sie hilft, verhindert aber nicht alles. Ist der öffentliche Kanal selbst voll, kann Wasser zurückdrücken, egal wie sauber Ihre Leitung ist. Eine freie Grundleitung führt jedoch ab, was sie kann, statt schon bei normalem Regen zu stauen. Gegen Rückstau braucht es zusätzlich eine Sicherung im Haus.",
+          "factIds": ["f24"]
+        },
+        {
+          "q": "In Kieferndorf haben wir noch die alte Grube im Hof – darf die nach dem Kanalanschluss weiterlaufen?",
+          "a": "In der Regel nicht. Nach § 13 der Satzung sind Anlagen, die nicht in den Kanal ableiten, außer Betrieb zu nehmen, sobald das Grundstück darüber entsorgt wird. Eine Ausnahme gilt, wo das Abwasser zu keiner Sammelkläranlage gelangt. Das Leeren der Grube übernimmt ein Entsorgungsbetrieb; die Leitung zum Kanal halten wir frei.",
+          "factIds": ["f34"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Höchstadt an der Aisch",
+      "seoTitle": "Hochdruckspülung Höchstadt an der Aisch – Sand & Schlamm",
+      "metaDescription": "Hochdruckspülung in Höchstadt an der Aisch: Sand oder Schlamm im Rohr? 24 h erreichbar. Mit den Starkregen-Senken von Etzelskirchen bis Süd.",
+      "intro": [
+        "Am 17. Juli 2026 ging über Höchstadt an der Aisch ein Starkregen nieder, auf den die Stadt bei ihrem Klimaanpassungskonzept ausdrücklich verweist. Bei solchen Güssen spült das Wasser Erde und Sand in Hofabläufe und Kellerschächte, und ein Teil davon bleibt in der Grundleitung liegen.",
+        "Eine Spirale bohrt nur einen Durchgang. Die Hochdruckspülung löst Sand, Schlamm und Fettbeläge von der ganzen Rohrwand und schwemmt sie zum Schacht, wo wir sie herausholen."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Grundleitungen, Hofabläufe und Fallleitungen in der Kernstadt und in den Ortsteilen, etwa in Etzelskirchen, Lappach, Förtschwind oder Biengarten. Druck und Düse stellen wir auf Material und Zustand des Rohrs ein.",
+        "Nennen Sie uns das ungefähre Baujahr des Hauses und ob nach einem Unwetter Schlamm in Abläufe gelaufen ist. Ein Schacht im Hof sollte frei zugänglich sein, Autos und Kübel stellen Sie bitte vorher zur Seite."
+      ],
+      "sections": [
+        {
+          "heading": "Senken in Etzelskirchen, Ost und Süd: wo Starkregen in Höchstadt Schlamm in die Leitungen trägt",
+          "blocks": [
+            {
+              "p": "Das Klimaanpassungskonzept der Stadt hat bewertet, wie empfindlich die Stadtteile auf Starkregen reagieren. Mittlere bis hohe Werte erreichen die Gewerbegebiete Etzelskirchen und Ost sowie das Mischgebiet Süd. Gering bis mittel betroffen sind Medbach, Höchstadt Mitte, Sterpersdorf, Lappach, Förtschwind und Biengarten."
+            },
+            {
+              "p": "Als Folgen nennt das Konzept örtliche Überflutungen und Verschlammungen. Das jüngste Beispiel war der Starkregen vom 17. Juli 2026."
+            },
+            {
+              "p": "Für die Leitungen heißt das: Mit dem Wasser gelangen Erde, Sand und Laub in Hofabläufe und Lichtschächte. Was die Strömung nicht weiterträgt, bleibt dort liegen, wo das Gefälle nachlässt, und verdichtet sich in den folgenden Wochen."
+            },
+            {
+              "p": "Mit der Hochdruckdüse lösen wir die Schicht Stück für Stück und spülen sie zurück zum Schacht. Danach hat die Leitung wieder ihren vollen Querschnitt für den nächsten Guss."
+            }
+          ],
+          "factIds": ["f20", "f21", "s6"]
+        },
+        {
+          "heading": "Fugensand, Mörtel, Schlamm: feste Stoffe, die laut Höchstadter Satzung nicht in den Kanal gehören",
+          "blocks": [
+            {
+              "p": "Nach § 15 der Entwässerungssatzung dürfen feste Stoffe nicht in die Entwässerungseinrichtung gelangen, auch nicht zerkleinert. Ausdrücklich genannt sind unter anderem Schutt, Asche, Sand und Kies."
+            },
+            {
+              "p": "Mit Absicht passiert das selten. Die häufigeren Wege sind diese:"
+            },
+            {
+              "ul": [
+                "**Umbau am Haus:** Mörtel- und Putzreste werden mit dem Wischwasser in den nächsten Ablauf gekippt.",
+                "**Pflasterflächen:** Fugensand wandert bei jedem Regen ein Stück weiter in die Hofrinne.",
+                "**Unwetter:** Schlamm von Beeten und Wegen läuft über den Kellerabgang in den Bodenablauf."
+              ]
+            },
+            {
+              "p": "Was schon in der Leitung liegt, spülen wir zum Schacht und holen es dort heraus, statt es weiter in den städtischen Kanal zu drücken. Bei alten oder beschädigten Rohren prüfen wir vorher mit der Kamera, ob sie den Druck vertragen."
+            }
+          ],
+          "factIds": ["f14"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Seit dem Starkregen im Juli 2026 gluckert in Lappach unser Bodenablauf – reicht eine Spülung?",
+          "a": "Oft ja. Gluckern nach einem Unwetter deutet darauf hin, dass Schlamm den Querschnitt verengt und sich Luft durch das stehende Wasser drücken muss. Die Spülung trägt den Belag ab. Sitzt dahinter ein Schaden, etwa eine verschobene Muffe, zeigt die Kamera, ob mehr nötig ist.",
+          "factIds": ["s6"]
+        },
+        {
+          "q": "Unsere Halle im Gewerbegebiet Etzelskirchen hat lange Hofleitungen – wie spülen Sie die?",
+          "a": "Abschnittsweise von Schacht zu Schacht. Die Düse zieht sich gegen den Wasserdruck durch die Leitung und nimmt beim Zurückziehen Sand und Schlamm mit. Am Schacht holen wir das Material heraus. Ein Lageplan der Leitungen spart Zeit, ist aber keine Voraussetzung."
+        },
+        {
+          "q": "Wir bauen in Förtschwind um – wann sollte die Leitung gespült werden?",
+          "a": "Am Ende der Arbeiten. Beim Bauen gelangen Mörtel, Putz und Sand leicht in Abläufe, und die Satzung der Stadt will solche festen Stoffe aus dem Kanal heraushalten. Eine Spülung nach dem Umbau holt die Reste heraus, bevor sie aushärten. Auf Wunsch prüfen wir danach mit der Kamera.",
+          "factIds": ["f14"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Höchstadt an der Aisch",
+      "seoTitle": "Kanalinspektion Höchstadt an der Aisch – Befund per Kamera",
+      "metaDescription": "Kanalinspektion in Höchstadt an der Aisch: Neubau, Hauskauf, Schutzgebiet? 24 h erreichbar. Mit den Prüffristen im Wasserschutzgebiet Uehlfeld.",
+      "intro": [
+        "Höchstadt an der Aisch versorgt sich aus eigenen Brunnen, und das Landratsamt schützt sie mit einer Wasserschutzgebietsverordnung. Außerdem reicht ein Schutzgebiet der Fernwasserversorgung Franken in das Stadtgebiet hinein. Dort gelten für Abwasserleitungen strengere Prüffristen als anderswo in der Stadt.",
+        "Mit der Kamera sehen wir, ob Risse, Versätze oder Wurzeln in Ihrer Leitung stecken und wo genau. Sie erhalten Bilder und einen Bericht mit Entfernungsangaben, den Sie aufbewahren und weitergeben können."
+      ],
+      "localServiceInfo": [
+        "Wir befahren Grundleitungen, Anschlussleitungen auf dem Grundstück und Schächte mit der Kamera, in der Kernstadt ebenso wie in Sterpersdorf, Greuth oder Jungenhofen. Vorher wird die Leitung bei Bedarf gespült, damit die Bilder etwas zeigen.",
+        "Sagen Sie uns, wofür Sie den Befund brauchen: Hauskauf, Neubau, wiederkehrende Verstopfung oder eine Auflage von Stadt oder Landratsamt. Ein Entwässerungsplan hilft, die Leitungsabschnitte richtig zuzuordnen."
+      ],
+      "sections": [
+        {
+          "heading": "Wasserschutzgebiet Uehlfeld I und II: Prüffristen für Abwasserleitungen im Höchstadter Stadtgebiet",
+          "blocks": [
+            {
+              "p": "Die Regierung von Mittelfranken hat im Dezember 2016 das Wasserschutzgebiet für die Brunnen Uehlfeld I und II der Fernwasserversorgung Franken festgesetzt. Es reicht in vier Gemeinden, darunter die Stadt Höchstadt. Die Lagepläne liegen unter anderem bei der Stadtverwaltung aus und können zu den Dienststunden eingesehen werden."
+            },
+            {
+              "p": "In der weiteren Schutzzone sind neue oder erweiterte Abwasserleitungen nur unter einer Bedingung zulässig. Ihre Dichtheit muss vor Inbetriebnahme mit einer Druckprobe nachgewiesen werden, danach folgt alle fünf Jahre eine Sichtprüfung und alle zehn Jahre wieder eine Druckprobe oder ein gleichwertiges Verfahren."
+            },
+            {
+              "p": "Für die städtischen Brunnen gibt es zusätzlich eine Wasserschutzgebietsverordnung des Landratsamts vom 7. Juli 2016."
+            },
+            {
+              "p": "Für die Sichtprüfung ist die Kamerabefahrung das übliche Mittel. Die Druckprobe ist ein eigenes Verfahren und nicht Teil unserer Inspektion. Welchen Nachweis Sie brauchen und von wem, klären Sie vorab mit dem Landratsamt."
+            }
+          ],
+          "factIds": ["f27", "f28"]
+        },
+        {
+          "heading": "Neubau mit Abnahme, Bauarbeiten an der Bamberger Straße, Hauskauf: Anlässe für die Kamera in Höchstadt",
+          "blocks": [
+            {
+              "p": "Drei Anlässe sind in Höchstadt typisch."
+            },
+            {
+              "ul": [
+                "**Neubau und Anbau:** Nach § 11 der Entwässerungssatzung wird die Anlage geprüft, bevor die Leitungen verdeckt und in Betrieb genommen werden. Prüfen muss ein fachlich geeigneter Unternehmer, der nicht selbst gebaut hat. Die Stadt erhält die Bestätigung und einen Bestandsplan der Grundleitungen.",
+                "**Straßenbau vor dem Haus:** Für die Bamberger Straße plante das Staatliche Bauamt 2024 eine Sanierung, bei der auch die Straßenentwässerung erneuert wird. Die Stadt plante dabei eine Querung für Wasserleitung und Hauskanalanschluss. Ist die Straße ohnehin offen, lohnt der Blick in den eigenen Teil der Leitung.",
+                "**Hauskauf:** Grundleitungen stehen in keinem Exposé. Ein Kamerabefund zeigt vor der Unterschrift, ob eine Sanierung ansteht."
+              ]
+            },
+            {
+              "p": "Welche Form der Bestätigung die Stadt bei einem Neubau annimmt, erfahren Sie vorab im Bauamt. Wir dokumentieren den Zustand mit Bild, Lage und Entfernung zum Schacht."
+            }
+          ],
+          "factIds": ["f10", "f29"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Woher weiß ich, ob mein Grundstück in Höchstadt im Wasserschutzgebiet Uehlfeld liegt?",
+          "a": "Die Lagepläne zur Verordnung liegen unter anderem bei der Stadtverwaltung Höchstadt aus und können während der Dienststunden eingesehen werden. Für die städtischen Brunnen gibt das Landratsamt Erlangen-Höchstadt Auskunft. Erst dann steht fest, welche Fristen für Ihre Leitungen gelten.",
+          "factIds": ["f27", "f28"]
+        },
+        {
+          "q": "Warum will die Stadt Höchstadt die neue Leitung sehen, bevor die Baugrube zu ist?",
+          "a": "Weil sich Fehler danach nur mit Aufgraben finden lassen. Die Satzung verlangt die Prüfung vor dem Verdecken; wird die Leitung vorher zugeschüttet, kann die Stadt anordnen, sie wieder freizulegen. Mit der Kamera dokumentieren wir Verbindungen, Anschlüsse und Auffälligkeiten im Gefälle, solange alles offen ist.",
+          "factIds": ["f10"]
+        },
+        {
+          "q": "Was gilt im Gewinnungsgebiet Höchstadt Nord für Leitungen im Boden?",
+          "a": "Für einige Flurstücke dort gilt seit 8. Juli 2022 eine vorläufige Anordnung des Landratsamts, zusätzlich zur Schutzgebietsverordnung von 2016. Sie verbietet unter anderem, unterirdische Leitungen neu zu verlegen. Ob Ihr Grundstück dazugehört, zeigt die Karte zur Anordnung. Vorhandene Leitungen können Sie mit der Kamera auf Schäden prüfen lassen.",
+          "factIds": ["f28"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Höchstadt an der Aisch",
+      "seoTitle": "Rohrsanierung Höchstadt an der Aisch – Liner & Neuverlegung",
+      "metaDescription": "Rohrsanierung in Höchstadt an der Aisch: Leitung gerissen oder eingebrochen? 24 h erreichbar. Mit dem Weg zur Zustimmung der Stadt nach § 10.",
+      "intro": [
+        "In Höchstadt an der Aisch sind staunasse Böden über wasserundurchlässigen Keupertonlagen verbreitet, so beschreibt es das Klimaanpassungskonzept der Stadt. Wasser, das nicht versickert, steht lange um die Leitungen und kann an undichten Verbindungen mit Feinteilen eindringen.",
+        "Wenn Reinigen nicht mehr reicht, reparieren wir einzelne Stellen, kleiden die Leitung mit einem Schlauchliner aus oder verlegen sie neu. Vorher klären wir mit Ihnen, welche Unterlagen die Stadt dafür sehen will."
+      ],
+      "localServiceInfo": [
+        "Wir sanieren Abwasserleitungen auf Privatgrund in der Altstadt ebenso wie in Schwarzenbach, Mechelwind oder Großneuses. Am Anfang steht die Kamera, danach entscheiden Sie mit uns über Reparatur, Liner oder neues Rohr.",
+        "Für das erste Gespräch helfen uns das Baujahr, vorhandene Kamerabilder und der Entwässerungsplan. Sagen Sie uns auch, ob Pflaster, Garage oder Kellerboden über der Leitung liegen."
+      ],
+      "sections": [
+        {
+          "heading": "Lageplan, Längsschnitte, Zustimmung: was die Stadt Höchstadt vor einer Rohrsanierung sehen will",
+          "blocks": [
+            {
+              "p": "Wer seine Grundstücksentwässerung herstellt oder ändert, reicht nach § 10 der Entwässerungssatzung vorher Unterlagen in doppelter Ausfertigung bei der Stadt ein. Dazu gehören ein Lageplan im Maßstab 1:1000 sowie Grundrisse und Längsschnitte der Leitungen im Maßstab 1:100. Aus den Schnitten sollen unter anderem Gefälle, Kellersohlen und die höchste Grundwasseroberfläche hervorgehen."
+            },
+            {
+              "p": "Begonnen werden darf erst nach der Zustimmung. Verweigert die Stadt sie nicht binnen drei Monaten nach Eingang der vollständigen Pläne schriftlich, gilt sie als erteilt. Den Beginn zeigen Sie spätestens drei Tage vorher schriftlich an und nennen dabei die ausführende Firma."
+            },
+            {
+              "p": "Ob Ihre Maßnahme unter diese Regeln fällt, sagt Ihnen das Bauamt. Planen Sie die Zeit dafür ein, bevor Bad, Hof oder Einfahrt neu gemacht werden. Wir klären mit Ihnen Verlauf, Tiefe und Anschlüsse der Leitung und liefern die Kamerabefunde, die in die Pläne gehören."
+            }
+          ],
+          "factIds": ["f6", "f7", "f8"]
+        },
+        {
+          "heading": "Staunasser Keuperboden und alte Stadtmauer: Rohrsanierung unter Höchstadter Bedingungen",
+          "blocks": [
+            {
+              "p": "Wo Wasser lange im Boden steht, sind dichte Verbindungen besonders wichtig. Der Schlauchliner bildet im alten Rohr ein neues ohne Muffen, Hof und Kellerboden bleiben dabei meist geschlossen."
+            },
+            {
+              "p": "Ist die Leitung eingebrochen oder stimmt das Gefälle nicht, wird sie neu verlegt. In der offenen Baugrube zeigt sich dann auch, wie nass der Boden um das Rohr tatsächlich ist."
+            },
+            {
+              "p": "In der Altstadt kommt der Denkmalschutz hinzu. Die Stadtmauer aus dem 14. und 15. Jahrhundert steht in der Denkmalliste, erhalten vor allem auf der West- und Nordseite zwischen Schloss und ehemaligem Pfeifftor. Manche Häuser, etwa In der Brannerstatt 2, stehen direkt an der Mauer."
+            },
+            {
+              "p": "Führt eine Leitung an oder unter der Mauer entlang, ist ein Liner oft der schonendere Weg, weil nicht gegraben wird. Muss doch aufgegraben werden, stimmen Sie das vorher mit den zuständigen Behörden ab."
+            }
+          ],
+          "factIds": ["f23", "f30"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wer darf in Höchstadt laut Satzung an der Grundstücksentwässerung arbeiten?",
+          "a": "Nach § 9 der Entwässerungssatzung nur fachlich geeignete Unternehmer, und die Stadt kann den Nachweis der Eignung verlangen. Wir sind in die Handwerksrolle eingetragen und arbeiten mit eigenen Monteuren. Welche Unterlagen die Stadt im Einzelfall sehen will, besprechen wir vor Beginn mit Ihnen.",
+          "factIds": ["f5"]
+        },
+        {
+          "q": "Unsere Leitung in Schwarzenbach ist eingebrochen – müssen wir trotzdem auf die Zustimmung warten?",
+          "a": "Nicht unbedingt. Für Gefahr im Verzug sieht die Satzung vor, dass mit Arbeiten sofort begonnen werden kann; der Beginn ist dann binnen 24 Stunden schriftlich anzuzeigen. Ob Ihr Fall so eingestuft wird, klären Sie bitte gleich mit der Stadt. Bis dahin besprechen wir, wie das Abwasser vorübergehend abfließen kann.",
+          "factIds": ["f9"]
+        },
+        {
+          "q": "Geht ein Schlauchliner auch unter dem Pflaster eines engen Altstadthofs in Höchstadt?",
+          "a": "Meist ja, solange das alte Rohr noch seine Form hat. Der Liner wird über einen Schacht oder eine Reinigungsöffnung eingezogen und härtet im alten Rohr aus. In der dicht bebauten Altstadt mit ihren engen Gassen erspart das oft eine Baugrube. Ob das Rohr geeignet ist, zeigt vorher die Kamera.",
+          "factIds": ["f22"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Höchstadt an der Aisch",
+      "seoTitle": "WC-Verstopfung Höchstadt an der Aisch – Toilette läuft über?",
+      "metaDescription": "WC-Verstopfung in Höchstadt an der Aisch: Wasser steigt in der Schüssel? 24 h erreichbar. Zu Hebeanlage und Feuchttüchern im Kanal.",
+      "intro": [
+        "Feuchttücher, Wattepads und Küchenpapier lösen sich im Wasser kaum auf und bleiben im Knie der Toilette oder im Anschluss hängen. In Höchstadt an der Aisch stehen Faserstoffe und Pappe ausdrücklich auf der Liste dessen, was die städtische Satzung nicht im Kanal haben will.",
+        "Steht das Wasser in der Schüssel, holen wir den Pfropfen mit der WC-Spirale oder einer Spülung heraus. Sitzt er tiefer in der Fallleitung, reinigen wir über die Revisionsöffnung."
+      ],
+      "localServiceInfo": [
+        "Wir lösen verstopfte Toiletten in Wohnungen, Häusern und Betrieben, etwa in Höchstadt West, Kleinneuses, Ailersbach oder Saltendorf. Meist geht das ohne Ausbau der Schüssel.",
+        "Bitte nicht mehrfach nachspülen. Sagen Sie uns am Telefon, in welchem Stockwerk das WC liegt, ob weitere Wohnungen betroffen sind und ob das Bad im Keller über eine Hebeanlage entwässert."
+      ],
+      "sections": [
+        {
+          "heading": "Faserstoffe und Pappe auf der Verbotsliste: was in Höchstadt nicht durchs WC in den Kanal soll",
+          "blocks": [
+            {
+              "p": "§ 15 der Entwässerungssatzung vom 1. Juli 2022 zählt Stoffe auf, die nicht in die Entwässerungseinrichtung gelangen dürfen. Für das Bad sind zwei Einträge wichtig: Faserstoffe und Pappe."
+            },
+            {
+              "p": "Feuchttücher bestehen aus reißfesten Fasern und zerfallen anders als Toilettenpapier kaum. In der Leitung verdrehen sie sich mit Haaren zu Strängen, die sich an Bögen festhaken. Zu den städtischen Kanälen zählt die Satzung auch die Pumpwerke, deren Laufräder solche Stränge aufwickeln können."
+            },
+            {
+              "ul": [
+                "**In den Abfalleimer:** Feuchttücher, Wattepads, Hygieneartikel, Zahnseide und Küchenrolle.",
+                "**In die Toilette:** nur Ausscheidungen und Toilettenpapier.",
+                "**Im Gäste-WC:** einen kleinen Eimer mit Deckel aufstellen, dann landet weniger im Becken."
+              ]
+            },
+            {
+              "p": "Steckt bereits ein Tuchknäuel in der Leitung, zieht die WC-Spirale ihn heraus, ohne die Keramik zu zerkratzen."
+            }
+          ],
+          "factIds": ["f15", "f1"]
+        },
+        {
+          "heading": "Kellerbad unter Kanalniveau: wann die Stadt Höchstadt eine Hebeanlage verlangen kann",
+          "blocks": [
+            {
+              "p": "Liegt ein Bad im Keller so tief, dass zum Kanal kein ausreichendes Gefälle besteht, kann die Stadt nach § 9 ihrer Entwässerungssatzung Einbau und Betrieb einer Hebeanlage verlangen. Eine Pumpe hebt das Abwasser dann in die höher liegende Leitung."
+            },
+            {
+              "p": "Für die Toilette im Keller ist das wichtig. Feuchttücher und Hygieneartikel setzen auch einer Hebeanlage zu: Wickeln sich Fasern um das Laufrad, fördert die Pumpe nicht mehr, und der Sammelbehälter füllt sich."
+            },
+            {
+              "p": "Wir reinigen die Leitungen vor und hinter der Anlage. Wartung und Reparatur der Pumpe übernimmt der Betrieb, der die Anlage betreut."
+            },
+            {
+              "p": "Bis zum Einsatz gilt: im ganzen Haus kein Wasser laufen lassen, auch keine Wasch- oder Spülmaschine. So läuft der Behälter nicht über, und das Wasser bleibt in der Leitung statt im Kellerraum."
+            }
+          ],
+          "factIds": ["f4"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Setzen Feuchttücher auch den Pumpwerken in Höchstadt zu?",
+          "a": "Pumpwerke gehören nach der Entwässerungssatzung zu den städtischen Kanälen, und Fasern aus Feuchttüchern können Pumpen verstopfen. Deshalb nennt die Satzung Faserstoffe ausdrücklich unter den Stoffen, die nicht in den Kanal dürfen. Werfen Sie Tücher in den Abfall; verstopfte Leitungen im Haus machen wir frei.",
+          "factIds": ["f1", "f15"]
+        },
+        {
+          "q": "Die Toilette im Erdgeschoss läuft über, oben ist alles normal – was tun wir in Kleinneuses bis zum Einsatz?",
+          "a": "Bitten Sie alle im Haus, nicht mehr zu spülen, auch oben nicht, denn deren Wasser läuft durch dieselbe Leitung nach unten. Legen Sie Handtücher um die Schüssel und schalten Sie Wasch- und Spülmaschine ab. Sagen Sie uns am Telefon, ob es im Keller eine Reinigungsöffnung gibt."
+        },
+        {
+          "q": "Dürfen alte Tabletten in Höchstadt durchs WC entsorgt werden?",
+          "a": "Nein. Die Entwässerungssatzung der Stadt nennt Medikamente ausdrücklich unter den Stoffen, die nicht in die Entwässerungseinrichtung gelangen dürfen. Fragen Sie in Ihrer Apotheke, wie Sie Reste entsorgen. In die Toilette gehören nur Ausscheidungen und Toilettenpapier.",
+          "factIds": ["f15"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Höchstadt an der Aisch",
+      "seoTitle": "Rohrwartung Höchstadt an der Aisch – Gastronomie & Gewerbe",
+      "metaDescription": "Rohrwartung in Höchstadt an der Aisch: Küche oder Betrieb verstopft oft? 24 h erreichbar. Für Aischpark, Gewerbegebiet Ost und Altstadt.",
+      "intro": [
+        "Fast 841 Firmen mit 5.615 Beschäftigten hatten 2014 ihren Sitz in Höchstadt an der Aisch. Neue Betriebe siedelten sich vor allem im Osten zur Autobahn hin an, und in der Altstadt will die Stadt die Gastronomie ausbauen.",
+        "Wo täglich gekocht, gespült und gewaschen wird, setzen sich Fett und Kalk schneller ab als im Einfamilienhaus. Mit regelmäßiger Reinigung legen Sie den Termin selbst fest, bevor eine Verstopfung den Betrieb unterbricht."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Leitungen in Gaststätten, Kantinen, Praxen, Hallen und Wohnanlagen, im Aischpark, im Gewerbegebiet Ost, in Etzelskirchen und rund um den Marktplatz. Die Abstände legen wir nach dem ersten Termin anhand des Befunds fest.",
+        "Nennen Sie uns die Art des Betriebs, die Zahl der Küchen- und Sanitärstränge und wann es zuletzt verstopft war. Bei Betrieben mit Fettabscheider klären wir, welche Leitungen davor und dahinter dazugehören."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider und 35-Grad-Grenze: Pflichten für Küchen und Betriebe in Höchstadt",
+          "blocks": [
+            {
+              "p": "Kann mit dem Abwasser Fett oder Öl abgeschwemmt werden, verlangt § 16 der Entwässerungssatzung einen Abscheider in der Grundstücksentwässerung. Er ist nach den Regeln der Technik zu betreiben und regelmäßig zu warten, und die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen."
+            },
+            {
+              "p": "§ 15 setzt zusätzlich Grenzen für Abwasser aus Gewerbebetrieben. Es darf unter anderem nicht wärmer als 35 °C sein und keine aufschwimmenden Öle und Fette enthalten."
+            },
+            {
+              "p": "Für die Leitungen heißt das: Zwischen Spüle und Abscheider kühlt heißes Fettwasser ab und legt sich an die Rohrwand. So teilen sich die Aufgaben auf:"
+            },
+            {
+              "ul": [
+                "**Wir übernehmen:** die Reinigung der Zuleitungen von Spülen, Kombidämpfern und Bodenabläufen bis zum Abscheider und der Leitung dahinter.",
+                "**Ihr Entsorgungsbetrieb übernimmt:** das Leeren des Abscheiders und die Entsorgung des Inhalts.",
+                "**Gemeinsam planen:** Termine so legen, dass die Leitung kurz nach der Leerung gespült wird."
+              ]
+            }
+          ],
+          "factIds": ["f16", "f17"]
+        },
+        {
+          "heading": "15,8 bis 26,1 °dH: warum Höchstadter Betriebsküchen und Waschräume schneller verkalken",
+          "blocks": [
+            {
+              "p": "Bei ihren Wasseruntersuchungen hat die Stadt im April 2022 am Bauhof 15,8 °dH gemessen und im September 2025 an der Grundschule Süd 26,1 °dH. Beide Werte fallen in den Härtebereich hart, und das Wasser gilt als kalkabscheidend."
+            },
+            {
+              "p": "In Gewerbeküchen, Waschräumen und Praxen fließt viel warmes Wasser. Dort fällt Kalk verstärkt aus und bindet Fett, Seife und Speisereste zu einem harten Belag, der den Rohrquerschnitt Jahr für Jahr verkleinert."
+            },
+            {
+              "p": "Eine Spülung in festen Abständen trägt diesen Belag ab, bevor nur noch die Fräse hilft. Den Abstand stimmen wir nach dem zweiten Termin ab, je nachdem, wie viel sich bis dahin abgesetzt hat."
+            },
+            {
+              "p": "Für Hausverwaltungen gilt dasselbe bei Wohnanlagen in der Südstadt oder in Höchstadt West, in denen viele Bäder an einem Strang hängen."
+            }
+          ],
+          "factIds": ["f26", "s5"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir eröffnen ein Lokal in der Höchstadter Altstadt – brauchen wir einen Fettabscheider?",
+          "a": "Wenn mit dem Abwasser Fette oder Öle abgeschwemmt werden können, verlangt die Entwässerungssatzung der Stadt einen Abscheider. In Küchen, in denen gebraten und frittiert wird, ist das in der Regel der Fall. Planung und Einbau klären Sie mit der Stadt und Ihrem Installateur; die Leitungen davor und dahinter halten wir sauber.",
+          "factIds": ["f16"]
+        },
+        {
+          "q": "Unsere Halle im Aischpark hat nur Toiletten und eine Teeküche – lohnt sich da eine Wartung?",
+          "a": "Oft genügt dann eine Reinigung bei Bedarf. Feste Termine lohnen sich, wenn dieselbe Leitung mehrmals im Jahr verstopft oder ein Ausfall den Betrieb stören würde. Nach einer ersten Reinigung mit Blick durch die Kamera sagen wir Ihnen, welcher Abstand sinnvoll ist.",
+          "factIds": ["f32"]
+        },
+        {
+          "q": "Wie oft sollten die Leitungen einer Kantine im Gewerbegebiet Ost gereinigt werden?",
+          "a": "Das legen wir nach dem ersten Termin fest, nicht vorher. Entscheidend ist, wie viel Fett und Kalk sich bis zur nächsten Kontrolle absetzt. Bei hartem Wasser und täglichem Kochbetrieb kommen Kantinen meist auf kürzere Abstände als Büros mit wenigen Toiletten.",
+          "factIds": ["f31"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Höchstadt an der Aisch",
+      "seoTitle": "Rohrreinigung Notdienst Höchstadt an der Aisch – Tag & Nacht",
+      "metaDescription": "Rohrreinigung Notdienst in Höchstadt an der Aisch: Abwasser im Keller? 24 h erreichbar. Mit den Hochwasserlagen der Aisch von 2021 und 2023.",
+      "intro": [
+        "Beim Dezemberhochwasser 2023 hat der Katastrophenschutz der Stadt die Pegel der Aisch bei Greiendorf, an der Aischbrücke und bei Rappoldshofen festgehalten, schon 2021 gab es eine Hochwasserlage. Fällt viel Regen in kurzer Zeit, kann zudem Abwasser aus dem Kanal in tief liegende Räume zurückdrücken.",
+        "Unser Notdienst ist in Höchstadt an der Aisch rund um die Uhr telefonisch erreichbar. Wir klären mit Ihnen, ob das Wasser aus Ihrer Leitung kommt oder aus dem städtischen Kanal, und machen verstopfte Leitungen auf Ihrem Grundstück wieder frei."
+      ],
+      "localServiceInfo": [
+        "Wir helfen bei Rückstau, überlaufenden Toiletten und blockierten Grundleitungen in der ganzen Stadt, etwa in Medbach, Greiendorf, Weidendorf und im Misch- und Gewerbegebiet Süd. Mit der Arbeit beginnen wir erst, wenn Sie zugestimmt haben.",
+        "Nennen Sie am Telefon die Adresse, wo das Wasser austritt und seit wann, ob Steckdosen oder Geräte in der Nähe sind und ob es nach Starkregen oder bei hoher Aisch passiert ist."
+      ],
+      "sections": [
+        {
+          "heading": "Dezember 2023 an der Aisch: welche Höchstadter Stadtteile bei Hochwasser gefährdet sind",
+          "blocks": [
+            {
+              "p": "Nach dem Klimaanpassungskonzept der Stadt sind bei extremem Hochwasser große Teile des östlichen Gewerbegebiets und des südlichen Gewerbe- und Mischgebiets gefährdet, dazu kleinere Bereiche der Altstadt. Manche dieser Flächen liegen im Bereich eines hundertjährlichen Hochwassers oder in festgesetzten Überschwemmungsgebieten."
+            },
+            {
+              "p": "Medbach und das Gewerbegebiet Ost stuft das Konzept als mittel empfindlich ein, Greiendorf, das Gewerbegebiet Etzelskirchen und Weidendorf als gering bis mittel. Das Dezemberhochwasser 2023 und die Hochwasserlage 2021 zeigen, dass solche Lagen keine Theorie sind."
+            },
+            {
+              "p": "Steht Flusswasser im Keller, hilft keine Rohrreinigung; dann sind Feuerwehr und Pumpen gefragt. Drückt dagegen Abwasser aus Bodenablauf oder WC nach oben, liegt oft Rückstau oder eine Verstopfung vor. Hier setzen wir an, sobald das Wasser im Haus zurückgeht."
+            }
+          ],
+          "factIds": ["f18", "f19"]
+        },
+        {
+          "heading": "Schaden an der Leitung: Meldepflicht, Rathauszeiten und die 24-Stunden-Regel in Höchstadt",
+          "blocks": [
+            {
+              "p": "Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerung müssen Eigentümer der Stadt nach § 12 der Entwässerungssatzung unverzüglich melden. Das Rathaus am Marktplatz ist montags bis freitags vormittags geöffnet, donnerstags zusätzlich von 13 bis 18 Uhr."
+            },
+            {
+              "p": "Muss eine Leitung wegen Gefahr im Verzug sofort repariert werden, verlangt die Satzung, den Beginn der Arbeiten binnen 24 Stunden schriftlich bei der Stadt anzuzeigen."
+            },
+            {
+              "p": "Nachts und am Wochenende erreichen Sie uns trotzdem. Wir machen die Leitung auf Ihrem Grundstück frei und schreiben auf, was wir vorgefunden und getan haben. Gehört der Schaden zur städtischen Leitung, sagen wir Ihnen das offen, und Sie wenden sich an die Stadt."
+            },
+            {
+              "p": "Dieses Protokoll hilft Ihnen bei der Meldung an die Stadt und bei der Versicherung. Fotos vom Schaden, möglichst bevor aufgeräumt wird, ergänzen es."
+            }
+          ],
+          "factIds": ["f11", "f33", "f9"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Nach dem Gewitter steht in Medbach Wasser im Keller – ist das Rückstau oder Grundwasser?",
+          "a": "Riecht es nach Abwasser und kommt es aus Bodenablauf oder WC, ist Rückstau aus dem Kanal oder eine Verstopfung wahrscheinlich. Klares Wasser, das durch Wände oder Boden dringt, spricht eher für Grund- oder Oberflächenwasser. Im ersten Fall helfen wir mit der Reinigung der Leitung, im zweiten zuerst Pumpen und Abdichtung."
+        },
+        {
+          "q": "Zahlt die Stadt Höchstadt, wenn Rückstau aus dem Kanal meinen Keller flutet?",
+          "a": "In der Regel nicht. Nach ihrer Entwässerungssatzung haftet die Stadt nicht für Rückstauschäden aus Betriebsstörungen, die sich auch bei ordnungsgemäßer Planung und Unterhaltung nicht vermeiden lassen. Ob Ihre Versicherung zahlt, hängt vom Vertrag ab, häufig von einer Elementarschadenversicherung. Halten Sie den Schaden mit Fotos fest.",
+          "factIds": ["f12"]
+        },
+        {
+          "q": "Freitagnachmittag ist das Höchstadter Rathaus zu – wen erreiche ich bei einem verstopften Kanal?",
+          "a": "Uns, rund um die Uhr am Telefon. Liegt die Verstopfung auf Ihrem Grundstück, machen wir die Leitung frei. Läuft der städtische Kanal über, ist die Stadt zuständig; für die Kläranlage am Medbacher Weg nennt sie die Nummer 09193 4249. Ob dort nach Dienstschluss jemand abhebt, steht auf der Website der Stadt nicht.",
+          "factIds": ["f33", "s8"]
+        }
+      ]
+    }
+  ],
+  "openPoints": []
+}

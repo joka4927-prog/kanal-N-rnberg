@@ -1,0 +1,910 @@
+{
+  "citySlug": "fuerth",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f7",
+      "claim": "Das Kanalnetz ist rund 435 Kilometer lang und damit länger als das Straßennetz; etwa drei Viertel des Stadtgebiets werden im Mischsystem entwässert.",
+      "quote": "Mit rund 435 km Ist das Fürther Kanalnetz länger als das Straßennetz. […] Beim Mischsystem werden Schmutz- und Regenwasser in einem Kanal abgeleitet. Etwa drei Viertel des Stadtgebietes werden so entwässert.",
+      "url": "https://www.fuerth.de/bauen-mobilitaet/stadtentwaesserung/stadtentwaesserung-und-klaeranlage/kanalnetz/",
+      "source": "StEF: Kanalnetz",
+      "reused": true
+    },
+    {
+      "id": "f9",
+      "claim": "Hochdruckzone (u. a. Burgfarrnbach, Hardhöhe, Poppenreuth, Ronhof, Vach): 16,6 °dH, Härtebereich hart, Stand 2026.",
+      "quote": "Trinkwasserwerte der Hochdruckzone […] 16,6 °dGH 3,0 mmol/L […] III / hart […] Stand: 2026",
+      "url": "https://www.infra-fuerth.de/files/documents/pdf-downloads/Wasser/20260909_Flyer-Hochdruckzone-2026.pdf",
+      "source": "infra fürth: Trinkwasserwerte Hochdruckzone 2026",
+      "reused": true
+    },
+    {
+      "id": "f10",
+      "claim": "Niederdruckzone (Dambach, Innenstadt, Südstadt, Weikershof): 13,3 °dH, Härtebereich mittel, Stand 2026.",
+      "quote": "Trinkwasserwerte der Niederdruckzone […] 13,3 °dGH 2,4 mmol/L II / mittel […] Stand: 2026",
+      "url": "https://www.infra-fuerth.de/files/documents/pdf-downloads/Wasser/20260909_Flyer-Niederdruckzone-2026.pdf",
+      "source": "infra fürth: Trinkwasserwerte Niederdruckzone 2026",
+      "reused": true
+    },
+    {
+      "id": "f12",
+      "claim": "Zuordnung der Stadtteile zu den drei Druckzonen; neues Wasserwerk an der Mannhofer Straße macht das Wasser im Knoblauchsland weicher.",
+      "quote": "Niederdruckzone Dambach , Innenstadt , Südstadt , Weikershof […] Hochdruckzone Atzenhof , Burgfarrnbach […] Knoblauchslandzone Bislohe […] aus unserem neuen Wasserwerk an der Mannhofer Straße. […] Das Trinkwasser wird weicher.",
+      "url": "https://www.infra-fuerth.de/energie-wasser/wasser/qualitaet",
+      "source": "infra fürth: Trinkwasserqualität",
+      "reused": true
+    },
+    {
+      "id": "f14",
+      "claim": "Störungshotline Kanalnetz der StEF: (0911) 66012-199.",
+      "quote": "Störungshotline Kanalnetz […] Telefon: (0911) 66012-199",
+      "url": "https://www.fuerth.de/bauen-mobilitaet/stadtentwaesserung/",
+      "source": "Stadtentwässerung Fürth: Störungshotline",
+      "reused": true
+    },
+    {
+      "id": "f15",
+      "claim": "Laut Satzung § 12 müssen Eigentümer Grundstücksanschlüsse und Entwässerungsanlagen alle 20 Jahre prüfen lassen; Bestätigung mit Vordruck und Lageplan innerhalb von vier Wochen.",
+      "quote": "wiederkehrend […] in Abständen von jeweils 20 Jahren ab Inbetriebnahme auf eigene Kosten durch […] einen fachlich geeigneten Unternehmer auf Funktion und Mängelfreiheit prüfen",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung, § 12 Abs. 1",
+      "reused": true
+    },
+    {
+      "id": "f16",
+      "claim": "In Fürth stellt der Grundstückseigentümer den Grundstücksanschluss selbst her, erneuert, ändert und unterhält ihn (EWS § 8 Abs. 1).",
+      "quote": "Der Grundstücksanschluss wird vom Grundstückseigentümer hergestellt, […] erneuert, geändert und unterhalten sowie stillgelegt und beseitigt",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS) vom 10.11.2017 i. d. F. vom 02.12.2024, § 8 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Die Grundstücksentwässerungsanlage muss in Fürth mit getrennten Leitungen und Schächten für Schmutz- und Regenwasser ausgeführt werden (EWS § 9 Abs. 1).",
+      "quote": "Diese muss mit getrennten Leitungen und Schächten für Schmutzwasser und für Regenwasser ausgeführt werden.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 9 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Am Ende der privaten Entwässerungsanlage ist ein Einsteigschacht vorgeschrieben (EWS § 9 Abs. 3).",
+      "quote": "Am Ende der Grundstücksentwässerungsanlage ist ein Einsteigschacht zu […]",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 9 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Städtische Kanalschachtdeckel dürfen nur von Personen geöffnet werden, die die Stadt dazu ermächtigt hat (EWS § 12 Abs. 5).",
+      "quote": "Das Öffnen eines städtischen Kanalschachtdeckels sowie das Einsteigen in die Entwässerungseinrichtung dürfen nur durch die Personen erfolgen, die die Stadt hierzu ermächtigt hat.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 12 Abs. 5",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Als Rückstauebene gilt in Fürth die Höhe der Straßenoberkante an der Anschlussstelle, sofern die Stadtentwässerung nichts anderes festlegt (EWS § 3 Nr. 14).",
+      "quote": "Rückstauebene ist die Höhe der Straßenoberkante an der Anschlussstelle an die […] sofern von der Stadtentwässerung keine andere […] festgelegt wurde.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 3 Nr. 14",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Fehlt ausreichendes Gefälle zum Kanal, kann die Stadt eine Hebeanlage verlangen; Abscheider unterhalb der Rückstauebene sind über eine Abwasserhebeanlage rückstaufrei anzuschließen (EWS § 9 Abs. 4, § 16 Abs. 3).",
+      "quote": "Besteht zur Entwässerungseinrichtung kein ausreichendes Gefälle, kann die […] über eine nachgeschaltete Abwasserhebeanlage rückstaufrei an den städtischen",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 9 Abs. 4 und § 16 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Die StEF betreibt 32 Pumpwerke mit insgesamt 18 km Druckleitungen.",
+      "quote": "Es werden 32 Pumpwerke mit insgesamt 18 km Druckleitungen betrieben.",
+      "url": "https://www.fuerth.de/fileadmin/redaktion/02-Bauen-Mobilitaet/Stadtentwaesserung/Dokumente/Infoflyer-Klaeranlage-Fuerth.pdf",
+      "source": "Stadtentwässerung Fürth: Infoflyer Kläranlage Fürth (Stand nach November 2024)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "In der Kläranlage Fürth halten drei Feinrechen alle Grobstoffe über 6 mm zurück.",
+      "quote": "In der nachfolgenden Rechenanlage mit drei Feinrechen wird das Abwasser zunächst von allen Grobstoffen > 6 mm befreit.",
+      "url": "https://www.fuerth.de/fileadmin/redaktion/02-Bauen-Mobilitaet/Stadtentwaesserung/Dokumente/Infoflyer-Klaeranlage-Fuerth.pdf",
+      "source": "Stadtentwässerung Fürth: Infoflyer Kläranlage Fürth (Stand nach November 2024)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Feuchttücher enthalten meist nassfeste Fasern, die Rohre und Pumpen verstopfen; sie gehören nicht in die Toilette, auch wenn die Verpackung das erlaubt (Stand 11.06.2026).",
+      "quote": "Feuchttücher sollten nicht in der Toilette entsorgt werden, auch wenn dies auf der Verpackung steht. Feuchttücher enthalten meist nassfeste Fasern, die Verstopfungen in Rohren und Pumpen verursachen.",
+      "url": "https://www.verbraucherzentrale.nrw/faq/umwelt-haushalt/feuchttuecher-in-der-toilette-entsorgen-109516",
+      "source": "Verbraucherzentrale NRW: Feuchttücher in der Toilette entsorgen? (Stand 11.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Die Fürther Satzung verbietet, Küchenabfälle in den Kanal zu geben, auch zerkleinert, ebenso Flüssigkeiten, die erhärten (EWS § 15 Abs. 2 Nr. 7).",
+      "quote": "In die Entwässerungseinrichtung dürfen Stoffe nicht eingeleitet oder eingebracht […] Dieses Verbot gilt insbesondere für: […] feste Stoffe, auch in zerkleinerter Form, wie […] Küchenabfälle, Schlachtabfälle, flüssige Stoffe, die erhärten",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Altspeiseöl ist in Fürth getrennt zu sammeln und zu den Sammelautomaten oder Recyclinghöfen zu bringen; die Sammelflaschen stellt die Stadt (Abfallwirtschaftssatzung, Fassung 30.01.2025).",
+      "quote": "Altspeiseöle sind grundsätzlich getrennt zu halten und zu den […] für Altspeiseöl oder den Recyclinghöfen zu bringen. […] für die Nutzung der Sammelautomaten werden von der Stadt […] Fürth zur Verfügung gestellt.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/72_1_abfallwirtschaftssatzung.pdf",
+      "source": "Stadt Fürth: Abfallwirtschaftssatzung (AbfS) vom 16.02.2023 i. d. F. vom 30.01.2025, § 10 Nr. 12",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Die Stadt Fürth nennt 16 Altspeiseöl-Sammelautomaten im Stadtgebiet und weist darauf hin, dass Öl und Fett Abflussrohre verstopfen können (Flyer 06/2022).",
+      "quote": "16 Altspeiseöl-Sammelautomaten in Fürth […] Nicht nur dem Klima hilft das Sammeln Ihres Brat- und Frittieröls oder Ihrer Margarinereste, sondern auch Ihren Abflussrohren. Denn diese können durch Öl und Fett verstopfen",
+      "url": "https://www.klimaschutz.de/sites/default/files/mediathek/dokumente/Stadt-Fuerth_18396_Flyer_Altspeiseoelsammlung_Fuerth_Flyer%2006_2022.pdf",
+      "source": "Stadt Fürth, Amt für Abfallwirtschaft: Flyer Altspeiseölsammlung in Fürth und Erlangen (06/2022)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Bauschutt, Asche, Sand, Kies und Zement dürfen in Fürth nicht in den Kanal gelangen, auch nicht zerkleinert (EWS § 15 Abs. 2 Nr. 7).",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "In der mechanischen Stufe der Kläranlage Fürth fallen jährlich rund 300 t Rechengut und 150 t Sandfanggut an.",
+      "quote": "Jährlich fallen in der mechanischen Reinigungsstufe ca. 300 t Rechengut und ca. 150 t Sandfanggut an.",
+      "url": "https://www.fuerth.de/fileadmin/redaktion/02-Bauen-Mobilitaet/Stadtentwaesserung/Dokumente/Infoflyer-Klaeranlage-Fuerth.pdf",
+      "source": "Stadtentwässerung Fürth: Infoflyer Kläranlage Fürth (Stand nach November 2024)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Wird der öffentliche Kanal vor dem Grundstück erneuert oder saniert oder die Straße ausgebaut, ist der Grundstücksanschluss mit optischer Inspektion zu prüfen, wenn die letzte Prüfung über 15 Jahre zurückliegt (EWS § 8 Abs. 4).",
+      "quote": "Wird vor dem Grundstück die Entwässerungseinrichtung erneuert oder saniert oder die öffentliche Straße ausgebaut, sind die betroffenen […] auf ihre Funktion und Mängelfreiheit mittels optischer Inspektion zu prüfen, sofern die letzte Prüfung länger als 15 Jahre zurückliegt.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 8 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Festgestellte Mängel sind unverzüglich zu beseitigen; innerhalb von zwei Monaten ist eine Nachprüfung fällig, die Frist kann auf Antrag verlängert werden (EWS § 12 Abs. 1).",
+      "quote": "hat der Grundstückseigentümer unverzüglich zu beseitigen und innerhalb von zwei Monaten eine Nachprüfung durchführen zu lassen. […] Die Frist für die Nachprüfung kann auf Antrag verlängert",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Im Fürther Stadtgebiet liegen Wasserschutzgebiete, unter anderem das Schutzgebiet des Zweckverbands zur Wasserversorgung des Knoblauchlandes in Fürth und Nürnberg (Verordnung vom 15.07.1993).",
+      "quote": "Zur Sicherung der öffentlichen Wasserversorgung für den Zweckverband zur […] des Knoblauchlandes (ZWK) wird in den Städten Fürth und Nürnberg das in § 2 näher umschriebene Schutzgebiet festgesetzt.",
+      "url": "https://www.fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/31_5_zweckverband_zur_wasserversorgung_knoblauchland.pdf",
+      "source": "Stadt Fürth: Wasserschutzgebietsverordnung ZWK Knoblauchsland vom 15.07.1993 i. d. F. vom 23.07.2003, § 1",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "In der weiteren Schutzzone III dieses Wasserschutzgebiets dürfen Anlagen zum Ableiten von Abwasser nur errichtet oder erweitert werden, wenn ihre Dichtheit vor Inbetriebnahme per Druckprobe nachgewiesen und alle 5 Jahre erneut überprüft wird.",
+      "quote": "in der weiteren Schutzzone III […] verboten, ausgenommen Entwässerungsanlagen, deren Dichtheit vor Inbetriebnahme durch Druckprobe nachgewiesen und wiederkehrend alle 5 Jahre durch geeignete Verfahren überprüft wird",
+      "url": "https://www.fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/31_5_zweckverband_zur_wasserversorgung_knoblauchland.pdf",
+      "source": "Stadt Fürth: Wasserschutzgebietsverordnung ZWK Knoblauchsland, § 3 Nr. 4.7",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Für die Brunnen der infra fürth im Rednitztal gilt ein eigenes Wasserschutzgebiet (Verordnung vom 06.12.1999, zuletzt geändert 2015).",
+      "quote": "Verordnung der Stadt Fürth über das Wasserschutzgebiet Rednitztal der infra fürth für die öffentliche Wasserversorgung der Stadt Fürth",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/31_4_wasserschutzgebietsverordnung_rednitztal_infra.pdf",
+      "source": "Stadt Fürth: Wasserschutzgebietsverordnung Rednitztal infra (VWSR) vom 06.12.1999 i. d. F. vom 14.09.2015",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Die Satzung beschreibt, wer als fachlich geeigneter Unternehmer gilt, unter anderem nach Sachkunde und nachweislicher Qualifikation des Personals (EWS § 3 Nr. 16).",
+      "quote": "ist ein Unternehmer, der geeignet ist, Arbeiten an Grundstücksanschlüssen oder Grundstücksentwässerungsanlagen fachkundig auszuführen. […] die Sachkunde des eingesetzten Personals und dessen nachweisliche Qualifikation für die jeweiligen Arbeiten",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 3 Nr. 16",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Genehmigungspflichtig sind in Fürth Herstellung und Änderung der Entwässerung außerhalb von Gebäuden einschließlich Grundstücksanschluss sowie in Gebäuden unterhalb der Rückstauebene, mindestens unterhalb des Erdgeschosses; begonnen werden darf erst nach der Zustimmung der Stadt (EWS § 10 Abs. 1 und 7).",
+      "quote": "Es sind folgende Vorhaben genehmigungspflichtig: […] einschließlich des Grundstücksanschlusses an die […] unterhalb der Rückstauebene, mindestens jedoch aller […] unterhalb des Erdgeschosses. […] darf erst begonnen werden, wenn die Zustimmung nach Abs. 5 erteilt worden ist.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 10 Abs. 1 Nr. 1 und 2, Abs. 7",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Der Baubeginn ist der Stadt spätestens drei Tage vorher schriftlich anzuzeigen, zusammen mit dem ausführenden Unternehmer; bei Gefahr im Verzug innerhalb von 24 Stunden nach Beginn (EWS § 11 Abs. 1).",
+      "quote": "spätestens drei Tage vorher schriftlich anzuzeigen (Baubeginnsanzeige) und gleichzeitig den Unternehmer zu benennen. […] Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 11 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Nach Herstellung oder Änderung ist die Anlage von einem nicht an der Bauausführung beteiligten, fachlich geeigneten Unternehmer per Druckprüfung zu prüfen; die „Niederschrift über die Dichtheitsprüfung“ mit Lageplan ist innerhalb von 4 Wochen vorzulegen (EWS § 11 Abs. 3).",
+      "quote": "durch einen nicht an der Bauausführung beteiligten, fachlich geeigneten, Unternehmer auf Funktion und Mängelfreiheit mittels […] „Niederschrift über die Dichtheitsprüfung“ der Stadt mit Anlage eines Lageplanes, der die untersuchten Leitungen aufzeigt, zu führen und innerhalb von 4 Wochen vorzulegen.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 11 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Leitungen dürfen erst mit vorheriger Zustimmung der Stadt verdeckt werden (EWS § 11 Abs. 4).",
+      "quote": "Alle Leitungen dürfen nur mit vorheriger Zustimmung der Stadt verdeckt […]",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 11 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Zum Entwässerungsantrag gehören Pläne eines fachkundigen Entwurfsverfassers; die Längsschnitte zeigen unter anderem Gefälle, Schächte und den höchsten Grundwasserstand (EWS § 10 Abs. 2 Nr. 6 und Abs. 4).",
+      "quote": "Längsschnitte und Strangabwicklungen aller Leitungen in wahrer Länge […] die Querschnitte und Gefälle der Kanäle, der Schächte, der höchste Grundwasserstand usw. zu ersehen sind. […] Die Pläne müssen von einem fachkundigen Entwurfsverfasser erstellt sein",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 10 Abs. 2 Nr. 6 und Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Kann Fett ins Abwasser gelangen, ist in Fürth ein Fettabscheider vorgeschrieben, der nach den Regeln der Technik betrieben und regelmäßig gewartet wird; das Abscheidegut ist schadlos zu entsorgen (EWS § 16 Abs. 1).",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten (z. B. Benzin, Öle oder Fette) […] Fettabscheider […] Die Abscheider sind nach den allgemein anerkannten Regeln der Technik zu errichten, zu betreiben und regelmäßig zu warten. […] Das Abscheidegut ist schadlos zu entsorgen.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 16 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Den Prüfbericht der Generalinspektion des Abscheiders verlangt die Stadt vor Inbetriebnahme und danach alle 5 Jahre (EWS § 16 Abs. 2).",
+      "quote": "Der Prüfbericht der Generalinspektion ist der Stadt vor Inbetriebnahme und […] wiederkehrend alle 5 Jahre unaufgefordert vorzulegen.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 16 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Abwasser aus Gewerbebetrieben darf nicht wärmer als 35 °C sein und keine aufschwimmenden Öle und Fette enthalten (EWS § 15 Abs. 2 Nr. 11).",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als +35°C ist; […] das aufschwimmende Öle und Fette enthält,",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 15 Abs. 2 Nr. 11",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Rund 35 % des Abwassers, das die Kläranlage Fürth reinigt, kommt aus Gewerbe- und Industriebetrieben.",
+      "quote": "Hinzu kommt das Abwasser aus Gewerbe- und Industriebetrieben, dieses macht einen Anteil von ca. 35 % am gesamten Abwasseraufkommen aus.",
+      "url": "https://www.fuerth.de/fileadmin/redaktion/02-Bauen-Mobilitaet/Stadtentwaesserung/Dokumente/Infoflyer-Klaeranlage-Fuerth.pdf",
+      "source": "Stadtentwässerung Fürth: Infoflyer Kläranlage Fürth (Stand nach November 2024)",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Speisereste aus Gastronomie, Großküchen und Kantinen sind in Fürth eine eigene Abfallart nach der Abfallwirtschaftssatzung (§ 3 Abs. 16).",
+      "quote": "Speisereste aus dem gewerblichen Bereich: Küchen-, Speise- und Lebensmittelabfälle mit Bestandteilen tierischer Herkunft aus anderen Bereichen als privaten Haushaltungen (z. B. Gastronomie,",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/72_1_abfallwirtschaftssatzung.pdf",
+      "source": "Stadt Fürth: Abfallwirtschaftssatzung (AbfS), § 3 Abs. 16",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Das festgesetzte Überschwemmungsgebiet der Rednitz reicht vom Zusammenfluss mit der Pegnitz (Fluss-km 0,00) bis zur Grenze nach Nürnberg (Fluss-km 6,7); maßgeblich ist ein Hochwasser, das statistisch einmal in 100 Jahren zu erwarten ist (Verordnung vom 23.08.2016).",
+      "quote": "die statistisch einmal in 100 Jahren zu erwarten ist (Bemessungshochwasser – HQ100). […] Das Überschwemmungsgebiet an der Rednitz (Gewässer I. Ordnung) beginnt bei Flusskilometer 0,00 (Zusammenfluss mit der Pegnitz) und endet bei Flusskilometer 6,7 (Gemarkungsgrenze zur Stadt Nürnberg).",
+      "url": "https://www.fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/31_11_Ueberschwemm_Rednitz.pdf",
+      "source": "Stadt Fürth: Überschwemmungsgebietsverordnung Rednitz (RednitzÜV) vom 23.08.2016, § 1 Abs. 2 und § 2 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "An ausgewählten öffentlichen Gebäuden ist die HW100-Linie gut sichtbar markiert; Auskunft über ihre Höhe gibt das Wasserwirtschaftsamt Nürnberg.",
+      "quote": "An ausgewählten öffentlichen Gebäuden und öffentlichen Anlagen wird die HW100-Linie (bei Bemessungshochwasser zu erwartender Wasserstand) als […] für die Hochwassergefahr für jede Person gut sichtbar gekennzeichnet.",
+      "url": "https://www.fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/31_11_Ueberschwemm_Rednitz.pdf",
+      "source": "Stadt Fürth: Überschwemmungsgebietsverordnung Rednitz, § 2 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f55",
+      "claim": "Die genauen Grenzen des Rednitz-Überschwemmungsgebiets zeigen vier Detailkarten im Maßstab 1:2.500, die bei der Stadt Fürth (Amt für Umwelt, Ordnung und Verbraucherschutz) eingesehen werden können.",
+      "quote": "sind die vier Detailkarten im Maßstab 1:2.500 maßgebend, die bei der Stadt Fürth – Amt für Umwelt, Ordnung und Verbraucherschutz – niederlegt sind. […] Sie können dort während der Dienststunden eingesehen werden.",
+      "url": "https://www.fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/31_11_Ueberschwemm_Rednitz.pdf",
+      "source": "Stadt Fürth: Überschwemmungsgebietsverordnung Rednitz, § 2 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Am 11.07.2021 gab das Wasserwirtschaftsamt Nürnberg über den Hochwassernachrichtendienst eine Warnung vor Überschwemmungen bebauter Gebiete für Stadt und Landkreis Fürth heraus; die Pegel von Rednitz und Regnitz stiegen erneut. Pegelstände stehen unter www.hnd.bayern.de.",
+      "quote": "Warnung vor Überschwemmungen für bebaute Gebiete […] für Stadt und Lkr. Fürth […] ausgegeben am 11.07.2021 10:34 Uhr vom Wasserwirtschaftsamt Nürnberg […] Die Pegel der Rednitz und Regnitz steigen […] erneut an. […] Zusätzliche Informationen und Pegelstände unter www.hnd.bayern.de",
+      "url": "https://www.hnd.bayern.de/webservices/warnungPdf.php?id=11926",
+      "source": "Hochwassernachrichtendienst Bayern, Wasserwirtschaftsamt Nürnberg: Warnung für Stadt und Lkr. Fürth (11.07.2021)",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Gegen Rückstau aus dem Kanal muss sich jeder Anschlussnehmer selbst schützen; für Rückstauschäden haftet die Stadt bei unvermeidbaren Betriebsstörungen nicht (EWS § 9 Abs. 5, § 18 Abs. 1).",
+      "quote": "[…] hat sich jeder Anschlussnehmer selbst zu schützen. […] nicht für Schäden, die auf solchen Betriebsstörungen beruhen, die sich auch bei ordnungsgemäßer […] nicht vermeiden lassen. […] auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 9 Abs. 5 und § 18 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Störungen und Schäden an den privaten Entwässerungsanlagen sind der Stadt unverzüglich anzuzeigen (EWS § 12 Abs. 2).",
+      "quote": "Störungen und Schäden an den vom Grundstückseigentümer zu […] Anlagen sind unverzüglich der Stadt anzuzeigen.",
+      "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf",
+      "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 12 Abs. 2",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Fürth",
+      "seoTitle": "Abflussreinigung Fürth – Küche, Bad & hartes Wasser",
+      "metaDescription": "Abflussreinigung in Fürth: Spüle oder Dusche läuft schlecht ab? 24 h erreichbar. Mit Kalkwerten je Stadtteil und Tipps zum Altspeiseöl.",
+      "intro": [
+        "In Fürth hängt es vom Stadtteil ab, wie schnell sich Kalk im Abfluss festsetzt: Auf der Hardhöhe und in Burgfarrnbach ist das Leitungswasser hart, in Innenstadt und Südstadt mittelhart. In der Küche sind es dagegen meist Fett und Speisereste, die Siphon und Rohr zusetzen.",
+        "Wir reinigen verstopfte Abflüsse von Spüle, Waschbecken, Dusche und Badewanne mechanisch, ganz ohne ätzende Mittel. Danach wissen Sie auch, was den Ablauf gebremst hat."
+      ],
+      "localServiceInfo": [
+        "Unsere Monteure reinigen Abflüsse in allen Fürther Stadtteilen, in der Altbauwohnung in der Innenstadt ebenso wie im Einfamilienhaus in Burgfarrnbach oder auf der Hardhöhe. Meist kommen wir über den Siphon oder eine Reinigungsöffnung an das Rohr.",
+        "Sagen Sie uns am Telefon, welcher Ablauf betroffen ist, ob das Wasser steht oder nur langsam abläuft und ob schon ein chemischer Reiniger im Becken ist. Dann haben wir das passende Werkzeug dabei."
+      ],
+      "sections": [
+        {
+          "heading": "Wie hart ist das Wasser in Ihrem Fürther Stadtteil?",
+          "blocks": [
+            {
+              "p": "Der Versorger infra fürth beliefert die Stadt aus mehreren Druckzonen, und die Werte unterscheiden sich deutlich. Für Atzenhof, Burgfarrnbach und die Hardhöhe nennt er 16,6 °dH, das gilt als hart. In Innenstadt, Südstadt, Dambach und Weikershof sind es 13,3 °dH, also mittelhart (beide Werte Stand 2026)."
+            },
+            {
+              "p": "Je mehr Kalk im Wasser gelöst ist, desto schneller verbindet er sich im Waschbecken und in der Dusche mit Seifenresten zu einer grauen Kruste. Haare bleiben daran hängen, und das Rohr wird Monat für Monat enger. Am Waschbecken kommen Zahnpasta und Rasierschaum dazu."
+            },
+            {
+              "p": "Diese Kruste tragen wir mit der Spirale ab und spülen die Reste aus. Entkalker und Abflussreiniger aus dem Handel lösen sie selten vollständig, setzen aber den Dichtungen zu. Im Alltag hilft ein Sieb im Duschablauf, das Sie regelmäßig leeren."
+            }
+          ],
+          "factIds": ["f9", "f10", "f12"]
+        },
+        {
+          "heading": "Fett und Speisereste: was in Fürth nicht in die Spüle gehört",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Fürth verbietet, Küchenabfälle in den Kanal zu geben, und zwar ausdrücklich auch in zerkleinerter Form. Das gilt ebenso für Flüssigkeiten, die erhärten. Ein Häcksler unter der Spüle ist deshalb keine Lösung für Essensreste."
+            },
+            {
+              "p": "Für Bratfett und Frittieröl gibt es einen eigenen Weg. Nach der Abfallwirtschaftssatzung gehört Altspeiseöl in einen Sammelautomaten oder zum Recyclinghof, die Sammelflaschen stellt die Stadt. In ihrem Flyer zur Ölsammlung von 2022 nennt sie 16 Automaten im Stadtgebiet und erinnert daran, dass Öl und Fett Abflussrohre verstopfen können."
+            },
+            {
+              "p": "Läuft die Spüle trotzdem zäh ab, sitzt der Fettpfropfen meist im Siphon oder kurz dahinter in der Wand. Wir lösen ihn mit der Spirale und spülen das Rohrstück nach. Hängt die Spülmaschine am selben Anschluss, prüfen wir auch ihren Ablauf."
+            }
+          ],
+          "factIds": ["f26", "f27", "f28"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Fürth Essensreste mit einem Küchenhäcksler in den Abfluss geben?",
+          "a": "Nein. Die Fürther Entwässerungssatzung schließt Küchenabfälle aus, auch wenn sie vorher zerkleinert wurden. Reste gehören in den Abfall. Hat sich im Rohr schon ein Brei aus Speiseresten festgesetzt, holen wir ihn mechanisch heraus und spülen die Leitung frei.",
+          "factIds": ["f26"]
+        },
+        {
+          "q": "Wohin mit altem Frittierfett in Fürth?",
+          "a": "In die Sammelflasche der Stadt und damit zu einem Sammelautomaten für Altspeiseöl oder direkt zum Recyclinghof. So gelangt das Fett gar nicht erst ins Rohr, wo es abkühlt, fest wird und den Ablauf der Spüle mit der Zeit verengt.",
+          "factIds": ["f27"]
+        },
+        {
+          "q": "Ich wohne auf der Hardhöhe. Warum verkalkt mein Duschablauf so schnell?",
+          "a": "Die Hardhöhe liegt in der Hochdruckzone der infra fürth, dort hat das Wasser 16,6 °dH und gilt als hart (Stand 2026). Kalk und Seife bilden im Ablauf eine feste Schicht, die mit jedem Monat dicker wird. Ist der Ablauf schon eng, tragen wir den Belag mit der Spirale ab.",
+          "factIds": ["f9", "f12"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Fürth",
+      "seoTitle": "Kanalreinigung Fürth – Grundleitung & Hausanschluss",
+      "metaDescription": "Kanalreinigung in Fürth: Wasser steigt im Kellerablauf? 24 h erreichbar. Warum der Anschluss bis zum Straßenkanal Ihre Sache ist.",
+      "intro": [
+        "Steigt in Fürth Wasser im Kellerablauf hoch, sobald die Waschmaschine abpumpt, sitzt die Störung meist in der Grundleitung unter dem Haus oder im Anschlusskanal zur Straße. Für beide Abschnitte ist nach der Fürther Satzung der Eigentümer zuständig, auch für das Stück unter Gehweg oder Fahrbahn.",
+        "Wir reinigen Grundleitung und Anschlusskanal mit Hochdruck und, wo Wurzeln oder Krusten sitzen, mit der Fräse. Gearbeitet wird von einem Schacht oder einer Reinigungsöffnung aus."
+      ],
+      "localServiceInfo": [
+        "Grundleitungen reinigen wir in jedem Fürther Stadtteil, etwa in Dambach, Oberfürberg oder Eschenau. Hof und Einfahrt bleiben dabei in aller Regel geschlossen, weil Düse und Fräse über vorhandene Öffnungen in die Leitung kommen.",
+        "Hilfreich ist, wenn Sie vor dem Termin wissen, wo Ihr Einsteigschacht liegt und ob er frei zugänglich ist. Sind Garage oder Kellerraum abgeschlossen, legen Sie bitte den Schlüssel bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Bis wohin reicht in Fürth die Leitung des Hauseigentümers?",
+          "blocks": [
+            {
+              "p": "Ihre Verantwortung endet nicht an der Grundstücksgrenze. Nach § 8 der Entwässerungssatzung stellt der Grundstückseigentümer den Grundstücksanschluss her, erneuert ihn und hält ihn instand. Ein Teil Ihrer Leitung liegt damit unter Gehweg oder Fahrbahn."
+            },
+            {
+              "p": "Für eine Verstopfung heißt das: Sitzt sie im Anschlusskanal vor dem Haus, geben Sie die Reinigung selbst in Auftrag und entscheiden auch, wer sie übernimmt. Die Stadtentwässerung ist erst gefragt, wenn der öffentliche Kanal betroffen ist. Wohnen Sie zur Miete, wenden Sie sich an Vermieter oder Hausverwaltung."
+            },
+            {
+              "p": "Die Schachtdeckel auf der Straße bleiben dabei zu. Öffnen dürfen sie nach der Satzung nur Personen, die die Stadt dazu ermächtigt hat. Wir arbeiten deshalb vom Schacht auf Ihrem Grundstück oder von der Reinigungsöffnung im Keller aus in Richtung Straße und spülen das gelöste Material dorthin zurück, wo wir es herausholen können."
+            }
+          ],
+          "factIds": ["f16", "f19"]
+        },
+        {
+          "heading": "Zwei Leitungen, zwei Wege: Grundstücksentwässerung nach Fürther Satzung",
+          "blocks": [
+            {
+              "p": "Etwa drei Viertel des Stadtgebiets entwässern in Mischkanäle, in denen Schmutz- und Regenwasser gemeinsam abfließen. Wer ein Grundstück neu anschließt, muss nach der Satzung trotzdem getrennte Leitungen und Schächte für Schmutzwasser und für Regenwasser bauen. Am Ende der privaten Anlage ist ein Einsteigschacht vorgeschrieben."
+            },
+            {
+              "p": "Für die Reinigung ist das wichtig. Bei getrennten Leitungen kann sich der Regenstrang mit Laub und Sand zusetzen, während das Abwasser aus Bad und Küche noch abfließt."
+            },
+            {
+              "p": "Ältere Häuser haben dagegen oft nur eine gemeinsame Grundleitung. Wir klären deshalb zuerst, welcher Strang betroffen ist, und reinigen gezielt diesen. Ein Blick in die Schächte zeigt meist schon, wo das Wasser steht."
+            },
+            {
+              "p": "Wurzeln wachsen bevorzugt durch undichte Muffen. Die Fräse schneidet sie heraus, danach wird gespült. Damit sie nicht nachwachsen, sollte die Schadstelle mit der Kamera angesehen und abgedichtet werden."
+            }
+          ],
+          "factIds": ["f7", "f17", "f18"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Muss ich in Fürth die Reinigung des Anschlusskanals unter dem Gehweg selbst beauftragen?",
+          "a": "Ja, in aller Regel. Die Fürther Entwässerungssatzung legt Herstellung, Erneuerung und Unterhalt des Grundstücksanschlusses in die Hand des Eigentümers. Liegt die Verstopfung dagegen im öffentlichen Kanal, ist die Stadtentwässerung zuständig. Wo genau sie sitzt, zeigt im Zweifel eine Kamerabefahrung.",
+          "factIds": ["f16"]
+        },
+        {
+          "q": "Darf ich in Fürth den Kanaldeckel auf der Straße selbst aufmachen, um nachzusehen?",
+          "a": "Nein. Städtische Schachtdeckel dürfen nur Personen öffnen, die die Stadt dazu ermächtigt hat. Schauen Sie stattdessen in den Einsteigschacht auf Ihrem Grundstück. Steht er voll Wasser, liegt das Hindernis zwischen Schacht und Straßenkanal oder im Straßenkanal selbst.",
+          "factIds": ["f19"]
+        },
+        {
+          "q": "Unser Haus in Unterfürberg hat keinen Schacht im Hof. Wie kommen Sie an die Leitung?",
+          "a": "Meist über eine Reinigungsöffnung im Keller, an der Fallleitung oder am Übergang zur Grundleitung. Von dort arbeiten sich Düse oder Fräse in Richtung Straße vor. Bei neuen Anlagen schreibt die Fürther Satzung am Ende der Grundstücksentwässerung ohnehin einen Einsteigschacht vor.",
+          "factIds": ["f18"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Fürth",
+      "seoTitle": "Hochdruckspülung Fürth – gegen Sand, Fett & Schlamm",
+      "metaDescription": "Hochdruckspülung in Fürth: Leitung setzt sich immer wieder zu? 24 h erreichbar. Was laut Satzung nicht in den Kanal darf und warum.",
+      "intro": [
+        "Sand von Hof und Einfahrt, Fett aus der Küche, Schlamm aus Jahrzehnten: In Fürther Grund- und Hofleitungen setzt sich mit der Zeit einiges ab, und zwar an der ganzen Rohrwand. Eine Spirale bohrt durch solche Beläge nur einen schmalen Gang.",
+        "Mit der Hochdruckspülung lösen wir die Ablagerungen und spülen sie zum Schacht, wo sie herausgeholt werden. Danach hat die Leitung wieder ihren vollen Querschnitt."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Leitungen in Einfamilienhäusern, Wohnanlagen und Betrieben im ganzen Stadtgebiet, zum Beispiel in Ronhof, Kronach oder am Scherbsgraben. Angesetzt wird am Einsteigschacht, an einer Reinigungsöffnung im Keller oder am Hofablauf.",
+        "Nennen Sie uns beim Anruf das ungefähre Alter der Leitung und ob zuletzt gebaut oder gepflastert wurde. Nach Bauarbeiten liegen oft Sand und Zementreste im Rohr, dafür nehmen wir eine andere Düse als für Fett."
+      ],
+      "sections": [
+        {
+          "heading": "Was laut Fürther Satzung nicht in den Kanal gehört",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Fürth zählt feste Stoffe auf, die weder ganz noch zerkleinert in den Kanal gelangen dürfen. Für Haus und Hof sind vor allem diese wichtig:"
+            },
+            {
+              "ul": [
+                "**Schutt und Zement:** etwa Reste vom Anmischen, die in einen Hof- oder Bodenablauf gekippt werden.",
+                "**Sand und Kies:** zum Beispiel aus dem Pflasterbett, wenn Fugen gekehrt oder abgespritzt werden.",
+                "**Asche:** aus Kamin oder Grill, die mit dem Putzwasser im Ausguss landet.",
+                "**Faserstoffe:** etwa Putzlappen oder Reste von Dämmwolle aus einer Renovierung."
+              ]
+            },
+            {
+              "p": "Was trotzdem hineingerät, bleibt dort liegen, wo das Wasser langsamer fließt: in Bögen, an Abzweigen und in Strecken mit wenig Gefälle. Die Spüldüse arbeitet sich unter Wasserdruck durch diese Stellen und nimmt den gelösten Belag beim Zurückziehen mit. Feste Krusten aus Zement löst Wasser allein nicht, dort setzen wir vorher die Fräse ein."
+            }
+          ],
+          "factIds": ["f29"]
+        },
+        {
+          "heading": "Woher kommt der Sand in Fürther Abwasserleitungen?",
+          "blocks": [
+            {
+              "p": "In rund drei Vierteln des Stadtgebiets fließen Regen- und Schmutzwasser im selben Kanal ab. Was der Regen von Dach, Hof und Einfahrt spült, landet also in denselben Rohren wie das Abwasser aus Bad und Küche. Bei Starkregen sind das auch Sand, Splitt und Erde."
+            },
+            {
+              "p": "Wie viel davon im Netz unterwegs ist, zeigt die Kläranlage der Stadtentwässerung Fürth. Laut ihrem Infoflyer fallen in der mechanischen Reinigungsstufe jedes Jahr rund 150 Tonnen Sandfanggut an. Ein Teil solchen Materials setzt sich schon unterwegs ab, besonders in langsam durchflossenen Hof- und Grundleitungen."
+            },
+            {
+              "p": "Typische Zeichen sind ein Hofablauf, der nach jedem Gewitter länger braucht, und Gluckern im Keller bei Regen. Dann spülen wir Hofablauf und Grundleitung bis zum Schacht. Liegt dort schon viel Sand, saugen wir ihn ab, bevor er weiter in Richtung Straße gespült wird."
+            }
+          ],
+          "factIds": ["f7", "f30"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben in Bislohe gerade den Hof neu gepflastert. Kann Fugensand die Leitung zusetzen?",
+          "a": "Ja, besonders wenn Fugensand in den Hofablauf gekehrt oder gespült wurde. Die Fürther Entwässerungssatzung verbietet, Sand, Kies oder Zement in den Kanal zu geben. Ist es schon passiert, spülen wir Ablauf und Leitung und holen das Material am Schacht heraus.",
+          "factIds": ["f29"]
+        },
+        {
+          "q": "Unser Haus in der Fürther Altstadt hat noch alte Tonrohre. Hält das eine Hochdruckspülung aus?",
+          "a": "Meist ja, wenn Druck und Düse zum Rohr passen. In alten Steinzeugleitungen muss man mit Rissen und versetzten Muffen rechnen, deshalb sehen wir uns die Strecke vorher mit der Kamera an. Erst danach entscheiden wir, wie stark gespült wird.",
+          "factIds": []
+        },
+        {
+          "q": "Wir wohnen in Atzenhof. Bekommt eine Spülung auch den Kalk aus dem Rohr?",
+          "a": "Weichen Belag ja. Fester Kalk, wie er sich über Jahre in Fall- und Anschlussleitungen bildet, hält dem Wasserstrahl stand. Dann tragen wir ihn zuerst mit der Fräse ab und spülen die Reste anschließend aus. Wie hart das Wasser in Ihrem Stadtteil ist, nennt Ihnen die infra fürth.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Fürth",
+      "seoTitle": "Kanalinspektion Fürth – Kamerabefund bei Prüfpflicht",
+      "metaDescription": "Kanalinspektion in Fürth: Prüfung fällig oder Straßenkanal wird saniert? 24 h erreichbar. Fristen der Satzung und Wasserschutzgebiete.",
+      "intro": [
+        "Wird in Ihrer Fürther Straße der öffentliche Kanal erneuert, verlangt die Entwässerungssatzung eine Kamerakontrolle Ihres Grundstücksanschlusses, wenn die letzte Prüfung mehr als 15 Jahre zurückliegt. Dazu kommt die regelmäßige Prüfung der gesamten Entwässerung auf dem Grundstück.",
+        "Mit der Kamera sehen wir Ihre Leitungen von innen. Sie erhalten Bilder und einen Bericht, der Risse, Wurzeln und Versätze mit ihrer Position im Rohr zeigt."
+      ],
+      "localServiceInfo": [
+        "Kamerabefahrungen bieten wir im ganzen Stadtgebiet an, von Stadeln und Herboldshof bis Steinach und Braunsbach. Je nach Rohr arbeiten wir mit einer Schiebekamera oder einer fahrbaren Kamera, die vom Schacht aus in die Leitung fährt.",
+        "Sagen Sie uns, wofür Sie den Befund brauchen: für die Prüfung nach Satzung, für einen Hauskauf oder weil eine Leitung immer wieder verstopft. Liegt ein Entwässerungsplan vor, legen Sie ihn bitte bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Welche Prüfungen verlangt die Stadt Fürth von Hauseigentümern?",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung kennt mehrere Anlässe, zu denen Eigentümer ihre Leitungen prüfen lassen müssen:"
+            },
+            {
+              "ul": [
+                "**Alle 20 Jahre:** gerechnet ab Inbetriebnahme, für den Anschluss und die gesamte Entwässerung auf dem Grundstück.",
+                "**Bei Arbeiten am Straßenkanal:** wenn der öffentliche Kanal vor dem Haus erneuert oder saniert oder die Straße ausgebaut wird und die letzte Prüfung über 15 Jahre her ist.",
+                "**Nach einem Befund:** Schäden sind zu beheben, danach folgt eine Nachprüfung."
+              ]
+            },
+            {
+              "p": "Prüfen darf nach der Satzung nur ein fachlich geeigneter Unternehmer. Als Merkmale nennt sie unter anderem die Sachkunde und die nachweisliche Qualifikation des eingesetzten Personals. Ob für die amtliche Bestätigung ein bestimmter Nachweis verlangt wird, klären Sie am besten vorab mit der Stadtentwässerung."
+            },
+            {
+              "p": "Unsere Kamerabefahrung zeigt in jedem Fall, in welchem Zustand die Leitung ist und wo sie verläuft. Ob unser Bericht für die Bestätigung an die Stadt genügt, besprechen wir vor dem Auftrag offen mit Ihnen."
+            }
+          ],
+          "factIds": ["f15", "f32", "f33", "f36"]
+        },
+        {
+          "heading": "Wasserschutzgebiete in Fürth: strengere Regeln für neue Leitungen",
+          "blocks": [
+            {
+              "p": "Teile des Stadtgebiets liegen in Wasserschutzgebieten. Eines im Rednitztal dient der Wasserversorgung der infra fürth, ein zweites dem Zweckverband zur Wasserversorgung des Knoblauchlandes; es erstreckt sich über Fürth und Nürnberg."
+            },
+            {
+              "p": "Dort gelten zusätzlich die Vorgaben der jeweiligen Verordnung. Im Knoblauchland-Gebiet etwa dürfen in der weiteren Schutzzone III neue Abwasserleitungen nur gebaut werden, wenn ihre Dichtheit vor der Inbetriebnahme mit einer Druckprobe nachgewiesen und danach alle fünf Jahre überprüft wird."
+            },
+            {
+              "p": "Ob Ihr Grundstück in einer Schutzzone liegt, sagt Ihnen die Stadt. Für die Praxis gilt: Die Druckprobe ist eine eigene Prüfung, sie ersetzt die Kamera nicht und umgekehrt."
+            },
+            {
+              "p": "Mit unseren Aufnahmen sehen Sie vorher, ob die Leitung so weit in Ordnung ist, dass sich eine Druckprobe lohnt. Eine undichte Muffe, die im Bild auffällt, würde auch dort durchfallen."
+            }
+          ],
+          "factIds": ["f34", "f35", "f53"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vor unserem Haus in Fürth wird der Kanal erneuert. Muss ich jetzt meinen Anschluss prüfen lassen?",
+          "a": "Wenn die letzte Prüfung Ihres Grundstücksanschlusses länger als 15 Jahre zurückliegt, ja. Die Fürther Satzung verlangt dann eine optische Inspektion, also eine Kamerabefahrung. Den Zeitpunkt stimmen Sie am besten mit der Stadtentwässerung ab, damit Schäden noch während der Bauarbeiten bekannt sind.",
+          "factIds": ["f32"]
+        },
+        {
+          "q": "Wir kaufen ein Haus in Fürth. Sollten wir nach der letzten Kanalprüfung fragen?",
+          "a": "Ja. In Fürth ist die Prüfung von Anschluss und Grundstücksentwässerung alle 20 Jahre fällig, die Bestätigung zeigt, wann sie zuletzt stattfand. Die Leitungen unter Bodenplatte und Hof sieht man bei keiner Besichtigung. Unsere Aufnahmen zeigen, ob eine Sanierung ansteht, bevor Sie unterschreiben.",
+          "factIds": ["f15"]
+        },
+        {
+          "q": "Bei der Prüfung unseres Hauses in Fürth wurde ein Schaden gefunden. Wie viel Zeit bleibt uns?",
+          "a": "Nach der Fürther Satzung muss der Mangel unverzüglich behoben und die Leitung innerhalb von zwei Monaten erneut geprüft werden; auf Antrag lässt sich diese Frist verlängern. Unser Kamerabericht zeigt, wo der Schaden sitzt und ob eine Reparatur, ein Liner oder eine neue Leitung infrage kommt.",
+          "factIds": ["f33"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Fürth",
+      "seoTitle": "Rohrsanierung Fürth – Liner, Reparatur, Neuverlegung",
+      "metaDescription": "Rohrsanierung in Fürth: Rohr undicht oder eingebrochen? 24 h erreichbar. Was die Stadt vor Baubeginn und nach der Arbeit verlangt.",
+      "intro": [
+        "Wer in Fürth eine Grundleitung erneuert oder eine neue Leitung im Keller verlegt, braucht dafür meist vorher die Zustimmung der Stadt. Die Entwässerungssatzung regelt auch, was während und nach der Arbeit angezeigt und geprüft werden muss.",
+        "Wir sanieren beschädigte Abwasserrohre mit Kurzliner, Schlauchliner oder einer neuen Leitung, je nachdem, was die Kamera zeigt. Die Schritte mit der Stadt planen wir von Anfang an ein."
+      ],
+      "localServiceInfo": [
+        "Rohre sanieren wir mit eigenen Monteuren in allen Fürther Stadtteilen, von der Altstadt über die Innenstadt bis in die nördliche Südstadt. Grabenlose Verfahren bieten sich an, wo das alte Rohr noch stabil ist und Kellerboden, Hof oder Einfahrt geschlossen bleiben sollen.",
+        "Bringen Sie zum ersten Gespräch mit, was an Unterlagen vorhanden ist: alte Entwässerungspläne, frühere Kamerabefunde oder Prüfbestätigungen. Fehlt alles, beginnen wir mit Reinigung und Kamerabefahrung."
+      ],
+      "sections": [
+        {
+          "heading": "Welche Arbeiten an Abwasserrohren muss die Stadt Fürth genehmigen?",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung nennt in § 10 die Vorhaben, für die Sie eine Genehmigung brauchen. Für private Abwasserrohre sind vor allem diese Punkte wichtig:"
+            },
+            {
+              "ul": [
+                "**Außerhalb des Gebäudes:** jede Herstellung oder Änderung der Grundstücksentwässerung, einschließlich des Anschlusses an den öffentlichen Kanal.",
+                "**Im Gebäude:** alle Entwässerungsleitungen unterhalb der Rückstauebene, mindestens aber alles unterhalb des Erdgeschosses.",
+                "**Erst die Zustimmung, dann die Baustelle:** Begonnen werden darf erst, wenn die Stadt zugestimmt hat."
+              ]
+            },
+            {
+              "p": "Ob ein Schlauchliner in einer bestehenden Leitung als Änderung gilt, klärt die Stadtentwässerung im Einzelfall. Zum Antrag gehören Pläne eines fachkundigen Entwurfsverfassers, in deren Längsschnitten unter anderem Gefälle, Schächte und der höchste Grundwasserstand stehen."
+            },
+            {
+              "p": "Wir liefern dafür die Grundlagen aus der Leitung: Kamerabilder mit Meterangaben, Rohrmaterial, Durchmesser und die Lage jeder Schadstelle. Daraus ergibt sich auch, welches Verfahren sich für Ihre Leitung eignet."
+            }
+          ],
+          "factIds": ["f37", "f41"]
+        },
+        {
+          "heading": "Baubeginn, Zuschütten, Druckprüfung: der Ablauf in Fürth",
+          "blocks": [
+            {
+              "p": "Liegt die Genehmigung vor, verlangt die Satzung weitere Schritte, die wir in den Zeitplan einbauen:"
+            },
+            {
+              "ul": [
+                "**Baubeginn anzeigen:** spätestens drei Tage vorher schriftlich bei der Stadt, zusammen mit dem Namen des ausführenden Betriebs.",
+                "**Nicht vorschnell zuschütten:** Leitungen dürfen erst verdeckt werden, wenn die Stadt zugestimmt hat.",
+                "**Druckprüfung danach:** Ein fachlich geeigneter Betrieb, der selbst nicht gebaut hat, prüft die neue oder geänderte Leitung. Die Niederschrift über die Dichtheitsprüfung geht mit Lageplan innerhalb von vier Wochen an die Stadt."
+              ]
+            },
+            {
+              "p": "Bei einer Neuverlegung im offenen Graben bleibt die Baugrube also offen, bis die Stadt dem Verfüllen zugestimmt hat. Brauchen Sie Einfahrt oder Hof bald wieder, sprechen Sie das früh mit der Stadtentwässerung ab."
+            },
+            {
+              "p": "Für den letzten Schritt übergeben wir dem prüfenden Betrieb Kamerabilder vom Zustand vor und nach der Sanierung. So lässt sich die Prüfung vorbereiten, ohne dass Schächte und Abzweige erst noch gesucht werden müssen."
+            }
+          ],
+          "factIds": ["f38", "f39", "f40"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Brauche ich in Fürth eine Genehmigung, wenn nur das Rohr im Keller getauscht wird?",
+          "a": "Liegt die Leitung unterhalb der Rückstauebene oder unter dem Erdgeschoss, verlangt die Fürther Entwässerungssatzung eine Genehmigung, bevor gearbeitet wird. Das trifft auf die meisten Keller- und Grundleitungen zu. Ob Ihr Vorhaben darunter fällt, beantwortet die Stadtentwässerung; die Angaben zur Leitung bereiten wir vor.",
+          "factIds": ["f37"]
+        },
+        {
+          "q": "Unsere Grundleitung in Fürth ist eingebrochen. Darf sofort repariert werden?",
+          "a": "Bei Gefahr im Verzug sieht die Satzung eine Ausnahme bei der Baubeginnsanzeige vor: Der Beginn ist dann innerhalb von 24 Stunden schriftlich anzuzeigen statt drei Tage vorher. Sprechen Sie den Fall trotzdem sofort mit der Stadtentwässerung ab. Wir halten den Schaden mit Fotos und Kamerabildern fest.",
+          "factIds": ["f38"]
+        },
+        {
+          "q": "Darf in Fürth die Firma, die mein Rohr saniert, auch die Dichtheitsprüfung für die Stadt machen?",
+          "a": "Nach einer Herstellung oder Änderung nicht. Die Fürther Satzung verlangt dafür einen fachlich geeigneten Unternehmer, der an der Bauausführung nicht beteiligt war. Wir stimmen den Termin mit ihm ab, damit Graben und Schächte bis zur Prüfung zugänglich bleiben.",
+          "factIds": ["f39", "f40"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Fürth",
+      "seoTitle": "WC-Verstopfung Fürth – Toilette frei, auch im Keller",
+      "metaDescription": "WC-Verstopfung in Fürth: Toilette läuft nicht ab? 24 h erreichbar. Dazu: Kellertoilette unter der Rückstauebene und Feuchttücher.",
+      "intro": [
+        "Feuchttücher und Hygieneartikel verfangen sich im WC-Anschluss, in den Pumpwerken der Stadtentwässerung oder erst an den Rechen der Fürther Kläranlage. In der Wohnung merken Sie es zuerst: Das Wasser steigt in der Schüssel und läuft nur noch langsam ab.",
+        "Wir machen Toilette und Anschlussleitung wieder frei, ohne Chemie und meist ohne das WC abzubauen. Liegt die Ursache tiefer, reinigen wir die Fall- oder Grundleitung gleich mit."
+      ],
+      "localServiceInfo": [
+        "Verstopfte Toiletten machen wir in jedem Fürther Stadtteil frei, ob in Schwand, Eigenes Heim, Unterfarrnbach oder an der Billinganlage. Meist erreichen wir die Verstopfung durch die Schüssel, sonst über eine Revisionsöffnung.",
+        "Sagen Sie uns, ob nur ein WC betroffen ist oder auch Dusche und Waschbecken gluckern, und ob die Toilette im Keller steht. Eine Kellertoilette mit Hebeanlage verlangt ein anderes Vorgehen als ein WC im Obergeschoss."
+      ],
+      "sections": [
+        {
+          "heading": "Warum Feuchttücher in Fürth nicht ins WC gehören",
+          "blocks": [
+            {
+              "p": "Feuchttücher sehen aus wie Papier, zerfallen im Wasser aber nicht. Nach Angaben der Verbraucherzentrale NRW enthalten die meisten nassfeste Fasern, die Rohre und Pumpen verstopfen, auch wenn die Verpackung die Toilette erlaubt (Stand Juni 2026)."
+            },
+            {
+              "p": "Im Fürther Netz betreibt die Stadtentwässerung 32 Pumpwerke mit zusammen 18 Kilometern Druckleitung. Fasern, die sich zu Zöpfen verdrehen, können dort Pumpen blockieren. Was durchkommt, holen in der Kläranlage drei Feinrechen heraus, die alles über sechs Millimeter zurückhalten."
+            },
+            {
+              "p": "Im Haus beginnt das Problem früher. Hinter dem WC knickt die Leitung ab, meist folgt ein Bogen zur Fallleitung. Dort verfängt sich ein Tuch, das nächste hängt sich daran, und nach einigen Tagen steht das Wasser in der Schüssel."
+            },
+            {
+              "ul": [
+                "**In den Restmüll:** Feuchttücher, Kosmetiktücher, Wattepads und Hygieneartikel.",
+                "**Ebenfalls in den Restmüll:** Zahnseide, Pflaster und Katzenstreu.",
+                "**In die Toilette:** nur Toilettenpapier."
+              ]
+            }
+          ],
+          "factIds": ["f22", "f23", "f24"]
+        },
+        {
+          "heading": "Toilette im Keller: was die Fürther Rückstauebene bedeutet",
+          "blocks": [
+            {
+              "p": "Als Rückstauebene gilt in Fürth die Höhe der Straßenoberkante an der Stelle, an der Ihr Haus an den Kanal angeschlossen ist, sofern die Stadtentwässerung keine andere festgelegt hat. Eine Toilette im Keller liegt fast immer darunter, Bodenabläufe und Waschbecken im Untergeschoss meist ebenso."
+            },
+            {
+              "p": "Füllt sich der Straßenkanal bei Starkregen, kann Abwasser durch ein ungesichertes Keller-WC ins Haus drücken. Viele Kellertoiletten sind deshalb an eine Hebeanlage angeschlossen, die das Abwasser über die Rückstauebene pumpt. Fehlt das nötige Gefälle zum Kanal, kann die Stadt eine solche Anlage sogar verlangen."
+            },
+            {
+              "p": "Verstopft ein WC mit Hebeanlage, spülen Sie bitte nicht weiter nach, damit der Sammelbehälter nicht überläuft. Wir reinigen die Leitung zwischen Toilette und Anlage und, wenn nötig, die Leitung dahinter."
+            }
+          ],
+          "factIds": ["f20", "f21"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf man in Fürth Feuchttücher ins Klo werfen, wenn „spülbar“ draufsteht?",
+          "a": "Besser nicht. Laut Verbraucherzentrale enthalten die meisten Feuchttücher nassfeste Fasern, die sich nicht wie Toilettenpapier auflösen und Rohre wie Pumpen verstopfen. Im Fürther Kanalnetz arbeiten allein 32 Pumpwerke. Werfen Sie die Tücher deshalb in den Restmüll.",
+          "factIds": ["f24", "f22"]
+        },
+        {
+          "q": "Die Toilette in unserer Altbauwohnung in der Fürther Südstadt verstopft immer wieder. Woran liegt das?",
+          "a": "Häufig an einem engen oder flach verlegten Anschluss, an dem Papier hängen bleibt. Dazu kommen Ablagerungen aus Urinstein, die das Rohr Jahr für Jahr enger machen. Wir reinigen den Anschluss mit der WC-Spirale und sehen bei Bedarf mit der Kamera nach, ob ein Versatz im Rohr die Ursache ist.",
+          "factIds": []
+        },
+        {
+          "q": "In unserem Haus in Unterfarrnbach steigt Wasser in der Kellertoilette, wenn oben geduscht wird. Was ist da los?",
+          "a": "Dann ist die Leitung unterhalb der Kellertoilette verengt, meist die Grundleitung Richtung Straße. Das Wasser aus den oberen Etagen sucht sich den tiefsten Ausweg, und das ist meist das Keller-WC. Benutzen Sie bis zur Reinigung möglichst wenig Wasser im Haus.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Fürth",
+      "seoTitle": "Rohrwartung Fürth – für Gastronomie & Hausverwaltung",
+      "metaDescription": "Rohrwartung in Fürth: Küche oder Betrieb verstopft immer wieder? 24 h erreichbar. Mit den Pflichten für Fettabscheider aus der Satzung.",
+      "intro": [
+        "Rund 35 Prozent des Abwassers, das die Fürther Kläranlage reinigt, stammen laut Stadtentwässerung aus Gewerbe- und Industriebetrieben. Küchen, Werkstätten und große Wohnanlagen belasten ihre Leitungen täglich mit Fett, Papier und Kalk.",
+        "Mit der Rohrwartung reinigen wir diese Leitungen in festen Abständen, bevor eine Verstopfung den Betrieb aufhält. Welche Stränge dazugehören und wo sich Fett oder Kalk sammelt, zeigt sich beim ersten Besuch."
+      ],
+      "localServiceInfo": [
+        "Die Wartung bieten wir Gastronomiebetrieben in der Altstadt ebenso an wie Betrieben im Industriegebiet der Südstadt und Hausverwaltungen von der Hardhöhe bis Atzenhof. Gearbeitet wird zu Zeiten, die Sie mit uns abstimmen, etwa vor dem Mittagsgeschäft oder nach Feierabend.",
+        "Für ein erstes Gespräch brauchen wir die Art des Betriebs oder die Zahl der Wohnungen, die Leitungen, die zuletzt Ärger gemacht haben, und ob ein Fettabscheider eingebaut ist."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider in Fürth: was die Satzung von Gastronomen verlangt",
+          "blocks": [
+            {
+              "p": "Kann mit dem Abwasser Fett in den Kanal gelangen, schreibt die Fürther Entwässerungssatzung einen Fettabscheider vor. Er ist nach den Regeln der Technik zu betreiben und regelmäßig zu warten. Den Bericht der Generalinspektion will die Stadt vor der Inbetriebnahme und danach alle fünf Jahre sehen."
+            },
+            {
+              "p": "Auch für das Abwasser selbst gibt es Grenzen: Aus Gewerbebetrieben darf es nicht wärmer als 35 Grad sein und keine aufschwimmenden Öle und Fette enthalten. Speisereste aus Gastronomie und Großküchen führt die Abfallwirtschaftssatzung als eigene Abfallart; in den Abfluss gehören sie nicht."
+            },
+            {
+              "p": "Unser Teil ist die Leitung: von Spüle, Kombidämpfer und Bodenablauf bis zum Abscheider und vom Abscheider weiter zum Kanal. Das Leeren des Abscheiders und die Entsorgung des Inhalts übernimmt ein Entsorgungsbetrieb, die Generalinspektion ein Sachkundiger. Bleibt Fett schon im Zulauf hängen, staut sich das Wasser in der Küche, lange bevor der Abscheider voll ist."
+            }
+          ],
+          "factIds": ["f42", "f43", "f44", "f45", "f46", "f26"]
+        },
+        {
+          "heading": "Wartungsabstände in Fürth: Küche, Wohnanlage, Werkstatt",
+          "blocks": [
+            {
+              "ul": [
+                "**Restaurantküche:** Fett erstarrt in den Leitungen vor dem Abscheider. Hier liegen die Termine meist am dichtesten beieinander.",
+                "**Wohnanlage:** Küchenstränge und Grundleitung sammeln, was viele Haushalte hineingeben. Entscheidend ist, wie viele Wohnungen an einem Strang hängen.",
+                "**Werkstatt, Praxis, Büro:** Toiletten mit vielen Nutzern verlieren durch Urinstein an Querschnitt.",
+                "**Hotel und Pension:** viele Bäder an wenigen Fallsträngen, dazu oft eine eigene Küche."
+              ]
+            },
+            {
+              "p": "Dazu kommt das Wasser selbst. In Atzenhof und auf der Hardhöhe liefert die infra fürth hartes Wasser mit 16,6 °dH (Stand 2026). Dort lagert sich Kalk schneller an Urinalen, Spülmaschinenabläufen und Fallrohren ab, und das fließt in die Planung der Abstände ein."
+            },
+            {
+              "p": "Nach dem ersten Termin sehen wir, wie viel sich angesammelt hat, und schlagen einen Rhythmus vor. Den Abstand passen wir danach an das an, was wir beim nächsten Besuch im Rohr finden."
+            }
+          ],
+          "factIds": ["f9", "f12"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Leeren Sie in Fürth auch den Fettabscheider unseres Restaurants?",
+          "a": "Nein. Das Leeren und die Entsorgung des Abscheideguts übernimmt ein Entsorgungsbetrieb; die Fürther Satzung verlangt, dass es schadlos entsorgt wird. Wir reinigen die Zu- und Ablaufleitungen des Abscheiders, damit Fett gar nicht erst im Rohr davor hängen bleibt.",
+          "factIds": ["f42"]
+        },
+        {
+          "q": "Wir verwalten eine Wohnanlage auf der Hardhöhe. Lohnt sich eine regelmäßige Reinigung der Küchenstränge?",
+          "a": "Wenn aus einem Strang immer wieder Störungen gemeldet werden, ja. Wir reinigen ihn einmal gründlich und sehen dabei, wie schnell er sich zusetzt. Danach schlagen wir einen Abstand vor. Ein Aushang für die Mieter zu Fett und Feuchttüchern hilft zusätzlich.",
+          "factIds": []
+        },
+        {
+          "q": "In unserer Praxis in der Fürther Innenstadt riecht es aus den Abläufen, obwohl täglich geputzt wird. Was hilft?",
+          "a": "Oft sitzen Ablagerungen aus Urinstein und Kalk in den Leitungen hinter den Becken, an denen sich Gerüche halten. Selten benutzte Abläufe trocknen zudem aus und lassen Kanalluft durch. Wir reinigen die Leitungen und sagen Ihnen, welche Abläufe regelmäßig Wasser brauchen.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Fürth",
+      "seoTitle": "Rohrreinigung Notdienst Fürth – 24 h bei Rückstau",
+      "metaDescription": "Rohrreinigung Notdienst in Fürth: Abwasser im Keller? 24 h erreichbar. Wann die Stadt zuständig ist und was bei Rednitz-Hochwasser gilt.",
+      "intro": [
+        "Läuft in Fürth Abwasser aus dem Bodenablauf oder steigt es in der Kellertoilette hoch, rufen Sie am besten direkt an. Unser Notdienst nimmt Anrufe rund um die Uhr an, auch nachts, am Wochenende und an Feiertagen.",
+        "Am Telefon klären wir zuerst, ob die Ursache in Ihrem Haus liegt oder im Straßenkanal. Davon hängt ab, wer jetzt helfen kann: unsere Monteure oder die Stadtentwässerung."
+      ],
+      "localServiceInfo": [
+        "Im Notfall sind unsere eigenen Monteure im ganzen Stadtgebiet im Einsatz, in Weikershof ebenso wie in Poppenreuth oder Vach. Wir machen verstopfte Toiletten, Fallleitungen und Grundleitungen frei, damit das Abwasser wieder abläuft.",
+        "Für den Einsatz brauchen wir die Adresse und eine kurze Beschreibung: Welcher Raum steht unter Wasser, steigt es weiter, und gibt es Steckdosen oder Geräte in der Nähe? In einem Mietshaus sagen Sie uns bitte auch, wer Zugang zum Keller hat."
+      ],
+      "sections": [
+        {
+          "heading": "Ihr Haus oder der Straßenkanal: wen Sie in Fürth zuerst anrufen",
+          "blocks": [
+            {
+              "p": "Sind nur Ihre Abläufe betroffen und laufen die Nachbarhäuser normal, liegt die Verstopfung fast immer in Ihrer eigenen Leitung. Das ist ein Fall für unseren Notdienst. Steht auch bei den Nachbarn Wasser im Keller, spricht das eher für ein Problem im Straßenkanal."
+            },
+            {
+              "p": "Kommt das Wasser sogar aus einem Kanaldeckel auf der Fahrbahn, hilft eine Reinigung im Haus nicht. Dann ist die Störungshotline der Stadtentwässerung für das Kanalnetz zuständig, Telefon 0911 66012-199 (Stand Dezember 2026)."
+            },
+            {
+              "p": "Gegen Rückstau aus dem Kanal muss sich nach der Fürther Satzung jeder Anschlussnehmer selbst schützen. Hat Ihr Rückstauverschluss einen Handverschluss, schließen Sie ihn und lassen Sie im Haus kein Wasser mehr laufen."
+            },
+            {
+              "p": "Ist bei Ihnen ein Rohr gebrochen, verlangt die Satzung außerdem, den Schaden der Stadt unverzüglich zu melden. Unsere Fotos und Kamerabilder helfen Ihnen, den Schaden zu beschreiben."
+            }
+          ],
+          "factIds": ["f14", "f50", "f52"]
+        },
+        {
+          "heading": "Hochwasser an der Rednitz: was es für Fürther Keller bedeutet",
+          "blocks": [
+            {
+              "p": "Für die Rednitz hat die Stadt Fürth 2016 ein Überschwemmungsgebiet festgesetzt. Es reicht vom Zusammenfluss mit der Pegnitz bis zur Stadtgrenze nach Nürnberg und umfasst die Flächen, die bei einem Hochwasser unter Wasser stehen, wie es statistisch einmal in 100 Jahren zu erwarten ist."
+            },
+            {
+              "p": "Wie hoch das Wasser dann stünde, zeigt die HW100-Linie, die an ausgewählten öffentlichen Gebäuden markiert ist. Die genauen Grenzen stehen in Detailkarten, die bei der Stadt eingesehen werden können."
+            },
+            {
+              "p": "Ein Beispiel aus jüngerer Zeit: Am 11. Juli 2021 warnte das Wasserwirtschaftsamt Nürnberg für Stadt und Landkreis Fürth vor Überschwemmungen bebauter Gebiete, weil die Pegel von Rednitz und Regnitz erneut stiegen."
+            },
+            {
+              "p": "Gegen Flusswasser im Keller hilft keine Rohrreinigung. Wir kommen, wenn danach Schlamm und Sand die Leitungen zugesetzt haben oder wenn Ihr Abwasser wegen einer Verstopfung nicht mehr abläuft."
+            }
+          ],
+          "factIds": ["f47", "f48", "f49", "f55"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wenn nachts in unserem Keller in Burgfarrnbach Wasser steht: Erreiche ich Sie dann?",
+          "a": "Ja, telefonisch rund um die Uhr. Wann ein Monteur bei Ihnen sein kann, besprechen wir direkt am Telefon. Bis dahin: kein Wasser mehr laufen lassen, den Strom im Keller nur abschalten, wenn der Sicherungskasten trocken erreichbar ist, und Wertsachen nach oben bringen.",
+          "factIds": []
+        },
+        {
+          "q": "Zahlt die Stadt Fürth, wenn Abwasser aus dem Kanal in meinen Keller drückt?",
+          "a": "In der Regel nicht. Nach der Fürther Entwässerungssatzung haftet die Stadt nicht für Rückstauschäden aus Betriebsstörungen, die sich auch bei ordnungsgemäßem Betrieb nicht vermeiden lassen. Halten Sie den Schaden mit Fotos fest und melden Sie ihn Ihrer Versicherung.",
+          "factIds": ["f50"]
+        },
+        {
+          "q": "Wie erfahre ich in Fürth, ob die Rednitz Hochwasser führt?",
+          "a": "Pegelstände und Warnungen veröffentlicht der Hochwassernachrichtendienst Bayern unter hnd.bayern.de, für Fürth gibt das Wasserwirtschaftsamt Nürnberg die Meldungen heraus. Steigt der Pegel, räumen Sie den Keller frühzeitig und verschließen Sie Bodenabläufe, für die es einen Deckel oder Stopfen gibt.",
+          "factIds": ["f49"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "fuerth.de-Webseiten (HTML) waren am 2026-12-07 hinter einer Cloudflare-Abfrage gesperrt (403). Die übernommenen Fakten f7 (Kanalnetz, Mischsystem) und f14 (Störungshotline 0911 66012-199) konnten deshalb nicht erneut geprüft werden. Die Erreichbarkeitszeiten der Hotline sind nicht belegt und stehen nicht im Text.",
+    "f9/f10 (Wasserhärte infra fürth): Die Zitate stehen so nur in der Layout-Extraktion des PDFs; beim nächsten Abgleich mit dem aktuellen Härte-Flyer prüfen.",
+    "f35 (Knoblauchsland-Verordnung): Die Zuordnung der Druckprobe mit Wiederholung alle fünf Jahre zur weiteren Schutzzone III ist aus der Textreihenfolge der Tabelle gelesen. Am PDF prüfen. Ob die Verordnung Rednitztal (f53) dieselbe Regel enthält, ist nicht belegt und steht nicht im Text.",
+    "f28 (16 Sammelautomaten für Altspeiseöl) stammt aus dem Flyer 06/2022 (Förderprojekt 2021–2023). Prüfen, ob es die Automaten noch gibt; die Abfallwirtschaftssatzung nennt Sammelautomaten weiterhin.",
+    "Infoflyer Kläranlage (f22, f23, f30, f45) ist undatiert (erwähnt November 2024) und nennt 460 km Kanalnetz statt 435 km; die Netzlänge wird auf den Seiten nicht verwendet.",
+    "Rohrsanierung: Ob ein Schlauchliner in einer bestehenden Leitung als genehmigungspflichtige Änderung nach § 10 EWS gilt, ist offen; der Text verweist dafür auf die Stadtentwässerung. Die Seite setzt die Freigabe der Leistung „Abwasserrohre erneuern“ voraus (in_review).",
+    "Kanalinspektion: Ob der Betrieb als „fachlich geeigneter Unternehmer“ (§ 3 Nr. 16 EWS) für die amtliche Prüfbestätigung gilt, muss der Inhaber klären; der Text verspricht die Bestätigung nicht.",
+    "Nach eigener Sanierung darf der Betrieb die abschließende Dichtheitsprüfung nicht selbst machen (§ 11 Abs. 3 EWS, unbeteiligter Unternehmer); so steht es auf der Seite Rohrsanierung.",
+    "Feuchttücher: Quelle ist die Verbraucherzentrale NRW (Stand 11.06.2026), keine Fürther Stelle. Ein Aufruf der Stadtentwässerung Fürth zu Feuchttüchern wäre die bessere Quelle (fuerth.de war gesperrt).",
+    "f49: Die Warnung des Hochwassernachrichtendienstes vom 11.07.2021 ist über eine Webservice-Adresse abrufbar, die sich ändern kann."
+  ]
+}

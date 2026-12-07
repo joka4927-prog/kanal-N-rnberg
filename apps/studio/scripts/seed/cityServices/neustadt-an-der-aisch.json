@@ -1,0 +1,981 @@
+{
+  "citySlug": "neustadt-an-der-aisch",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Das Kanalnetz der Kommunalbetriebe Neustadt a.d.Aisch umfasst mehr als 120 Kilometer Hauptkanal und zahlreiche Hausanschlussleitungen.",
+      "quote": "Mit mehr als 120 Kilometern Hauptkanal und zahlreichen Hausanschlussleitungen bildet es einen wichtigen Bestandteil unserer öffentlichen Infrastruktur.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/feuchtt%C3%BCcher-geh%C3%B6ren-nicht-in-die-toilette/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Feuchttücher gehören nicht in die Toilette (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "Auch als „spülbar“ beworbene Feuchttücher lösen sich deutlich schlechter auf als Toilettenpapier, bleiben wegen ihrer Reißfestigkeit lange im Kanal und setzen sich an Ablagerungen, Wurzeln oder Schäden fest.",
+      "quote": "Selbst als „spülbar“ beworbene Produkte lösen sich jedoch deutlich schlechter auf als herkömmliches Toilettenpapier. Aufgrund ihrer hohen Reißfestigkeit bleiben sie im Kanalnetz oft über lange Zeit erhalten.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/feuchtt%C3%BCcher-geh%C3%B6ren-nicht-in-die-toilette/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Feuchttücher gehören nicht in die Toilette (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Als Folgen von Feuchttüchern nennen die Kommunalbetriebe verstopfte Hausanschlüsse und Hauptkanäle, Rückstau von Abwasser in Gebäuden und Störungen an Pumpwerken.",
+      "quote": "Was sind die Folgen? Verstopfte Hausanschlüsse und Hauptkanäle Rückstau von Abwasser in Gebäuden Störungen an Pumpwerken",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/feuchtt%C3%BCcher-geh%C3%B6ren-nicht-in-die-toilette/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Feuchttücher gehören nicht in die Toilette (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Zur Beseitigung solcher Störungen müssen häufig Hochdruckspül- und Saugfahrzeuge eingesetzt werden; schon kleine Unebenheiten oder Schäden reichen, damit sich Tücher festsetzen.",
+      "quote": "Häufig müssen Hochdruckspül- und Saugfahrzeuge eingesetzt werden. […] Schon kleine Unebenheiten oder Schäden können ausreichen, damit sich Tücher festsetzen und weitere Ablagerungen ansammeln.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/feuchtt%C3%BCcher-geh%C3%B6ren-nicht-in-die-toilette/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Feuchttücher gehören nicht in die Toilette (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Die Kommunalbetriebe werben mit dem Satz „Toilette ist kein Mülleimer“; besonders Feuchttücher verursachen Störungen und erhöhen die Kosten für Reinigung und Instandhaltung.",
+      "quote": "TOILETTE IST KEIN MÜLLEIMER Viele Abfälle werden fälschlicherweise über die Toilette entsorgt. Besonders Feuchttücher verursachen Störungen und erhöhen die Kosten für Reinigung und Instandhaltung.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Stadtentwässerung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Über die Toilette sollen nur menschliche Ausscheidungen und Toilettenpapier entsorgt werden; nicht in den Kanal gehören unter anderem Feucht-, Baby- und Pflegetücher, Küchenpapier, Wattestäbchen, Hygieneartikel, Windeln, Kondome, Katzenstreu und Speisereste.",
+      "quote": "Grundsätzlich sollten lediglich menschliche Ausscheidungen und Toilettenpapier über die Toilette entsorgt werden. Nicht in den Kanal gehören: Feucht-, Baby- und Pflegetücher Kosmetik- und Reinigungstücher Küchenpapier und Taschentücher Wattestäbchen Damenhygieneartikel Windeln Kondome Katzenstreu Speisereste",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/feuchtt%C3%BCcher-geh%C3%B6ren-nicht-in-die-toilette/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Feuchttücher gehören nicht in die Toilette (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Speisereste, Katzenstreu und andere feste Abfälle gehören nicht ins Abwasser; sie lagern sich schon in den Rohren der Hausinstallation ab und verursachen schwer zu beseitigende Verstopfungen.",
+      "quote": "Speisereste, Katzenstreu und andere feste Abfälle gehören deshalb nicht ins Abwasser. Feste Abfälle können sich bereits in den Rohrleitungen der Hausinstallation ablagern. Die Folge sind Verstopfungen, die sich nur mit großem Aufwand beseitigen lassen.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/kanalisation/was-gehoert-nicht-in-die-kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Was gehört nicht in die Kanalisation (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Problemabfälle wie Chemikalien dürfen nicht ins Abwasser; sie können Abwasserrohre, Kanäle und die Rohre der Hausinstallation durch Korrosion schädigen.",
+      "quote": "Diese sogenannten Problemabfälle dürfen weder in den Hausmüll noch ins Abwasser gelangen. Chemikalien können zur Korrosion von Abwasserrohren und Kanälen führen. Auch die Rohre der Hausinstallation können hierdurch geschädigt werden. Diese Schäden lassen sich nur durch aufwendige Baumaßnahmen beseitigen.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/kanalisation/was-gehoert-nicht-in-die-kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Was gehört nicht in die Kanalisation (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Fettreste werden mit Haushaltspapier in den Restmüll gegeben; Frittieröl in Flaschen und erkaltetes Frittierfett in Zeitungspapier nehmen die Recyclinghöfe an.",
+      "quote": "Reste von Speiseöl und Fett werden mit Haushaltspapier aufgesaugt und dann in die Restmülltonne gegeben. Verbrauchtes Fritieröl wird in Flaschen abgefüllt, erkaltetes Fritierfett wird in Zeitungspapier eingewickelt. Beides nehmen die Recyclinghöfe an.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/kanalisation/was-gehoert-nicht-in-die-kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Was gehört nicht in die Kanalisation (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Bei Gaststätten, Imbissbuden und ähnlichen Einrichtungen ist der Einbau von Fettabscheidern vorgeschrieben.",
+      "quote": "Bei Gaststätten, Imbissbuden und ähnlichen Einrichtungen ist der Einbau von Fettabscheidern vorgeschrieben.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/kanalisation/was-gehoert-nicht-in-die-kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Was gehört nicht in die Kanalisation (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Mineralöl kann im Kanal explosionsfähige Gasgemische bilden; Werkstätten mit Altöl müssen Leichtflüssigkeitsabscheider einbauen.",
+      "quote": "Wenn Mineralöl in die Kanalisation gelangt, können dort explosionsfähige Gasgemische entstehen. […] Werkstätten, in denen Altöl anfällt, sind zum Einbau von Leichtflüssigkeitsabscheidern („Ölabscheider“) verpflichtet.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/kanalisation/was-gehoert-nicht-in-die-kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Was gehört nicht in die Kanalisation (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Die Straßenabläufe sind an die Regenwasserkanäle angeschlossen; Spül- oder Waschwasser darf nicht hineingeschüttet werden, weil es sonst unmittelbar in die Umwelt gelangt.",
+      "quote": "Die Straßenabläufe sind an die Regewasserkanäle angeschlossen. Spül- oder Waschwasser darf nicht in die Straßenabläufe geschüttet werden. Es gelangt sonst unmittelbar in die Umwelt und führt dort zu Schäden am Gewässer.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Kanalisation (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "In ebenen Geländelagen gilt die Straßenoberfläche an der Anschlussstelle als Rückstauebene.",
+      "quote": "In ebenen Geländelagen gilt die Straßenoberfläche an der Anschlussstelle als Rückstauebene.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/schutz-vor-rueckstau/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Schutz vor Rückstau (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Bei Starkregen steigt der Wasserspiegel im öffentlichen Kanal kurzzeitig an; im Extremfall kann Abwasser aus den Schächten austreten.",
+      "quote": "Bei Starkregen steigt der Wasserspiegel kurzzeitig an. Im Extremfall kann Abwasser aus den Schächten austreten.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/schutz-vor-rueckstau/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Schutz vor Rückstau (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Ohne Rückstauschutz kann aufgestautes Abwasser über Waschbecken, Bodenabläufe oder Toiletten in Kellerräume eindringen; als Standardfall empfehlen die Kommunalbetriebe eine automatische Abwasserhebeanlage.",
+      "quote": "kann das aufgestaute Abwasser beispielsweise über Waschbecken, Waschmaschinen, Bodenabläufe oder Toiletten in Kellerräume eindringen […] Automatische Abwasserhebeanlage (Standardfall – empfehlenswert)",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/schutz-vor-rueckstau/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Schutz vor Rückstau (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Grundstückseigentümer müssen Sicherungen gegen Rückstau einbauen und betriebsbereit halten; die Kommunalbetriebe halten eine Überprüfung alle sechs Monate für sinnvoll.",
+      "quote": "Die Grundstückseigentümer sind verpflichtet geeignete Sicherungen einzubauen und betriebsbereit zu halten. Rückstauschutz ist gesetzlich vorgeschrieben. […] Sinnvoll ist eine Überprüfung alle 6 Monate.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/schutz-vor-rueckstau/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Schutz vor Rückstau (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Baumaßnahmen an Grundstücksentwässerungsanlagen sind genehmigungspflichtig; Planprüfung und Genehmigung liegen bei den Kommunalbetrieben, gebaut werden darf erst nach dem Genehmigungsbescheid.",
+      "quote": "Baumaßnahmen an Grundstücksentwässerungsanlagen sind deshalb genehmigungspflichtig. Planprüfung und Genehmigung ist Aufgabe der Kommunalbetrieben Neustadt a.d.Aisch AöR. […] Erst nach der Erteilung des Genehmigungsbescheides darf mit den Bauarbeiten an der Grundstücksentwässerungsanlage begonnen werden.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/zulassung-gea/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Zulassung Grundstücksentwässerung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Genehmigungspflichtig sind unter anderem die Leitungen im Gebäude unterhalb der Rückstauebene, alle Leitungen im Erdreich einschließlich der Grundleitungen und die Revisionsschächte auf dem Grundstück.",
+      "quote": "Entwässerungsleitungen innerhalb des Gebäudes unterhalb der Rückstauebene, mindestens jedoch alle Entwässerungseinrichtungen unterhalb des Erdgeschossfußbodens. Alle Leitungen im Erdreich, auch unterhalb des Gebäudes (die sogenannten Grundleitungen). Revisionsschächte innerhalb des Grundstücks.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/zulassung-gea/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Zulassung Grundstücksentwässerung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Für die Kanalauskunft braucht man einen amtlichen Lageplan 1:1000; bei Änderungen an einer bestehenden Anlage ist keine Kanalauskunft nötig; die Entwässerungspläne erstellt ein vom Bauherrn beauftragter Fachplaner.",
+      "quote": "Für die Kanalauskunft benötigen Sie einen amtlichen Lageplan des Grundstückes im Maßstab 1:1000. […] Eine Kanalauskunft ist nicht nötig, wenn Sie lediglich Änderungen an einer bestehenden Anlage planen. Die Entwässerungspläne sind durch einen vom Bauherrn beauftragten Fachplaner zu erstellen.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/zulassung-gea/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Zulassung Grundstücksentwässerung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Die Grundstücksentwässerungsanlagen liegen nach der Seite „Zulassung“ bis zur Grundstücksgrenze im Verantwortungsbereich des Eigentümers.",
+      "quote": "befinden sich bis zur Grundstücksgrenze im Verantwortungsbereich des jeweiligen Grundstückseigentümers",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/zulassung-gea/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Zulassung Grundstücksentwässerung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Nach der Fertigstellung einer Grundstücksentwässerungsanlage und vor dem Verfüllen müssen alle Grundleitungen und Schächte auf Dichtheit geprüft werden; die Baufirma oder eine Fachfirma dokumentiert das im Formblatt der Kommunalbetriebe.",
+      "quote": "Nach der Fertigstellung der Grundstücksentwässerungsanlage (vor Verfüllen der Grundleitungen) müssen Sie alle Grundleitungen und Schächte auf ihre Dichtheit prüfen lassen. […] Diese dokumentiert die Überprüfung im entsprechenden Formblatt der Kommunalbetriebe Neustadt a.d.Aisch AöR.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/zulassung-gea/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Zulassung Grundstücksentwässerung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Werden Undichtigkeiten oder Schäden festgestellt, muss der Eigentümer sanieren lassen; unterschieden werden Reparatur von Einzelschäden, Renovierung von innen und Erneuerung.",
+      "quote": "Werden bei der Überprüfung Undichtigkeiten oder andere Schäden festgestellt, so muss der Eigentümer eine Sanierung durchführen lassen. […] Reparatur von Einzelschäden (Muffen, Risse, Löcher usw.) Renovierung einer kompletten Leitung von innen Erneuerung einer kompletten Leitung oder von Teilstücken",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/dichtheitspruefung/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Dichtheitsprüfung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Nach der Seite „Dichtheitsprüfung“ reicht der private Anschlusskanal vom öffentlichen Kanal bis zur ersten Revisionsöffnung auf dem Grundstück und steht wie die Grundleitungen im Eigentum und in der Unterhaltspflicht des Eigentümers; die Regel steht in der Entwässerungssatzung.",
+      "quote": "Der Anschlusskanal stellt die Verbindung zwischen dem öffentlichen Kanal und der ersten auf dem Grundstück befindlichen privaten Revisionsöffnung dar. Grundleitungen und privater Anschlusskanal stehen im Eigentum und damit in der Unterhaltspflicht des jeweiligen Grundstückseigentümers […] ist für alle Grundstückseigentümer verbindlich.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/dichtheitspruefung/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Dichtheitsprüfung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Für die Abnahme der Grundleitungen gibt es bei den Kommunalbetrieben einen Antrag auf Dichtheitsprüfung mit Wasser nach DIN EN 1610.",
+      "quote": "Auf Dichtheitsprüfung mit Wasser Abnahme der Grundleitungen (nach DIN EN 1610 Abs. 13.3 in Verbindung mit DIN EN 12056 und DIN 1986-100)",
+      "url": "https://www.kommunalbetriebe.info/app/download/14033046523/Dichtheitspr%C3%BCfung_mit_Wasser.pdf?t=1704712547",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Antrag auf Dichtheitsprüfung mit Wasser (PDF, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Grund- und Drainagewasser darf grundsätzlich nicht in die öffentliche Kanalisation eingeleitet werden.",
+      "quote": "Die Einleitung von Grund- und Drainagewasser in die öffentliche Kanalisation ist grundsätzlich nicht gestattet.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/bauwassereinleitung/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Bauwassereinleitung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Die Kommunalbetriebe erfassen und kartieren Fett- und Leichtflüssigkeitsabscheider; Abscheider sind bedarfsorientiert zu warten und zu entleeren, die Kommunalbetriebe können Nachweise verlangen und haben einen Erfassungsbogen.",
+      "quote": "Erfassung und Kartierung von Fettabscheider- und Leichtflüssigkeitsabscheideranlagen […] sind die Abscheider bedarfsorientiert zu warten und zu entleeren. Die Kommunalbetriebe sind berechtigt, entsprechende Nachweise zu verlangen. zum Erfassungsbogen Abscheideranlagen",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/abscheideranlagen/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Abscheideranlagen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Merkblatt Fettabscheider (Stand Oktober 2015): monatliche Eigenkontrolle, halbjährliche Wartung, mindestens alle fünf Jahre Generalinspektion mit Dichtheitsprüfung; die Zuleitungen werden nach DIN 1986-30 und DIN 1610 geprüft.",
+      "quote": "Monatliche Eigenkontrolle und halbjährliche Wartung durch eine sachkundige Person. […] Mindestens alle 5 Jahre eine Generalinspektion und Dichtheitsprüfung durch eine fachkundige Person. […] Die Überprüfung der Zuleitungen zum Abscheidesystem hat nach DIN 1986-30 in Verbindung mit der DIN 1610 zu erfolgen.",
+      "url": "https://www.kommunalbetriebe.info/app/download/13671444723/Fettabscheider+Merkblatt.pdf?t=1540455691",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Merkblatt Fettabscheider (PDF, Stand Oktober 2015)",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Im Stadtgebiet werden die Kanalsysteme von den Kommunalbetrieben konsequent gespült und gereinigt.",
+      "quote": "Im Stadtgebiet werden die Kanalsysteme konsequent gespült und gereinigt.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung/ratten-in-der-kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Ratten in der Kanalisation (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Kanalinspektionen und Meldungen von Bürgern zeigen, dass die Zahl der Ratten in der Region deutlich zugenommen hat.",
+      "quote": "Kanalinspektionen und vermehrte Meldungen von Bürgern zeigen, dass in unserer Region die Anzahl der Ratten deutlich zugenommen hat.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung/ratten-in-der-kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Ratten in der Kanalisation (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Nestbau- und Wühlarbeiten von Ratten können Kanalschäden verursachen und gepflasterte oder betonierte Flächen absacken lassen.",
+      "quote": "Nestbau- und Wühlarbeitern können zu Kanalschäden sowie zum Absacken von gepflasterten und betonierten Flächen führen.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung/ratten-in-der-kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Ratten in der Kanalisation (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Köder im Kanal wirken nur, wenn keine besseren Happen vorhanden sind; Speisereste und Abfälle in der Kanalisation schaffen ideale Lebensbedingungen für Ratten.",
+      "quote": "Die Köderblöcke werden von den Ratten nur dann in ausreichendem Maße angenommen, wenn keine „besseren Happen“ vorhanden sind. […] Durch die Entsorgung von Speiseresten bzw. Abfällen über die Kanalisation werden für Ratten ideale Lebensbedingungen geschaffen.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung/ratten-in-der-kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Ratten in der Kanalisation (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Vor der Kamerainspektion 2025 wurde das öffentliche Kanalnetz zuerst mit Wasser unter Hochdruck gereinigt, um eine einwandfreie Begutachtung zu ermöglichen.",
+      "quote": "Im Rahmen der Arbeiten wird das öffentliche Kanalnetz zunächst mit Wasser unter Hochdruck gereinigt um eine einwandfreie visuelle Begutachtung zu ermöglichen.",
+      "url": "https://www.kommunalbetriebe.info/app/download/15353959723/Anwohnerinformation+Kanalreinigung+und+TV-Inspektion+2025.pdf?t=1753093066",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Anwohnerinformation Kanalreinigung und TV-Inspektion 2025 (Juli 2025)",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Wegen hoher Belastung bauen die Kommunalbetriebe in der Bismarckstraße größere Kanäle und einen Regenüberlauf, über den ein Teil des Mischwassers in den Strahlbach geht; Bauzeit September 2026 bis voraussichtlich Mai 2027.",
+      "quote": "der Neubau der Kanalisation mit einem Regenüberlauf in der Bismarckstraße ist aufgrund der in diesem Bereich bestehenden hohen Belastung des Kanalsystems erforderlich. […] wird ein Teil des Mischwassers über den Regenüberlauf in den Strahlbach eingeleitet. Die Bauzeit wird von September 2026 bis voraussichtlich Mai 2027 andauern.",
+      "url": "https://www.kommunalbetriebe.info/app/download/15541177523/Anwohnerinfo+Bismarckstra%C3%9Fe.pdf?t=1789461127",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Anwohnerinformation Bismarckstraße (17.08.2026)",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Am Hampfergrundweg wurden 2023 wegen starker Auslastung die alten Kanalrohre durch größere ersetzt.",
+      "quote": "Der Kanalbau ist, auf Grund der starken Auslastung, zur Verbesserung der aktuell bestehenden Kanalisation erforderlich. Die alten Kanalrohre werden durch neue, größer dimensionierte, Kanalrohre ausgetauscht.",
+      "url": "https://www.kommunalbetriebe.info/app/download/14904719123/Anwohnerinformation.pdf?t=1708415518",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Anwohnerinformation Hampfergrundweg (05.07.2023)",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Die Entwässerungssatzung verlangt eine Revisionsöffnung zur Grundstücksentwässerung; beim Ausbau der Alten Bahnhofstraße 2023 konnte sie bei Bedarf während der Bauarbeiten geschaffen werden.",
+      "quote": "Gemäß der gültigen Entwässerungssatzung der Kommunalbetriebe ist eine Zugänglichkeit (Revisionsöffnung) zur Grundstücksentwässerungseinrichtung notwendig. […] Bei Bedarf kann während der Bauarbeiten eine entsprechende Revisionsmöglichkeit geschaffen werden.",
+      "url": "https://www.kommunalbetriebe.info/app/download/14954119123/Anwohnerinformation.pdf?t=1708415600",
+      "source": "Stadt Neustadt, Kommunalbetriebe und Stadtwerke: Anwohnerinformation Alte Bahnhofstraße (2023)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "In der Alten Bahnhofstraße wurde 2026 ein Liner (flexibler Schlauch) in den Hauptkanal eingebaut und ausgehärtet; während der Aushärtung sollten Anwohner möglichst wenig Abwasser erzeugen.",
+      "quote": "Hierfür wird ein sog. Liner (ein flexibler Schlauch) in den vorhandenen Hauptkanal eingebaut und ausgehärtet. Während der Aushärtezeit werden die betroffenen Anwohner gebeten, möglichst wenig Abwasser zu produzieren.",
+      "url": "https://www.kommunalbetriebe.info/app/download/15486164223/Anwohnerinfo+Alte+Bahnhofstra%C3%9Fe.pdf?t=1775114702",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Anwohnerinformation Kanalsanierung Alte Bahnhofstraße / Malplatz (März 2026)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Die Gartenstraße ist vom 26.10.2026 bis voraussichtlich 31.03.2027 wegen Kanalarbeiten gesperrt; die Sanierung am Kanal begann Anfang Dezember 2026.",
+      "quote": "die Gartenstraße wird im Zeitraum vom 26.10.2026 bis voraussichtlich 31.03.2027 wegen Kanalarbeiten für den Verkehr vollständig gesperrt. Witterungsbedingt und aufgrund der Sperrung der Kantstraße konnten die Sanierungsarbeiten am Kanal erst Anfang Dezember 2026 aufgenommen werden.",
+      "url": "https://rathaus.neustadt-aisch.de/aktuelles-und-veroeffentlichungen/baustellen-sperrungen/gartenstrasse-vollsperrung",
+      "source": "Stadt Neustadt a.d.Aisch: Gartenstraße; Vollsperrung (30.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "In der Gartenstraße bauen die Kommunalbetriebe einen Teil des Hauptkanals und die Kanalanschlussleitungen bis zu den Grundstücken neu.",
+      "quote": "bauen für Sie einen Teil des Hauptkanals und Kanalanschlussleitungen vom Hauptkanal bis zu den Grundstücken neu",
+      "url": "https://www.kommunalbetriebe.info/app/download/15562259723/Anwohnerinfo+Gartenstra%C3%9Fe.pdf?t=1789461001",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Anwohnerinformation Gartenstraße (August 2026)",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "In Kantstraße und Rückertstraße erneuern Kommunalbetriebe und Neustadtwerke 2026 unter anderem defekte Kanalhausanschlüsse.",
+      "quote": "Kantstraße / Rückertstraße / Eichendorfstraße […] bzw. defekte Kanalhausanschlüsse zu erneuern. […] Neustadt/Aisch, Juni.2026",
+      "url": "https://www.kommunalbetriebe.info/app/download/15484494723/Anwohnerinfo+Kantstra%C3%9Fe-R%C3%BCckertstra%C3%9Fe-Eichendorffstra%C3%9Fe.pdf?t=1782715053",
+      "source": "Kommunalbetriebe und Neustadtwerke: Anwohnerinformation Kantstraße / Rückertstraße (Juni 2026)",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Für Ende März 2024 kündigten die Kommunalbetriebe an, den öffentlichen Kanal in Schellert von der Staatsstraße bis Hausnummer 10 zu ersetzen und die Grundstücke wieder anzuschließen.",
+      "quote": "der bestehende Kanal von der Staatsstraße bis zur Hausnummer 10 durch einen neuen Kanal ersetzt wird. Anschließend werden die Abwasseranschlüsse Ihrer Anwesen bzw. Grundstücke wieder fachgerecht an den neuen Kanal angeschlossen. […] Neustadt/Aisch, 07.03.2024",
+      "url": "https://www.kommunalbetriebe.info/app/download/15059625223/Wichtige+Informationen+f%C3%BCr+die+Anwohner.pdf?t=1722321987",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Anwohnerinformation Schellert (07.03.2024)",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Schellert hat eine Kläranlage mit einem Überlaufbecken in Form eines natürlichen Weihers.",
+      "quote": "Besonders die Kläranlage ist mit dem Überlaufbecken, das in Form eines natürlichen Weihers vorgefunden wird, einen respektvollen Besuch wert.",
+      "url": "https://rathaus.neustadt-aisch.de/stadtinfo/ortsteile/schellert",
+      "source": "Stadt Neustadt a.d.Aisch: Ortsteil Schellert (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Zwischen neuer und alter Bundesstraße 8 liegt in Kleinerlbach ein Industrie- und Gewerbegebiet mit rund 40 ha Nettobauland.",
+      "quote": "Zwischen neuer und alter Bundesstraße 8 liegt ein Industrie- und Gewerbegebiet mit rund 40 ha Nettobauland.",
+      "url": "https://rathaus.neustadt-aisch.de/stadtinfo/ortsteile/kleinerlbach",
+      "source": "Stadt Neustadt a.d.Aisch: Ortsteil Kleinerlbach (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Das Industrie- und Gewerbegebiet Kleinerlbach liegt im Osten der Stadt; aktuell sind alle Grundstücke vergeben.",
+      "quote": "Das Industrie- und Gewerbegebiet liegt im Osten der Stadt. […] Aktuell sind leider alle Grundstücke vergeben.",
+      "url": "https://wirtschaft.neustadt-aisch.de/industrie-und-gewerbegebiet",
+      "source": "Stadt Neustadt a.d.Aisch, Wirtschaftsförderung: Industrie- und Gewerbegebiet Kleinerlbach (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Die Altstadt ist als Ensemble in der Denkmalliste eingetragen; sie wird von der großenteils erhaltenen Stadtbefestigung des 15. Jahrhunderts begrenzt, an der Bamberger Straße stehen Fachwerkbauten teils aus dem 17. Jahrhundert (Stand 13.11.2026).",
+      "quote": "Die Umgrenzung des Strukturensembles wird durch die in großen Teilen erhaltene Stadtbefestigung des 15. Jh. definiert. […] Auch die nach Nordosten führende Bamberger Straße dominieren giebelständige Fachwerkbauten mit Satteldach, worunter einzelne noch aus dem 17. Jh. stammen.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_575153.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Neustadt a.d.Aisch, E-5-75-153-1 (Stand 13.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Mittelalterliche und frühneuzeitliche Befunde im Bereich der spätmittelalterlichen Stadterweiterung sind als Bodendenkmal eingetragen (D-5-6429-0172, Stand 13.11.2026).",
+      "quote": "D-5-6429-0172 Mittelalterliche und frühneuzeitliche Befunde im Bereich der Stadterweiterung des Spätmittelalters in Neustadt a.d.Aisch.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_575153.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Neustadt a.d.Aisch, Bodendenkmäler (Stand 13.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Wer Erdarbeiten vornehmen will, obwohl dort Bodendenkmäler vermutet werden, braucht nach Art. 7 BayDSchG eine Erlaubnis.",
+      "quote": "zu einem anderen Zweck Erdarbeiten auf einem Grundstück vornehmen will, obwohl er weiß oder vermutet oder den Umständen nach annehmen muß, daß sich dort Bodendenkmäler befinden, bedarf der Erlaubnis.",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG-7",
+      "source": "Bayerisches Denkmalschutzgesetz, Art. 7 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Am 9. Juli 2021 wurden nach ungewöhnlich intensivem Starkregen viele Feuerwehren zwischen Uffenheim, Bad Windsheim und Neustadt a.d.Aisch alarmiert; der Landrat stellte den Katastrophenfall fest, Grundstücke standen unter Wasser, Keller liefen voll.",
+      "quote": "Durch ungewöhnlich intensiven Starkregen in den Morgenstunden des 9. Juli 2021 wurden dann allerdings viele Feuerwehren zwischen Uffenheim, Bad Windsheim und Neustadt a. d. Aisch im Minutentakt alarmiert […] Landrat Helmut Weiß stellt deshalb am Freitag um 16:00 Uhr den Katastrophenfall fest. […] Auch zahlreiche Grundstücke standen unter Wasser, Keller waren vollgelaufen.",
+      "url": "https://www.brandwacht.bayern.de/mam/archiv/beitraege_pdf/bw_4_2021_s118_121_unwetter.pdf",
+      "source": "Brandwacht 4/2021 (Bayerisches Staatsministerium des Innern): Katastrophale Unwetter",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Seit dem 1. November 2025 sind die Kommunalbetriebe Montag bis Freitag 8.00–12.00 Uhr und Montag bis Donnerstag 14.00–16.30 Uhr persönlich erreichbar.",
+      "quote": "Ab dem 1. November 2025 haben wir neue Öffnungszeiten. Wir sind persönlich für Sie da: Montag bis Freitag von 8.00 Uhr bis 12.00 Uhr sowie Montag bis Donnerstag von 14.00 Uhr bis 16.30 Uhr.",
+      "url": "https://www.kommunalbetriebe.info/aktuelles/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch: Aktuelles, Geänderte Öffnungszeiten (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Wohnbaugebiete der Stadt: Schachbühl in Obernesselbach (Bebauungsplan Nr. 41 vom 9. Februar 2009) und Birngarten in Schauerheim.",
+      "quote": "Wohnbaugebiet „Schachbühl“ Obernesselbach […] Bebauungsplan Nr. 41 mit Grünordnung und Umweltbericht in Obernesselbach vom 9. Februar 2009. […] Wohnbaugebiet „Birngarten“ Schauerheim",
+      "url": "https://rathaus.neustadt-aisch.de/leben-in-neustadt/bauen-wohnen/wohnbaugebiete",
+      "source": "Stadt Neustadt a.d.Aisch: Wohnbaugebiete (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Die Stadt plant die Baugebiete „Auf der Höhe III“ und „Buchberg IV“.",
+      "quote": "Die Stadt Neustadt a.d.Aisch plant die Ausweisung der Baugebiete „Auf der Höhe III“ und „Buchberg IV“.",
+      "url": "https://rathaus.neustadt-aisch.de/leben-in-neustadt/bauen-wohnen/baugebiete-und-bauplaetze",
+      "source": "Stadt Neustadt a.d.Aisch: Baugebiete und Bauplätze (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "n4",
+      "claim": "Rund zehn Prozent des Neustädter Kanalnetzes sind im Trennsystem; die Hausinstallation darf dort nur an den Schmutzwasserkanal angeschlossen werden.",
+      "quote": "Rund zehn Prozent des Neustädter Kanalnetzes sind im Trennsystem entwässert. […] Die Leitungen der Hausinstallation dürfen nur an den Schmutzwasserkanal angeschlossen werden.",
+      "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/kanalisation/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch, Kanalisation",
+      "reused": true
+    },
+    {
+      "id": "n13",
+      "claim": "Dichtheit der im Erdreich verlegten Leitungen: Nachweis nach Errichtung, bei Änderung und spätestens alle 20 Jahre; Nachweis per Kamerainspektion möglich.",
+      "quote": "Die Dichtheitsprüfung muss in regelmäßigen Abständen, spätestens jedoch nach 20 Jahren wiederholt werden. […] Gemäß DIN 1986 Teil 30 kann die Dichtheit der Entwässerungskanäle mittels einer […] Kamerainspektion mit einer Dreh- oder Schwenkkopfkamera nachgewiesen werden.",
+      "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/dichtheitspruefung/",
+      "source": "Kommunalbetriebe Neustadt a.d.Aisch, Dichtheitsprüfung",
+      "reused": true
+    },
+    {
+      "id": "n14",
+      "claim": "Telefonnummer der Kommunalbetriebe bei Fragen zum Kanal: 09161 785-199.",
+      "quote": "Bei Fragen zum Kanal erreichen Sie die Kommunalbetriebe unter 09161-785-199",
+      "url": "https://www.kommunalbetriebe.info/app/download/15530861823/Anwohnerinfo+Bleichgassen+-+Untere+Waaggasse.pdf?t=1782714962",
+      "source": "Kommunalbetriebe und Neustadtwerke, Anwohnerinformation April 2026",
+      "reused": true
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Neustadt an der Aisch",
+      "seoTitle": "Abflussreinigung Neustadt an der Aisch – Küche & Bad",
+      "metaDescription": "Abflussreinigung in Neustadt an der Aisch: Spüle läuft langsam? 24 h erreichbar. Was die Kommunalbetriebe zu Fett und Putzwasser sagen.",
+      "intro": [
+        "Die Spüle gluckert, in der Dusche steht das Wasser: In Neustadt an der Aisch beginnt so ein Problem meist in den ersten Metern hinter dem Siphon. Genau dort, in den Rohren der Hausinstallation, lagern sich laut Kommunalbetrieben feste Abfälle zuerst ab.",
+        "Wir machen Waschbecken, Wanne und Küchenabfluss mechanisch wieder frei, mit Spirale oder Spülung statt Chemie. Danach wissen Sie, was den Abfluss zugesetzt hat und wie Sie es künftig vermeiden."
+      ],
+      "localServiceInfo": [
+        "Unsere Monteure kommen in die Wohnung in der Altstadt rund um den Marktplatz genauso wie ins Einfamilienhaus in Birkenfeld, Diebach oder Unterschweinach. Gearbeitet wird vom Siphon bis in die Anschlussleitung, dorthin, wo Haare, Seifenreste und Küchenfett hängen bleiben.",
+        "Erzählen Sie uns beim Anruf, welcher Abfluss betroffen ist, ob weitere langsam laufen und ob schon ein Reiniger aus der Flasche im Becken steht. Dann haben wir das passende Werkzeug dabei."
+      ],
+      "sections": [
+        {
+          "heading": "Frittierfett und Essensreste: Was laut Kommunalbetrieben Neustadt nicht in die Spüle gehört",
+          "blocks": [
+            {
+              "p": "Die Kommunalbetriebe Neustadt a.d.Aisch beschreiben genau, wo Abfälle im Abwasser Ärger machen. Speisereste, Katzenstreu und andere feste Abfälle setzen sich schon in den Leitungen im Haus fest, also unter Ihrer Spüle und Ihrem Waschbecken. Die Verstopfungen, die daraus entstehen, lassen sich nach ihren Worten nur mit großem Aufwand beseitigen."
+            },
+            {
+              "p": "Für Fett nennen sie einen Weg, der am Ausguss vorbeiführt:"
+            },
+            {
+              "ul": [
+                "**Reste in Pfanne und Topf** mit Haushaltspapier aufsaugen und in die Restmülltonne geben.",
+                "**Gebrauchtes Frittieröl** in Flaschen füllen und zum Recyclinghof bringen.",
+                "**Erkaltetes Frittierfett** in Zeitungspapier wickeln, auch das nehmen die Recyclinghöfe an."
+              ]
+            },
+            {
+              "p": "Wer sich daran hält, hält das Küchenrohr lange frei. Sitzt dort trotzdem ein Pfropfen aus Fett und Essensresten, holen wir ihn mit der Spirale heraus und spülen die Leitung bis zur Fallleitung nach. Zum Schluss testen wir den Abfluss mit reichlich Wasser."
+            }
+          ],
+          "factIds": ["f7", "f9"]
+        },
+        {
+          "heading": "Chemie im Becken, Putzwasser im Gully: zwei Fehler, die in Neustadt Rohre und Gewässer treffen",
+          "blocks": [
+            {
+              "p": "Wenn der Abfluss streikt, greifen viele zuerst zum Rohrreiniger aus dem Supermarkt. Die Kommunalbetriebe in Neustadt halten fest, dass Chemikalien Abwasserrohre und Kanäle angreifen können, auch die Rohre im Haus. Solche Schäden lassen sich nur mit aufwendigen Baumaßnahmen beheben."
+            },
+            {
+              "p": "Wir arbeiten deshalb mit Saugglocke, Spirale und Wasser. Haben Sie schon ein Mittel eingefüllt, sagen Sie es uns vor Beginn, denn Lauge im Becken verätzt Haut und Augen."
+            },
+            {
+              "p": "Der zweite Fehler passiert vor der Haustür. Die Straßenabläufe in Neustadt hängen am Regenwasserkanal. Spül- oder Putzwasser, das dort hineingekippt wird, gelangt nach Angaben der Kommunalbetriebe unmittelbar in die Umwelt und schadet dem Gewässer. Der Eimer gehört deshalb in den Ausguss oder ins WC, und läuft der danach schlecht ab, kümmern wir uns darum."
+            }
+          ],
+          "factIds": ["f8", "f12"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf das Putzwasser in Neustadt in den Gully vor dem Haus?",
+          "a": "Nein. Die Kommunalbetriebe bitten darum, Spül- und Waschwasser nicht in Straßenabläufe zu schütten, weil es von dort ungereinigt in die Umwelt gelangt. Leeren Sie den Eimer im Haus in den Ausguss oder die Toilette. Läuft das Wasser dort nur zögerlich ab, ist das ein Fall für eine Abflussreinigung.",
+          "factIds": ["f12"]
+        },
+        {
+          "q": "Im Haus am Marktplatz läuft nur das Waschbecken schlecht – reicht es, den Siphon zu reinigen?",
+          "a": "Oft ja. Ist nur ein Becken betroffen, sitzt der Pfropfen meist im Siphon oder kurz dahinter. Schrauben Sie ihn über einem Eimer ab und spülen Sie ihn aus. Laufen danach auch Wanne oder Küche langsam, steckt die Ursache tiefer in der gemeinsamen Leitung, und Sie rufen uns an."
+        },
+        {
+          "q": "Was sagen die Kommunalbetriebe Neustadt zu Chemikalien im Abfluss?",
+          "a": "Chemikalien gehören nach ihren Hinweisen nicht ins Abwasser, weil sie Kanäle und auch die Rohre im Haus angreifen können. Einen Pfropfen aus Haaren oder Fett lösen ätzende Reiniger zudem oft nicht. Wir holen ihn deshalb mechanisch heraus, mit Spirale oder Wasserdruck, und schonen dabei Dichtungen und ältere Metallrohre.",
+          "factIds": ["f8"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Neustadt an der Aisch",
+      "seoTitle": "Kanalreinigung Neustadt an der Aisch – Hausanschluss frei",
+      "metaDescription": "Kanalreinigung in Neustadt an der Aisch: Wasser im Kellerablauf? 24 h erreichbar. Wo Ihr Teil endet und wozu die Revisionsöffnung dient.",
+      "intro": [
+        "Wenn in Neustadt an der Aisch Wasser aus dem Kellerablauf drückt, sitzt die Ursache oft zwischen Haus und Straßenkanal: in der Grundleitung oder im Anschluss. Dort sammeln sich Sand, Fett und Wurzeln, bis das Abwasser nicht mehr durchkommt.",
+        "Wir reinigen diese Leitungen mit Hochdruck, bei Wurzeln oder harten Krusten mit der Fräse. Danach zeigt Ihnen die Kamera auf Wunsch, ob das Rohr in Ordnung ist."
+      ],
+      "localServiceInfo": [
+        "Grundleitungen reinigen wir in der Kernstadt ebenso wie in Schauerheim, Herrnneuses oder Kleinerlbach. Wir arbeiten über den Revisionsschacht im Hof oder die Reinigungsöffnung im Keller, aufgegraben wird dafür in der Regel nichts.",
+        "Nennen Sie uns, wo das Wasser hochkommt, ob mehrere Wohnungen betroffen sind und wo Ihr Schacht liegt. Haben Sie den Entwässerungsplan aus der Bauakte, legen Sie ihn bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Grundstücksgrenze oder erste Revisionsöffnung: Wo endet in Neustadt an der Aisch Ihre Leitung?",
+          "blocks": [
+            {
+              "p": "Bei einer Kanalreinigung zählt zuerst, wem das verstopfte Stück gehört. Die Kommunalbetriebe Neustadt a.d.Aisch beschreiben das auf ihrer Website an zwei Stellen unterschiedlich:"
+            },
+            {
+              "ul": [
+                "**Zulassung der Grundstücksentwässerung:** Die Anlagen liegen bis zur Grundstücksgrenze in der Verantwortung des Eigentümers.",
+                "**Dichtheitsprüfung:** Auch der Anschlusskanal vom öffentlichen Kanal bis zur ersten privaten Revisionsöffnung gehört dem Eigentümer, der ihn unterhalten muss."
+              ]
+            },
+            {
+              "p": "Verbindlich ist die Entwässerungssatzung. Sitzt die Verstopfung zwischen Grundstücksgrenze und Hauptkanal, fragen Sie deshalb vor der Reinigung bei den Kommunalbetrieben nach, wer sie übernimmt."
+            },
+            {
+              "p": "Auf Ihrem Grundstück ist die Lage eindeutig. Dort spülen wir Ablagerungen aus Grundleitung und Schächten und zeigen Ihnen per Kamera, wo die Ursache saß. Dahinter beginnt das öffentliche Netz der Kommunalbetriebe mit mehr als 120 Kilometern Hauptkanal."
+            }
+          ],
+          "factIds": ["f20", "f23", "f1"]
+        },
+        {
+          "heading": "Revisionsöffnung und Rückstauebene: zwei Begriffe aus den Neustädter Entwässerungsregeln",
+          "blocks": [
+            {
+              "p": "Ohne Zugang keine Reinigung. 2023 wiesen die Kommunalbetriebe die Anwohner der Alten Bahnhofstraße darauf hin, dass ihre Entwässerungssatzung eine Revisionsöffnung zur Grundstücksentwässerung verlangt. Wo keine ausreichende vorhanden war, ließ sie sich während der Straßenbauarbeiten schaffen."
+            },
+            {
+              "p": "Fehlt bei Ihnen ein solcher Zugang, kommen wir oft über eine Reinigungsöffnung im Keller oder einen abgenommenen Siphon an die Leitung. Geht auch das nicht, besprechen wir mit Ihnen, wo sich ein Schacht nachrüsten lässt."
+            },
+            {
+              "p": "Der zweite Begriff entscheidet, welche Abläufe gefährdet sind. In ebenen Lagen gilt in Neustadt die Straßenoberfläche an der Anschlussstelle als Rückstauebene. Was tiefer liegt, etwa Kellerablauf, Waschmaschine oder Dusche im Untergeschoss, bekommt bei vollem Kanal Abwasser zurück. Läuft es dort schon bei trockenem Wetter schlecht ab, ist meist die eigene Grundleitung zugesetzt."
+            }
+          ],
+          "factIds": ["f35", "f13"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Hängt unser Haus in Schellert auch am Kanal der Kommunalbetriebe?",
+          "a": "Ja. Für das Frühjahr 2024 kündigten die Kommunalbetriebe an, den Kanal in Schellert von der Staatsstraße bis zur Hausnummer 10 zu ersetzen und die Grundstücke neu anzuschließen. Laut Stadt hat der Ort eine eigene Kläranlage, deren Überlaufbecken wie ein natürlicher Weiher angelegt ist. Ihre Grundleitung bis zum Ortskanal reinigen wir wie überall im Stadtgebiet.",
+          "factIds": ["f40", "f41"]
+        },
+        {
+          "q": "Gilt die Regel mit der Straßenoberfläche in Neustadt auch, wenn mein Grundstück am Hang liegt?",
+          "a": "Die Kommunalbetriebe nennen die Straßenoberfläche ausdrücklich für ebene Lagen. Für Grundstücke am Hang beschreibt ihre Seite keine eigene Regel. Klären Sie die maßgebliche Höhe deshalb dort, bevor Sie im Keller umbauen. Wir zeigen Ihnen bei der Reinigung, welche Abläufe im Haus tiefer liegen als die Straße.",
+          "factIds": ["f13"]
+        },
+        {
+          "q": "Wer ist zuständig, wenn die Verstopfung in Neustadt zwischen Gartenzaun und Straßenkanal sitzt?",
+          "a": "Das entscheidet die Entwässerungssatzung, und die Website der Kommunalbetriebe beschreibt diesen Abschnitt unterschiedlich. Rufen Sie die Kommunalbetriebe unter 09161 785-199 an und lassen Sie es sich bestätigen. Ihre Leitung bis zur Grundstücksgrenze reinigen wir in jedem Fall, und die Kamera zeigt, wo genau der Stau sitzt.",
+          "factIds": ["f23", "n14"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Neustadt an der Aisch",
+      "seoTitle": "Hochdruckspülung Neustadt an der Aisch – Fett & Sand lösen",
+      "metaDescription": "Hochdruckspülung in Neustadt an der Aisch: Rohr setzt sich zu? 24 h erreichbar. Wie die Kommunalbetriebe spülen und was bei Ihnen bleibt.",
+      "intro": [
+        "Die Kommunalbetriebe in Neustadt an der Aisch spülen ihre Kanäle konsequent, und vor einer Kamerafahrt reinigen sie das Netz zuerst mit Wasser unter Hochdruck. Die Leitungen unter Ihrem Haus und Hof gehören nicht zu diesem Programm.",
+        "Diese Strecke übernehmen wir. Eine Düse zieht sich mit Wasserdruck durch das Rohr und löst Fett, Sand und Schlamm von der ganzen Rohrwand, ganz ohne Chemie."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Fallleitungen in Mehrfamilienhäusern der Kernstadt, Grundleitungen in Obernesselbach oder Eggensee und Hofabläufe in Unterschweinach. Druck und Düse stellen wir auf Material und Alter des Rohrs ein.",
+        "Hilfreich ist, wenn Sie wissen, wann die Leitung zuletzt gereinigt wurde und wo ein Schacht oder eine Reinigungsöffnung liegt. Bei sehr alten Rohren schauen wir vor dem Spülen mit der Kamera hinein."
+      ],
+      "sections": [
+        {
+          "heading": "Was die Spülfahrzeuge der Kommunalbetriebe in Neustadt erledigen und was bei Ihnen bleibt",
+          "blocks": [
+            {
+              "p": "Die Kommunalbetriebe schreiben, dass sie die Kanalsysteme im Stadtgebiet konsequent spülen und reinigen. Vor der Kamerauntersuchung 2025 wurde das öffentliche Netz zuerst mit Wasser unter Hochdruck gereinigt, damit die Bilder auswertbar waren."
+            },
+            {
+              "p": "Auch der Aufwand ist beschrieben: Wo Feuchttücher und andere Abfälle den Kanal blockieren, sind häufig Hochdruckspül- und Saugfahrzeuge nötig. Schon kleine Unebenheiten oder Schäden im Rohr reichen, damit sich Tücher festsetzen und weitere Ablagerungen sammeln."
+            },
+            {
+              "p": "Dieses Programm endet am öffentlichen Netz, denn bis zur Grundstücksgrenze liegt die Entwässerung in der Verantwortung des Eigentümers. Gerade dort setzen sich Fett aus der Küche und Sand vom Hof ab. Unsere Spülung macht die Rohrwand wieder glatt, sodass neuer Belag schlechter haftet."
+            }
+          ],
+          "factIds": ["f28", "f32", "f4", "f20"]
+        },
+        {
+          "heading": "Regen und Abwasser in einem Rohr: Hochdruckspülung nach Starkregen in Neustadt",
+          "blocks": [
+            {
+              "p": "Nur rund ein Zehntel des Neustädter Kanalnetzes ist laut Kommunalbetrieben getrennt entwässert. Im übrigen Netz fließen Regen und Schmutzwasser im selben Kanal, und auch am Haus führt die Grundleitung dann oft beides: Wasser von Dach und Hof und Abwasser aus Küche und Bad."
+            },
+            {
+              "p": "Wie viel bei starkem Regen zusammenkommt, zeigt die Bismarckstraße. Wegen der hohen Belastung bauen die Kommunalbetriebe dort größere Kanäle und einen Regenüberlauf, über den ein Teil des Mischwassers in den Strahlbach abfließt; die Bauzeit reicht bis voraussichtlich Mai 2027."
+            },
+            {
+              "p": "Was der Regen mitbringt, bleibt in flachen Leitungsstücken liegen: Sand, feiner Schlamm, Laub. Daraus wird mit der Zeit eine Schicht, an der Küchenfett haften bleibt. Läuft nach einem Gewitter der Hof- oder Kellerablauf langsamer, spülen wir die Leitung vom Schacht aus frei und holen das Material heraus."
+            }
+          ],
+          "factIds": ["n4", "f33"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die Kommunalbetriebe haben den Kanal in unserer Straße gespült – warum läuft es bei uns trotzdem schlecht ab?",
+          "a": "Weil die öffentliche Spülung im Straßenkanal arbeitet, nicht in Ihrer Grundleitung. Sitzt der Belag zwischen Haus und Grundstücksgrenze, bleibt er dort liegen. Wir spülen diesen Abschnitt vom Revisionsschacht oder von der Reinigungsöffnung im Keller aus und testen danach, ob das Wasser frei abläuft.",
+          "factIds": ["f20"]
+        },
+        {
+          "q": "Unser Hofablauf in Diebach ist voller Sand – reicht der eigene Hochdruckreiniger?",
+          "a": "Bei einem kurzen, gut erreichbaren Stück im Freien kann ein Rohrreinigungsschlauch am Hochdruckreiniger genügen. Im Haus und bei längeren Leitungen raten wir davon ab: Der Schlauch bleibt leicht im Bogen hängen, und hinter einem festen Pfropfen drückt das Wasser im nächsten Ablauf hoch. Dann spülen wir mit einer Düse, die zur Leitung passt."
+        },
+        {
+          "q": "Können Sie Feuchttücher, die sich in unserer Grundleitung in Neustadt festgesetzt haben, herausspülen?",
+          "a": "In der Regel ja. Die Kommunalbetriebe beschreiben, wie sich Tücher an kleinen Unebenheiten festhaken und weitere Ablagerungen sammeln. In der Grundleitung löst unsere Düse solche Knäuel und spült sie zum Schacht, wo wir sie herausholen. Sitzen sie an einem Riss oder Versatz, zeigt die Kamera die Stelle.",
+          "factIds": ["f4"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Neustadt an der Aisch",
+      "seoTitle": "Kanalinspektion Neustadt an der Aisch – Kamera & Bericht",
+      "metaDescription": "Kanalinspektion in Neustadt an der Aisch: Rohr undicht? 24 h erreichbar. Was die Kommunalbetriebe beim Neubau und nach 20 Jahren verlangen.",
+      "intro": [
+        "In Neustadt an der Aisch muss die Dichtheit der Leitungen im Erdreich nach dem Bau, nach jeder baulichen Änderung und danach alle 20 Jahre nachgewiesen werden. Wer in Obernesselbach oder Schauerheim neu baut oder ein älteres Haus in der Kernstadt kauft, will deshalb wissen, in welchem Zustand das Rohr ist.",
+        "Unsere Kamera fährt vom Schacht oder der Reinigungsöffnung aus durch die Leitung. Sie sehen das Bild live und erhalten einen Bericht mit Fotos und Positionsangaben."
+      ],
+      "localServiceInfo": [
+        "Wir befahren Grundleitungen und Anschlüsse in allen Ortsteilen, vom Neubau im Schachbühl bis zum Altbau innerhalb der Stadtmauer. Vorher spülen wir die Leitung, weil Belag sonst Risse und Versätze verdeckt.",
+        "Sagen Sie uns, wofür Sie die Aufnahmen brauchen: Neubau, Hauskauf, wiederkehrende Verstopfung oder ein Schreiben der Kommunalbetriebe. Danach richtet sich, wie ausführlich wir dokumentieren."
+      ],
+      "sections": [
+        {
+          "heading": "Neubau im Schachbühl, Birngarten oder Buchberg: was die Kommunalbetriebe vor dem Verfüllen verlangen",
+          "blocks": [
+            {
+              "p": "Neustadt wächst an mehreren Stellen. Für Obernesselbach gibt es den Bebauungsplan Schachbühl von 2009, für Schauerheim das Wohnbaugebiet Birngarten, und die Stadt plant die Baugebiete „Auf der Höhe III“ und „Buchberg IV“."
+            },
+            {
+              "p": "Für jeden Neubau gilt dieselbe Reihenfolge. Nach der Fertigstellung und bevor die Grundleitungen zugeschüttet werden, müssen alle Grundleitungen und Schächte auf Dichtheit geprüft werden. Das Ergebnis hält die Baufirma oder eine Fachfirma im Formblatt der Kommunalbetriebe fest. Für die Prüfung mit Wasser gibt es einen eigenen Antrag, der sich auf die DIN EN 1610 stützt."
+            },
+            {
+              "p": "Wir ergänzen diese Prüfung um das Kamerabild. Es zeigt, ob Gefälle, Verbindungen und Abzweige so liegen, wie sie sollen, solange der Graben noch offen ist. Ob damit Ihre Abnahme erfüllt ist, entscheiden die Kommunalbetriebe; das klären Sie vorab dort."
+            }
+          ],
+          "factIds": ["f49", "f50", "f21", "f24"]
+        },
+        {
+          "heading": "Ratten, abgesackte Pflaster, neue Hausanschlüsse: Anlässe für eine Kamerafahrt in Neustadt",
+          "blocks": [
+            {
+              "p": "Die Kommunalbetriebe berichten, dass Kanalinspektionen und Meldungen aus der Bevölkerung mehr Ratten in der Region zeigen. Graben die Tiere Nester, kann das Kanäle beschädigen und gepflasterte oder betonierte Flächen absacken lassen."
+            },
+            {
+              "p": "Eine Delle im Hofpflaster über der Leitung ist deshalb ein Grund, mit der Kamera nachzusehen. Wir fahren die Strecke ab und zeigen Ihnen, ob ein Rohr gebrochen ist oder eine Muffe offen steht."
+            },
+            {
+              "p": "Ein zweiter Anlass liegt vor der Haustür. Wenn die Kommunalbetriebe in Ihrer Straße defekte Hausanschlüsse erneuern, wie 2026 in der Kantstraße und der Rückertstraße, ist der Weg zum Hauptkanal neu. Dahinter liegt weiter Ihre alte Grundleitung. Nach DIN 1986-30 kann eine Kamera mit Dreh- oder Schwenkkopf ihre Dichtheit belegen; den Befund dokumentieren wir für Sie."
+            }
+          ],
+          "factIds": ["f29", "f30", "f39", "n13"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus im Schachbühl wurde 2011 fertig – wann wollen die Kommunalbetriebe die nächste Dichtheitsprüfung sehen?",
+          "a": "Der Nachweis ist nach dem Bau fällig und danach spätestens alle 20 Jahre, bei einem Haus von 2011 also bis 2031. Vorlegen müssen Sie ihn auf Verlangen. Eine Kamerafahrt einige Jahre vorher zeigt rechtzeitig, ob bis dahin etwas zu reparieren ist.",
+          "factIds": ["n13"]
+        },
+        {
+          "q": "Wir kaufen ein Haus in der Neustädter Altstadt – lohnt die Kamera vor dem Notartermin?",
+          "a": "Ja, denn Grundleitungen tauchen im Exposé kaum auf. Fragen Sie den Verkäufer, ob ein Dichtheitsnachweis für die Kommunalbetriebe vorliegt und wann er erstellt wurde. Fehlt er oder ist er alt, zeigt eine Kamerafahrt den Zustand der Leitung, bevor Sie unterschreiben."
+        },
+        {
+          "q": "Reicht den Kommunalbetrieben Neustadt ein Kameravideo statt einer Prüfung mit Wasser?",
+          "a": "Nach ihren Angaben lässt sich die Dichtheit gemäß DIN 1986-30 auch mit einer Dreh- oder Schwenkkopfkamera nachweisen. Für die Abnahme eines Neubaus haben sie dagegen ein eigenes Formular für die Prüfung mit Wasser. Welche Form Sie brauchen, klären Sie dort; wir liefern Aufnahmen und Bericht.",
+          "factIds": ["n13", "f24"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Neustadt an der Aisch",
+      "seoTitle": "Rohrsanierung Neustadt an der Aisch – Liner oder neues Rohr",
+      "metaDescription": "Rohrsanierung in Neustadt an der Aisch: Leitung undicht? 24 h erreichbar. Mit Genehmigung der Kommunalbetriebe, auch im Altstadt-Ensemble.",
+      "intro": [
+        "Wenn die Kamera in Neustadt an der Aisch Risse, offene Muffen oder ein eingebrochenes Rohr zeigt, reicht Reinigen nicht mehr. Die Kommunalbetriebe verlangen dann, dass der Eigentümer die Leitung sanieren lässt.",
+        "Wir reparieren einzelne Stellen, kleiden die Leitung mit einem Schlauchliner aus oder verlegen sie neu. Welcher Weg passt, entscheiden die Aufnahmen, und Sie bekommen vorher ein schriftliches Angebot."
+      ],
+      "localServiceInfo": [
+        "Wir sanieren Grundleitungen und Hausanschlüsse in der Kernstadt, in Birkenfeld, Diebach und Unternesselbach. Reparatur, Auskleidung und Neuverlegung erledigen unsere eigenen Monteure.",
+        "Halten Sie beim Anruf bereit, was Sie über die Leitung wissen: Baujahr des Hauses, vorhandene Kamerabilder und den Entwässerungsplan. Wohnen Sie in der Altstadt, sagen Sie uns auch, ob Ihr Haus unter Denkmalschutz steht."
+      ],
+      "sections": [
+        {
+          "heading": "Genehmigung, Kanalauskunft, Drainage: die Regeln der Kommunalbetriebe für Ihre neue Leitung",
+          "blocks": [
+            {
+              "p": "In Neustadt sind Baumaßnahmen an der Grundstücksentwässerung genehmigungspflichtig, Planprüfung und Bescheid liegen bei den Kommunalbetrieben. Gebaut werden darf erst, wenn der Genehmigungsbescheid da ist."
+            },
+            {
+              "ul": [
+                "**Was genehmigt werden muss:** alle Leitungen im Erdreich, auch unter dem Haus, die Revisionsschächte auf dem Grundstück und die Leitungen im Gebäude unterhalb der Rückstauebene.",
+                "**Kanalauskunft:** Sie ist für eine neue Anlage nötig und braucht einen amtlichen Lageplan im Maßstab 1:1000. Ändern Sie nur eine bestehende Anlage, entfällt sie.",
+                "**Drainage und Grundwasser:** Beides darf grundsätzlich nicht in den öffentlichen Kanal. Eine alte Drainage an der Grundleitung wird deshalb nicht wieder angeschlossen."
+              ]
+            },
+            {
+              "p": "Die Entwässerungspläne erstellt ein Fachplaner, den der Bauherr beauftragt. Wir liefern Kamerabilder und Leitungsverlauf, damit die Planung auf dem tatsächlichen Zustand aufbaut."
+            }
+          ],
+          "factIds": ["f17", "f18", "f19", "f25"]
+        },
+        {
+          "heading": "Rohrsanierung im Ensemble Altstadt: Stadtmauer, Fachwerk und Bodendenkmal",
+          "blocks": [
+            {
+              "p": "Die Neustädter Altstadt steht als Ensemble in der Denkmalliste. Ihre Grenze bildet die in großen Teilen erhaltene Stadtbefestigung des 15. Jahrhunderts; an der Bamberger Straße stehen giebelständige Fachwerkhäuser, einzelne noch aus dem 17. Jahrhundert."
+            },
+            {
+              "p": "Auch unter der Erde ist Geschichte verzeichnet. Das Landesamt für Denkmalpflege führt mittelalterliche und frühneuzeitliche Befunde im Bereich der spätmittelalterlichen Stadterweiterung als Bodendenkmal. Wer auf einem Grundstück gräbt, obwohl dort Bodendenkmäler vermutet werden, braucht nach dem Bayerischen Denkmalschutzgesetz eine Erlaubnis."
+            },
+            {
+              "p": "Für die Leitung unter einem Altstadthaus kommt deshalb besonders der Schlauchliner in Frage. Er wird durch einen vorhandenen Schacht eingezogen, Hof und Kellerboden bleiben zu. Muss doch gegraben werden, klären Sie die Erlaubnis vorher mit der Denkmalbehörde, und wir halten den Graben so kurz wie möglich."
+            }
+          ],
+          "factIds": ["f44", "f45", "f46"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "In der Gartenstraße erneuern die Kommunalbetriebe gerade den Kanal – muss ich meine Leitung jetzt auch machen lassen?",
+          "a": "Nicht automatisch. Die Kommunalbetriebe bauen dort Teile des Hauptkanals und die Anschlussleitungen bis zu den Grundstücken neu, die Straße ist dafür bis voraussichtlich Ende März 2027 gesperrt. Ihre Leitung dahinter bleibt, wie sie ist. Lassen Sie sie jetzt mit der Kamera prüfen, dann lässt sich eine nötige Sanierung mit der Baustelle abstimmen.",
+          "factIds": ["f37", "f38"]
+        },
+        {
+          "q": "Was verlangen die Kommunalbetriebe Neustadt, wenn bei der Dichtheitsprüfung ein Schaden auftaucht?",
+          "a": "Dann muss der Eigentümer sanieren lassen. Die Kommunalbetriebe unterscheiden drei Wege: einzelne Schäden wie Muffen oder Risse reparieren, die ganze Leitung von innen renovieren oder sie ganz oder in Teilen erneuern. Wir sagen Ihnen anhand der Bilder, welcher Weg zu Ihrer Leitung passt.",
+          "factIds": ["f22"]
+        },
+        {
+          "q": "Wie funktioniert der Liner, den die Kommunalbetriebe in der Alten Bahnhofstraße eingebaut haben – geht das auch bei mir?",
+          "a": "Dort wurde ein flexibler Schlauch in den vorhandenen Hauptkanal eingezogen und ausgehärtet; währenddessen sollten die Anwohner möglichst wenig Abwasser ableiten. Das gleiche Prinzip gibt es für Hausleitungen in kleinerem Durchmesser. Ob Ihr Rohr dafür stabil genug ist, zeigt vorher die Kamera.",
+          "factIds": ["f36"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Neustadt an der Aisch",
+      "seoTitle": "WC-Verstopfung Neustadt an der Aisch – Toilette wieder frei",
+      "metaDescription": "WC-Verstopfung in Neustadt an der Aisch: Toilette läuft über? 24 h erreichbar. Was Feuchttücher anrichten und wie das Keller-WC sicher bleibt.",
+      "intro": [
+        "„Toilette ist kein Mülleimer“: Mit diesem Satz bitten die Kommunalbetriebe in Neustadt an der Aisch darum, nur Toilettenpapier hinunterzuspülen. Steigt das Wasser in der Schüssel trotzdem, steckt meist ein Knäuel aus Feuchttüchern, Hygieneartikeln oder zu viel Papier im Anschluss.",
+        "Spülen Sie dann nicht noch einmal. Wir lösen die Verstopfung mit WC-Spirale oder Spülung und prüfen, ob die Fallleitung dahinter frei ist."
+      ],
+      "localServiceInfo": [
+        "Wir helfen bei verstopften Toiletten in Wohnungen der Kernstadt und in Häusern in Kleinerlbach, Schauerheim oder Herrnneuses. Meist kommen wir durch die Schüssel an die Verstopfung, ohne das WC abzubauen.",
+        "Sagen Sie uns, ob das Wasser steht oder schon überläuft, in welchem Stockwerk die Toilette liegt und ob unten weitere Abläufe betroffen sind. Bei einem WC im Keller nennen Sie uns auch, ob eine Hebeanlage eingebaut ist."
+      ],
+      "sections": [
+        {
+          "heading": "„Toilette ist kein Mülleimer“: worum die Kommunalbetriebe Neustadt bitten",
+          "blocks": [
+            {
+              "p": "Über die Toilette sollen nach den Kommunalbetrieben nur menschliche Ausscheidungen und Toilettenpapier entsorgt werden. Ihre Liste, was nicht in den Kanal gehört, ist lang:"
+            },
+            {
+              "ul": [
+                "**Tücher aller Art:** Feucht-, Baby-, Pflege-, Kosmetik- und Reinigungstücher, dazu Küchenpapier und Taschentücher.",
+                "**Hygieneartikel:** Wattestäbchen, Damenhygieneartikel, Windeln und Kondome.",
+                "**Aus dem Haushalt:** Katzenstreu und Speisereste."
+              ]
+            },
+            {
+              "p": "Besonders die Feuchttücher machen Arbeit. Auch Tücher, die als „spülbar“ verkauft werden, lösen sich laut Kommunalbetrieben deutlich schlechter auf als Toilettenpapier und bleiben im Kanal lange erhalten. Im WC-Anschluss verdrehen sie sich mit Papier zu einem festen Zopf."
+            },
+            {
+              "p": "Diesen Zopf holen wir mit der Spirale heraus. Ein Eimer mit Deckel neben der Toilette verhindert, dass er sich neu bildet, gerade in Haushalten mit kleinen Kindern."
+            }
+          ],
+          "factIds": ["f5", "f6", "f2"]
+        },
+        {
+          "heading": "WC im Neustädter Keller: Rückstau aus dem Kanal und gestörte Pumpwerke",
+          "blocks": [
+            {
+              "p": "Was im Haus als Verstopfung beginnt, setzt sich im Kanal fort. Als Folgen von Feuchttüchern nennen die Kommunalbetriebe verstopfte Hausanschlüsse und Hauptkanäle, Rückstau von Abwasser in Gebäuden und Störungen an Pumpwerken."
+            },
+            {
+              "p": "Für Toiletten im Keller kommt eine zweite Gefahr dazu. Ohne Schutz kann aufgestautes Abwasser aus dem Kanal über Toiletten, Bodenabläufe oder Waschbecken in Kellerräume drücken. Als Standardlösung empfehlen die Kommunalbetriebe eine automatische Hebeanlage, die das Abwasser über die Rückstauebene pumpt."
+            },
+            {
+              "p": "Läuft das Keller-WC schlecht ab, obwohl es draußen trocken ist, liegt die Ursache meist in der eigenen Leitung. Wir reinigen den Anschluss und die Grundleitung bis zum Schacht. Ist eine Hebeanlage eingebaut, reinigen wir die Leitung davor und dahinter; die Pumpe selbst gehört in die Hände des Herstellers oder Ihres Installateurs."
+            }
+          ],
+          "factIds": ["f3", "f15"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Lockt eine Toilette, in die Essensreste kommen, in Neustadt Ratten an?",
+          "a": "Das sehen die Kommunalbetriebe so: Speisereste und Abfälle in der Kanalisation schaffen für Ratten ideale Lebensbedingungen. Ihre Köder im Kanal wirken nur, wenn die Tiere nichts Besseres finden. Essensreste gehören deshalb in die Tonne, nicht ins WC. Ist die Toilette schon verstopft, machen wir sie wieder frei.",
+          "factIds": ["f31"]
+        },
+        {
+          "q": "Unser Keller-WC in der Kernstadt gluckert bei jedem Gewitter – liegt das an der Toilette?",
+          "a": "Eher am Kanal. Bei Starkregen steigt der Wasserspiegel im öffentlichen Netz kurzzeitig an, und Toiletten unter Straßenniveau bekommen Druck von unten. Dagegen hilft ein Rückstauschutz, etwa eine Hebeanlage. Gluckert es auch bei trockenem Wetter, ist eher Ihre Grundleitung zugesetzt, und die reinigen wir.",
+          "factIds": ["f14", "f15"]
+        },
+        {
+          "q": "Muss für die verstopfte Toilette in unserer Wohnung an der Wilhelmstraße das WC abgebaut werden?",
+          "a": "Fast nie. Wir arbeiten durch die Schüssel mit einer WC-Spirale, deren Schutzhülle die Keramik schont, oder über eine Revisionsöffnung der Leitung. Abgebaut wird nur, wenn ein Gegenstand wie eine Zahnbürste im Keramiksiphon festsitzt. Sagen Sie uns am Telefon, was hineingefallen sein könnte."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Neustadt an der Aisch",
+      "seoTitle": "Rohrwartung Neustadt an der Aisch – für Gastro & Gewerbe",
+      "metaDescription": "Rohrwartung in Neustadt an der Aisch: Betrieb oft verstopft? 24 h erreichbar. Für Küchen mit Fettabscheider und das Gewerbegebiet Kleinerlbach.",
+      "intro": [
+        "In Neustadt an der Aisch müssen Gaststätten und Imbisse einen Fettabscheider haben, Werkstätten einen Ölabscheider. Die Leitungen davor und dahinter setzen sich trotzdem zu, oft genau dann, wenn die Küche voll ist.",
+        "Mit einer Rohrwartung reinigen wir diese Leitungen in festen Abständen, bevor etwas stehen bleibt. Den Termin legen wir so, dass Küche, Werkstatt oder Mieter wenig davon merken."
+      ],
+      "localServiceInfo": [
+        "Wir warten Leitungen für Lokale in der Altstadt, für Betriebe im Gewerbegebiet Kleinerlbach und für Hausverwaltungen mit Wohnhäusern in der Kernstadt oder in Schauerheim. Gereinigt wird meist mit Hochdruck, auf Wunsch mit Kamerabild danach.",
+        "Nennen Sie uns die Art des Betriebs, die Zahl der Spülen, Toiletten oder Wohnungen und die letzten Verstopfungen. Den Fettabscheider selbst leert ein Entsorgungsbetrieb; wir kümmern uns um die Rohre."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider-Pflicht in Neustadt: was die Kommunalbetriebe von Küchenbetrieben erwarten",
+          "blocks": [
+            {
+              "p": "Für Gaststätten, Imbissbuden und ähnliche Betriebe schreiben die Kommunalbetriebe den Einbau eines Fettabscheiders vor. Sie erfassen und kartieren diese Anlagen und dürfen Nachweise verlangen, dass sie bedarfsgerecht gewartet und geleert werden."
+            },
+            {
+              "p": "Ihr Merkblatt nennt die Pflichten des Betreibers:"
+            },
+            {
+              "ul": [
+                "**Jeden Monat** eine Eigenkontrolle.",
+                "**Jedes halbe Jahr** eine Wartung durch eine sachkundige Person.",
+                "**Mindestens alle fünf Jahre** eine Generalinspektion mit Dichtheitsprüfung durch eine fachkundige Person.",
+                "**Die Zuleitungen** zum Abscheider werden nach DIN 1986-30 in Verbindung mit DIN 1610 überprüft."
+              ]
+            },
+            {
+              "p": "Wartung, Prüfung und Leerung des Abscheiders übernehmen wir nicht. Wir reinigen die Leitungen von Spüle, Spülmaschine und Bodenablauf bis zum Abscheider und die Leitung dahinter bis zum Kanal, damit erstarrtes Fett nicht zum Pfropfen anwächst."
+            }
+          ],
+          "factIds": ["f10", "f26", "f27"]
+        },
+        {
+          "heading": "Gewerbegebiet Kleinerlbach und Werkstätten: geplante Rohrreinigung statt Stillstand",
+          "blocks": [
+            {
+              "p": "Im Osten der Stadt, zwischen neuer und alter Bundesstraße 8, liegt das Industrie- und Gewerbegebiet Kleinerlbach mit rund 40 Hektar Nettobauland. Nach Angaben der Wirtschaftsförderung sind dort alle Grundstücke vergeben."
+            },
+            {
+              "p": "Wo Altöl anfällt, verlangen die Kommunalbetriebe einen Leichtflüssigkeitsabscheider. Der Grund: Mineralöl im Kanal kann explosionsfähige Gasgemische bilden. Für die Leitungen von Waschplatz und Werkstattboden heißt das, dass sie frei bleiben müssen, damit das Wasser den Abscheider auch erreicht."
+            },
+            {
+              "p": "Für Betriebe, Praxen und Hausverwaltungen legen wir nach einer ersten gründlichen Reinigung fest, wie oft gespült wird. Maßstab ist, wie viel sich zwischen zwei Terminen abgesetzt hat. Die Termine stimmen wir mit Ihren Schichten oder Öffnungszeiten ab, und nach jedem Einsatz erfahren Sie, in welchem Zustand die Leitung war."
+            }
+          ],
+          "factIds": ["f42", "f43", "f11"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben ein Lokal am Marktplatz – kümmern Sie sich auch um unseren Fettabscheider?",
+          "a": "Um die Rohre ja, um den Abscheider nicht. Wartung, Leerung und Prüfung organisieren Sie nach dem Merkblatt der Kommunalbetriebe über einen Entsorgungs- oder Fachbetrieb. Wir reinigen die Zuleitungen von der Küche bis zum Abscheider und die Leitung danach, damit Fett und Speisereste dort keinen Pfropfen bilden.",
+          "factIds": ["f27"]
+        },
+        {
+          "q": "Was wollen die Kommunalbetriebe Neustadt von unserem Betrieb über den Abscheider wissen?",
+          "a": "Sie erfassen Fett- und Ölabscheider im Stadtgebiet und haben dafür einen Erfassungsbogen. Außerdem dürfen sie Nachweise verlangen, dass der Abscheider bedarfsgerecht gewartet und geleert wird. Bewahren Sie diese Belege auf; unsere Rechnungen über die Leitungsreinigung legen Sie einfach dazu.",
+          "factIds": ["f26"]
+        },
+        {
+          "q": "Wir verwalten Wohnhäuser in Neustadt-Süd und in Schauerheim – lohnt sich ein fester Reinigungsplan?",
+          "a": "Wenn dieselben Stränge immer wieder Ärger machen, ja. Wir reinigen einmal gründlich, schauen auf Wunsch mit der Kamera nach und legen danach Abstände fest, die zu jedem Haus passen. Bei Wurzeln in einer alten Grundleitung sind sie kürzer als bei einem jungen Kunststoffrohr ohne Befund."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Neustadt an der Aisch",
+      "seoTitle": "Rohrreinigung Notdienst Neustadt an der Aisch – Tag & Nacht",
+      "metaDescription": "Rohrreinigung Notdienst in Neustadt an der Aisch: Abwasser im Keller? 24 h erreichbar. Wann die Kommunalbetriebe zuständig sind und wann wir.",
+      "intro": [
+        "Abwasser steht im Keller, die Toilette im Erdgeschoss läuft über, und es ist Sonntagnacht. Die Kommunalbetriebe in Neustadt an der Aisch sind dann nicht erreichbar, ihre Sprechzeiten enden spätestens am Nachmittag. Uns erreichen Sie rund um die Uhr am Telefon.",
+        "Im Gespräch klären wir mit Ihnen, ob das Problem in Ihrer Leitung liegt oder im Straßenkanal. Liegt es bei Ihnen, machen wir den Abfluss wieder frei."
+      ],
+      "localServiceInfo": [
+        "Notfälle nehmen wir in der Kernstadt und in allen Ortsteilen an, von Eggensee und Kleinerlbach bis Obernesselbach und Unternesselbach. Unsere eigenen Monteure arbeiten sich mit Spirale oder Hochdruck bis zur Verstopfung vor.",
+        "Nennen Sie beim Anruf die Adresse, wo das Wasser austritt, seit wann und ob Strom oder Wohnräume betroffen sind. Ist der Straßenkanal voll, sagen wir Ihnen das offen."
+      ],
+      "sections": [
+        {
+          "heading": "Nach Starkregen wie im Juli 2021: wenn in Neustadt der Keller voll Abwasser steht",
+          "blocks": [
+            {
+              "p": "Am 9. Juli 2021 wurden nach ungewöhnlich heftigem Starkregen viele Feuerwehren zwischen Uffenheim, Bad Windsheim und Neustadt an der Aisch im Minutentakt alarmiert. Der Landrat stellte noch am selben Tag den Katastrophenfall fest; zahlreiche Grundstücke standen unter Wasser, Keller liefen voll."
+            },
+            {
+              "p": "Auch ohne Katastrophe kann es eng werden. Bei Starkregen steigt laut Kommunalbetrieben der Wasserspiegel im Kanal kurzzeitig, im Extremfall tritt Abwasser aus den Schächten. Räume unter der Straßenoberkante müssen Eigentümer deshalb selbst gegen Rückstau sichern und die Sicherung betriebsbereit halten."
+            },
+            {
+              "ul": [
+                "**Kein Wasser mehr nutzen,** bis klar ist, woher es kommt.",
+                "**Strom im Keller abschalten,** wenn Wasser an Steckdosen oder Geräte reicht.",
+                "**Fotos machen** für Ihre Gebäudeversicherung."
+              ]
+            },
+            {
+              "p": "Kommt das Wasser aus dem vollen Straßenkanal, hilft eine Reinigung im Haus erst, wenn der Pegel sinkt. Läuft es dagegen bei Ihnen nicht ab, obwohl die Straße trocken ist, machen wir die Leitung frei."
+            }
+          ],
+          "factIds": ["f47", "f14", "f16"]
+        },
+        {
+          "heading": "Kommunalbetriebe oder Notdienst: wer in Neustadt bei welcher Störung weiterhilft",
+          "blocks": [
+            {
+              "p": "Für den öffentlichen Kanal sind die Kommunalbetriebe Neustadt a.d.Aisch zuständig, erreichbar unter 09161 785-199. Seit dem 1. November 2025 sind sie Montag bis Freitag von 8 bis 12 Uhr und Montag bis Donnerstag von 14 bis 16.30 Uhr persönlich für Sie da."
+            },
+            {
+              "p": "Wie stark das Netz bei Regen gefordert ist, zeigen ihre Baustellen. Am Hampfergrundweg tauschten die Kommunalbetriebe 2023 wegen starker Auslastung die alten Kanalrohre gegen größere aus."
+            },
+            {
+              "p": "Als Faustregel gilt: Ist der Gehweg nass und hebt sich ein Schachtdeckel, gehört die Meldung zu den Kommunalbetrieben, bei Gefahr zur Feuerwehr. Steht nur im Haus Wasser, während draußen alles abfließt, liegt die Störung in der Regel auf Ihrem Grundstück. Dafür sind wir auch nachts, am Wochenende und an Feiertagen am Telefon."
+            }
+          ],
+          "factIds": ["f48", "n14", "f34"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was mache ich, wenn die Kommunalbetriebe Neustadt am Freitagnachmittag schon geschlossen haben?",
+          "a": "Freitags sind die Kommunalbetriebe nach ihren Sprechzeiten nur bis zum Mittag persönlich erreichbar. Liegt das Problem in Ihrer eigenen Leitung, rufen Sie uns an, wir sind 24 Stunden am Telefon. Betrifft es den Straßenkanal und droht Gefahr, ist die Feuerwehr unter 112 der richtige Weg.",
+          "factIds": ["f48"]
+        },
+        {
+          "q": "Wir wohnen an der Bismarckstraße – ist der Kanal dort bei Gewitter zu klein?",
+          "a": "Die Kommunalbetriebe beschreiben die Belastung dort als hoch und bauen deshalb bis voraussichtlich Mai 2027 größere Kanäle und einen Regenüberlauf zum Strahlbach. Unabhängig davon brauchen Abläufe im Keller unter Straßenniveau einen funktionierenden Rückstauschutz. Läuft trotzdem Abwasser ins Haus, rufen Sie uns an.",
+          "factIds": ["f33", "f16"]
+        },
+        {
+          "q": "Muss ich meinen Rückstauschutz in Neustadt selbst im Blick behalten?",
+          "a": "Ja. Die Kommunalbetriebe sehen die Eigentümer in der Pflicht, die Sicherung einzubauen und betriebsbereit zu halten, und halten eine Überprüfung alle sechs Monate für sinnvoll. Schmutz in der Leitung kann verhindern, dass ein Rückstauverschluss richtig schließt. Die Leitung davor reinigen wir.",
+          "factIds": ["f16"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Grenze der Eigentümerpflicht widersprüchlich: Die Seite „Zulassung GEA“ der Kommunalbetriebe nennt die Grundstücksgrenze, die Seite „Dichtheitsprüfung“ zählt den Anschlusskanal bis zur ersten privaten Revisionsöffnung zum Eigentümer, die EWS von 2015 (§ 3 Nr. 7, § 8 Abs. 1, laut Town-Recherche) lässt das Kommunalunternehmen Grundstücksanschlüsse bis zum Kontrollschacht herstellen. Die Seite Kanalreinigung nennt den Widerspruch offen und verweist an die Kommunalbetriebe (09161 785-199). Bitte dort klären.",
+    "Wasserhärte nicht belegt: Die Website der Neustadtwerke (neustadtwerke.de) war am 07.12.2026 erneut nicht erreichbar (Verbindung abgelehnt). Die Seite Abflussreinigung nennt deshalb keine Härte. Nachtragen, sobald die Trinkwasseranalyse vorliegt.",
+    "Zeitgebundene Angaben, nach Abschluss prüfen: Sperrung Gartenstraße bis voraussichtlich 31.03.2027 (Meldung der Stadt vom 30.11.2026, Seite kann verschwinden), Bauzeit Bismarckstraße bis voraussichtlich Mai 2027. Für Schellert ist nur die Ankündigung vom 07.03.2024 belegt, nicht der Abschluss.",
+    "Schellert: Die Stadt nennt eine Kläranlage mit Überlaufbecken im Ort. Ob sie von den Kommunalbetrieben betrieben wird, steht dort nicht; die FAQ sagt das deshalb nicht.",
+    "Merkblatt Fettabscheider hat den Stand Oktober 2015; bei den Kommunalbetrieben fragen, ob es noch gilt.",
+    "Juli 2021: Die Brandwacht beschreibt das Unwetter für den ganzen Landkreis; Neustadt a.d.Aisch ist als Alarmierungsgebiet genannt, Schäden in einzelnen Neustädter Straßen sind nicht belegt.",
+    "Denkmal: Ob ein einzelnes Altstadthaus Baudenkmal ist oder im Bodendenkmal D-5-6429-0172 liegt, muss je Adresse im BayernAtlas oder bei der Denkmalbehörde geprüft werden. Der Text sagt nur, dass beim Graben eine Erlaubnis nötig sein kann.",
+    "Keine Störungsnummer der Kommunalbetriebe außerhalb der Sprechzeiten gefunden; die Notdienst-Seite verweist bei Gefahr auf die 112.",
+    "Seite Rohrsanierung (abwasserrohre-erneuern) erst freigeben, wenn die Leistungsseite freigegeben ist (Handwerksrolle laut Owner bestätigt am 07.12.2026, Kammer/Gewerk für das Impressum offen)."
+  ]
+}

@@ -70,5 +70,5 @@ Every town page has two researched sections: the local sewer network (history, a
 
 ## Not built, on purpose
 
-- Pages per town × service or per district (doorway risk; competitors with 75–111 such pages mostly repeat the same text).
+- Pages per district (doorway risk). Pages per town × service were built on the owner's request of 2026-12-07 (all eight services in all 24 towns) after this research showed demand mainly for „kanalreinigung {ort}“ (17 towns) and inspection (5 towns). Condition: no two of them alike – own researched facts per page, checked for copies (see `docs/seo/information-architecture.md`). Watch Search Console: pages without impressions after six months are candidates for merging back into the town page.
 - Prices, arrival times, review stars: only with real, confirmed data.

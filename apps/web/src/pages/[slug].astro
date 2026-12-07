@@ -6,6 +6,7 @@ import {
   formatGermanDate,
   paths,
   richTextToPlain,
+  type PublishedCityServicePage,
   type Service,
   type StaticPage,
 } from '@nsp/domain'
@@ -20,6 +21,7 @@ import TableOfContents from '../features/blog/TableOfContents.astro'
 import MapConsent from '../features/geography/MapConsent.astro'
 import RegionMap from '../features/geography/RegionMap.astro'
 import ContactForm from '../features/leads/ContactForm.astro'
+import CityServicePage from '../features/services/CityServicePage.astro'
 import { getSite } from '../infrastructure/content'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import { tableOfContents } from '../lib/headings'
@@ -28,11 +30,13 @@ import { emailView, phoneView } from '../lib/view'
 import { regionDirectory } from '@nsp/domain'
 
 /**
- * Root-level pages: CMS static pages (/ueber-uns/, /kontakt/, /impressum/, /datenschutz/ …)
- * and /notdienst/, which only exists when the emergency service is published (and,
- * in production, confirmed). Slugs are validated against reserved sections in the domain.
+ * Root-level pages: CMS static pages (/ueber-uns/, /kontakt/, /impressum/, /datenschutz/ …),
+ * /notdienst/, which only exists when the emergency service is published (and, in production,
+ * confirmed), and the services of a town (/kanalreinigung-fuerth/). Slugs are validated against
+ * reserved sections in the domain; the route registry rejects two pages on one URL.
  */
-type Entry = { kind: 'page'; page: StaticPage } | { kind: 'emergency'; service: Service }
+type Entry =
+  { kind: 'page'; page: StaticPage } | { kind: 'emergency'; service: Service } | { kind: 'cityService'; entry: PublishedCityServicePage }
 
 export async function getStaticPaths() {
   const site = await getSite()
@@ -40,7 +44,11 @@ export async function getStaticPaths() {
   const emergency = site.emergencyService
     ? [{ params: { slug: 'notdienst' }, props: { entry: { kind: 'emergency', service: site.emergencyService } as Entry } }]
     : []
-  return [...pages, ...emergency]
+  const cityServices = site.cityServicePages.map((entry) => ({
+    params: { slug: paths.cityService(entry.service.slug, entry.city.slug).slice(1, -1) },
+    props: { entry: { kind: 'cityService', entry } as Entry },
+  }))
+  return [...pages, ...emergency, ...cityServices]
 }
 
 interface Props {
@@ -52,7 +60,9 @@ const cached = Astro.props.entry
 const entry: Entry =
   cached.kind === 'page'
     ? { kind: 'page', page: site.pages.find((p) => p.id === cached.page.id) ?? cached.page }
-    : { kind: 'emergency', service: site.emergencyService ?? cached.service }
+    : cached.kind === 'cityService'
+      ? { kind: 'cityService', entry: site.cityServicePage(cached.entry.service.id, cached.entry.city.id) ?? cached.entry }
+      : { kind: 'emergency', service: site.emergencyService ?? cached.service }
 const page = entry.kind === 'page' ? entry.page : undefined
 const path = page ? paths.page(page.slug) : paths.emergency()
 const crumbs = breadcrumbs(site, path)
@@ -64,6 +74,7 @@ const directory = page?.kind === 'contact' ? regionDirectory(site) : []
 ---
 
 {entry.kind === 'emergency' && <ServicePage site={site} service={entry.service} path={path} />}
+{entry.kind === 'cityService' && <CityServicePage site={site} entry={entry.entry} />}
 {page && (
   <BaseLayout
     site={site}

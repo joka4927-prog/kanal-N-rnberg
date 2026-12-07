@@ -1,0 +1,931 @@
+{
+  "citySlug": "roth",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f8",
+      "claim": "In der Hopfenstraße in Untersteinbach fehlte dem Mischwasserkanal auf 300 m die Sohle.",
+      "quote": "In der Hopfenstraße hat das Rohr des Mischwasserkanals auf 300 Metern Länge keine Sohle mehr.",
+      "url": "https://www.nordbayern.de/region/roth/kanal-locher-unter-der-erde-1.11419468",
+      "source": "nordbayern.de: Kanal – Löcher unter der Erde, 09.10.2021",
+      "reused": true
+    },
+    {
+      "id": "f11",
+      "claim": "Wasserhärte Stadtgebiet Roth 8,8 °dH, mittel.",
+      "quote": "im Stadtgebiet Roth Nord […] 8,8 ° dH (= Härtebereich mittel) […] im Stadtgebiet Roth Süd […] Stand September 2026",
+      "url": "https://stadtwerke-roth.de/wasser/wasserqualitaet-haertegrade/",
+      "source": "Stadtwerke Roth: Wasserqualität / Härtegrade, Stand September 2026",
+      "reused": true
+    },
+    {
+      "id": "f12",
+      "claim": "Wasserhärte Eckersmühlen, Hofstetten, Haimpfarrich 6,3 °dH, weich.",
+      "quote": "in den Ortsteilen Eckersmühlen, Hofstetten und Haimpfarrich […] 6,3 ° dH (= Härtebereich weich)",
+      "url": "https://stadtwerke-roth.de/wasser/wasserqualitaet-haertegrade/",
+      "source": "Stadtwerke Roth: Wasserqualität / Härtegrade, Stand September 2026",
+      "reused": true
+    },
+    {
+      "id": "f20",
+      "claim": "Die Grundstücksentwässerungsanlage reicht bis einschließlich Kontrollschacht; an ihrem Ende ist ein Kontrollschacht zu errichten (§ 3 Nr. 8, § 9 Abs. 3 EWS).",
+      "quote": "Grundstücksentwässerungsanlagen sind bei Freispiegelkanälen: - die Einrichtungen eines Grundstücks, die der Beseitigung des Abwassers dienen, bis einschließlich des Kontrollschachtes. […] Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Fehlt das Gefälle zum Kanal, kann die Stadt eine Hebeanlage verlangen; sie gehört zur privaten Grundstücksentwässerungsanlage (§ 3 Nr. 8, § 9 Abs. 4 EWS).",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordentlichen Entwässerung eines Grundstücks […] Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Gegen Rückstau aus dem Kanal muss sich jeder Anschlussnehmer selbst schützen (§ 9 Abs. 5 EWS).",
+      "quote": "Gegen den Rückstau des Abwassers aus der Entwässerungseinrichtung hat sich jeder Anschlussnehmer selbst zu schützen.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Für unvermeidbare Betriebsstörungen, ausdrücklich auch Rückstau, haftet die Stadt nicht; sonst nur bei Vorsatz oder Fahrlässigkeit (§ 18 Abs. 1 und 2 EWS).",
+      "quote": "Die Stadt haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen […] Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden. […] Vorsatz oder Fahrlässigkeit zur Last fällt.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Anschluss und Grundstücksentwässerungsanlage an Misch- oder Schmutzwasserkanälen sind alle 20 Jahre ab Inbetriebnahme durch einen fachlich geeigneten Unternehmer zu prüfen und bestätigen zu lassen (§ 12 Abs. 1 EWS).",
+      "quote": "Grundstücksentwässerungsanlagen, die an Misch- oder Schmutzwasserkanäle angeschlossen sind, in Abständen von jeweils 20 Jahren ab Inbetriebnahme auf eigene Kosten durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen und das Ergebnis durch diesen bestätigen zu lassen",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "In Wasserschutzgebieten gelten kürzere Abstände (ohne Regelung: Sichtprüfung alle 5, Druckprobe alle 10 Jahre); Mängel sind unverzüglich zu beseitigen, bei erheblichen Mängeln Nachprüfung binnen 6 Monaten (§ 12 Abs. 1 EWS).",
+      "quote": "die Dichtheit wiederkehrend alle fünf Jahre durch Sichtprüfung und alle zehn Jahre durch Druckprobe oder ein anderes gleichwertiges Verfahren nachzuweisen. […] Festgestellte Mängel hat der Grundstückseigentümer unverzüglich beseitigen zu lassen. […] Bei erheblichen Mängeln ist innerhalb von sechs Monaten nach Ausstellung der Bestätigung eine Nachprüfung durchzuführen",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Die Satzung gilt seit 01.03.2019; bestehende Anlagen ohne Prüfnachweis aus den 15 Jahren davor waren spätestens fünf Jahre danach (also bis März 2024) zu prüfen (§ 23 EWS).",
+      "quote": "Diese Satzung tritt am 1. März 2019 in Kraft. […] nicht nachgewiesen wird, dass sie in den letzten 15 Jahren vor Inkrafttreten dieser Satzung nach den zur Zeit der Prüfung geltenden Rechtsvorschriften geprüft wurden, sind spätestens fünf Jahre nach Inkrafttreten der Satzung zu prüfen.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Neue oder geänderte Anlagen prüft vor dem Verdecken der Leitungen und vor Inbetriebnahme ein fachlich geeigneter Unternehmer, der nicht an der Ausführung beteiligt war; die Bestätigungen gehen unaufgefordert an die Stadt (§ 11 Abs. 3 und 4 EWS).",
+      "quote": "vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen […] vor Verdeckung der Leitungen und vor Inbetriebnahme der Grundstücksentwässerungsanlage unaufgefordert vorzulegen",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Arbeiten an der Grundstücksentwässerungsanlage dürfen nur fachlich geeignete Unternehmer ausführen; die Stadt kann den Eignungsnachweis verlangen (§ 9 Abs. 7 EWS).",
+      "quote": "Die Grundstücksentwässerungsanlage sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden. […] Die Stadt kann den Nachweis der fachlichen Eignung verlangen.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Vor Herstellung oder Änderung der Anlage sind der Stadt Unterlagen in doppelter Fertigung einzureichen, u. a. Lageplan 1:1000 und Längsschnitte mit Gefälle, Kellersohle und höchster Grundwasseroberfläche (§ 10 Abs. 1 EWS).",
+      "quote": "Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird, sind der Stadt folgende Unterlagen in doppelter Fertigung einzureichen: […] Lageplan des zu entwässernden Grundstücks im Maßstab 1:1000, […] die maßgeblichen Kellersohlenhöhen, Querschnitte und Gefälle der Kanäle, Schächte, höchste Grundwasseroberfläche zu ersehen sind",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Die Pläne müssen den Planmustern der Stadt entsprechen; die Zustimmung gilt als erteilt, wenn die Stadt sie nicht binnen drei Monaten schriftlich verweigert; begonnen werden darf erst danach (§ 10 Abs. 1–3 EWS).",
+      "quote": "Die Pläne müssen den bei der Stadt aufliegenden Planmustern entsprechen. […] Die Zustimmung gilt als erteilt, wenn die Stadt nicht innerhalb von drei Monaten nach Zugang der vollständigen Planunterlagen ihre Zustimmung schriftlich verweigert. […] Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage darf erst begonnen werden, wenn die Zustimmung nach Abs. 2 erteilt worden ist oder als erteilt gilt.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Der Baubeginn ist spätestens drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers; bei Gefahr im Verzug binnen 24 Stunden (§ 11 Abs. 1 EWS).",
+      "quote": "den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen. […] Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Änderungen an der Anschlussleitung, die wegen städtischer Kanalbaumaßnahmen nötig werden, muss der Eigentümer nach Aufforderung vornehmen (§ 8 Abs. 4 EWS).",
+      "quote": "Betriebsnotwendige Änderungen an der Grundstücksanschlussleitung, die aufgrund städtischer Kanalbaumaßnahmen erforderlich werden, sind vom Grundstückseigentümer nach Aufforderung durch die Stadt durchzuführen.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Feste Stoffe, auch zerkleinert, wie Schutt, Sand, Kies, Faserstoffe, Zement, Pappe sowie erhärtende Flüssigkeiten dürfen nicht in den Kanal (§ 15 Abs. 2 Nr. 7 EWS; die Küchenabfälle derselben Nummer nennt schon die Ortsseite).",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement, Kunstharze, Teer, Pappe […] flüssige Stoffe, die erhärten",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Unbehandeltes Abwasser aus Fassadenreinigungen ist grundsätzlich verboten; Ausnahme nur auf Antrag mit mobiler Aufbereitung; es darf nicht in Straßengullys, Gewässer oder Grundwasser gelangen (§ 14 Abs. 5 EWS).",
+      "quote": "Die Einleitung von unbehandeltem Abwasser aus Fassadenreinigungen ist nach § 15 Abs. 2 Nr. 9 grundsätzlich verboten. […] über mobile Wasserauffangeinrichtungen (Absetzbehälter, Filter, mobile Reinigungsanlage u. ä.) […] Es ist sicherzustellen, dass das anfallende Abwasser nicht in Straßengullys, oberirdische Gewässer oder in das Grundwasser gelangt.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Benzin und Öl, Medikamente, Lösemittel und stark färbende Farbstoffe dürfen nicht in die Entwässerungseinrichtung (§ 15 Abs. 2 Nr. 1, 2, 4 EWS).",
+      "quote": "feuergefährliche oder zerknallfähige Stoffe wie Benzin oder Öl, […] infektiöse Stoffe, Medikamente, […] Farbstoffe, soweit sie zu einer deutlichen Verfärbung des Abwassers in der Sammelkläranlage oder des Gewässers führen, Lösemittel",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Gewerbliches Abwasser darf nur mit Genehmigung der Stadt eingeleitet werden; im Antrag sind Menge und Art anzugeben (§ 14 Abs. 3 EWS).",
+      "quote": "Die Einleitung von solchen gewerblichen Abwässern, denen § 15 dieser Satzung nicht entgegensteht, ist nur mit Genehmigung der Stadt zulässig. […] Im Antrag sind Menge und Art der auf dem Grundstück anfallenden Abwässer zu bezeichnen",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Abwasser aus Industrie- und Gewerbebetrieben, das wärmer als 35 °C ist oder aufschwimmende Öle und Fette enthält, darf nicht eingeleitet werden (§ 15 Abs. 2 Nr. 11 EWS).",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als +35 °C ist, […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Räumgut aus Leichtstoff- und Fettabscheidern darf nicht in den Kanal (§ 15 Abs. 2 Nr. 8 EWS).",
+      "quote": "Räumgut aus Leichtstoff- und Fettabscheidern, Jauche, Gülle",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerungsanlage sind der Stadt unverzüglich anzuzeigen (§ 12 Abs. 3 EWS).",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich der Stadt anzuzeigen.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Für Schäden durch den mangelhaften Zustand von Grundstücksentwässerungsanlage oder Grundstücksanschluss haftet der Verantwortliche der Stadt gegenüber (§ 18 Abs. 4 EWS).",
+      "quote": "haftet der Stadt gegenüber für alle ihr dadurch entstehenden Schäden und Nachteile. […] Dasselbe gilt für Schäden und Nachteile, die durch den mangelhaften Zustand der Grundstücksentwässerungsanlage oder des Grundstücksanschlusses verursacht werden",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Die Stadtwerke Roth empfehlen, Waschmittel und Seife genau zu dosieren bzw. sparsam zu benutzen, um Umwelt und Kläranlagen zu entlasten (Stand September 2026).",
+      "quote": "Um die Umwelt und Kläranlagen zu entlasten, sollten Waschmittel und Seife genau dosiert (bitte beachten Sie die Dosieranleitung auf der Packung), bzw. sparsam benutzt werden.",
+      "url": "https://stadtwerke-roth.de/wasser/wasserqualitaet-haertegrade/",
+      "source": "Stadtwerke Roth: Wasserqualität / Härtegrade, Stand September 2026",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Der Störungsdienst der Stadtwerke Roth für Strom, Gas und Wasser ist unter 09171 829292 jederzeit erreichbar (abgerufen 07.12.2026).",
+      "quote": "Bei technischen Störungsfällen im Netzgebiet der Stadtwerke Roth von Strom, Gas und Wasser: Telefon: 09171 829292 Jederzeit erreichbar!",
+      "url": "https://stadtwerke-roth.de/wasser/wasserqualitaet-haertegrade/",
+      "source": "Stadtwerke Roth: Störungsdienst (Website, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Bauamt Roth, Allee 9, Telefon 09171 848-416; Mo–Fr 7–12 Uhr, Di und Do zusätzlich 13:30–17 Uhr (abgerufen 07.12.2026).",
+      "quote": "Bauamt Allee 9 91154 Roth Telefonnummer 09171 848-416 Faxnummer 09171 848-169 E-Mail schreiben Montag: 07:00 Uhr bis 12:00 Uhr Dienstag: 07:00 Uhr bis 12:00 Uhr 13:30 Uhr bis 17:00 Uhr",
+      "url": "https://www.stadt-roth.de/rathaus-politik/verwaltung/bauamt",
+      "source": "Stadt Roth: Bauamt, Kontakt und Öffnungszeiten (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Verordnung des Landratsamts Roth vom 27.11.2024: Überschwemmungsgebiet an der Roth (HQ100) von südlich der Brückleinsmühle bei Eckersmühlen bis hinter die Kläranlage Roth, wo das Überschwemmungsgebiet der Rednitz anschließt.",
+      "quote": "Verordnung des Landratsamtes Roth für das Überschwemmungsgebiet an der Roth […] vom 27. November 2024 […] die bei einem 100-jährlichen Hochwasser überschwemmt oder durchflossen […] südlich der Brückleinsmühle bei Eckersmühlen, Ortsteil Stadt Roth, […] endet bei Fluss-km 0,250 im Stadtgebiet Roth als Gewässer I. Ordnung nach der Kläranlage Roth an der Grenze zum amtlich festgesetzten Überschwemmungsgebiet der Rednitz",
+      "url": "https://www.landratsamt-roth.de/uwao-api/web/files/bypath/Themen/Natur-%20und%20Klimaschutz/Wasser%20&%20Boden/Verordnung%20Ueberschwemmungsgebiet%20Roth2024.pdf",
+      "source": "Landratsamt Roth: Verordnung über das Überschwemmungsgebiet an der Roth vom 27.11.2024",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Die Detailkarten liegen im Landratsamt Roth und im Rathaus Roth zur Einsicht aus; Auskunft zur HW100-Linie gibt das Wasserwirtschaftsamt Nürnberg.",
+      "quote": "die im Landratsamt Roth und im Rathaus der Stadt Roth niedergelegt sind. […] können dort während der Dienststunden eingesehen werden. […] Auskunft über die Höhe der HW100-Linie (Wasserstand bei 100-jährlichem Hochwasser) erteilt das Wasserwirtschaftsamt Nürnberg.",
+      "url": "https://www.landratsamt-roth.de/uwao-api/web/files/bypath/Themen/Natur-%20und%20Klimaschutz/Wasser%20&%20Boden/Verordnung%20Ueberschwemmungsgebiet%20Roth2024.pdf",
+      "source": "Landratsamt Roth: Verordnung über das Überschwemmungsgebiet an der Roth vom 27.11.2024",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Am Abend des 26.08.2022 meldete die Integrierte Leitstelle Schwabach für „Eckermühlen“ (gemeint wohl Eckersmühlen) und Hilpoltstein 65 Einsätze wegen übergelaufener Rückhaltebecken, vollgelaufener Keller und überfluteter Straßen.",
+      "quote": "Die Integrierte Leitstelle Schwabach teilte am Freitagabend mit, in Eckermühlen und Hilpoltstein im Landkreis Roth habe es 65 Einsätze wegen übergelaufener Rückhaltebecken, vollgelaufener Keller und überfluteter Straßen gegeben.",
+      "url": "https://www.infranken.de/lk/nuernberg/nuernberg-unwetter-gewitter-freitagabend-536-einsaetze-art-5529006",
+      "source": "inFranken.de: Über 500 Einsätze nach Gewitter und Starkregen (27.08.2022)",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Die Stadt Roth nennt durch die Toilette entsorgte Speisereste als Nahrung für Ratten in der Kanalisation; Ratten übertragen gefährliche Infektionskrankheiten.",
+      "quote": "Ratten sind Überträger gefährlicher Infektionskrankheiten. […] durch die Toilette entsorgte Speisereste, die dann in der Kanalisation",
+      "url": "https://www.stadt-roth.de/umwelt-mobilitaet/umweltschutz/entsorgung/rattenbefall",
+      "source": "Stadt Roth: Rattenbefall",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "In der Rother Kläranlage entfernen große Rechen grobe Verschmutzungen wie Steine und Hygienemittel aus dem Abwasser.",
+      "quote": "werden mithilfe großer Rechen grobe Verschmutzungen wie Steine, Hygienemittel oder Sonstige aus dem Abwasser entfernt",
+      "url": "https://www.stadt-roth.de/stadtleben/projekte-entwicklung/klaeranlagenerweiterung",
+      "source": "Stadt Roth: Kläranlagenerweiterung",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "In Sandfang und Vorklärbecken der Rother Kläranlage setzen sich schwere Stoffe ab; Fette und Öle werden von der Oberfläche abgesaugt.",
+      "quote": "bevor in einem Sandfang und einem Vorklärbecken schwere Stoffe am Boden aufgefangen werden, beziehungsweise leichte Stoffe wie Fette oder Öle von der Oberfläche abgesaugt werden",
+      "url": "https://www.stadt-roth.de/stadtleben/projekte-entwicklung/klaeranlagenerweiterung",
+      "source": "Stadt Roth: Kläranlagenerweiterung",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Zusätzliche Baugebiete in Roth: Westring West, Zwillach in Eckersmühlen und Rother Neuland.",
+      "quote": "durch die zusätzlichen Baugebiete „Westring West“, „Zwillach in Eckersmühlen“ und „Rother Neuland“",
+      "url": "https://www.stadt-roth.de/stadtleben/projekte-entwicklung/klaeranlagenerweiterung",
+      "source": "Stadt Roth: Kläranlagenerweiterung",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Westring West: Wohnraum für etwa 800 bis 1.000 Einwohner; Bebauungsplan am 24.02.2026 beschlossen, seit Bekanntmachung am 19.03.2026 in Kraft; Erschließungsarbeiten beginnen (Stand 2026).",
+      "quote": "Das Gebiet soll Wohnraum bieten für etwa 800 bis 1.000 Einwohner. […] Der Bebauungsplan wurde in der Sitzung des Stadtrates am 24.02.2026 als Satzung beschlossen. Die amtliche Bekanntmachung des Satzungsbeschlusses ist am 19.03.2026 erfolgt. Der Bebauungsplan ist damit in Kraft getreten. Derzeit beginnen vor Ort die Erschließungsarbeiten.",
+      "url": "https://www.stadt-roth.de/stadtleben/projekte-entwicklung/westring-west",
+      "source": "Stadt Roth: Westring West",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Die Kanalinfrastruktur unter der Nürnberger Straße stammte aus den 1960er-Jahren; ab 17.05.2024 wurden die Ver- und Entsorgungsleitungen erneuert.",
+      "quote": "Tiefbauarbeiten zur Erneuerung der Ver- und Entsorgungsleitungen. […] Die Kanalinfrastruktur stammt aus den 60er Jahren des 20. Jahrhunderts",
+      "url": "https://landratsamt-roth.de/uwao-api/web/files/bypath/News/2024/Presse-Info%20der%20Stadt%20Roth%20vom%2015.Mai%202024.pdf",
+      "source": "Stadt Roth: Pressemitteilung „Tiefbaumaßnahme in der Nürnberger Straße“ (15.05.2024)",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Seit April 2024 wurden Kanäle und Hauptleitungen in der Nürnberger Straße erneuert; die Kanalarbeiten im Kreuzungsbereich wurden 2025 fortgesetzt.",
+      "quote": "Seit April 2024 mussten die in die Jahre gekommenen Kanäle und Hauptleitungen der Wasser-, Gas– und Stromversorgung erneuert werden. […] Die Kanalarbeiten in der Nürnberger Straße werden ab den 17.02.2025 fortgesetzt. Hierfür muss der Kreuzungsbereich „Nürnberger Straße - Am Hochgericht“ ab Montag komplett für den Verkehr gesperrt werden.",
+      "url": "https://www.stadt-roth.de/rathaus-politik/aktuelles-aus-dem-rathaus/2324/baustelle-nuernberger-strasse",
+      "source": "Stadt Roth: Baustelle Nürnberger Straße (Projektverlauf, Stand 09.06.2026)",
+      "reused": false
+    },
+    {
+      "id": "f55",
+      "claim": "In Wallesau wurden alle Ver- und Entsorgungsleitungen bis zur Badstraße neu verlegt; am 27.03.2025 stimmte der Stadtrat der Erneuerung sämtlicher Leitungen in der Steinbacher Straße zu.",
+      "quote": "Der Stadtrat hat in seiner Sitzung am 27.03.2025 der Entwurfsplanung für die Sanierung des zweiten Bauabschnittes in der Steinbacher Straße zugestimmt. Dabei sollen nach erfolgreicher Vergabe sämtliche Ver- und Entsorgungsleitungen und die Beleuchtung erneuert […] Bisher wurden alle Ver- und Entsorgungsleitungen von Wernsbach kommend bis zur Einmündung Badstraße verlegt.",
+      "url": "https://www.stadt-roth.de/rathaus-politik/aktuelles-aus-dem-rathaus/2273/ortsdurchfahrt-wallesau",
+      "source": "Stadt Roth: Ortsdurchfahrt Wallesau (Stand 23.05.2025)",
+      "reused": false
+    },
+    {
+      "id": "f56",
+      "claim": "Gebäude von vor 1919 sind teilweise denkmalgeschützt, im Altstadtkern manche Gebäude (Stand Juni 2026).",
+      "quote": "Gebäude mit Erbauung vor 1919 sind teilweise denkmalgeschützt. […] Im Altstadtkern sind manche Gebäude denkmalgeschützt",
+      "url": "https://www.stadt-roth.de/fileadmin/Website_2024/Bilder/Bauamt/260619_roth_ergebnisse_bestand_potenziale_final.pdf",
+      "source": "Stadt Roth: Kommunale Wärmeplanung, Bestands- und Potenzialanalyse, 20.06.2026",
+      "reused": false
+    },
+    {
+      "id": "f57",
+      "claim": "58,2 % der beheizten Gebäude in Roth wurden vor 1979 gebaut (Stand Juni 2026).",
+      "quote": "Der Großteil der Gebäude (58,2 %) wurde vor 1979 gebaut",
+      "url": "https://www.stadt-roth.de/fileadmin/Website_2024/Bilder/Bauamt/260619_roth_ergebnisse_bestand_potenziale_final.pdf",
+      "source": "Stadt Roth: Kommunale Wärmeplanung, Bestands- und Potenzialanalyse, 20.06.2026",
+      "reused": false
+    },
+    {
+      "id": "f58",
+      "claim": "Roth und die Ortsteile sind von Wohngebäuden geprägt; Gewerbe und Mehrfachnutzung liegen vor allem an den Stadträndern (Stand Juni 2026).",
+      "quote": "Die Stadt Roth und weitere umliegende Ortsteile sind von Wohngebäuden geprägt […] Gewerbebetriebe und Mehrfachnutzung sind insbesondere an den Stadträndern",
+      "url": "https://www.stadt-roth.de/fileadmin/Website_2024/Bilder/Bauamt/260619_roth_ergebnisse_bestand_potenziale_final.pdf",
+      "source": "Stadt Roth: Kommunale Wärmeplanung, Bestands- und Potenzialanalyse, 20.06.2026",
+      "reused": false
+    },
+    {
+      "id": "f59",
+      "claim": "Der Hafen Roth grenzt seit 1988 an das Industriegebiet „An der Lände“ (ca. 15 ha) mit Speditionen, Handels- und Produktionsbetrieben.",
+      "quote": "grenzt der Hafen Roth seit 1988 direkt an das Industriegebiet „An der Lände […] Auf einer Fläche von ca. 15 Hektar haben sich dort neben zahlreichen Betrieben auch Speditionen, Handel- und Produktionsbetriebe angesiedelt",
+      "url": "https://www.stadt-roth.de/wirtschaft-gewerbe/standort-roth/hafen-roth",
+      "source": "Stadt Roth: Hafen Roth",
+      "reused": false
+    },
+    {
+      "id": "f60",
+      "claim": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser, in Mischwasserkanäle beides (§ 14 Abs. 1 EWS).",
+      "quote": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden. […] In Mischwasserkanäle darf sowohl Schmutz- als auch Niederschlagswasser eingeleitet werden.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    },
+    {
+      "id": "f61",
+      "claim": "Für Niederschlagswasser, das ordnungsgemäß versickern kann, gilt kein Anschluss- und Benutzungszwang (Nachweis vor Baubeginn); die Stadt kann gedrosselte Einleitung über eine Rückhaltung verlangen (§ 5 Abs. 6, § 9 Abs. 6 EWS).",
+      "quote": "Der Anschluss- und Benutzungszwang gilt nicht für Niederschlagswasser, soweit dessen Versickerung oder anderweitige Beseitigung ordnungsgemäß möglich ist. […] Der Nachweis für die Voraussetzung des Satzes 1 ist vom Grundstückseigentümer vor Baubeginn zu erbringen. […] Die Stadt darf zur Entlastung der öffentlichen Einrichtung bestimmen, dass Niederschlagswasser nur mittels einer Oberflächenwasserrückhaltung gedrosselt eingeleitet wird.",
+      "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf",
+      "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Roth",
+      "seoTitle": "Abflussreinigung Roth – Spüle & Dusche wieder frei",
+      "metaDescription": "Abflussreinigung in Roth bei Nürnberg: Spüle oder Dusche läuft langsam ab? 24 h erreichbar. Mit Wasserhärte je Ortsteil und Satzungsregeln.",
+      "intro": [
+        "Mehr als die Hälfte der Gebäude in Roth ist vor 1979 entstanden. Wo die Abflussleitungen noch aus der Bauzeit stammen, legen sich über die Jahre Fett, Seifenreste und Haare an die Rohrwand, bis Spüle, Waschbecken oder Dusche nur noch zögernd leer werden.",
+        "Wir machen den Abfluss mit Spirale oder Spülung wieder frei, ohne ätzende Mittel. Außerdem erfahren Sie hier, welche Wasserhärte die Stadtwerke Roth für Ihren Ortsteil nennen und welche Reste laut Satzung nicht in den Ausguss gehören."
+      ],
+      "localServiceInfo": [
+        "Abflüsse in Küche und Bad reinigen wir in ganz Roth, ob in Pfaffenhofen, in Rothaurach oder in einer Wohnung in der Kernstadt. Meist genügt die Spirale am Siphon oder in der Anschlussleitung dahinter.",
+        "Sagen Sie uns am Telefon, welcher Ablauf betroffen ist, ob die Spülmaschine am selben Anschluss hängt und ob schon ein Reinigungsmittel im Rohr steht. Dann wissen wir, womit wir anfangen."
+      ],
+      "sections": [
+        {
+          "heading": "Weiches Wasser in Eckersmühlen, mittelhartes in der Kernstadt: was das für Bad und Küche heißt",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke Roth nennen für die Stadtgebiete Roth Nord und Roth Süd 8,8 °dH, das ist der Härtebereich mittel. In Eckersmühlen, Hofstetten und Haimpfarrich liegt die Härte bei 6,3 °dH, dort ist das Wasser weich (Stand September 2026)."
+            },
+            {
+              "p": "Kalkkrusten wachsen bei diesen Werten langsam. Was sich in Rother Siphons und Duschrinnen festsetzt, ist meist ein grauer, schmieriger Belag aus Seife, Duschgel, Hautfett und Haaren."
+            },
+            {
+              "p": "Die Stadtwerke empfehlen, Waschmittel und Seife genau nach Packungsangabe und sparsam zu verwenden, um Umwelt und Kläranlagen zu entlasten. Ihre Abflüsse haben davon ebenfalls etwas: Weniger Überschuss im Wasser bedeutet weniger Belag im Rohr."
+            },
+            {
+              "p": "Steht das Wasser schon im Becken, hilft sparsames Dosieren nicht mehr weiter. Dann ziehen wir den Pfropfen mit der Spirale heraus und spülen nach, damit an der Rohrwand kein Rest zurückbleibt."
+            }
+          ],
+          "factIds": ["f11", "f12", "f42"]
+        },
+        {
+          "heading": "Medikamente, Lösemittel, Öl: was die Rother Entwässerungssatzung im Ausguss verbietet",
+          "blocks": [
+            {
+              "p": "In § 15 ihrer Entwässerungssatzung von 2019 zählt die Stadt Roth auf, was nicht in die Kanalisation gelangen darf. Neben festen Stoffen stehen dort auch Dinge, die im Haushalt leicht im Waschbecken landen:"
+            },
+            {
+              "ul": [
+                "**Benzin und Öl:** Die Satzung führt sie als feuergefährliche Stoffe.",
+                "**Medikamente:** Alte Tabletten, Tropfen und Säfte gehören nicht in Spüle oder WC.",
+                "**Lösemittel:** etwa Verdünnung oder Pinselreiniger nach dem Streichen.",
+                "**Farbstoffe:** verboten, wenn sie das Abwasser deutlich verfärben."
+              ]
+            },
+            {
+              "p": "Für Ihre Leitung sind solche Reste ungünstig. Öl und Farbe verbinden sich mit Fett zu zähen Schichten, Lösemittel können Dichtungen angreifen."
+            },
+            {
+              "p": "Ist so etwas schon hineingeraten und der Abfluss steht, sagen Sie es uns bitte gleich beim Anruf. Wir reinigen dann rein mechanisch und achten darauf, dass nichts zurück ins Becken spritzt."
+            }
+          ],
+          "factIds": ["f35"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir wohnen in Hofstetten, da ist das Wasser weich – muss ich den Abfluss trotzdem reinigen lassen?",
+          "a": "Weiches Wasser mit 6,3 °dH bildet kaum Kalk, gegen Haare und Seifenreste hilft es aber nicht. Ein Haarsieb in Dusche und Waschbecken hält schon viel zurück. Reinigen lassen sollten Sie, wenn der Abfluss trotz sauberem Siphon langsam bleibt oder ganz steht.",
+          "factIds": ["f12"]
+        },
+        {
+          "q": "Unser Haus in Roth ist von 1972 – sind die alten Abflussrohre ein Problem?",
+          "a": "Nicht automatisch, Häuser aus dieser Zeit sind in Roth keine Ausnahme. Ein Rohr aus den Siebzigern kann noch lange halten, wenn die Verbindungen dicht sind. Wird dieselbe Stelle aber immer wieder langsam, lohnt nach der Reinigung ein Blick mit der Kamera auf Bögen, Versätze und Belag.",
+          "factIds": ["f57"]
+        },
+        {
+          "q": "Darf ich in Roth Reste vom Pinselreiniger in den Ausguss kippen?",
+          "a": "Nein. Die Entwässerungssatzung der Stadt Roth verbietet Lösemittel im Abwasser, ebenso Benzin, Öl und Medikamente. Füllen Sie die Reste in ein dichtes Gefäß und geben Sie sie bei einer Sammelstelle für Problemabfälle ab. Ist schon etwas im Abfluss und er läuft nicht mehr, sagen Sie uns das vor der Reinigung.",
+          "factIds": ["f35"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Roth",
+      "seoTitle": "Kanalreinigung Roth – Grundleitung bis Kontrollschacht",
+      "metaDescription": "Kanalreinigung in Roth (Landkreis Roth): Wasser im Kellerablauf? 24 h erreichbar. Was laut Satzung bis zum Kontrollschacht zu Ihnen gehört.",
+      "intro": [
+        "Unter einem Rother Haus sammelt die Grundleitung das Abwasser aller Stockwerke und führt es zum Kontrollschacht, von dort geht es weiter in den Kanal der Stadt. Setzt sich diese Leitung zu, steigt das Wasser zuerst an der tiefsten Stelle: im Kellerablauf oder in der untersten Toilette.",
+        "Wir reinigen Grundleitung und Anschlussleitung mit Hochdruck und, wo Wurzeln oder Krusten sitzen, mit der Fräse. Hier lesen Sie, welche Teile davon in Roth Ihnen gehören und welches Wasser in welchen Kanal darf."
+      ],
+      "localServiceInfo": [
+        "Kanalreinigungen übernehmen wir im ganzen Stadtgebiet, in Untersteinbach ebenso wie in Kiliansdorf, Belmbrach oder der Kernstadt. Gereinigt wird über den Kontrollschacht oder eine Reinigungsöffnung im Keller, gegraben wird dafür nicht.",
+        "Für den Anruf genügen drei Antworten: Gibt es im Hof einen Schacht und steht darin Wasser? Welche Abläufe im Haus sind betroffen? Läuft die Leitung unter der Bodenplatte oder durch den Garten?"
+      ],
+      "sections": [
+        {
+          "heading": "Bis zum Kontrollschacht: was nach der Rother Satzung zu Ihrer Anlage gehört",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Roth rechnet zur Grundstücksentwässerungsanlage alle Einrichtungen auf dem Grundstück, die Abwasser ableiten, bis einschließlich des Kontrollschachts. Am Ende dieser Anlage schreibt sie einen Kontrollschacht ausdrücklich vor."
+            },
+            {
+              "p": "Für die Reinigung ist dieser Schacht der wichtigste Zugang. Von dort führen wir den Spülschlauch in die Grundleitung Richtung Haus und sehen gleichzeitig, ob das Wasser zur Straße hin abfließt."
+            },
+            {
+              "p": "Fehlt der Schacht, dauert die Arbeit länger. Dann geht es über eine Reinigungsöffnung im Keller oder über ein abgebautes WC in die Leitung."
+            },
+            {
+              "p": "Eine Leitung in gutem Zustand hat in Roth auch einen rechtlichen Vorteil. Nach § 18 der Satzung haftet der Stadt gegenüber, wessen Anlage oder Grundstücksanschluss durch mangelhaften Zustand Schäden verursacht. Wer seine Rohre frei hält und ihren Zustand kennt, verringert dieses Risiko."
+            }
+          ],
+          "factIds": ["f20", "f40"]
+        },
+        {
+          "heading": "Mischwasserkanal wie in der Hopfenstraße oder getrennte Kanäle: was in Roth in welches Rohr darf",
+          "blocks": [
+            {
+              "p": "In Roth gibt es Mischwasserkanäle, die Schmutz- und Regenwasser gemeinsam ableiten, zum Beispiel in der Hopfenstraße in Untersteinbach. Die Satzung kennt daneben getrennte Schmutz- und Regenwasserkanäle und regelt klar: In den Schmutzwasserkanal gehört nur Schmutzwasser, in den Regenwasserkanal nur Niederschlagswasser."
+            },
+            {
+              "p": "Für Ihre Grundleitung ist das mehr als eine Formsache. Hängen Dachrinne und Hofablauf am selben Rohr wie Küche und Bad, schwemmt jeder kräftige Regen Sand, Laub und Dachschmutz mit hinein, und die Mischung setzt sich in Bögen und an Versätzen ab."
+            },
+            {
+              "p": "Regenwasser, das ordnungsgemäß versickern kann, muss nach der Satzung nicht in den Kanal. Die Stadt darf außerdem verlangen, dass es nur gedrosselt über eine Rückhaltung eingeleitet wird."
+            },
+            {
+              "p": "Welche Kanalart in Ihrer Straße liegt, weiß das Bauamt. Wir sehen bei der Reinigung, welche Zuläufe in Ihre Leitung münden, und holen Sand und Schlamm am Schacht heraus."
+            }
+          ],
+          "factIds": ["f8", "f60", "f61"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Mein Haus in Belmbrach hat keinen Kontrollschacht – muss ich in Roth einen nachrüsten?",
+          "a": "Die Rother Satzung verlangt am Ende der Grundstücksentwässerungsanlage einen Kontrollschacht, bei älteren Häusern fehlt er aber manchmal. Ob und wann Sie nachrüsten müssen, klären Sie mit dem Bauamt. Für die Reinigung finden wir auch ohne Schacht einen Weg in die Leitung, meist über eine Reinigungsöffnung im Keller.",
+          "factIds": ["f20"]
+        },
+        {
+          "q": "Im Keller unseres Hauses in Untersteinbach steht Abwasser und wir vermuten die Grundleitung – müssen wir das der Stadt melden?",
+          "a": "Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerungsanlage sind nach § 12 der Rother Satzung unverzüglich der Stadt anzuzeigen. Wir machen die Leitung frei und halten mit der Kamera fest, wo die Ursache liegt. So können Sie der Stadt genau sagen, an welcher Stelle der Schaden sitzt.",
+          "factIds": ["f39"]
+        },
+        {
+          "q": "Darf das Regenwasser vom Dach in Roth einfach in die Grundleitung laufen?",
+          "a": "Das hängt vom Kanal in Ihrer Straße ab. In einen Mischwasserkanal darf Regenwasser, in einen reinen Schmutzwasserkanal nicht. Kann das Wasser auf Ihrem Grundstück ordnungsgemäß versickern, gilt dafür kein Anschlusszwang. Den Nachweis verlangt die Satzung vor Baubeginn.",
+          "factIds": ["f60", "f61"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Roth",
+      "seoTitle": "Hochdruckspülung Roth – Fett und Sand aus der Leitung",
+      "metaDescription": "Hochdruckspülung in Roth bei Nürnberg: Leitung immer wieder zu? 24 h erreichbar. Warum gelöster Sand am Schacht herauskommt.",
+      "intro": [
+        "Nach einem Umbau landen in Rother Grundleitungen leicht Mörtel, Fliesenkleber und Sand, nach Jahren in der Küche hängt eine Fettschicht an der Rohrwand. Eine Spirale bohrt durch solche Ablagerungen nur einen schmalen Gang, und das Wasser kommt bald wieder nicht durch.",
+        "Die Hochdruckspülung löst den Belag von der ganzen Rohrwand und schwemmt ihn zum Schacht. Warum wir ihn dort herausholen, statt ihn in den städtischen Kanal zu drücken, lesen Sie hier."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Fallrohre, Grundleitungen und Hausanschlüsse in allen Rother Ortsteilen, in Harrlach und Meckenlohe genauso wie in der Innenstadt. Druck und Düse passen wir an Material und Alter des Rohrs an.",
+        "Nennen Sie uns beim Anruf das ungefähre Baujahr, wo Schacht oder Reinigungsöffnung liegen und ob vor Kurzem gebaut oder gefliest wurde. Zementreste erklären oft, warum eine Leitung plötzlich langsamer läuft."
+      ],
+      "sections": [
+        {
+          "heading": "Sand, Zement, Schutt: warum die Rother Satzung sie aus dem Kanal heraushält",
+          "blocks": [
+            {
+              "p": "§ 15 der Rother Entwässerungssatzung verbietet feste Stoffe in der Kanalisation, auch wenn sie zerkleinert sind. Genannt werden unter anderem Schutt, Sand, Kies und Zement sowie flüssige Stoffe, die erhärten."
+            },
+            {
+              "p": "Auf Baustellen im Haus geraten solche Reste trotzdem in die Leitung, etwa wenn Putzwasser oder Fliesenkleber im Bodenablauf verschwindet. Im Rohr härten sie aus, bilden Kanten und halten jeden weiteren Schmutz fest."
+            },
+            {
+              "p": "Bei der Spülung arbeitet sich die Düse mit dem eigenen Wasserdruck in die Leitung und spült den Belag Meter für Meter zum Schacht zurück. Harte Krusten, die das Wasser nicht schafft, tragen wir vorher mit der Fräse ab."
+            },
+            {
+              "p": "Am Kontrollschacht holen wir das gelöste Material heraus. So bleibt es nicht als neuer Pfropfen weiter unten liegen, und es gelangt auch nicht in den öffentlichen Kanal, aus dem die Satzung solche Stoffe heraushalten will."
+            }
+          ],
+          "factIds": ["f33"]
+        },
+        {
+          "heading": "Fassade und Hofablauf: was § 14 der Rother Satzung beim eigenen Hochdruckreiniger verlangt",
+          "blocks": [
+            {
+              "p": "Mit einem Rohrreinigungsschlauch für den eigenen Hochdruckreiniger lässt sich ein kurzer, offen liegender Hofablauf manchmal selbst freispülen. Für einen anderen Einsatz des Geräts hat die Stadt Roth eine eigene Regel."
+            },
+            {
+              "p": "Unbehandeltes Abwasser aus Fassadenreinigungen darf nach § 14 der Entwässerungssatzung grundsätzlich nicht in den Kanal. Es darf auch nicht in Straßengullys, Gewässer oder ins Grundwasser gelangen. Eine Ausnahme ist nur auf Antrag möglich, wenn das Wasser über mobile Auffang- und Reinigungstechnik aufbereitet wird."
+            },
+            {
+              "p": "Für Leitungen im Haus raten wir vom eigenen Gerät ab. Haushaltsschläuche kommen schlecht um enge Bögen, und festsitzender Belag braucht mehr Wassermenge, als ein Gartengerät liefert."
+            },
+            {
+              "p": "Unsere Spülung betrifft Rohre und Kanäle. Wir wählen die Düse passend zum Durchmesser und holen das gelöste Material am Schacht heraus, damit es weder im Gully noch im Straßenkanal landet."
+            }
+          ],
+          "factIds": ["f34"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Nach dem Badumbau in Pfaffenhofen läuft die Dusche schlecht ab – kann Mörtel in der Leitung sitzen?",
+          "a": "Gut möglich. Zement und Fliesenkleber gehören laut Rother Satzung nicht ins Abwasser, rutschen bei Umbauten aber leicht in den Bodenablauf und werden im Rohr hart. Weiche Reste löst die Hochdruckspülung, feste Krusten tragen wir mit der Fräse ab. Danach zeigt die Kamera, ob die Leitung frei ist.",
+          "factIds": ["f33"]
+        },
+        {
+          "q": "Was passiert mit dem Fett, das in Roth trotzdem in den Kanal gelangt?",
+          "a": "Es fließt bis zur Kläranlage am Büchenbacher Weg. Dort setzen sich im Sandfang und im Vorklärbecken schwere Stoffe am Boden ab, Fette und Öle werden von der Oberfläche abgesaugt. Unterwegs bleibt ein Teil an den Rohrwänden hängen, zuerst in der eigenen Hausleitung. Diesen Belag entfernt die Spülung, bevor er den Querschnitt verengt.",
+          "factIds": ["f50"]
+        },
+        {
+          "q": "Unser Reihenhaus in Rothaurach teilt sich eine Leitung mit dem Nachbarn – was müssen beide bei der Spülung beachten?",
+          "a": "Während wir spülen, sollte in beiden Häusern niemand Wasser ablassen, und die WC-Deckel bleiben geschlossen, weil in der Leitung Druck entsteht. Sagen Sie dem Nachbarn vorher Bescheid. Ob Ihre Leitungen wirklich zusammenlaufen, sehen wir am Schacht oder mit der Kamera."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Roth",
+      "seoTitle": "Kanalinspektion Roth – Kamerafahrt mit Bildbericht",
+      "metaDescription": "Kanalinspektion in Roth (Landkreis Roth): 20-Jahres-Prüfung fällig? 24 h erreichbar. Mit den Fristen der Rother Satzung und Regeln für Neubauten.",
+      "intro": [
+        "Wer in Roth ein Haus besitzt, muss Grundstücksanschluss und Abwasserleitungen alle 20 Jahre auf Mängel prüfen lassen, so verlangt es die Entwässerungssatzung der Stadt. Für bestehende Anlagen ohne Nachweis aus den 15 Jahren davor lief die erste Frist im März 2024 ab.",
+        "Mit unserer Kamera sehen Sie den Zustand Ihrer Leitung, bevor jemand gräbt, kauft oder unterschreibt. Sie erhalten die Aufnahmen mit Entfernungsangaben und eine Erklärung, was die Bilder bedeuten."
+      ],
+      "localServiceInfo": [
+        "Kamerainspektionen machen wir in ganz Roth, an Häusern in der Kernstadt ebenso wie in Wallesau, Birkach oder Eckersmühlen. Die Kamera fährt vom Kontrollschacht oder einer Reinigungsöffnung aus durch die Leitung; ist sie verschmutzt, spülen wir vorher.",
+        "Erzählen Sie uns am Telefon, wofür Sie die Aufnahmen brauchen: Hauskauf, Umbau, wiederkehrende Verstopfung oder eine Aufforderung der Stadt. Liegt ein Entwässerungsplan vor, legen Sie ihn bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Prüfung alle 20 Jahre: die Fristen der Rother Entwässerungssatzung",
+          "blocks": [
+            {
+              "p": "Nach § 12 der Satzung lassen Eigentümer ihren Grundstücksanschluss und ihre Grundstücksentwässerungsanlage alle 20 Jahre ab Inbetriebnahme von einem fachlich geeigneten Unternehmen auf Mängel prüfen und sich das Ergebnis bestätigen. Das gilt für Anlagen an Misch- und Schmutzwasserkanälen."
+            },
+            {
+              "ul": [
+                "**Bestehende Anlagen:** Wer keine Prüfung aus den 15 Jahren vor dem 1. März 2019 nachweisen konnte, musste spätestens fünf Jahre nach diesem Stichtag prüfen lassen.",
+                "**Wasserschutzgebiete:** Hier gelten kürzere Abstände. Regelt die Schutzgebietsverordnung nichts, ist die Dichtheit alle fünf Jahre per Sichtprüfung und alle zehn Jahre per Druckprobe nachzuweisen.",
+                "**Mängel:** Sie sind unverzüglich zu beheben. Bei erheblichen Mängeln ist spätestens sechs Monate nach der Bestätigung eine Nachprüfung fällig."
+              ]
+            },
+            {
+              "p": "Die Bestätigung muss von einem fachlich geeigneten Unternehmen kommen, und die Stadt kann einen Nachweis dieser Eignung verlangen. Fragen Sie deshalb beim Bauamt nach, welche Unterlagen es anerkennt. Mit unserer Kamerafahrt wissen Sie schon vorher, ob Risse, Versätze oder Wurzeln zu beheben sind."
+            }
+          ],
+          "factIds": ["f24", "f25", "f26", "f28"]
+        },
+        {
+          "heading": "Neue Kanäle in der Nürnberger Straße, Neubauten am Westring West: Anlässe für die Kamera in Roth",
+          "blocks": [
+            {
+              "p": "Die Kanäle unter der Nürnberger Straße stammten laut Stadt aus den 1960er-Jahren. Seit April 2024 hat Roth sie zusammen mit den Hauptleitungen für Wasser, Gas und Strom erneuert, an der Kreuzung Am Hochgericht gingen die Kanalarbeiten 2025 weiter."
+            },
+            {
+              "p": "Wer an einer so erneuerten Straße wohnt, hat vor dem Grundstück einen neuen öffentlichen Kanal und dahinter oft noch die Hausleitung aus der Bauzeit des Gebäudes. Eine Kamerafahrt zeigt, ob Ihr Teil bis zum Kontrollschacht mithalten kann."
+            },
+            {
+              "p": "Neubauten haben eine eigene Pflicht. Bevor die Leitungen verdeckt werden und bevor die Anlage in Betrieb geht, prüft sie ein fachlich geeignetes Unternehmen, das nicht selbst daran gebaut hat; die Bestätigungen legen Sie der Stadt unaufgefordert vor."
+            },
+            {
+              "p": "Das betrifft derzeit etwa das neue Quartier Westring West. Sein Bebauungsplan gilt seit März 2026, die Erschließung hat begonnen, und dort sollen einmal 800 bis 1.000 Menschen wohnen."
+            }
+          ],
+          "factIds": ["f53", "f54", "f27", "f52"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir kaufen ein Haus in Pfaffenhofen – woran erkenne ich, ob die letzte Kanalprüfung gemacht wurde?",
+          "a": "Fragen Sie den Verkäufer nach der Bestätigung über die letzte Prüfung nach § 12 der Rother Satzung, die alle 20 Jahre fällig ist. Fehlt sie oder ist sie alt, lohnt vor dem Kauf eine Kamerafahrt. Die Aufnahmen zeigen Risse, Wurzeln und Versätze und helfen Ihnen bei der Entscheidung.",
+          "factIds": ["f24"]
+        },
+        {
+          "q": "Wir bauen im neuen Baugebiet Zwillach in Eckersmühlen – wer prüft unsere Abwasserleitung?",
+          "a": "Nach der Rother Satzung ein fachlich geeignetes Unternehmen, das nicht an der Bauausführung beteiligt war. Geprüft wird zweimal: bevor die Leitungen verdeckt werden und bevor die Anlage in Betrieb geht. Die Bestätigungen geben Sie unaufgefordert bei der Stadt ab. Planen Sie die Termine deshalb früh mit Ihrer Baufirma.",
+          "factIds": ["f27", "f51"]
+        },
+        {
+          "q": "Reicht Ihre Kamerafahrt in Roth als Nachweis für die 20-Jahres-Prüfung?",
+          "a": "Das entscheidet die Stadt. Die Satzung verlangt die Bestätigung eines fachlich geeigneten Unternehmens und erlaubt der Stadt, einen Nachweis der Eignung zu fordern. Klären Sie mit dem Bauamt, was es anerkennt. Unabhängig davon zeigt Ihnen unsere Kamerafahrt mit Bildbericht, ob Mängel vorhanden sind und wo genau sie liegen.",
+          "factIds": ["f24", "f28"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Roth",
+      "seoTitle": "Rohrsanierung Roth – Kanalsanierung auf dem Grundstück",
+      "metaDescription": "Rohrsanierung in Roth bei Nürnberg: Leitung undicht oder eingebrochen? 24 h erreichbar. Mit Zustimmung und Bauanzeige nach Rother Satzung.",
+      "intro": [
+        "Wer in Roth eine Grundleitung oder Anschlussleitung neu verlegt oder ändert, braucht vorher die Zustimmung der Stadt und muss den Baubeginn anzeigen. So regelt es die Entwässerungssatzung für die Leitungen auf dem Grundstück.",
+        "Ist Ihr Rohr gerissen, eingebrochen oder von Wurzeln durchsetzt, reparieren wir es, kleiden es von innen aus oder verlegen es neu. Hier lesen Sie, welche Schritte die Stadt erwartet und wann ein Straßenbau vor Ihrer Tür der passende Zeitpunkt ist."
+      ],
+      "localServiceInfo": [
+        "Rohre und Grundleitungen sanieren wir in allen Rother Ortsteilen, etwa in Wallesau, Obersteinbach oder in der Altstadt. Am Anfang stehen Reinigung und Kamerafahrt; danach wissen Sie, ob ein Kurzliner, ein Schlauchliner oder ein neues Rohr passt.",
+        "Für das erste Gespräch sind hilfreich: Baujahr, Lage der Leitung unter Bodenplatte, Garten oder Einfahrt, vorhandene Entwässerungspläne und ob das Gebäude unter Denkmalschutz steht."
+      ],
+      "sections": [
+        {
+          "heading": "Erst Pläne, dann Bagger: was die Stadt Roth vor einer Kanalsanierung verlangt",
+          "blocks": [
+            {
+              "p": "Bevor eine Grundstücksentwässerungsanlage in Roth hergestellt oder geändert wird, gehen Unterlagen in doppelter Ausfertigung an die Stadt. Dazu zählen ein Lageplan im Maßstab 1:1000, Grundrisse mit dem Leitungsverlauf und Längsschnitte, aus denen unter anderem Gefälle, Kellersohle und höchster Grundwasserstand hervorgehen. Die Pläne müssen den Planmustern der Stadt entsprechen."
+            },
+            {
+              "p": "Begonnen werden darf erst nach der Zustimmung. Sie gilt als erteilt, wenn die Stadt sie nicht binnen drei Monaten nach Eingang der vollständigen Pläne schriftlich verweigert."
+            },
+            { "h3": "Anzeige vor dem ersten Spatenstich" },
+            {
+              "p": "Den Beginn der Arbeiten zeigen Sie spätestens drei Tage vorher schriftlich an und nennen das ausführende Unternehmen. Muss wegen Gefahr im Verzug sofort gearbeitet werden, ist die Anzeige spätestens 24 Stunden später fällig."
+            },
+            {
+              "p": "Arbeiten an der Anlage dürfen nur fachlich geeignete Unternehmen ausführen, und die Stadt kann dafür einen Nachweis verlangen. Unsere Kameraaufnahmen mit Längenangaben und Schadstellen sind eine gute Grundlage für Ihre Pläne."
+            }
+          ],
+          "factIds": ["f29", "f30", "f31", "f28"]
+        },
+        {
+          "heading": "Denkmal in der Altstadt, neue Leitungen in Wallesau: wann in Roth saniert wird",
+          "blocks": [
+            {
+              "p": "Laut kommunaler Wärmeplanung sind im Rother Altstadtkern manche Gebäude denkmalgeschützt, ebenso teilweise Häuser, die vor 1919 gebaut wurden. Dort ist das Auskleiden von innen oft die schonendere Wahl."
+            },
+            {
+              "p": "Der Schlauchliner wird über vorhandene Schächte oder Öffnungen eingezogen und härtet im alten Rohr aus. Böden, Wände und Hof bleiben meist geschlossen. Ob für Arbeiten am Baudenkmal eine Erlaubnis nötig ist, klären Sie vorher mit der Stadt."
+            },
+            {
+              "p": "Ein zweiter Anlass ist der Straßenbau. Erneuert die Stadt ihren Kanal, kann sie Eigentümer auffordern, betriebsnotwendige Änderungen an der eigenen Anschlussleitung vorzunehmen. In Wallesau hat Roth die Ver- und Entsorgungsleitungen entlang der Ortsdurchfahrt neu verlegt, und am 27.03.2025 stimmte der Stadtrat der Planung zu, auch in der Steinbacher Straße sämtliche Leitungen zu erneuern."
+            },
+            { "p": "Wer den Graben ohnehin vor dem Haus hat, kann die eigene Leitung im selben Zug prüfen und sanieren lassen." }
+          ],
+          "factIds": ["f56", "f32", "f55"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wie lange muss ich in Roth auf die Zustimmung zur Kanalsanierung warten?",
+          "a": "Die Satzung setzt eine Frist: Verweigert die Stadt Roth ihre Zustimmung nicht binnen drei Monaten nach Eingang der vollständigen Pläne schriftlich, gilt sie als erteilt. Vollständige Unterlagen nach den Planmustern der Stadt sparen also Zeit. Fragen Sie beim Bauamt nach diesen Mustern, bevor die Pläne gezeichnet werden.",
+          "factIds": ["f30"]
+        },
+        {
+          "q": "Das Rohr unter unserem Keller in Pruppach ist eingebrochen – dürfen Sie sofort anfangen?",
+          "a": "Ja, wenn Gefahr im Verzug ist. Die Rother Satzung erlaubt dann den sofortigen Beginn und verlangt, ihn spätestens 24 Stunden danach schriftlich bei der Stadt anzuzeigen. Wir machen die Leitung zuerst frei, zeigen Ihnen die Schadstelle auf dem Bildschirm und besprechen, ob eine Reparatur von innen genügt.",
+          "factIds": ["f31"]
+        },
+        {
+          "q": "Unser Haus in der Rother Altstadt steht unter Denkmalschutz – geht die Sanierung ohne Aufgraben?",
+          "a": "Oft ja. Ist das alte Rohr noch tragfähig, ziehen wir einen Schlauchliner ein, und Böden, Wände und Hof bleiben meist zu. Ist die Leitung eingestürzt, muss das betroffene Stück ersetzt werden. Wegen einer möglichen denkmalrechtlichen Erlaubnis sprechen Sie vorab mit der Stadt Roth.",
+          "factIds": ["f56"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Roth",
+      "seoTitle": "WC-Verstopfung Roth – Hilfe, wenn nichts mehr abläuft",
+      "metaDescription": "WC-Verstopfung in Roth bei Nürnberg: Toilette läuft über? 24 h erreichbar. Plus: was die Stadt zu Speiseresten im WC und Hebeanlagen sagt.",
+      "intro": [
+        "Auf ihrer Seite zum Rattenbefall nennt die Stadt Roth durch die Toilette entsorgte Speisereste als Futter für Ratten in der Kanalisation. Für das eigene WC sind solche Reste ebenso ein Problem wie Feuchttücher und Hygieneartikel: Sie verklumpen im Bogen, bis die Schüssel nicht mehr leer wird.",
+        "Steht das Wasser im WC, lösen wir die Verstopfung mit Toilettenspirale oder Spülung, ohne Chemie und meist ohne die Keramik abzubauen. Was hinter dem Anschluss passieren kann, besonders bei einem WC im Keller, lesen Sie weiter unten."
+      ],
+      "localServiceInfo": [
+        "Verstopfte Toiletten machen wir in der ganzen Stadt Roth frei, im Mehrfamilienhaus in der Kernstadt genauso wie in Hofstetten, Harrlach oder Heubühl. Hängt das WC im Keller an einer Hebeanlage, sagen Sie uns das bitte gleich.",
+        "Hilfreich beim Anruf: Ist nur das WC betroffen oder gluckert auch die Dusche? Kommt bei Nachbarn darunter Wasser hoch? Ist etwas hineingefallen, etwa Spielzeug oder eine Zahnbürste?"
+      ],
+      "sections": [
+        {
+          "heading": "Feuchttücher, Speisereste, Hygieneartikel: was am Rechen der Rother Kläranlage ankommt",
+          "blocks": [
+            {
+              "p": "In der Kläranlage am Büchenbacher Weg holen große Rechen grobe Verschmutzungen aus dem Abwasser, darunter Steine und Hygieneartikel. Bis dorthin müssen diese Dinge durch alle Leitungen, und der erste Engpass ist der Anschluss hinter dem eigenen WC."
+            },
+            {
+              "p": "Feuchttücher, Wattepads und Binden zerfallen im Wasser nicht wie Toilettenpapier. Die Entwässerungssatzung der Stadt nennt Faserstoffe und Pappe unter den festen Stoffen, die nicht in die Kanalisation gehören."
+            },
+            {
+              "p": "Speisereste sind ein eigenes Thema. Im WC verbinden sie sich mit Papier zu einem Klumpen, und im Kanal ziehen sie nach Angaben der Stadt Ratten an, die gefährliche Infektionskrankheiten übertragen können."
+            },
+            {
+              "ul": [
+                "**Abfalleimer neben das WC:** für Feuchttücher, Hygieneartikel und Wattestäbchen.",
+                "**Essensreste in den Abfall:** nicht in Toilette oder Spüle.",
+                "**Deckel zu, wenn Kinder spielen:** Kleinteile rutschen schneller in die Schüssel, als man denkt."
+              ]
+            }
+          ],
+          "factIds": ["f49", "f33", "f48"]
+        },
+        {
+          "heading": "Keller-WC mit Hebeanlage: was die Rother Satzung bei fehlendem Gefälle vorsieht",
+          "blocks": [
+            {
+              "p": "Liegt eine Toilette tiefer als der Kanal in der Straße, fließt ihr Abwasser nicht von selbst ab. Fehlt das Gefälle zum Kanal, kann die Stadt Roth nach ihrer Satzung den Einbau einer Hebeanlage verlangen. Diese Anlage gehört dann zur privaten Grundstücksentwässerungsanlage, also in die Verantwortung des Eigentümers."
+            },
+            {
+              "p": "Bei einer Verstopfung ist der Weg hier länger als bei einem WC im Erdgeschoss. Feste Stoffe können im Zulauf zur Anlage hängen bleiben oder die Druckleitung dahinter zusetzen. Typische Zeichen sind eine Pumpe, die ungewöhnlich lange läuft, oder Wasser, das im Keller-WC stehen bleibt."
+            },
+            { "p": "Wir reinigen die Leitungen vor und hinter der Hebeanlage, bis das Wasser wieder frei zum Kanal läuft." },
+            { "p": "Bis dahin gilt: Im ganzen Haus nicht mehr spülen, sonst sammelt sich das Wasser im tiefsten Raum." }
+          ],
+          "factIds": ["f21"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "In unserem Mehrfamilienhaus in der Rother Innenstadt kommt unten Wasser aus dem WC, wenn oben gespült wird – woran liegt das?",
+          "a": "Dann sitzt die Verstopfung meist in der gemeinsamen Fallleitung oder in der Grundleitung darunter, nicht im WC im Erdgeschoss. Bitten Sie alle Parteien, vorerst kein Wasser zu nutzen, und informieren Sie die Hausverwaltung. Wir reinigen den Strang über eine Revisionsöffnung mit Spirale oder Hochdruck."
+        },
+        {
+          "q": "Stimmt es, dass Essensreste aus dem WC in Roth Ratten anlocken?",
+          "a": "Ja, die Stadt Roth nennt durch die Toilette entsorgte Speisereste ausdrücklich als Futterquelle für Ratten in der Kanalisation. Ratten können gefährliche Infektionskrankheiten übertragen. Werfen Sie Essensreste deshalb in den Abfall; das schont auch Ihren WC-Anschluss.",
+          "factIds": ["f48"]
+        },
+        {
+          "q": "Unser Keller-WC in Kiliansdorf hängt an einer Hebeanlage – wer ist zuständig, wenn sie verstopft?",
+          "a": "Sie als Eigentümer, denn die Hebeanlage gehört nach der Rother Satzung zu Ihrer Grundstücksentwässerungsanlage. Verstopfte Zu- und Ablaufleitungen reinigen wir, damit das Keller-WC wieder abläuft. Wohnen Sie zur Miete, melden Sie das Problem zuerst Ihrem Vermieter.",
+          "factIds": ["f21"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Roth",
+      "seoTitle": "Rohrwartung Roth – für Gastronomie, Gewerbe & Vermieter",
+      "metaDescription": "Rohrwartung in Roth (Landkreis Roth): Küche oder Betrieb verstopft öfter? 24 h erreichbar. Mit Satzungsregeln für Gewerbeabwasser und Fett.",
+      "intro": [
+        "Am Hafen Roth liegt das Industriegebiet An der Lände, rund 15 Hektar mit Speditionen, Handels- und Produktionsbetrieben. Dazu kommen Gewerbe an den Stadträndern, Gastronomie und vermietete Wohnhäuser: Überall dort legt eine verstopfte Leitung mehr lahm als nur ein Waschbecken.",
+        "Mit regelmäßiger Reinigung bleiben Küchenleitungen, Sanitärstränge und Grundleitungen frei, bevor etwas stillsteht. Die Termine legen wir so, dass Küche, Lager oder Mieter möglichst wenig davon merken."
+      ],
+      "localServiceInfo": [
+        "Für Betriebe und Hausverwaltungen in Roth planen wir wiederkehrende Reinigungen, an der Lände ebenso wie in der Altstadt, in Pfaffenhofen oder in Eckersmühlen. Gereinigt wird meist mit Hochdruck, auf Wunsch mit Kamerakontrolle.",
+        "Nennen Sie uns beim ersten Gespräch die Art des Betriebs oder die Zahl der Wohnungen, die Stränge, die Ärger machen, und ob ein Fett- oder Leichtflüssigkeitsabscheider eingebaut ist. Das Leeren des Abscheiders übernimmt ein Entsorgungsbetrieb."
+      ],
+      "sections": [
+        {
+          "heading": "Gewerbeabwasser in Roth: was die Satzung von Betrieben an der Lände und anderswo verlangt",
+          "blocks": [
+            {
+              "p": "Gewerbliches Abwasser darf in Roth nur mit Genehmigung der Stadt in den Kanal. Die Entwässerungssatzung schließt außerdem Abwasser aus Gewerbebetrieben aus, das wärmer als 35 °C ist oder aufschwimmende Öle und Fette enthält."
+            },
+            {
+              "p": "Auch das, was ein Fett- oder Leichtflüssigkeitsabscheider zurückhält, darf nicht in die Kanalisation. Die Satzung nennt das Räumgut solcher Abscheider ausdrücklich unter den verbotenen Stoffen."
+            },
+            {
+              "p": "Für die Rohre heißt das: Was heiß und flüssig in den Ablauf läuft, kühlt in der Leitung ab und setzt sich fest. Eine geplante Hochdruckspülung von der Spüle bis zum Abscheider und weiter zum Kontrollschacht hält den Querschnitt offen."
+            },
+            {
+              "ul": [
+                "**Lager und Speditionen:** Bodenabläufe in Hallen nehmen Sand und Straßenschmutz auf.",
+                "**Produktion:** Abläufe an Waschplätzen und Maschinen setzen sich mit Schlamm zu.",
+                "**Küchen:** Fett und Stärke bilden in Küchenleitungen zähe Beläge."
+              ]
+            }
+          ],
+          "factIds": ["f59", "f36", "f37", "f38"]
+        },
+        {
+          "heading": "Wohnen und Gewerbe unter einem Dach: Wartungspläne für den Rother Stadtrand",
+          "blocks": [
+            {
+              "p": "Laut kommunaler Wärmeplanung sind die Kernstadt und die umliegenden Ortsteile von Wohngebäuden geprägt, Gewerbe und gemischte Nutzung finden sich vor allem an den Stadträndern. In einem gemischt genutzten Haus teilen sich Laden, Praxis oder Imbiss im Erdgeschoss oft die Grundleitung mit den Wohnungen darüber."
+            },
+            {
+              "p": "Verstopft dann ein Strang, trifft es mehrere Parteien zugleich. Mit festen Reinigungsterminen bestimmen Hausverwaltung und Eigentümer den Zeitpunkt selbst und können die Bewohner vorher informieren."
+            },
+            {
+              "p": "Beim ersten Termin reinigen wir die auffälligen Stränge und, wenn Sie möchten, zeigt die Kamera ihren Zustand. Wie schnell sich die Leitung wieder zusetzt, sehen wir beim zweiten Besuch, und danach richtet sich der Abstand."
+            },
+            {
+              "p": "Unabhängig von der Wartung bleibt die 20-Jahres-Prüfung nach der Rother Satzung bestehen. Wer beides an einem Tag erledigen lässt, spart sich eine zweite Reinigung vor der Kamerafahrt."
+            }
+          ],
+          "factIds": ["f58", "f24"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben eine Spedition an der Lände – wie oft sollten die Hallenabläufe gereinigt werden?",
+          "a": "Das zeigt der erste Durchgang. Wir reinigen die Abläufe gründlich und sehen beim nächsten Termin, wie viel sich angesammelt hat; danach legen wir den Abstand fest. Hängt ein Leichtflüssigkeitsabscheider davor, bleibt dessen Leerung Sache eines Entsorgungsbetriebs, denn sein Inhalt darf nach der Rother Satzung nicht in den Kanal.",
+          "factIds": ["f59", "f38"]
+        },
+        {
+          "q": "Brauche ich in Roth eine Genehmigung, wenn mein Betrieb Abwasser einleitet?",
+          "a": "Für gewerbliches Abwasser ja, die Rother Satzung lässt es nur mit Genehmigung der Stadt zu. Im Antrag geben Sie Menge und Art des Abwassers an. Fragen Sie beim Bauamt nach, bevor eine neue Küche oder Produktion in Betrieb geht. Die Leitungen halten wir danach mit regelmäßiger Reinigung frei.",
+          "factIds": ["f36"]
+        },
+        {
+          "q": "Wie heiß darf das Abwasser aus unserer Großküche in Roth sein?",
+          "a": "Die Satzung der Stadt Roth schließt Gewerbeabwasser aus, das wärmer als 35 °C ist oder aufschwimmende Öle und Fette enthält. Heißes Spülwasser mit Fett ist für die Leitung doppelt ungünstig: Es kühlt im Rohr ab, und das Fett legt sich an die Wand. Regelmäßiges Spülen hält den Querschnitt frei.",
+          "factIds": ["f37"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Roth",
+      "seoTitle": "Rohrreinigung Notdienst Roth – Tag und Nacht erreichbar",
+      "metaDescription": "Rohrreinigung Notdienst in Roth bei Nürnberg: Abwasser im Keller? 24 h erreichbar. Mit Überschwemmungsgebiet und wichtigen Rufnummern.",
+      "intro": [
+        "Am Abend des 26. August 2022 meldete die Leitstelle Schwabach nach einem Unwetter 65 Einsätze für Eckersmühlen und Hilpoltstein, unter anderem wegen vollgelaufener Keller und übergelaufener Rückhaltebecken. In so einer Nacht hilft es, zu wissen, wen man anruft.",
+        "Unser Notdienst nimmt Ihren Anruf rund um die Uhr an. Wir klären am Telefon, ob das Wasser aus Ihrer eigenen Leitung oder aus dem Straßenkanal kommt, und sagen Ihnen, was Sie bis zum Einsatz unserer Monteure tun können."
+      ],
+      "localServiceInfo": [
+        "Im Notfall fahren unsere Monteure in jeden Rother Ortsteil, in die Kernstadt ebenso wie nach Eckersmühlen, Rothaurach oder Untersteinbach. Wir machen verstopfte Leitungen frei, damit das Abwasser wieder abläuft.",
+        "Sagen Sie uns am Telefon Straße und Ortsteil, wo das Wasser austritt, ob es weiter steigt und ob Strom im Keller betroffen ist. Besteht Gefahr für Menschen, rufen Sie zuerst die Feuerwehr unter 112."
+      ],
+      "sections": [
+        {
+          "heading": "Hochwasser an der Roth: das Überschwemmungsgebiet von der Brückleinsmühle bis zur Kläranlage",
+          "blocks": [
+            {
+              "p": "Eine Verordnung des Landratsamts Roth vom 27. November 2024 legt das Überschwemmungsgebiet an der Roth fest. Es beginnt südlich der Brückleinsmühle bei Eckersmühlen und endet hinter der Kläranlage, wo das festgesetzte Gebiet der Rednitz anschließt. Zugrunde liegt ein Hochwasser, wie es statistisch einmal in 100 Jahren auftritt."
+            },
+            {
+              "p": "Die genauen Grenzen zeigen Detailkarten, die im Landratsamt und im Rathaus der Stadt Roth ausliegen. Wie hoch das Wasser dabei an Ihrem Haus stünde, erfahren Sie beim Wasserwirtschaftsamt Nürnberg."
+            },
+            {
+              "p": "Steigt der Fluss, steigt auch der Wasserstand im Kanal. Dann kann Abwasser durch Bodenabläufe und Toiletten unterhalb der Straße zurück ins Haus drücken."
+            },
+            {
+              "p": "Gegen diesen Rückstau muss sich nach der Rother Satzung jeder Anschlussnehmer selbst schützen. Lassen Sie deshalb in ruhigen Zeiten prüfen, ob alle tief liegenden Abläufe gesichert sind, und merken Sie sich, wo der Verschluss sitzt."
+            }
+          ],
+          "factIds": ["f45", "f46", "f22"]
+        },
+        {
+          "heading": "Straßenkanal, Stadtwerke oder Hausleitung: wen Sie in Roth nachts anrufen",
+          "blocks": [
+            { "p": "Wer bei Abwasser im Keller zuständig ist, hängt davon ab, wo die Ursache liegt. Diese Stellen helfen weiter:" },
+            {
+              "ul": [
+                "**Straßenkanal:** Den öffentlichen Kanal betreut die Stadt Roth. Das Bauamt in der Allee 9 erreichen Sie unter 09171 848-416, montags bis freitags von 7 bis 12 Uhr, dienstags und donnerstags auch von 13:30 bis 17 Uhr.",
+                "**Wasser-, Gas- oder Stromleitung:** Der Störungsdienst der Stadtwerke Roth ist unter 09171 829292 jederzeit erreichbar.",
+                "**Leitung im Haus oder auf dem Grundstück:** Hier hilft unser Notdienst, telefonisch rund um die Uhr.",
+                "**Gefahr für Menschen:** Feuerwehr und Rettungsdienst unter 112."
+              ]
+            },
+            {
+              "p": "Liegt ein Schaden an Ihrem Grundstücksanschluss oder an der Hausleitung vor, verlangt die Rother Satzung, ihn unverzüglich der Stadt zu melden. Eine Reparatur, die wegen Gefahr im Verzug sofort beginnt, zeigen Sie spätestens 24 Stunden später schriftlich an."
+            },
+            {
+              "p": "Unsere Monteure machen die Leitung frei und halten mit der Kamera fest, wo die Ursache liegt. Die Bilder können Sie Ihrer Meldung an die Stadt beifügen."
+            }
+          ],
+          "factIds": ["f44", "f43", "f39", "f31"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bei Unwettern wie im August 2022 liefen in Eckersmühlen Keller voll – was tun, wenn es aus unserem Bodenablauf drückt?",
+          "a": "Nutzen Sie kein Wasser mehr, schalten Sie bei Gefahr den Strom im Keller ab und bringen Sie Wertvolles nach oben. Kommt das Wasser aus dem vollen Straßenkanal, hilft Reinigen nicht; dann schützt nur eine Rückstausicherung. Ist Ihre eigene Grundleitung zu, machen wir sie frei.",
+          "factIds": ["f47"]
+        },
+        {
+          "q": "Liegt mein Haus in Roth im Überschwemmungsgebiet der Roth?",
+          "a": "Das zeigen die Detailkarten zur Verordnung des Landratsamts vom 27. November 2024. Sie liegen im Landratsamt Roth und im Rathaus aus und können dort zu den Dienstzeiten eingesehen werden. Wie hoch das Wasser bei einem 100-jährlichen Hochwasser an Ihrem Grundstück stünde, sagt Ihnen das Wasserwirtschaftsamt Nürnberg.",
+          "factIds": ["f45", "f46"]
+        },
+        {
+          "q": "Kann ich bei einem Rückstauschaden in Roth die Stadt haftbar machen?",
+          "a": "In der Regel nicht. Die Rother Satzung schließt die Haftung für Schäden aus Betriebsstörungen aus, die sich auch bei ordnungsgemäßem Kanalbetrieb nicht vermeiden lassen, und nennt Rückstau ausdrücklich. Die Stadt haftet nur, wenn ihren Leuten Vorsatz oder Fahrlässigkeit zur Last fällt. Fotografieren Sie den Schaden und fragen Sie Ihre Gebäudeversicherung.",
+          "factIds": ["f23"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "inFranken.de (27.08.2022) schreibt „Eckermühlen“; gemeint ist sehr wahrscheinlich der Rother Ortsteil Eckersmühlen. Die Seite nennt den Ort deshalb Eckersmühlen – bitte prüfen.",
+    "Eine Wasserschutzgebietsverordnung für das Stadtgebiet Roth war online nicht zu finden; die Kanalinspektionsseite nennt die kürzeren Fristen deshalb nur als Regel der Satzung, ohne zu sagen, welche Grundstücke betroffen sind.",
+    "Eine Rufnummer der Stadt Roth für Kanalstörungen außerhalb der Dienstzeiten ist nicht veröffentlicht; genannt sind Bauamt (Dienstzeiten), Stadtwerke-Störungsdienst (Strom, Gas, Wasser) und 112.",
+    "„Bis März 2024“ für die Erstprüfung bestehender Anlagen ist aus § 23 Abs. 2 EWS abgeleitet (fünf Jahre nach Inkrafttreten am 01.03.2019).",
+    "Ob die Stadt Roth für die Bestätigung nach § 12 EWS einen bestimmten Eignungsnachweis verlangt (z. B. Güteschutz Kanalbau, DWA-KI-Pass), ist offen; die Seiten versprechen die Bestätigung nicht, sondern verweisen ans Bauamt.",
+    "Die Online-Fassung der Entwässerungssatzung ist laut Ortsrecht-Seite nicht amtlich; auf spätere Änderungen prüfen.",
+    "Westring West: Projektstand (Erschließung begonnen, Bebauungsplan seit 19.03.2026 in Kraft) beim nächsten Durchgang aktualisieren."
+  ]
+}

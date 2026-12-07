@@ -1,0 +1,1089 @@
+{
+  "citySlug": "lauf-an-der-pegnitz",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f4",
+      "claim": "Schmutz- und Regenwasser laufen in Lauf größtenteils in gemeinsamen Kanälen (Stand 2012).",
+      "quote": "In Lauf werden das Schmutzwasser aus Haushalten und Industriebetrieben und das Regenwasser größtenteils in gemeinsamen Kanälen Richtung Kläranlage geleitet.",
+      "url": "https://n-land.de/lokales/lauf/weniger-schmutzwasser-in-die-pegnitz",
+      "source": "Pegnitz-Zeitung / N-LAND, April 2012",
+      "reused": true
+    },
+    {
+      "id": "f8",
+      "claim": "Bei festgestellten Schäden räumt die Stadt sechs Monate für die Sanierung ein, wenn ein Sanierungsauftrag schriftlich nachgewiesen wird.",
+      "quote": "wird eine Fristverlängerung zur Sanierung der Anlage von 6 Monaten eingeräumt. Allerdings muss schriftlich nachgewiesen werden, dass ein entsprechender Sanierungsauftrag erteilt wurde.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser",
+      "reused": true
+    },
+    {
+      "id": "f15",
+      "claim": "Vorzulegen ist das Formblatt „Prüfprotokoll Wiederkehrende Überprüfungspflicht“ samt Plan der tatsächlichen Leitungslage.",
+      "quote": "Formblatt der Stadt Lauf „Prüfprotokoll Wiederkehrende Überprüfungspflicht“ und zusätzlich ein anzufertigender Plan der tatsächlichen Lage",
+      "url": "https://lauf.de/aktuelles/pressemitteilungen/pressemitteilung_-dichtheitspr%C3%BCfung-von-grundst%C3%BCcksentw%C3%A4sserungsanlagen-bis-ende-2025-1",
+      "source": "Stadt Lauf a.d. Pegnitz, Pressemitteilung Dichtheitsprüfung",
+      "reused": true
+    },
+    {
+      "id": "f16",
+      "claim": "In Wasserschutzgebieten gelten die Schutzgebietsverordnungen; die WSG-Verordnung Erlenstegen (weitere Schutzzone B) stellt keine zusätzlichen Anforderungen, Anwesen in Zone II hat die Stadt direkt informiert.",
+      "quote": "Im Bereich von Wasserschutzzonen bleiben die Festlegungen in der jeweiligen Schutzgebietsverordnung unberührt. In der WasserschutzgebietsVO Erlenstegen (weitere Schutzzone B) sind keine zusätzlichen Anforderungen zum Dichtheitsnachweis vorgesehen. Anwesen in Wasserschutzzonen II wurden von der Stadt Lauf direkt informiert.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Auch Leitungen für Regenwasser sind zu prüfen, wenn Schmutzwasser in sie zurückstauen kann; maßgebend ist die Rückstauebene.",
+      "quote": "die zum Fortleiten von Schmutzwasser oder Regenwasser dienen und in die Schmutzwasser zurückstauen kann, müssen auf Dichtheit geprüft werden. Maßgebend ist die Rückstauebene.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Bei Neubauten mit vorgelegtem Dichtheitsnachweis ist die nächste Prüfung nach 30 Jahren fällig; fehlt der Nachweis, ist er umgehend zu erbringen.",
+      "quote": "Sofern Sie vor Inbetriebnahme Ihrer neuen Entwässerungsanlage den Dichtheitsnachweis durchgeführt haben und der Behörde das entsprechende Prüfungsprotokoll vorgelegt wurde, ist die nächste Dichtheitsprüfung nach 30 Jahren vorzulegen. Wurde nach dem Neubau noch kein Dichtheitsnachweis vorgelegt, ist dies umgehend zu erledigen.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Eigentümer ohne Prüfung erhalten ein Anhörungsschreiben mit vier Wochen Frist zur Stellungnahme; rechtfertigen die Gründe die Verspätung, gibt es drei Monate Verlängerung.",
+      "quote": "Eigentümer die keine Prüfung durchgeführt oder beauftragt haben erhalten ein Anhörungsschreiben, auf das er sich innerhalb einer Frist von 4 Wochen zu dem Sachverhalt schriftlich äußern kann. […] wird eine Verlängerung von 3 Monaten gewährt. Die Argumente müssen schriftlich zur Anhörung mit eingereicht werden.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Bei Schäden nennt die Stadt als Schritte: Sanierungskonzept, Instandsetzung und Bescheinigung über die Dichtheit.",
+      "quote": "Bei aufgefundenen Schäden: Erarbeiten eines Sanierungskonzeptes; Instandsetzung der Grundstücksentwässerungsanlage und Bescheinigung über Dichtheit",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Für die Ursachensuche und als Grundlage eines Sanierungskonzepts sind Kamerainspektionen laut Stadt notwendig.",
+      "quote": "Bei der Suche nach der Ursache einer Undichtigkeit und als Grundlage für die Erarbeitung eines Sanierungskonzeptes sind Kamerainspektionen jedoch notwendig.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Die Stadt nennt Ortung des Leitungsverlaufs und Reinigung der Leitungen als eigene Arbeitsschritte neben der Dichtheitsprüfung.",
+      "quote": "Besondere Maßnahmen wie die Ortung des Leitungsverlaufs, die Reinigung der Leitungen, das Aufgraben zur Leitung usw.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Wiederholungsprüfungen: alle 30 Jahre, bei gewerblichem und industriellem Abwasser alle 10 Jahre.",
+      "quote": "Wiederholungsprüfungen sind alle 30 Jahre, bei Ableitung von gewerblichem und industriellem Abwasser alle 10 Jahre, durchzuführen.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Eigenständige Regenwasserableitungen mit direktem Anschluss an einen öffentlichen Regenwasserkanal (Trennsystem) sind von der Prüfung ausgenommen.",
+      "quote": "ebenso ausgenommen wie die eigenständige Regenwasserableitung mit direktem Anschluss an einen öffentlichen Regenwasserkanal (z.B. Trennsystem).",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Zur Prüfpflicht gehören auch Gemeinschaftskanäle, etwa bei Garagenhöfen und Parkplätzen von Reihen- und Mehrfamilienhäusern.",
+      "quote": "Dies betrifft auch angeschlossene Grundstücksentwässerungsabläufe sowie Gemeinschaftskanäle (z.B. Garagenhöfe und Parkplätze bei Reihenhäusern oder Mehrfamilienhäusern)",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Ansprechpartner der Stadt ist das Sachgebiet Tiefbau im Bauamt.",
+      "quote": "Sie können sich gerne an das Sachegebiet Tiefbau im Bauamt der Stadt Lauf wenden.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Undichte Grundstücksentwässerungen können Boden und Grundwasser verunreinigen und die Trinkwassergewinnung gefährden.",
+      "quote": "Undichte Haus- bzw. Grundstücksentwässerungsanlagen können zum Austritt von Abwasser führen, das Boden und Grundwasser verunreinigt und schlimmstenfalls die Trinkwassergewinnung gefährden kann.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "In Simmelberg und im Bussardweg nimmt die öffentliche Einrichtung nur Überwasser aus Kleinkläranlagen und Niederschlagswasser auf (Stand Satzung 2015).",
+      "quote": "Im Ortsteil Simmelberg und in der Straße Bussardweg beschränkt sich der Widmungsumfang auf die Einleitung von Überwasser aus Kleinkläranlagen und Niederschlagswasser.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Fehlt der Kontrollschacht, endet der Grundstücksanschluss an der Grenze des öffentlichen Straßengrundes.",
+      "quote": "Ist entgegen § 9 Abs. 3 Satz 1 EWS kein Kontrollschacht vorhanden, endet der Grundstücksanschluss an der Grenze des öffentlichen Straßengrundes zu privaten Grundstücken.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Eine erforderliche Hebeanlage gehört zur Grundstücksentwässerungsanlage.",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks (§ 9 Abs. 4).",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten.",
+      "quote": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Fehlt ausreichendes Gefälle zum Kanal, kann die Stadt eine Hebeanlage verlangen.",
+      "quote": "Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Gegen Rückstau aus dem Kanal muss sich jeder Anschlussnehmer selbst schützen.",
+      "quote": "Gegen den Rückstau des Abwassers aus der Entwässerungseinrichtung hat sich jeder Anschlussnehmer selbst zu schützen.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Arbeiten an der Grundstücksentwässerung dürfen nur fachlich geeignete Unternehmer ausführen; die Stadt kann den Nachweis verlangen.",
+      "quote": "Die Grundstücksentwässerungsanlage sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden. […] Die Stadt kann den Nachweis der fachlichen Eignung verlangen.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Vor Herstellung oder Änderung sind Unterlagen in doppelter Fertigung einzureichen (u. a. Lageplan 1:1000); die Zustimmung gilt nach drei Monaten ohne Verweigerung als erteilt.",
+      "quote": "Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird, sind der Stadt folgende Unterlagen in doppelter Fertigung einzureichen: a) Lageplan des zu entwässernden Grundstücks im Maßstab 1 : 1000 […] Die Zustimmung gilt als erteilt, wenn die Stadt nicht innerhalb von drei Monaten nach Zugang der vollständigen Planunterlagen ihre Zustimmung schriftlich verweigert.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Der Beginn von Arbeiten ist spätestens drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers.",
+      "quote": "spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Bei Gefahr in Verzug ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "quote": "Muss wegen Gefahr in Verzug mit den Arbeiten sofort begonnen werden, so ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Vor dem Verdecken prüft ein nicht an der Bauausführung beteiligter, fachlich geeigneter Unternehmer die Anlage.",
+      "quote": "vor Verdeckung der Leitungen auf satzungsgemäße Einrichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen und das Ergebnis durch diesen bestätigen zu lassen.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und Grundstücksentwässerungsanlagen sind der Stadt unverzüglich anzuzeigen.",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich der Stadt anzuzeigen.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Die Satzung unterscheidet Schmutzwasser-, Regenwasser- und Mischwasserkanäle.",
+      "quote": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden. […] In Mischwasserkanäle darf sowohl Schmutz- als auch Niederschlagswasser eingeleitet werden.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Verboten sind feste Stoffe wie Schutt, Sand, Kies und Zement.",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Verboten sind auch Küchenabfälle und flüssige Stoffe, die erhärten.",
+      "quote": "Küchenabfälle, Schlachtabfälle, Treber, Hefe, flüssige Stoffe, die erhärten",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Gewerbliches Abwasser darf nicht wärmer als 35 °C sein und kein aufschwimmendes Öl oder Fett enthalten.",
+      "quote": "Abwasser aus Gewerbe- und Industriebetrieben, […] das wärmer als +35 Grad C ist, […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Fettabscheider sind vorgeschrieben, wo Fette abgeschwemmt werden können; sie sind regelmäßig zu warten, die Stadt kann Nachweise verlangen.",
+      "quote": "ist das Abwasser über in die Grundstücksentwässerungsanlage eingebaute Leichtflüssigkeits- bzw. Fettabscheider abzuleiten. […] regelmäßig zu warten. […] Die Stadt kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Für Schäden durch Rückstau haftet die Stadt nach der Satzung nicht.",
+      "quote": "Die Stadt haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen […] Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/entw%C3%A4sserungssatzung-seit-2016.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Entwässerungssatzung vom 03.08.2015, in Kraft seit 01.01.2016",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Überflutete Keller nach Starkregen liegen laut Stadt meist an fehlender oder nicht funktionierender Rückstausicherung.",
+      "quote": "Nach heftigen Niederschlägen können Keller und andere tiefliegende Räume überflutet werden. Dies liegt meist daran, dass betroffene Räume nur ungenügend gegen Rückstau gesichert oder vorhandene Sicherheitseinrichtungen nicht funktionsfähig sind",
+      "url": "https://lauf.de/b%C3%BCrgerservice/bauen-und-wohnen/kanalauskunft",
+      "source": "Stadt Lauf a.d. Pegnitz: Kanalauskunft (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Rückstauebene ist die Straßenoberkante an der Anschlussstelle; tiefere Räume sind zu sichern.",
+      "quote": "Die maßgebende Rückstauebene ist die Höhe der Straßenoberkante an der Anschlussstelle des Grundstücksentwässerungskanals. Bis zu dieser Höhe kann das Wasser in der Kanalisation ansteigen",
+      "url": "https://lauf.de/b%C3%BCrgerservice/bauen-und-wohnen/kanalauskunft",
+      "source": "Stadt Lauf a.d. Pegnitz: Kanalauskunft (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "20 Pumpwerke in den Ortsteilen leiten das Abwasser weiter, von Neunhof z. B. fünf Kilometer nach Vogelhof (Stand 10/2023).",
+      "quote": "zum Beispiel von Neunhof fünf Kilometer weiter nach Vogelhof. […] Die 20 Pumpwerke in den Ortsteilen können alle von der Kläranlage aus fernüberwacht werden.",
+      "url": "https://lauf.de/aktuelles/neuigkeiten/pumpwerke-ersetzen-kl%C3%A4ranlagen",
+      "source": "Stadt Lauf a.d. Pegnitz: Pumpwerke ersetzen Kläranlagen (23.10.2023)",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Der Leiter der Kläranlage bittet, keine Hygieneartikel wie feuchtes Toilettenpapier oder Kosmetiktücher in die Toilette zu werfen.",
+      "quote": "keine Hygieneartikel wie zum Beispiel feuchtes Toilettenpapier oder Kosmetiktücher, in die Toilette zu werfen. Beides gehöre in den Abfall. „Unsere Pumpen haben damit echt zu kämpfen“, so Brosi.",
+      "url": "https://lauf.de/aktuelles/neuigkeiten/pumpwerke-ersetzen-kl%C3%A4ranlagen",
+      "source": "Stadt Lauf a.d. Pegnitz: Pumpwerke ersetzen Kläranlagen (23.10.2023)",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Eine Rechenanlage entfernt Müll wie Hygieneartikel, der Abfall wird verbrannt.",
+      "quote": "Eine sogenannte Rechenanlage entfernt Müll, zum Beispiel Hygieneartikel, aus dem Wasser. Der herausgefilterte Müll kommt in eine Verbrennungsanlage.",
+      "url": "https://lauf.de/aktuelles/neuigkeiten/pumpwerke-ersetzen-kl%C3%A4ranlagen",
+      "source": "Stadt Lauf a.d. Pegnitz: Pumpwerke ersetzen Kläranlagen (23.10.2023)",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Beim Umbau der Kläranlage (geplant Mitte 2026 bis Herbst 2027) siebt ein Grobrechen feuchtes Toilettenpapier vor den Pumpen aus.",
+      "quote": "Der Grobrechen, der nun eingebaut wird, siebt künftig unter anderem feuchtes Toilettenpapier und weiteren unsachgemäß entsorgten Müll bereits vor den Einlaufpumpen und den Rechenstraßen aus. […] Voraussichtlich beginnen die Bauarbeiten Mitte 2026 und enden im Herbst 2027.",
+      "url": "https://lauf.de/kl%C3%A4ranlage_umbau",
+      "source": "Stadt Lauf a.d. Pegnitz: Kläranlage wird im kommenden Jahr umgebaut (13.03.2025)",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Die Kläranlage verarbeitet auch Abwasser von Metzgereien, Gastronomie und Brauereien.",
+      "quote": "Dabei handelt es sich auch um das Abwasser, das bei Betrieben wie Metzgereien, Gastronomien und Brauereien anfällt",
+      "url": "https://lauf.de/kl%C3%A4ranlage_umbau",
+      "source": "Stadt Lauf a.d. Pegnitz: Kläranlage wird im kommenden Jahr umgebaut (13.03.2025)",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Die städtische Kläranlage ist für Lauf und alle Ortsteile außer Bullach zuständig (Stand 03/2025).",
+      "quote": "Die Kläranlage ist für Lauf und alle Ortsteile außer Bullach zuständig.",
+      "url": "https://lauf.de/kl%C3%A4ranlage_umbau",
+      "source": "Stadt Lauf a.d. Pegnitz: Kläranlage wird im kommenden Jahr umgebaut (13.03.2025)",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Am 2. September 2024 fielen in Heuchling in einer Stunde mehr als 26 l/m²; das kommt dort im Schnitt einmal in fünf Jahren vor.",
+      "quote": "im Bereich Heuchling am 2. September binnen einer Stunde, nämlich zwischen 6:10 Uhr und 7:10 Uhr, mehr als 26 Liter Niederschlag pro Quadratmeter fielen. […] Diese Menge an Niederschlag binnen einer Stunde gibt es am selben Ort im Durchschnitt nur einmal alle fünf Jahre.",
+      "url": "https://lauf.de/aktuelles/neuigkeiten/laufer-bauamt-analysiert-starkniederschlag-vom-2_-september-2024-in-heuchling",
+      "source": "Stadt Lauf a.d. Pegnitz: Laufer Bauamt analysiert Starkniederschlag vom 2. September 2024 in Heuchling (10.10.2024)",
+      "reused": false
+    },
+    {
+      "id": "f55",
+      "claim": "Rückstau ist laut Bauamt nicht ganz auszuschließen; Eigentümer sollen sich mit Rückstauverschlüssen oder Hebeanlagen schützen.",
+      "quote": "Private Grundstückseigentümer sollten sich im eigenen Interesse vor Rückstau aus dem Kanalnetz schützen, etwa in Form von Rückstauverschlüssen oder Hebeanlagen. […] Grundsätzlich können sogenannte Rückstau- beziehungsweise Überstauereignisse im Stadtgebiet nicht komplett ausgeschlossen werden",
+      "url": "https://lauf.de/aktuelles/neuigkeiten/laufer-bauamt-analysiert-starkniederschlag-vom-2_-september-2024-in-heuchling",
+      "source": "Stadt Lauf a.d. Pegnitz: Laufer Bauamt analysiert Starkniederschlag vom 2. September 2024 in Heuchling (10.10.2024)",
+      "reused": false
+    },
+    {
+      "id": "f56",
+      "claim": "Seit 2024 ist der Entlastungskanal in Heuchling in Betrieb; vorher sprudelte dort Wasser aus Schächten und Gullys.",
+      "quote": "Vor kurzem ist ein neuer Entlastungskanal im Laufer Ortsteil Heuchling in Betrieb gegangen. […] In der Vergangenheit war das Wasser in diesem Bereich bei starkem Regen immer wieder aus Schächten und Gullys gesprudelt.",
+      "url": "https://lauf.de/aktuelles/neuigkeiten/laufer-bauamt-analysiert-starkniederschlag-vom-2_-september-2024-in-heuchling",
+      "source": "Stadt Lauf a.d. Pegnitz: Laufer Bauamt analysiert Starkniederschlag vom 2. September 2024 in Heuchling (10.10.2024)",
+      "reused": false
+    },
+    {
+      "id": "f57",
+      "claim": "Das Landratsamt will das Überschwemmungsgebiet des Röttenbachs in Lauf, Neunkirchen a. Sand und Schnaittach neu festsetzen; Auslegung Juni/Juli 2025.",
+      "quote": "Das Landratsamt Nürnberger Land beabsichtigt den Erlass einer Verordnung über die Neufestsetzung des Überschwemmungsgebiets für den Röttenbach in Lauf an der Pegnitz, Neunkirchen am Sand und Schnaittach. […] liegen in der Zeit vom 10. Juni bis 10. Juli 2025 bei der Stadt Lauf",
+      "url": "https://lauf.de/aktuelles/neuigkeiten/bekanntmachung-zum-wasserrecht",
+      "source": "Stadt Lauf a.d. Pegnitz: Bekanntmachung zum Wasserrecht, Röttenbach (03.06.2025)",
+      "reused": false
+    },
+    {
+      "id": "f58",
+      "claim": "Ab frühestens 16. November 2026 wird der Mischwasserkanal in der Löffelholzstraße verlängert.",
+      "quote": "In der Löffelholzstraße wird frühestens ab dem kommenden Montag, 16. November 2026, der Mischwasserkanal verlängert.",
+      "url": "https://lauf.de/aktuelles/neuigkeiten/mischwasserkanal-wird-verl%C3%A4ngert",
+      "source": "Stadt Lauf a.d. Pegnitz: Mischwasserkanal wird verlängert (11.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "f59",
+      "claim": "Auf dem Wertstoffhof Im Reis steht eine Tonne für Speiseöl- und Speisefettreste privater Haushalte (Stand 05/2025).",
+      "quote": "Hierfür steht auf dem Laufer Wertstoffhof in der Straße Im Reis eine Tonne zur Verfügung. […] Das Angebot besteht nur für private Haushalte und gilt lediglich für Altöl und Altfett aus der Küche, also nicht für Motoröle.",
+      "url": "https://lauf.de/aktuelles/neuigkeiten/alt%C3%B6l-und-altfett-kann-kostenfrei-im-wertstoffhof-entsorgt-werden",
+      "source": "Stadt Lauf a.d. Pegnitz: Altöl und Altfett im Wertstoffhof (09.05.2025)",
+      "reused": false
+    },
+    {
+      "id": "f60",
+      "claim": "Öffnungszeiten Wertstoffhof: Nov.–März Fr 14–17, Sa 9–14 Uhr; Apr.–Okt. Fr und Sa 9–17 Uhr (Stand 05/2025).",
+      "quote": "Der Laufer Wertstoffhof hat von November bis März freitags zwischen 14 und 17 Uhr und samstags zwischen 9 und 14 Uhr geöffnet und von April bis Oktober freitags und samstags jeweils von 9 bis 17 Uhr geöffnet.",
+      "url": "https://lauf.de/aktuelles/neuigkeiten/alt%C3%B6l-und-altfett-kann-kostenfrei-im-wertstoffhof-entsorgt-werden",
+      "source": "Stadt Lauf a.d. Pegnitz: Altöl und Altfett im Wertstoffhof (09.05.2025)",
+      "reused": false
+    },
+    {
+      "id": "f61",
+      "claim": "Das Trinkwasser der StWL kommt größtenteils aus den Wasserwerken Spitalwald und Rudolfshof.",
+      "quote": "Das Trinkwasser der Städtischen Werke Lauf wird größtenteils aus dem Wasserwerk Spitalwald und dem Wasserwerk Rudolfshof gewonnen.",
+      "url": "https://www.stwl-lauf.de/de/Wasser/Wasserqualitaet/",
+      "source": "StWL Städtische Werke Lauf: Wasserqualität (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f62",
+      "claim": "Das Wasser kommt aus Tiefbrunnen im Spitalwald zwischen Lauf und Schönberg und aus dem Wasserschutzgebiet Rudolfshof.",
+      "quote": "Das Wasser kommt aus eigenen Tiefbrunnen im Spitalwald zwischen Lauf und Schönberg sowie aus dem Wasserschutzgebiet Rudolfshof",
+      "url": "https://www.stwl-lauf.de/de/Wasser/Laufer-Trinkwasser-ein-guter-Tropfen-/",
+      "source": "StWL Städtische Werke Lauf: Laufer Trinkwasser (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f63",
+      "claim": "Wasserhärte Lauf: 12,8 °dH, Härtebereich mittel (Stand Januar 2025).",
+      "quote": "Der Analysewert des Trinkwassers in Lauf a.d. Pegnitz (Stand Januar 2025) liegt bei 2,28 mmol Calciumcarbonat je Liter (bzw. 12,8 °dH*)",
+      "url": "https://www.stwl-lauf.de/de/Wasser/Wasserqualitaet/",
+      "source": "StWL Städtische Werke Lauf: Wasserqualität (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f64",
+      "claim": "Unter dem Marktplatz liegen Felsenkeller aus dem 17. Jahrhundert, meist zehn Meter unter den Hinterhöfen.",
+      "quote": "in die Felsenkeller aus dem 17. Jahrhundert. Die Gewölbe mit massiven Pfeilern liegen meist zehn Meter unter den Hinterhöfen der Anwesen des Laufer Marktplatzes.",
+      "url": "https://lauf.de/kultur-und-tourismus/sehensw%C3%BCrdigkeiten/historische-altstadt",
+      "source": "Stadt Lauf a.d. Pegnitz: Historische Altstadt",
+      "reused": false
+    },
+    {
+      "id": "f65",
+      "claim": "Hinter den Fassaden am Marktplatz liegen Innenhöfe aus dem späten 17. und 18. Jahrhundert.",
+      "quote": "Hinter den Sandstein- und Fachwerkfassaden verbergen sich heute reizvolle Innenhöfe mit Werkstätten und Wirtschaftsgebäuden aus dem späten 17. und 18. Jahrhundert.",
+      "url": "https://lauf.de/kultur-und-tourismus/sehensw%C3%BCrdigkeiten/historische-altstadt",
+      "source": "Stadt Lauf a.d. Pegnitz: Historische Altstadt",
+      "reused": false
+    },
+    {
+      "id": "f66",
+      "claim": "Heuchling wuchs nach dem Zweiten Weltkrieg durch Industrieansiedlung und Zuzug von Flüchtlingen stark.",
+      "quote": "Durch Industrieansiedlung und Zustrom von Flüchtlingen nach dem 2. Weltkrieg wuchs die Bevölkerung stark an.",
+      "url": "https://lauf.de/kultur-und-tourismus/stadtportrait/ortsteile",
+      "source": "Stadt Lauf a.d. Pegnitz: Die Laufer Ortsteile",
+      "reused": false
+    },
+    {
+      "id": "f67",
+      "claim": "Beim Bau des Entlastungskanals an der Hersbrucker Straße ließ sich das Grundwasser nicht ausreichend absenken; das Bauverfahren wurde umgestellt (2024).",
+      "quote": "Das Grundwasser ließ sich trotz zusätzlicher Pumpanlagen nicht ausreichend absenken […] Deshalb habe man das Bauverfahren umstellen müssen",
+      "url": "https://n-land.de/top-story/dauerbaustelle-in-der-hersbrucker-strasse-in-lauf-ende-ist-in-sicht",
+      "source": "Pegnitz-Zeitung / N-LAND: Dauerbaustelle in der Hersbrucker Straße (06.09.2024)",
+      "reused": false
+    },
+    {
+      "id": "f68",
+      "claim": "Lauf ist seit Anfang des 20. Jahrhunderts Zentrum der technischen Keramik, dazu Metall und Kunststoff verarbeitende Betriebe.",
+      "quote": "So ist die Pegnitzstadt seit Beginn des 20. Jahrhunderts deutsches Zentrum der technischen Keramik. Daneben sind hier Metall und Kunststoff verarbeitende Betriebe beheimatet",
+      "url": "https://lauf.de/wirtschaft/informationen-zum-wirtschaftsstandort",
+      "source": "Stadt Lauf a.d. Pegnitz: Informationen zum Wirtschaftsstandort",
+      "reused": false
+    },
+    {
+      "id": "f69",
+      "claim": "Gastronomie rund um den Marktplatz und Bier aus Laufer Brauereien.",
+      "quote": "kulinarisch kommt man in Lauf rund um den Marktplatz und weit darüber hinaus auf seine Kosten. […] ein Bier aus einer der Laufer Brauereien schmecken lassen.",
+      "url": "https://lauf.de/kultur-und-tourismus/zu-gast-in-lauf/gastronomie",
+      "source": "Stadt Lauf a.d. Pegnitz: Gastronomie",
+      "reused": false
+    },
+    {
+      "id": "f70",
+      "claim": "Das Laufer Prüfprotokoll umfasst die gesamte Anlage außerhalb von Gebäuden, auch für Regenwasser, mit Schächten und Sonderbauteilen bis zum städtischen Kanal.",
+      "quote": "Die Prüfung umfasste die gesamte Grundstücksentwässerungsanlage (auch für Regenwasser) außerhalb von Gebäuden mit Schächten und Sonderbauteilen bis zum Anschluss am städt. Kanal",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/protokoll-wiederkehrende-%C3%BCberpr%C3%BCfungspflicht-1.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Formblatt Prüfprotokoll Wiederkehrende Überprüfungspflicht",
+      "reused": false
+    },
+    {
+      "id": "f71",
+      "claim": "Die TV-Inspektion wird nach DWA-M 149 bzw. DIN EN 13508 protokolliert; ein Lageplan der geprüften Leitungen und Schächte ist beizulegen; es unterschreibt der Prüfer.",
+      "quote": "durch optische Inspektion mittels TV-Kamera (Befahrungsprotokoll DWA M 149 bzw. DIN EN 13508-1 und 2) […] (Der Sachverständige/Prüfer mit Stempel/Adresse) […] Ein Lageplan mit Angabe der überprüften Leitungen und Schächte ist diesem Protokoll beizulegen.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/protokoll-wiederkehrende-%C3%BCberpr%C3%BCfungspflicht-1.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Formblatt Prüfprotokoll Wiederkehrende Überprüfungspflicht",
+      "reused": false
+    },
+    {
+      "id": "f72",
+      "claim": "Die Kanalabnahme ist mindestens zwei Tage vorher telefonisch anzumelden; angebohrt wird nur mit Kernbohrgerät, bei Steinzeug mit Abzweigstück.",
+      "quote": "Die Kanalabnahme ist mindestens 2 Tage vorher telefonisch unter der Telefonnummer 09123 184 -253 oder -153 anzumelden. […] Der städtische Kanal darf nur mit einem Kernbohrgerät angebohrt werden. Bei Steinzeugrohren muss ein Abzweigstück eingebaut werden.",
+      "url": "https://lauf.de/media/pdfs_downloads/bauamt/abwasser/kontrollblatt-zur-abnahme-eines-kanalanschlusses.pdf",
+      "source": "Stadt Lauf a.d. Pegnitz: Kontrollblatt zur Abnahme eines Kanalanschlusses",
+      "reused": false
+    },
+    {
+      "id": "f73",
+      "claim": "Denkmalpflege und Denkmalschutz gehören zu den Themen der Stadtplanung im Bauamt.",
+      "quote": "Stadtsanierung, Denkmalpflege und Denkmalschutz",
+      "url": "https://lauf.de/rathaus/verwaltung/bauen-und-umwelt",
+      "source": "Stadt Lauf a.d. Pegnitz: Bauen und Umwelt (Abteilung 5)",
+      "reused": false
+    },
+    {
+      "id": "f74",
+      "claim": "Die private Unterhaltslast reicht bis zum Anstich am städtischen Kanal, auch im öffentlichen Grund.",
+      "quote": "Die Grundstücksentwässerungsanlage befindet sich im Stadtgebiet Lauf bis zum Anstich am städtischen Kanal in privater Unterhaltslast, somit auch der Teilbereich von der Grundstücksgrenze bis zum Anstich am städtischen Kanal im öffentlichen Grund.",
+      "url": "https://lauf.de/aktuelles/pressemitteilungen/pressemitteilung_-dichtheitspr%C3%BCfung-von-grundst%C3%BCcksentw%C3%A4sserungsanlagen-bis-ende-2025-1",
+      "source": "Stadt Lauf a.d. Pegnitz, Pressemitteilung Dichtheitsprüfung bis Ende 2025 (Stand 23.04.2025)",
+      "reused": false
+    },
+    {
+      "id": "f75",
+      "claim": "Für bestehende Leitungen genügt eine optische Inspektion mittels Kanalbefahrung als Nachweis.",
+      "quote": "Der Nachweis für bestehende Abwasserleitungen kann entweder über eine optische Inspektion mittels Kanalbefahrung oder über eine Prüfung mit Wasser bzw. Luft (für neu hergestellte Abwasserleitungen) erfolgen.",
+      "url": "https://lauf.de/aktuelles/pressemitteilungen/pressemitteilung_-dichtheitspr%C3%BCfung-von-grundst%C3%BCcksentw%C3%A4sserungsanlagen-bis-ende-2025-1",
+      "source": "Stadt Lauf a.d. Pegnitz, Pressemitteilung Dichtheitsprüfung bis Ende 2025 (Stand 23.04.2025)",
+      "reused": false
+    },
+    {
+      "id": "f76",
+      "claim": "Der Dichtheitsnachweis war nach der Entwässerungssatzung bis 31.12.2025 vorzulegen.",
+      "quote": "Grundlage für die Überprüfungspflicht ist die Entwässerungssatzung der Stadt Lauf, nach der der Dichtheitsnachweis bis zum 31.12.2025 vorgelegt werden muss.",
+      "url": "https://lauf.de/abwasser",
+      "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Lauf an der Pegnitz",
+      "seoTitle": "Abflussreinigung Lauf an der Pegnitz – Spüle & Dusche",
+      "metaDescription": "Abflussreinigung in Lauf an der Pegnitz: Spüle oder Dusche läuft langsam ab? 24 h erreichbar. Altfett nimmt der Wertstoffhof Im Reis.",
+      "intro": [
+        "Die meisten verstopften Abflüsse in Laufer Küchen und Bädern haben dieselben Auslöser: Fett in der Spüle, Haare und Seifenreste in Dusche und Waschbecken. Reiner Kalk ist bei dem mittelharten Leitungswasser der Städtischen Werke selten die Ursache.",
+        "Wir lösen den Pfropfen mechanisch im Siphon oder in der Anschlussleitung, ohne ätzende Mittel. Außerdem lesen Sie hier, wo Sie altes Bratfett in Lauf loswerden, bevor es im Rohr landet."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen verstopfte Waschbecken, Duschen, Badewannen und Spülen im ganzen Stadtgebiet, in Lauf links und Lauf rechts ebenso wie in Heuchling oder Kotzenhof. Meist arbeiten wir mit der Spirale über den Siphon oder eine Reinigungsöffnung.",
+        "Sagen Sie uns am Telefon, welcher Ablauf betroffen ist, ob die Spülmaschine am selben Anschluss hängt und ob schon ein chemischer Reiniger im Becken steht."
+      ],
+      "sections": [
+        {
+          "heading": "Bratfett und Essensreste: was die Laufer Satzung im Ausguss verbietet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Lauf zählt auf, was nicht in den Kanal gehört. Darunter stehen ausdrücklich Küchenabfälle und flüssige Stoffe, die erhärten. Genau so verhält sich Bratfett: Es läuft warm in den Ausguss und wird im kühlen Rohr fest."
+            },
+            {
+              "p": "Für Speiseöl und Speisefett aus dem Haushalt gibt es eine einfache Lösung. Auf dem Laufer Wertstoffhof in der Straße Im Reis steht eine Tonne, in die Sie die Reste aus einem mitgebrachten Gefäß gießen (Stand Mai 2025). Das Angebot gilt nur für private Haushalte und nur für Küchenfett, nicht für Motoröl."
+            },
+            {
+              "ul": [
+                "**Pfanne auswischen:** Ein Stück Küchenpapier nimmt den Fettrest auf, bevor gespült wird.",
+                "**Größere Mengen sammeln:** in einem Schraubglas bis zum nächsten Gang zum Wertstoffhof.",
+                "**Sieb in die Spüle:** Reis, Nudeln und Kaffeesatz bleiben so im Becken."
+              ]
+            },
+            {
+              "p": "Steht das Wasser trotzdem in der Spüle, holen wir den Fettpfropfen aus Siphon und Anschlussleitung und spülen die Leitung danach durch."
+            }
+          ],
+          "factIds": ["f42", "f59"]
+        },
+        {
+          "heading": "Mittelhartes Wasser aus Spitalwald und Rudolfshof: was es für Dusche und Waschbecken bedeutet",
+          "blocks": [
+            {
+              "p": "Die Städtischen Werke Lauf gewinnen ihr Trinkwasser größtenteils in den Wasserwerken Spitalwald und Rudolfshof. Mit 12,8 °dH liegt es im Härtebereich „mittel“ (Stand Januar 2025). Kalk allein setzt einen Abfluss damit selten zu."
+            },
+            {
+              "p": "Zusammen mit Seife und Duschgel bildet sich aber ein grauer Belag, an dem sich Haare verfangen. Im Waschbecken sitzt der Pfropfen dann meist im Siphon, in der Dusche im Ablauftopf oder im ersten Rohrbogen."
+            },
+            {
+              "h3": "Ältere Häuser in Heuchling"
+            },
+            {
+              "p": "Heuchling ist nach dem Zweiten Weltkrieg durch Industrieansiedlung und den Zuzug von Flüchtlingen stark gewachsen. Wo in Häusern aus dieser Zeit noch alte Metallrohre liegen, sind sie innen oft rau, und der Belag hält sich dort schneller."
+            },
+            {
+              "p": "Wir lösen den Pfropfen mit der Spirale und spülen nach. Setzt sich derselbe Ablauf bald wieder zu, sehen wir mit einer kleinen Kamera nach, ob ein Versatz oder eine raue Stelle dahintersteckt."
+            }
+          ],
+          "factIds": ["f61", "f63", "f66"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wann kann ich in Lauf altes Frittierfett am Wertstoffhof abgeben?",
+          "a": "Der Wertstoffhof Im Reis hat von November bis März freitags von 14 bis 17 Uhr und samstags von 9 bis 14 Uhr geöffnet, von April bis Oktober freitags und samstags von 9 bis 17 Uhr (Stand Mai 2025). Lassen Sie das Fett abkühlen und bringen Sie es in einem eigenen Gefäß mit.",
+          "factIds": ["f60"]
+        },
+        {
+          "q": "Lohnt sich in Lauf eine Enthärtungsanlage, damit der Abfluss frei bleibt?",
+          "a": "Für den Abfluss allein meist nicht. Das Wasser der Städtischen Werke Lauf ist mit 12,8 °dH mittelhart, Verstopfungen entstehen vor allem durch Haare, Seife und Fett. Ein Haarsieb in der Dusche und ein regelmäßig gereinigter Siphon bringen hier mehr.",
+          "factIds": ["f63"]
+        },
+        {
+          "q": "In meiner Wohnung in Lauf rechts laufen Spüle und Spülmaschine gleichzeitig nicht ab – was steckt dahinter?",
+          "a": "Meist sitzt der Pfropfen im gemeinsamen Anschluss hinter dem Siphon. Schalten Sie die Maschine aus und lassen Sie kein Wasser mehr in die Spüle laufen. Wir reinigen die Leitung über den Siphon oder eine Reinigungsöffnung. Melden Nachbarn ähnliche Probleme, sagen Sie bitte auch der Hausverwaltung Bescheid."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Lauf an der Pegnitz",
+      "seoTitle": "Kanalreinigung Lauf an der Pegnitz – Grundleitung & Schacht",
+      "metaDescription": "Kanalreinigung in Lauf an der Pegnitz: Kellerablauf staut sich? 24 h erreichbar. Was im Laufer Mischkanal gilt und wo Ihr Teil endet.",
+      "intro": [
+        "In Lauf teilen sich Schmutz- und Regenwasser vielerorts denselben Kanal. Was von Dach, Hof, Küche und WC kommt, trifft sich deshalb oft schon in der Grundleitung unter dem Haus.",
+        "Setzt sich diese Leitung mit Sand, Fett oder Wurzeln zu, staut sich das Wasser zuerst am tiefsten Ablauf. Wir machen Grundleitung und Hausanschluss mit Hochdruck und, wo nötig, mit der Fräse wieder frei."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Grundleitungen, Hausanschlüsse und Kontrollschächte in der Kernstadt und in Ortsteilen wie Wetzendorf, Kuhnhof oder Simonshofen. Gearbeitet wird vom Schacht oder von der Reinigungsöffnung im Keller aus; den gelösten Schmutz holen wir dort heraus.",
+        "Sagen Sie uns beim Anruf, wo der Kontrollschacht liegt, ob Regenrinnen an dieselbe Leitung angeschlossen sind und ob es im Keller einen Bodenablauf oder eine Hebeanlage gibt."
+      ],
+      "sections": [
+        {
+          "heading": "Mischwasser-, Schmutzwasser- oder Regenwasserkanal: woran Laufer Häuser hängen",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Lauf unterscheidet drei Arten öffentlicher Kanäle. In den Schmutzwasserkanal darf nur Schmutzwasser, in den Regenwasserkanal nur Niederschlagswasser und in den Mischwasserkanal beides."
+            },
+            {
+              "p": "Nach einem Bericht der Pegnitz-Zeitung von 2012 fließt in Lauf der größte Teil durch gemeinsame Kanäle, und das Mischnetz wächst weiter: Ab Mitte November 2026 wird der Mischwasserkanal in der Löffelholzstraße verlängert. Es gibt aber auch getrennte Regenwasserkanäle. Eine eigene Regenleitung mit direktem Anschluss daran nimmt die Stadt sogar von der Dichtheitsprüfung aus."
+            },
+            {
+              "p": "Für die Reinigung macht das einen Unterschied. Am Mischkanal spült jeder Regen Sand vom Hof und Laub aus der Dachrinne in dieselbe Grundleitung, durch die Küche und WC entwässern. Das Material bleibt in Bögen und an abgesackten Stellen liegen und bremst das Abwasser. Beim Trennsystem reinigen wir beide Leitungen einzeln und achten darauf, dass kein Regenrohr am Schmutzwasser hängt."
+            }
+          ],
+          "factIds": ["f40", "f4", "f58", "f24"]
+        },
+        {
+          "heading": "Kontrollschacht nach Laufer Satzung: Ausgangspunkt jeder Reinigung der Grundleitung",
+          "blocks": [
+            {
+              "p": "Am Ende jeder privaten Entwässerungsanlage verlangt die Laufer Satzung einen Kontrollschacht. Von dort erreichen wir die Grundleitung Richtung Haus und den Anschluss Richtung Straße, und dort holen wir Sand und Schlamm heraus."
+            },
+            {
+              "p": "Fehlt der Schacht, endet der Grundstücksanschluss nach der Satzung an der Grenze zum öffentlichen Straßengrund. Unterhalten müssen Laufer Eigentümer die Leitung trotzdem bis zum Anstich am städtischen Kanal, also auch das Stück unter Gehweg oder Fahrbahn."
+            },
+            {
+              "p": "Ohne Schacht arbeiten wir von einer Reinigungsöffnung im Keller oder vom Fuß eines Fallrohrs aus. Das geht, ist aber umständlicher, weil der gelöste Schmutz im Haus aufgefangen werden muss. Wird ohnehin gegraben, etwa für eine Reparatur, ist das ein guter Moment, den fehlenden Schacht nachzurüsten. Nach der Reinigung sehen Sie am Schacht selbst, ob das Wasser wieder gleichmäßig abläuft."
+            }
+          ],
+          "factIds": ["f31", "f29", "f74"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wie erkenne ich, ob mein Haus in Lauf am Misch- oder am Trennsystem hängt?",
+          "a": "Am einfachsten im Entwässerungsplan aus den Bauunterlagen. Gibt es im Hof zwei Schächte oder getrennte Leitungen für Dachrinne und Hausabwasser, spricht das für ein Trennsystem. Ist nichts davon zu finden, zeigt eine Kamerabefahrung, wo die Regenrohre einmünden."
+        },
+        {
+          "q": "Unser Kellerablauf in Simonshofen riecht nach Kanal, obwohl alles abläuft – woran liegt das?",
+          "a": "Oft ist der Geruchsverschluss im Bodenablauf ausgetrocknet, weil selten Wasser hineinläuft. Gießen Sie einen Eimer Wasser nach. Riecht es danach weiter, können Ablagerungen in der Grundleitung oder ein undichter Schachtdeckel die Ursache sein. Dann reinigen wir die Leitung und sehen am Kontrollschacht nach."
+        },
+        {
+          "q": "Fließt das Abwasser aus Bullach auch zur Laufer Kläranlage?",
+          "a": "Nein. Die städtische Kläranlage ist nach Angaben der Stadt für Lauf und alle Ortsteile außer Bullach zuständig (Stand März 2025). Für die Leitung auf Ihrem Grundstück sind Sie in Bullach wie überall selbst verantwortlich, und wir reinigen sie dort genauso wie in der Kernstadt.",
+          "factIds": ["f53"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Lauf an der Pegnitz",
+      "seoTitle": "Hochdruckspülung Lauf an der Pegnitz – Sand, Fett & Schlamm",
+      "metaDescription": "Hochdruckspülung in Lauf an der Pegnitz: Leitung voller Sand oder Zement? 24 h erreichbar. Spülen vor der Kamera für den Laufer Nachweis.",
+      "intro": [
+        "Nach einem Umbau, nach Gewittern und vor jeder Kamerabefahrung für den städtischen Nachweis stellt sich in Lauf dieselbe Frage: Was liegt in der Leitung, und wie bekommt man es heraus? Sand, Zementreste, Fett und Schlamm setzen sich vor allem in Grundleitungen ab.",
+        "Die Hochdruckspülung löst diese Beläge mit Wasser von der ganzen Rohrwand. Den gelösten Schmutz holen wir am Schacht heraus, damit er nicht weiter in den Kanal wandert."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Fallrohre, Grundleitungen und Hausanschlüsse in Lauf und den Ortsteilen, etwa in Rudolfshof, Weigenhofen oder Dehnberg. Düse und Druck stellen wir auf Rohrmaterial und Zustand der Leitung ein.",
+        "Sagen Sie uns beim Anruf, ob kürzlich gebaut wurde, wann die Leitung zuletzt verstopft war und ob danach eine Kamerabefahrung folgen soll. Dann planen wir Spülung und Kamera in einem Termin."
+      ],
+      "sections": [
+        {
+          "heading": "Zementschlamm und Sand nach dem Umbau: was die Laufer Satzung dazu sagt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Lauf verbietet, feste Stoffe in den Kanal zu leiten, und nennt dabei unter anderem Schutt, Sand, Kies und Zement. Bei Umbauten passiert es trotzdem leicht, zum Beispiel wenn Eimer, Kellen und Rührquirl im Waschbecken ausgewaschen werden."
+            },
+            {
+              "p": "Meist bleibt das Material in der Grundleitung liegen, bevor es den Straßenkanal erreicht. Zement härtet dort aus, Sand bildet Bänke in Bögen und an abgesackten Stellen. Das Abwasser staut sich dahinter langsam an, oft erst Wochen nach dem Ende der Bauarbeiten."
+            },
+            {
+              "ul": [
+                "**Frischer Schlamm:** lässt sich meist ganz ausspülen und am Schacht absaugen.",
+                "**Ausgehärteter Zement:** braucht die Fräse, danach wird nachgespült.",
+                "**Sandbank im Bogen:** löst sich nach mehreren Durchgängen; die Kamera zeigt, ob alles draußen ist."
+              ]
+            },
+            {
+              "p": "Wurde bei Ihnen gebaut, sagen Sie das bitte gleich beim Anruf, damit wir das passende Werkzeug einplanen."
+            }
+          ],
+          "factIds": ["f41"]
+        },
+        {
+          "heading": "Spülen vor der Kamera: der erste Schritt zum Laufer Dichtheitsnachweis",
+          "blocks": [
+            {
+              "p": "Für bestehende Leitungen lässt die Stadt Lauf eine optische Inspektion mit der Kamera als Nachweis zu. Damit die Bilder Risse, versetzte Muffen und Wurzeln zeigen, muss die Rohrwand sauber sein."
+            },
+            {
+              "p": "Auf ihrer Abwasser-Seite führt die Stadt die Reinigung der Leitungen und die Ortung des Leitungsverlaufs ausdrücklich als eigene Arbeitsschritte neben der Prüfung auf. Planen Sie die Spülung deshalb von Anfang an ein, statt sie erst nach einer unbrauchbaren Befahrung nachzuholen."
+            },
+            {
+              "p": "Wir spülen unmittelbar vor der Kamerabefahrung, solange sich kein neuer Belag gebildet hat. Fett aus der Küche, Seifenreste aus dem Bad und Sand vom Hof kommen dabei gleichermaßen heraus. Ist die Leitung dicht, haben Sie saubere Bilder für Ihre Unterlagen; zeigt sie Schäden, ist der Befund die Grundlage für die Reparatur."
+            }
+          ],
+          "factIds": ["f75", "f22"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich die Grundleitung meines Hauses in Lauf selbst mit dem Hochdruckreiniger durchspülen?",
+          "a": "Bei kurzen Stücken im Hof kann das genügen. Unter dem Haus raten wir davon ab: Der Schlauch bleibt leicht im Bogen hängen, und gelöster Sand oder Zement wandert Richtung Straßenkanal, wo ihn die Laufer Satzung nicht haben will. Wir holen das Material am Schacht heraus.",
+          "factIds": ["f41"]
+        },
+        {
+          "q": "Lassen sich in Heuchling Spülung und Kamerabefahrung für den Nachweis an einem Tag erledigen?",
+          "a": "Meist ja, und das ist sogar sinnvoll. Wir spülen zuerst und fahren danach mit der Kamera durch, solange die Rohrwand sauber ist. Ob beides an einem Tag zu schaffen ist, hängt von Länge, Zugang und Belag ab. Das besprechen wir mit Ihnen am Telefon."
+        },
+        {
+          "q": "Mein Haus in Kotzenhof hat alte Tonrohre – vertragen die eine Hochdruckspülung?",
+          "a": "Intakte Steinzeugrohre halten eine passend eingestellte Spülung in der Regel aus. Bei sehr alten oder schon beschädigten Leitungen sehen wir zuerst mit der Kamera nach, ob Scherben oder Risse da sind, und wählen Druck und Düse danach. Nennen Sie uns beim Anruf das ungefähre Baujahr."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Lauf an der Pegnitz",
+      "seoTitle": "Kanalinspektion Lauf an der Pegnitz – Dichtheitsprüfung",
+      "metaDescription": "Kanalinspektion in Lauf an der Pegnitz: Dichtheitsprüfung offen? 24 h erreichbar. Was das Laufer Prüfprotokoll und die Schutzzonen verlangen.",
+      "intro": [
+        "Die Frist der Stadt Lauf für den Dichtheitsnachweis privater Abwasserleitungen ist Ende 2025 abgelaufen; wer noch keinen Nachweis vorgelegt hat, bekommt ein Anhörungsschreiben. Grundlage für den Nachweis bestehender Leitungen ist fast immer die Kamerabefahrung.",
+        "Wir reinigen die Leitungen, befahren sie mit der Kamera und dokumentieren den Befund mit Video und Bericht. Was die Stadt darüber hinaus von Ihnen verlangt, besprechen wir vor dem Termin."
+      ],
+      "localServiceInfo": [
+        "Kamerabefahrungen bieten wir im ganzen Stadtgebiet an, in Lauf links und Lauf rechts ebenso wie in Günthersbühl, Kuhnhof oder Rudolfshof. Vorher wird die Leitung meist gespült, damit die Kamera die Rohrwand sieht.",
+        "Hilfreich beim Anruf: die Flurnummer, das Baujahr des Hauses, wo Schächte und Reinigungsöffnungen liegen und ob schon einmal eine Befahrung gemacht wurde. Liegt Ihr Grundstück in einer Wasserschutzzone, sagen Sie uns das bitte gleich dazu."
+      ],
+      "sections": [
+        {
+          "heading": "Was das Laufer Prüfprotokoll von der Kamerabefahrung verlangt",
+          "blocks": [
+            {
+              "p": "Für den Nachweis gibt es in Lauf ein eigenes Formblatt, das „Prüfprotokoll Wiederkehrende Überprüfungspflicht“. Geprüft wird darin die gesamte Grundstücksentwässerung außerhalb von Gebäuden, ausdrücklich auch die Regenwasserleitungen, mit Schächten und Sonderbauteilen bis zum Anschluss am städtischen Kanal."
+            },
+            {
+              "p": "Für bestehende Leitungen nennt das Formblatt die Sichtprüfung mit TV-Kamera nach DIN 1986-30, protokolliert nach DWA-M 149 beziehungsweise DIN EN 13508. Unterschreiben Eigentümer und Prüfer, dazu kommt ein Lageplan mit den geprüften Leitungen und Schächten."
+            },
+            {
+              "ul": [
+                "**Regenleitungen:** gehören dazu, sobald Schmutzwasser in sie zurückstauen kann. Maßgebend ist nach Angaben der Stadt die Rückstauebene.",
+                "**Video und Bericht:** zeigen jede Auffälligkeit mit Entfernungsangabe, damit sich eine Schadstelle später genau finden lässt.",
+                "**Schächte und Reinigungsöffnungen:** werden bei der Befahrung mit erfasst."
+              ]
+            },
+            {
+              "p": "Sprechen Sie uns vor dem Termin auf das Formblatt an. Dann klären wir, welche Unterlagen Sie von uns bekommen und was die Stadt zusätzlich braucht."
+            }
+          ],
+          "factIds": ["f15", "f70", "f71", "f17"]
+        },
+        {
+          "heading": "Haus in einer Wasserschutzzone? Was in Lauf für den Nachweis zusätzlich gilt",
+          "blocks": [
+            {
+              "p": "Laufer Trinkwasser stammt aus eigenen Tiefbrunnen im Spitalwald zwischen Lauf und Schönberg und aus dem Wasserschutzgebiet Rudolfshof. Undichte Abwasserleitungen können laut Stadt Boden und Grundwasser verunreinigen und schlimmstenfalls die Trinkwassergewinnung gefährden."
+            },
+            {
+              "p": "In Wasserschutzgebieten gelten deshalb die Festlegungen der jeweiligen Schutzgebietsverordnung neben der Satzung weiter. Eigentümer in Wasserschutzzonen II hat die Stadt direkt angeschrieben. Für die weitere Schutzzone B des Wasserschutzgebiets Erlenstegen sieht die Verordnung dagegen keine zusätzlichen Anforderungen an den Dichtheitsnachweis vor."
+            },
+            {
+              "p": "Haben Sie ein solches Schreiben erhalten, zeigen Sie es uns vor dem Termin. Dann richten wir Umfang und Dokumentation der Befahrung danach aus, und Sie sehen auf dem Video, ob Ihre Leitung in der Schutzzone sichtbare Schäden hat. Die Befahrung selbst läuft dort ab wie überall im Stadtgebiet: erst spülen, dann mit der Kamera vom Schacht bis zum Anschluss."
+            }
+          ],
+          "factIds": ["f62", "f27", "f16"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Ich habe ein Anhörungsschreiben der Stadt Lauf bekommen – wie viel Zeit bleibt mir?",
+          "a": "Laut Stadt können Sie sich innerhalb von vier Wochen schriftlich äußern. Rechtfertigen Ihre Gründe die Verspätung, gewährt die Stadt drei Monate mehr Zeit; die Gründe reichen Sie schriftlich mit ein. Vereinbaren Sie den Termin für die Kamerabefahrung deshalb möglichst bald, dann können Sie ihn in Ihrer Antwort nennen.",
+          "factIds": ["f19"]
+        },
+        {
+          "q": "Unser Haus in Kuhnhof ist erst zwei Jahre alt – müssen wir trotzdem zur Dichtheitsprüfung?",
+          "a": "Das hängt vom Neubau ab. Wurde die Dichtheit vor der Inbetriebnahme nachgewiesen und lag das Protokoll der Stadt vor, ist die nächste Prüfung laut Stadt erst nach 30 Jahren fällig. Fehlt dieser Nachweis, verlangt die Stadt ihn umgehend. Fragen Sie im Zweifel Ihren Bauträger nach dem Protokoll.",
+          "factIds": ["f18"]
+        },
+        {
+          "q": "Ich kaufe ein Haus in Schönberg – wie erfahre ich, ob die Leitungen schon geprüft sind?",
+          "a": "Fragen Sie den Verkäufer nach dem unterschriebenen Laufer Prüfprotokoll samt Lageplan, denn die Frist dafür lief Ende 2025 ab. Liegt es vor, lassen Sie sich auch Video und Bericht zeigen. Fehlt es, klärt eine Kamerabefahrung vor dem Kauf, ob eine Sanierung ansteht.",
+          "factIds": ["f76", "f15"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Lauf an der Pegnitz",
+      "seoTitle": "Rohrsanierung Lauf an der Pegnitz – Kanalsanierung & Liner",
+      "metaDescription": "Rohrsanierung in Lauf an der Pegnitz: Kamera zeigt Riss oder Wurzeln? 24 h erreichbar. Mit den Laufer Regeln für Anzeige, Prüfung und Abnahme.",
+      "intro": [
+        "Nach der Pflichtprüfung der Stadt Lauf haben viele Eigentümer ein Kameravideo, auf dem Risse, Wurzeln oder versetzte Muffen zu sehen sind. Für diesen Fall nennt die Stadt drei Schritte: Sanierungskonzept, Instandsetzung und danach wieder eine Bescheinigung über die Dichtheit.",
+        "Wir reparieren einzelne Schadstellen, kleiden Leitungen von innen mit einem Schlauchliner aus oder verlegen sie neu. Was Sie dabei bei der Stadt anzeigen müssen, steht weiter unten."
+      ],
+      "localServiceInfo": [
+        "Sanierungen planen wir in der Altstadt ebenso wie in Heuchling, Dehnberg oder Bullach. Am Anfang stehen Reinigung und Kamerabefahrung; danach entscheiden wir mit Ihnen zwischen Reparatur, Schlauchliner und Neuverlegung.",
+        "Halten Sie beim Anruf das Video oder den Bericht der letzten Befahrung bereit, dazu vorhandene Pläne und das Baujahr. Sagen Sie uns auch, was über der Leitung liegt: Rasen, Pflaster, Garage oder Kellerboden."
+      ],
+      "sections": [
+        {
+          "heading": "Anzeige, Fachbetrieb, Prüfung: was die Laufer Satzung bei einer Rohrsanierung verlangt",
+          "blocks": [
+            {
+              "p": "Soll die private Entwässerungsanlage geändert oder neu verlegt werden, reichen Eigentümer nach der Laufer Satzung vorher Unterlagen in doppelter Fertigung ein, darunter einen Lageplan im Maßstab 1:1000. Die Zustimmung gilt als erteilt, wenn die Stadt sie nicht innerhalb von drei Monaten nach den vollständigen Unterlagen schriftlich verweigert."
+            },
+            {
+              "ul": [
+                "**Beginn anzeigen:** spätestens drei Tage vor Arbeitsbeginn schriftlich bei der Stadt, mit Namen der ausführenden Firma.",
+                "**Fachbetrieb:** Arbeiten an der Grundstücksentwässerung dürfen nur fachlich geeignete Unternehmer ausführen; die Stadt kann den Nachweis verlangen.",
+                "**Prüfung vor dem Zuschütten:** Neue Leitungen prüft vor dem Verdecken ein geeignetes Unternehmen, das nicht an der Bauausführung beteiligt war."
+              ]
+            },
+            {
+              "p": "Diese Schritte nehmen wir von Anfang an in den Zeitplan auf. So wird der Graben erst geschlossen, wenn die Prüfung erledigt ist, und am Ende liegen die Unterlagen für die neue Bescheinigung über die Dichtheit beisammen."
+            }
+          ],
+          "factIds": ["f35", "f36", "f34", "f38", "f20"]
+        },
+        {
+          "heading": "Felsenkeller unter der Altstadt, Grundwasser an der Hersbrucker Straße: wo Graben in Lauf schwierig wird",
+          "blocks": [
+            {
+              "p": "Unter dem Marktplatz liegen Felsenkeller aus dem 17. Jahrhundert, meist zehn Meter unter den Hinterhöfen. Die Innenhöfe hinter den Sandstein- und Fachwerkfassaden stammen aus dem späten 17. und 18. Jahrhundert."
+            },
+            {
+              "p": "An der Hersbrucker Straße ließ sich beim Bau des städtischen Entlastungskanals das Grundwasser trotz zusätzlicher Pumpen nicht ausreichend absenken; das Bauverfahren musste umgestellt werden (Bericht vom September 2024)."
+            },
+            {
+              "p": "Für private Leitungen heißt das: Wo Graben aufwendig ist, prüfen wir zuerst, ob eine Reparatur von innen oder ein Schlauchliner genügt. Der Liner braucht ein noch tragfähiges Altrohr; ist es eingebrochen, bleibt nur die Neuverlegung."
+            },
+            {
+              "p": "In der Altstadt sprechen wir außerdem früh über Denkmalfragen. Denkmalpflege und Denkmalschutz gehören in Lauf zu den Themen der Stadtplanung im Bauamt. Fragen Sie dort nach, bevor im Hof eines Baudenkmals gegraben wird."
+            }
+          ],
+          "factIds": ["f64", "f65", "f67", "f73"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die Kamera hat an meinem Haus in Heuchling einen Riss gefunden – wie viel Zeit gibt mir die Stadt für die Sanierung?",
+          "a": "Konnte die Dichtheit bei der Befahrung nicht nachgewiesen werden, räumt die Stadt Lauf sechs Monate für die Sanierung ein. Sie müssen aber schriftlich belegen, dass ein Sanierungsauftrag erteilt ist. Rufen Sie uns deshalb gleich nach dem Befund an; mit Video und Bericht erstellen wir Ihnen ein Angebot.",
+          "factIds": ["f8"]
+        },
+        {
+          "q": "Braucht ein neuer Anschluss an den städtischen Kanal in Lauf eine Abnahme?",
+          "a": "Ja. Laut Kontrollblatt der Stadt ist die Kanalabnahme mindestens zwei Tage vorher telefonisch beim Tiefbauamt anzumelden. Angebohrt werden darf der städtische Kanal nur mit einem Kernbohrgerät, bei Steinzeugrohren wird ein Abzweigstück eingebaut. Das planen wir beim Verlegen des Anschlusses ein.",
+          "factIds": ["f72"]
+        },
+        {
+          "q": "Muss für eine Rohrsanierung in Dehnberg die gepflasterte Einfahrt aufgerissen werden?",
+          "a": "Nicht unbedingt. Am Anfang steht die Kamerabefahrung, die auch die Stadt Lauf als Grundlage für ein Sanierungskonzept nennt. Zeigt sie ein stabiles Altrohr, kleiden wir es mit einem Schlauchliner aus, und das Pflaster bleibt liegen. Gegraben wird, wo das Rohr eingebrochen ist oder das Gefälle nicht stimmt.",
+          "factIds": ["f21"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Lauf an der Pegnitz",
+      "seoTitle": "WC-Verstopfung Lauf an der Pegnitz – Toilette & Keller-WC",
+      "metaDescription": "WC-Verstopfung in Lauf an der Pegnitz: Toilette läuft über oder gluckert? 24 h erreichbar. Warum Feuchttücher die Laufer Pumpwerke plagen.",
+      "intro": [
+        "Feuchtes Toilettenpapier und Kosmetiktücher machen in Lauf nicht nur Hausleitungen zu schaffen: Beim Umbau der städtischen Kläranlage kommt ein Grobrechen hinzu, der solchen Müll künftig vor den Pumpen aussiebt. In Ihrer eigenen Leitung gibt es diesen Schutz nicht.",
+        "Verstopft das WC, lösen wir den Pfropfen im Toilettenanschluss oder in der Fallleitung mechanisch, meist ohne die Toilette abzubauen."
+      ],
+      "localServiceInfo": [
+        "Wir helfen bei verstopften Toiletten in der Kernstadt und in Ortsteilen wie Neunhof, Simonshofen oder Vogelhof, auch bei Keller-WCs mit Hebeanlage. Gereinigt wird durch die Schüssel oder über eine Reinigungsöffnung der Leitung.",
+        "Sagen Sie uns am Telefon, ob nur das WC betroffen ist oder auch Dusche und Waschbecken gluckern, in welchem Stockwerk die Toilette liegt und ob etwas hineingefallen ist."
+      ],
+      "sections": [
+        {
+          "heading": "20 Pumpwerke in den Laufer Ortsteilen: warum Feuchttücher in den Abfall gehören",
+          "blocks": [
+            {
+              "p": "Das Abwasser aus den Laufer Ortsteilen läuft über 20 Pumpwerke zu den städtischen Kanälen, von Neunhof zum Beispiel fünf Kilometer weit bis Vogelhof (Stand Oktober 2023). Überwacht werden die Pumpwerke von der Kläranlage aus."
+            },
+            {
+              "p": "Der Leiter der Kläranlage bittet deshalb darum, keine Hygieneartikel wie feuchtes Toilettenpapier oder Kosmetiktücher in die Toilette zu werfen. „Unsere Pumpen haben damit echt zu kämpfen“, sagte er bei einer Führung durch die Pumpwerke im Oktober 2023."
+            },
+            {
+              "p": "Was die Pumpen stört, bleibt oft schon vorher hängen: im Siphon der Toilette, im ersten Bogen der Anschlussleitung oder an einer rauen Stelle der Grundleitung. Feuchttücher verbinden sich dort zu festen Zöpfen, die auch viel Spülwasser nicht mehr bewegt."
+            },
+            {
+              "ul": [
+                "**Feuchttücher und Kosmetiktücher:** in einen Eimer mit Deckel neben dem WC.",
+                "**Binden, Tampons, Wattestäbchen:** ebenfalls in den Abfall.",
+                "**Küchenpapier:** zerfällt langsamer als Toilettenpapier und gehört nicht ins WC."
+              ]
+            },
+            {
+              "p": "Ist es doch passiert, ziehen wir den Zopf mit der Spirale heraus und prüfen, ob die Leitung dahinter frei ist."
+            }
+          ],
+          "factIds": ["f48", "f49"]
+        },
+        {
+          "heading": "Keller-WC unter der Laufer Rückstauebene: Hebeanlage, Rückstau und Verstopfung",
+          "blocks": [
+            {
+              "p": "Als Rückstauebene gilt in Lauf die Höhe der Straßenoberkante an der Stelle, an der Ihre Leitung angeschlossen ist. Bis dorthin kann das Wasser im Kanal steigen, und alle tieferen Räume sind nach der Entwässerungssatzung gegen Rückstau zu sichern."
+            },
+            {
+              "p": "Ein WC im Keller liegt meist darunter. Fehlt zum Kanal ausreichendes Gefälle, kann die Stadt eine Hebeanlage verlangen; sie zählt dann zur privaten Entwässerungsanlage des Grundstücks."
+            },
+            {
+              "p": "Läuft ein solches Keller-WC nicht ab, gibt es zwei mögliche Ursachen. Sitzt der Pfropfen in der Toilette oder in der Leitung zur Hebeanlage, reinigen wir sie. Drückt dagegen Wasser aus dem Kanal zurück, hilft keine Reinigung; dann kommt es auf den Rückstauschutz an, und Sie sollten bis zum Ende des Regens kein Wasser im Keller benutzen. Am Telefon helfen wir Ihnen, beides zu unterscheiden."
+            }
+          ],
+          "factIds": ["f47", "f32", "f30"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir wohnen in Simmelberg und haben eine eigene Kleinkläranlage – was bedeutet das für unser WC?",
+          "a": "Nach der Laufer Entwässerungssatzung von 2015 nimmt der öffentliche Kanal in Simmelberg und am Bussardweg nur das Überwasser aus Kleinkläranlagen und Regenwasser auf. Das WC-Abwasser läuft also zuerst in Ihre eigene Anlage, und Feuchttücher stören dort ebenso. Verstopft der Zulauf zur Anlage, reinigen wir ihn.",
+          "factIds": ["f28"]
+        },
+        {
+          "q": "Was passiert in der Laufer Kläranlage mit Feuchttüchern, die trotzdem ankommen?",
+          "a": "Eine Rechenanlage siebt Müll wie Hygieneartikel aus dem Abwasser, der Abfall wird verbrannt; beim Umbau ab Mitte 2026 kommt ein Grobrechen vor den Pumpen dazu. Bis dahin müssen die Tücher aber durch Ihre Hausleitung, den Straßenkanal und oft durch ein Pumpwerk. Unterwegs bleiben sie leicht hängen.",
+          "factIds": ["f50", "f51"]
+        },
+        {
+          "q": "Ich wohne zur Miete in Lauf links und das WC ist verstopft – wen rufe ich an?",
+          "a": "Betrifft es nur Ihre Toilette, können Sie uns direkt anrufen; klären Sie vorher kurz mit dem Vermieter, wer den Auftrag gibt. Gluckert es auch bei Nachbarn oder steigt in einer unteren Wohnung Wasser hoch, liegt die Ursache meist in der gemeinsamen Fallleitung. Dann informieren Sie zuerst die Hausverwaltung."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Lauf an der Pegnitz",
+      "seoTitle": "Rohrwartung Lauf an der Pegnitz – Gastronomie & Gewerbe",
+      "metaDescription": "Rohrwartung in Lauf an der Pegnitz: Küchenleitung setzt sich immer wieder zu? 24 h erreichbar. Mit den Laufer Regeln zu Fett und Abscheider.",
+      "intro": [
+        "Rund um den Laufer Marktplatz kochen Restaurants und Gasthäuser, Laufer Brauereien schenken ihr Bier aus, und die städtische Kläranlage verarbeitet auch das Abwasser von Metzgereien. Fett und Spülwasser aus solchen Betrieben setzen sich in Leitungen schneller ab als in einem Wohnhaus.",
+        "Mit einer regelmäßigen Reinigung legen Sie den Termin selbst fest, statt mitten im Betrieb vor einem vollen Ablauf zu stehen."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Küchen-, Bodenablauf- und Grundleitungen für Gastronomie, Gewerbe und Hausverwaltungen in der Altstadt, in Lauf links, in Heuchling und in Neunhof. Fettabscheider leert ein Entsorgungsbetrieb, wir halten die Rohre davor und dahinter frei.",
+        "Nennen Sie uns die Art des Betriebs oder die Zahl der Wohnungen, die Leitungen, die zuletzt verstopft waren, und die Zeiten, in denen bei Ihnen gearbeitet werden kann."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider nach § 16 der Laufer Satzung: wo die regelmäßige Rohrreinigung ansetzt",
+          "blocks": [
+            {
+              "p": "Kann mit dem Abwasser Fett abgeschwemmt werden, schreibt die Entwässerungssatzung der Stadt Lauf einen Fettabscheider in der Grundstücksentwässerung vor. Er ist regelmäßig zu warten, und die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen."
+            },
+            {
+              "p": "Abwasser aus Gewerbebetrieben darf außerdem nicht wärmer als 35 Grad sein und kein aufschwimmendes Öl oder Fett enthalten. Das Leeren des Abscheiders übernimmt ein Entsorgungsbetrieb. Wir kümmern uns um die Leitungen:"
+            },
+            {
+              "ul": [
+                "**Zulauf von Spüle, Spülmaschine und Bodenablauf:** Hier sammelt sich Fett, bevor es den Abscheider erreicht.",
+                "**Leitung hinter dem Abscheider:** Was durchrutscht, setzt sich bis zum Kontrollschacht ab.",
+                "**Selten benutzte Bodenabläufe:** verschlammen und riechen, wenn kaum Wasser hindurchfließt."
+              ]
+            },
+            {
+              "p": "Wie oft gereinigt werden sollte, sehen wir nach den ersten Terminen am Zustand der Leitung und legen den Abstand mit Ihnen fest."
+            }
+          ],
+          "factIds": ["f44", "f43"]
+        },
+        {
+          "heading": "Gewerbe und Wohnanlagen in Lauf: Rohrwartung zwischen den Pflichtprüfungen",
+          "blocks": [
+            {
+              "p": "In der städtischen Kläranlage kommt neben dem Abwasser aus Gastronomie, Metzgereien und Brauereien auch das der Laufer Industrie an. Lauf ist seit Beginn des 20. Jahrhunderts ein Zentrum der technischen Keramik, dazu kommen Metall und Kunststoff verarbeitende Betriebe."
+            },
+            {
+              "p": "Für Leitungen, die gewerbliches oder industrielles Abwasser ableiten, verlangt die Stadt alle zehn Jahre eine erneute Prüfung, bei Wohnhäusern alle 30 Jahre. Eine Wartung ersetzt diese Prüfung nicht. Werden die Leitungen aber regelmäßig gespült und bei Bedarf mit der Kamera angesehen, kennen Sie ihren Zustand auch zwischen zwei Prüfungen."
+            },
+            {
+              "p": "Bei Hausverwaltungen geht es oft um gemeinsame Leitungen. Die Stadt zählt Gemeinschaftskanäle, etwa unter Garagenhöfen und Parkplätzen von Reihen- und Mehrfamilienhäusern, ausdrücklich zur Prüfpflicht. Für solche Anlagen planen wir Küchenstränge und Grundleitung in festen Abständen ein, und Sie kündigen den Mietern die Termine vorher an."
+            }
+          ],
+          "factIds": ["f52", "f69", "f68", "f23", "f25"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben eine Gaststätte am Laufer Marktplatz – ersetzt Ihre Rohrwartung die Wartung des Fettabscheiders?",
+          "a": "Nein. Die Laufer Satzung verlangt, dass der Abscheider selbst regelmäßig gewartet und geleert wird; das übernimmt ein Entsorgungsbetrieb. Wir halten die Leitungen davor und dahinter frei. Beides zusammen hilft, dass die Küche nicht wegen eines vollen Ablaufs stillsteht.",
+          "factIds": ["f44"]
+        },
+        {
+          "q": "Unser Betrieb in Lauf links spült viel heißes Wasser ab – schadet das der Leitung?",
+          "a": "Die Laufer Satzung lässt gewerbliches Abwasser nur bis 35 Grad in den Kanal. Heißes Spülwasser löst Fett außerdem nur kurz; weiter hinten im kühleren Rohr wird es wieder fest. Wir sehen uns an, wo sich in Ihrer Leitung Beläge bilden, und richten die Abstände der Reinigung danach aus.",
+          "factIds": ["f43"]
+        },
+        {
+          "q": "In unserer Wohnanlage in Heuchling meldet ein Mieter immer wieder einen verstopften Küchenablauf – lohnt sich eine Wartung?",
+          "a": "Wenn derselbe Strang mehrmals im Jahr Ärger macht, meist ja. Wir reinigen ihn einmal gründlich, sehen mit der Kamera nach Engstellen und schlagen danach einen Abstand vor. Steckt ein Schaden im Rohr dahinter, sagen wir Ihnen das, statt nur immer wieder zu spülen."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Lauf an der Pegnitz",
+      "seoTitle": "Rohrreinigung Notdienst Lauf an der Pegnitz – Rückstau",
+      "metaDescription": "Rohrreinigung Notdienst in Lauf an der Pegnitz: Wasser im Bodenablauf? 24 h erreichbar. Was nach Starkregen wie 2024 in Heuchling hilft.",
+      "intro": [
+        "Am 2. September 2024 fielen im Bereich Heuchling binnen einer Stunde mehr als 26 Liter Regen pro Quadratmeter, eine Menge, die es dort im Schnitt nur alle fünf Jahre gibt. Bei solchen Güssen kann Wasser aus dem Kanal in tief liegende Räume zurückdrücken.",
+        "Steht bei Ihnen Abwasser im Keller oder läuft die Toilette über, erreichen Sie uns rund um die Uhr am Telefon. Gemeinsam klären wir, ob eine Verstopfung im Haus oder ein voller Straßenkanal die Ursache ist."
+      ],
+      "localServiceInfo": [
+        "Unser Notdienst ist für die ganze Stadt mit allen Ortsteilen telefonisch erreichbar, von Lauf rechts und Heuchling bis Günthersbühl und Beerbach. Liegt die Verstopfung in Ihrer Leitung, machen unsere Monteure sie mit Spirale oder Hochdruck frei.",
+        "Nennen Sie am Telefon Adresse und Ortsteil, wo das Wasser austritt und seit wann, ob Strom oder bewohnte Räume betroffen sind und ob es draußen gerade stark regnet."
+      ],
+      "sections": [
+        {
+          "heading": "Starkregen in Lauf: wenn der Kanal voll ist und nicht verstopft",
+          "blocks": [
+            {
+              "p": "Die Stadt Lauf räumt offen ein, dass Rückstau im Stadtgebiet nicht ganz auszuschließen ist: Bei sehr viel Regen in kurzer Zeit gelangt mehr Wasser in die Kanalisation, als sie abtransportieren kann. So war es am 2. September 2024 in Heuchling."
+            },
+            {
+              "p": "Dass Keller dann volllaufen, liegt laut Stadt meist an fehlender oder nicht funktionierender Rückstausicherung. Das Bauamt rät Eigentümern zu Rückstauverschlüssen oder Hebeanlagen, und die Satzung verpflichtet jeden Anschlussnehmer, sich selbst gegen Rückstau zu schützen."
+            },
+            {
+              "ul": [
+                "**Kein Wasser mehr benutzen:** nicht spülen, nicht duschen, Wasch- und Spülmaschine ausschalten.",
+                "**Strom beachten:** Steht Wasser in der Nähe von Steckdosen, die Sicherung ausschalten.",
+                "**Fotos machen:** für die Versicherung, bevor aufgeräumt wird."
+              ]
+            },
+            {
+              "p": "Ist der Straßenkanal voll, hilft keine Reinigung im Haus; das sagen wir Ihnen am Telefon offen. Sitzt dagegen eine Verstopfung in Ihrer Grundleitung, machen wir sie frei, sobald das Wasser wieder abfließen kann."
+            }
+          ],
+          "factIds": ["f55", "f54", "f46", "f33"]
+        },
+        {
+          "heading": "Notfall am Hausanschluss: was die Laufer Satzung nach dem Einsatz verlangt",
+          "blocks": [
+            {
+              "p": "Werden an der privaten Entwässerungsanlage wegen Gefahr in Verzug sofort größere Arbeiten nötig, etwa eine Reparatur, verlangt die Laufer Satzung, den Beginn innerhalb von 24 Stunden schriftlich bei der Stadt anzuzeigen."
+            },
+            {
+              "p": "Störungen und Schäden am Grundstücksanschluss und an der Entwässerungsanlage sind der Stadt außerdem unverzüglich zu melden. Ansprechpartner ist das Sachgebiet Tiefbau im Bauamt."
+            },
+            {
+              "p": "Nach dem Einsatz bekommen Sie von uns eine Rechnung, auf der die Arbeiten einzeln stehen, und, falls wir mit der Kamera nachgesehen haben, die Aufnahmen. Damit fällt die Meldung an die Stadt und an die Versicherung leichter."
+            },
+            {
+              "p": "Liegt die Ursache im Straßenkanal, etwa wenn Wasser aus dem Schacht vor dem Haus sprudelt, ist ebenfalls die Stadt zuständig. Melden Sie es dort und schützen Sie bis dahin Ihren Keller."
+            }
+          ],
+          "factIds": ["f37", "f39", "f26"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bei Gewitter sprudelt in Heuchling Wasser aus den Gullys – liegt das an meiner Leitung?",
+          "a": "Meist nicht. An der Kreuzung Hersbrucker Straße/Heuchlinger Hauptstraße ist das Wasser früher bei starkem Regen immer wieder aus Schächten und Gullys gesprudelt. Seit 2024 leitet dort ein neuer Entlastungskanal Regenwasser in die Pegnitz. Sprudelt es bei Ihnen trotzdem, melden Sie es der Stadt und sichern Sie Ihren Keller gegen Rückstau.",
+          "factIds": ["f56"]
+        },
+        {
+          "q": "Zahlt die Stadt Lauf, wenn bei Starkregen Abwasser in unseren Keller drückt?",
+          "a": "Die Laufer Entwässerungssatzung nennt Schäden durch Rückstau ausdrücklich unter den Fällen, für die die Stadt nicht haftet. Ob Ihre Versicherung zahlt, hängt vom Vertrag ab; oft ist dafür ein Elementarschutz nötig. Machen Sie Fotos, bevor Sie aufräumen, und melden Sie den Schaden früh.",
+          "factIds": ["f45"]
+        },
+        {
+          "q": "Liegt mein Haus im Überschwemmungsgebiet des Röttenbachs?",
+          "a": "Das Landratsamt Nürnberger Land will das Überschwemmungsgebiet des Röttenbachs in Lauf, Neunkirchen am Sand und Schnaittach neu festsetzen; die Unterlagen lagen im Sommer 2025 im Laufer Rathaus aus. Dort und beim Landratsamt erfahren Sie, ob Ihr Grundstück betroffen ist. Liegt es darin, lohnt ein Blick auf den Rückstauschutz im Keller.",
+          "factIds": ["f57"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Entwässerungssatzung: zitiert ist die Fassung vom 03.08.2015 (§§ 1, 3, 9–12, 14–16, 18). Die Änderungssatzung 2018 ist ein Scan ohne Textebene und wurde nicht gelesen; die Stadt nennt inzwischen 30 statt 20 Jahre Prüfabstand. Ob sich weitere zitierte Paragrafen geändert haben (z. B. Anzeige 3 Tage / 24 Stunden, Unterlagen in doppelter Fertigung), bei der Stadt prüfen.",
+    "Simmelberg und Bussardweg: Kleinkläranlagen laut § 1 Abs. 4 EWS 2015. Ob diese Bereiche inzwischen an die Sammelkläranlage angeschlossen sind, ist nicht belegt (WC-Seite, FAQ).",
+    "Bullach: Die Stadt nennt die Kläranlage für alle Ortsteile außer Bullach zuständig (03/2025). Wohin das Abwasser aus Bullach fließt, ließ sich nicht klären.",
+    "Kanalinspektion: Das Laufer Formblatt unterschreiben Eigentümer und „Sachverständige/Prüfer“ (ausführende Firma); die Stadt kann den Nachweis der fachlichen Eignung verlangen (§ 9 Abs. 6 EWS). Der Inhaber sollte bestätigen, ob er das Prüfprotokoll unterschreibt und Lagepläne liefert; die Seite verspricht beides nicht.",
+    "Eine Bereitschafts- oder Störungsnummer der Stadt für den öffentlichen Kanal außerhalb der Rathauszeiten war online nicht zu finden. Die Notdienst-Seite nennt nur das Sachgebiet Tiefbau im Bauamt.",
+    "Wasserschutzgebiete: Lage und Zonen der Schutzgebiete Rudolfshof und Spitalwald (StWL) sowie der weiteren Schutzzone B Erlenstegen im Laufer Stadtgebiet sind nicht kartiert belegt; der Text sagt nur, was Stadt und StWL schreiben.",
+    "Wasserhärte: StWL-Webseite nennt 12,8 °dH mit Stand Januar 2025, das Analyseblatt 2026 (Stadtseite) ebenfalls 12,8 °dH. Jährlich prüfen.",
+    "Abflussreinigung, Abschnitt Heuchling: Dass dort viele Häuser aus der Nachkriegszeit stehen, ist aus dem Bevölkerungswachstum nach 1945 abgeleitet; Metallrohre sind nur als Möglichkeit genannt („wo … noch liegen“).",
+    "Die Stadt nennt auf ihrer Abwasser-Seite einen Richtwert für die Prüfkosten und ein Zwangsgeld von 250 Euro; beides wurde bewusst nicht übernommen (keine Preise)."
+  ]
+}

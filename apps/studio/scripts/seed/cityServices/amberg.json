@@ -1,0 +1,906 @@
+{
+  "citySlug": "amberg",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Die Amberger Entwässerungssatzung unterscheidet Misch-, Schmutz- und Regenwasserkanäle; in Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser, in Mischwasserkanäle beides eingeleitet werden.",
+      "quote": "Kanäle sind Mischwasserkanäle, Schmutzwasserkanäle oder Regenwasserkanäle […] In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden. In Mischwasserkanäle darf sowohl Schmutz- als auch Niederschlagswasser eingeleitet werden.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 3 Nr. 2 und § 14 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten; fehlt er, endet die Anlage an der Grenze zum öffentlichen Straßengrund.",
+      "quote": "Ist entgegen § 9 Abs. 3 Satz 1 der EWS kein Kontrollschacht vorhanden, endet die Grundstücksentwässerungsanlage an der Grenze privater Grundstücke zum öffentlichen Straßengrund. […] Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 3 Nr. 8 und § 9 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Grundstücksanschlüsse gehören in Amberg nicht zur öffentlichen Entwässerungseinrichtung; der Eigentümer stellt sie her und unterhält sie, die Stadt bestimmt Zahl, Art, Nennweite und Führung.",
+      "quote": "Zur Entwässerungseinrichtung gehören nicht die Grundstücksanschlüsse. […] Der Grundstücksanschluss wird vom Grundstückseigentümer hergestellt, verbessert, erneuert, geändert und unterhalten […] Die Stadt Amberg bestimmt Zahl, Art, Nennweite und Führung der Grundstücksanschlüsse.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 1 Abs. 3 und § 8 Abs. 1 und 2",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Eine Hebeanlage zählt in Amberg zur privaten Grundstücksentwässerungsanlage; fehlt ausreichendes Gefälle zum Kanal, kann die Stadt Einbau und Betrieb einer Hebeanlage verlangen.",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks […] Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt Amberg vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 3 Nr. 8 und § 9 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Arbeiten an der Grundstücksentwässerungsanlage dürfen in Amberg nur fachlich geeignete Unternehmer ausführen; die Stadt kann den Nachweis der Eignung verlangen.",
+      "quote": "Die Grundstücksentwässerungsanlage sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden. Die Stadt Amberg kann den Nachweis der fachlichen Eignung verlangen.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 9 Abs. 6",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Die Satzung beschreibt den fachlich geeigneten Unternehmer: qualifizierte technische Leitung, sachkundiges Personal, nötige Geräte, Kenntnis der Normen und interne Qualitätssicherung.",
+      "quote": "Fachlich geeigneter Unternehmer ist ein Unternehmer, der geeignet ist, Arbeiten an Grundstücksentwässerungsanlagen fachkundig auszuführen. […] die ausreichende berufliche Qualifikation und Fachkunde der verantwortlichen technischen Leitung, […] die Sachkunde des eingesetzten Personals und dessen nachweisliche Qualifikation für die jeweiligen Arbeiten an Grundstücksentwässerungsanlagen, […] die Verfügbarkeit der benötigten Werkzeuge, Maschinen und Geräte, […] die Verfügbarkeit und Kenntnis der entsprechenden Normen und Vorschriften, […] eine interne Qualitätssicherung (Weiterbildung, Kontrollen und Dokumentation).",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 3 Nr. 14",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Vor Herstellung oder Änderung der Grundstücksentwässerung verlangt Amberg Pläne in doppelter Fertigung (Lageplan, Grundrisse, Längsschnitte mit u. a. höchster Grundwasseroberfläche); begonnen werden darf erst nach Zustimmung, die nach drei Monaten ohne schriftliche Verweigerung als erteilt gilt.",
+      "quote": "Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird, sind der Stadt Amberg folgende Unterlagen in doppelter Fertigung einzureichen: a) Lageplan des zu entwässernden Grundstücks im Maßstab 1:1.000 […] Grundriss- und Flächenpläne im Maßstab 1:100, aus denen der Verlauf der Leitungen […] Längsschnitte aller Leitungen […] Querschnitte und Gefälle der Kanäle, Schächte, höchste Grundwasseroberfläche zu ersehen sind […] Die Zustimmung gilt als erteilt, wenn die Stadt Amberg nicht innerhalb von drei Monaten nach Zugang der vollständigen Planunterlagen ihre Zustimmung schriftlich verweigert. […] Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage darf erst begonnen werden, wenn die Zustimmung nach Abs. 2 erteilt worden ist oder als erteilt gilt.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 10 Abs. 1 bis 3",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Beginn von Herstellung, Änderung oder größeren Unterhaltungsarbeiten ist der Stadt Amberg spätestens drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers.",
+      "quote": "Der Grundstückseigentümer hat der Stadt Amberg den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 11 Abs. 1 Satz 1",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Muss wegen Gefahr im Verzug sofort gearbeitet werden, ist der Beginn der Stadt Amberg binnen 24 Stunden schriftlich anzuzeigen.",
+      "quote": "Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 11 Abs. 1 Satz 2",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Neue oder geänderte Anlagen prüft vor dem Verdecken und vor der Inbetriebnahme ein nicht an der Bauausführung beteiligter fachlich geeigneter Unternehmer; die Bestätigungen gehen unaufgefordert an die Stadt, verdeckte ungeprüfte Leitungen sind auf Anordnung freizulegen.",
+      "quote": "Der Grundstückseigentümer hat die Grundstücksentwässerungsanlage vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen und das Ergebnis durch diesen bestätigen zu lassen. […] Werden die Leitungen vor Durchführung der Prüfung auf satzungsgemäße Errichtung der Grundstücksentwässerungsanlage verdeckt, sind sie auf Anordnung der Stadt Amberg freizulegen. […] hat der Grundstückseigentümer der Stadt Amberg die Bestätigungen nach Abs. 3 vor Verdeckung der Leitungen und vor Inbetriebnahme der Grundstücksentwässerungsanlage unaufgefordert vorzulegen.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 11 Abs. 3 und 4",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "In Wasserschutzgebieten gelten zusätzlich die Festlegungen der Schutzgebietsverordnung; bei erheblichen Mängeln ist eine Nachprüfung binnen zwei Monaten nach der Bestätigung nötig, die Frist ist auf Antrag verlängerbar.",
+      "quote": "für Anlagen in Wasserschutzgebieten bleiben die Festlegungen in der jeweiligen Schutzgebietsverordnung unberührt. […] Bei erheblichen Mängeln ist innerhalb von zwei Monaten nach Ausstellung der Bestätigung eine Nachprüfung durchzuführen; Satz 2 gilt entsprechend. Die Frist für die Nachprüfung kann auf Antrag verlängert werden.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Die Satzung trat am 01.01.2014 in Kraft; bestehende Anlagen ohne Prüfung in den 15 Jahren davor waren spätestens fünf Jahre danach zu prüfen.",
+      "quote": "Diese Satzung tritt am 01.01.2014 in Kraft. […] bestehen und bei denen nicht nachgewiesen wird, dass sie in den letzten 15 Jahren vor Inkrafttreten der Satzung nach den zur Zeit der Prüfung geltenden Rechtsvorschriften geprüft wurden, sind spätestens fünf Jahre nach Inkrafttreten der Satzung zu prüfen.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 23",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und Grundstücksentwässerungsanlagen sind der Stadt Amberg unverzüglich anzuzeigen.",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich der Stadt Amberg anzuzeigen.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 12 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Küchenabfälle und flüssige Stoffe, die erhärten, dürfen in Amberg nicht in die Entwässerungseinrichtung gelangen.",
+      "quote": "Dieses Verbot gilt insbesondere für […] Küchenabfälle, Schlachtabfälle, Treber, Hefe, flüssige Stoffe, die erhärten",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Feste Stoffe, auch zerkleinert, etwa Schutt, Asche, Sand, Kies, Faserstoffe, Zement und Pappe, dürfen in Amberg nicht in den Kanal.",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement, Kunstharze, Teer, Pappe",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Verboten sind Räumgut aus Fettabscheidern sowie Abwasser aus Gewerbebetrieben, das wärmer als 35 °C ist oder aufschwimmende Öle und Fette enthält.",
+      "quote": "Räumgut aus Leichtstoff- und Fettabscheidern […] Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als +35 °C ist, […] das aufschwimmende Öle und Fette enthält,",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 15 Abs. 2 Nr. 8 und 11",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Können Fette oder Öle abgeschwemmt werden, ist in Amberg ein Fettabscheider vorgeschrieben; er ist regelmäßig zu warten, die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten (z. B. Benzin, Öle oder Fette) mitabgeschwemmt werden können, ist das Abwasser über in die Grundstücksentwässerungsanlage eingebaute Leichtflüssigkeits- bzw. Fettabscheider abzuleiten. Die Abscheider sind nach den allgemein anerkannten Regeln der Technik zu errichten, zu betreiben und regelmäßig zu warten. Die Stadt Amberg kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 16",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Die Stadt Amberg haftet nicht für Schäden aus unvermeidbaren Betriebsstörungen, insbesondere nicht für Rückstauschäden.",
+      "quote": "Die Stadt Amberg haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen, die sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung der Entwässerungseinrichtung nicht vermeiden lassen. Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 18 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Grund- und Quellwasser darf in Amberg nicht in die Entwässerungseinrichtung eingeleitet werden.",
+      "quote": "Dieses Verbot gilt insbesondere für […] Grund- und Quellwasser,",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 15 Abs. 2 Nr. 6",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Beide Amberger Wasservorkommen liegen im Härtebereich weich; Enthärter und Klarspüler sind in Geschirrspülern und Waschmaschinen laut Stadtwerken in der Regel verzichtbar.",
+      "quote": "Beide haben den gleichen Härtebereich: weich. […] In der Regel kann in diesem Härtebereich bei Geschirrspülern und Waschmaschinen auf einen Wasserenthärter bzw. Klarspüler verzichtet werden.",
+      "url": "https://www.stadtwerke-amberg.de/wasser-wasser-der-stadtwerke-amberg",
+      "source": "Stadtwerke Amberg: Wasser der Stadtwerke Amberg, Härtebereiche (abgerufen 2026-12-07)",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Die Stadt Amberg bittet, Speiseabfälle in die Bio- oder Restmülltonne zu geben, nicht in die Toilette.",
+      "quote": "Werfen Sie Speiseabfälle in die Bio- oder Restmülltonne, nicht auf den Kompost oder in die Toilette.",
+      "url": "https://amberg.de/fileadmin/Lebensmittelueberwachung/Rattenbekaempfung_Flyer.pdf",
+      "source": "Stadt Amberg, Amt für Ordnung und Umwelt: Flyer Rattenbekämpfung im Stadtgebiet (Juli 2024)",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Die Stadt Amberg spült ihr Kanalnetz regelmäßig und legt bei Bedarf Giftköder aus; Ratten nisten auch auf Privatgrundstücken, etwa in Entwässerungsanlagen.",
+      "quote": "Auch das Kanalnetz wird regelmäßig gespült und bei Bedarf werden zugelassene Giftköder ausgelegt. […] nisten sie sich auch auf privaten Grundstücken ein, z.B. in Entwässerungsanlagen",
+      "url": "https://amberg.de/fileadmin/Lebensmittelueberwachung/Rattenbekaempfung_Flyer.pdf",
+      "source": "Stadt Amberg, Amt für Ordnung und Umwelt: Flyer Rattenbekämpfung im Stadtgebiet (Juli 2024)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Das gesamte Altstadtgebiet Amberg ist als Bodendenkmal eingetragen; Austausch oder Neuverlegung von Leitungen im Boden gilt als Eingriff, Anträge gibt es bei der Unteren Denkmalschutzbehörde, archäologische Maßnahmen sind früh einzuplanen.",
+      "quote": "Bitte beachten Sie, dass das gesamte Altstadtgebiet Amberg als Bodendenkmal in der Denkmalliste des Freistaats Bayern verzeichnet ist. […] Austausch oder Neuverlegung von Ver- oder Entsorgungsleitungen im Boden […] Anträge erhalten Sie bei der Unteren Denkmalschutzbehörde. […] Bitte beachten Sie, dass archäologische Maßnahmen Teil der Gesamtmaßnahme sind und rechtzeitig in Maßnahmenkonzept, Bauzeitenplan und Kostenberechnung zu berücksichtigen sind, um zeitliche Verzögerungen zu vermeiden.",
+      "url": "https://www.amberg.de/fileadmin/Baureferat/Bauherrenhilfe_Bodendenkmal.pdf",
+      "source": "Stadt Amberg, Sachgebiet Denkmalpflege und Förderwesen: Bauherrenhilfe Bodendenkmal (März 2023)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Beim extremen Niederschlag vom 02.09.2011 verursachte Hangwasser vom Mariahilfberg zahlreiche Überschwemmungsschäden; Ammersricht war eines von drei Schadenszentren. Zwei Rückhaltebecken, gebaut Oktober 2020 bis Dezember 2021, sollen ein hundertjährliches Regenereignis puffern.",
+      "quote": "vom 02.09.2011 führte das wild abfließende Hangwasser aus dem Mariahilfberg zu zahlreichen Überschwemmungsschäden. […] Eins der drei herauskristallisierten Schadenszentren war „Ammersricht“ aus dem Einzugsgebiet „Bergholzgraben“. […] Diese zwei Becken gewährleisten, dass ein 100-jähriges Regenereignis sicher gepuffert wird. […] HWS Ammersricht: Oktober 2020 bis Dezember 2021",
+      "url": "https://amberg.de/rathaus/projekte/hochwasserschutz",
+      "source": "Stadt Amberg: Hochwasserschutz Ammersricht / Einzugsgebiet Bergholzgraben (abgerufen 2026-12-07)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Die Vils kann binnen weniger Stunden über die Ufer treten; 1909 gab es das Jahrhunderthochwasser (Marktplatz nur mit Booten zu überqueren), 1970 ein 50-jährliches und 2013 ein etwa 10-jährliches Hochwasser.",
+      "quote": "Innerhalb weniger Stunden kann die Vils über die Ufer treten […] Ein großes Hochwasser-Ereignis – das Jahrhunderthochwasser in Amberg – trat im Jahr 1909 auf. […] Marktplatz in Amberg war nur mit Booten zu überqueren […] Im Jahre 1970 wurde die Stadt Amberg durch ein 50-jährliches Hochwasser und in der jüngeren Vergangenheit, in 2013, durch ein etwa 10-jährliches Hochwasser",
+      "url": "https://www.wwa-wen.bayern.de/projekte/hws_amberg/doc/am_flyerweb.pdf",
+      "source": "Wasserwirtschaftsamt Weiden: Hochwasserschutz Amberg – Ergebnisse der Vorplanung (Faltblatt, undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Oberhalb des Lederersteges mündet ein Regenwasserkanal mit 120 cm Durchmesser in die Vils; bei Hochwasser kann das Wasser nicht mehr ungehindert ablaufen.",
+      "quote": "Der Grund dafür ist, dass oberhalb des Lederersteges von der rechten Seite ein großer Regenwasserkanal (Rohrdurchmesser 120 cm) in die Vils mündet. Im Hochwasserfall kann das ankommende Wasser nicht mehr ungehindert in die Vils ablaufen.",
+      "url": "https://www.wwa-wen.bayern.de/projekte/hws_amberg/doc/am_flyerweb.pdf",
+      "source": "Wasserwirtschaftsamt Weiden: Hochwasserschutz Amberg – Ergebnisse der Vorplanung (Faltblatt, undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "In Amberg sind die Überschwemmungsgebiete an Vils und Krumbach festgesetzt, an Fiederbach und Ammerbach vorläufig gesichert.",
+      "quote": "Dabei handelt es sich bei den Überschwemmungsgebieten an der Vils und am Krumbach um festgesetzte Überschwemmungsgebiete, während das Überschwemmungsgebiet am Fiederbach und am Ammerbach derzeit den Status eines vorläufigen gesicherten Überschwemmungsgebietes hat.",
+      "url": "https://amberg.de/rathaus/aemter-referate/umweltamt/ueberschwemmungsgebiete",
+      "source": "Stadt Amberg, Umweltamt: Überschwemmungsgebiete (abgerufen 2026-12-07)",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Die ältesten Wohnhäuser der Luitpoldhöhe stammen nach Angaben von Bewohnern von 1910; die Mehrfamilienhäuser der Neuen Siedlung an Hans-Böckler- und Dr.-Robert-Strell-Straße erscheinen erstmals auf der Karte von 1967.",
+      "quote": "noch bestehenden Wohngebäude der Luitpoldhöhe datieren nach Angaben der Bewohner aus dem Jahr 1910. […] Erst auf der Karte von 1967 zeigt sich dann die Mehrfamilienhäuser/Geschosswohnungsbauten an der Hans-Böckler-Str. und Dr.-RobertStrell-Straße, die sog. Neue Siedlung",
+      "url": "https://amberg.de/fileadmin/Luitpoldhoehe/Anlage_1_Integriertes_Handlungskonzept_Stand_April_2022.pdf",
+      "source": "Stadt Amberg: Integriertes Handlungskonzept Luitpoldhöhe (April 2022)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "In der Luitpoldhöhe wurden Anschlüsse teils privat verlegt; manche Leitungsabschnitte sind marode oder für den heutigen Bedarf zu klein.",
+      "quote": "Die dortigen Anschlüsse als Zugang zum öffentlichen Kanalnetz wurden privatwirtschaftlich / auf eigene Kosten verlegt […] In der Folge sind manche Leitungsabschnitte marode und/oder für den aktuellen Bedarf zu klein dimensioniert.",
+      "url": "https://amberg.de/fileadmin/Luitpoldhoehe/Anlage_1_Integriertes_Handlungskonzept_Stand_April_2022.pdf",
+      "source": "Stadt Amberg: Integriertes Handlungskonzept Luitpoldhöhe (April 2022)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Das ISEK der Stadt Amberg nennt das Gewerbegebiet West an der Nürnberger Straße, das Industriegebiet Nord und das Gewerbegebiet an der Bayreuther Straße in Ammersricht.",
+      "quote": "Neuordnung des Gewerbegebietes West an der Nürnberger Straße […] Optimierung ÖPNV Industriegebiet Nord […] Gewerbegebiet Bayreuther Str. […] Neuordnung westlich der Bayreuther Straße (B 299) in Ammersricht",
+      "url": "https://www.amberg.de/fileadmin/ISEK/ISEK_zusammenfassung_8.pdf",
+      "source": "Stadt Amberg: Integriertes Städtebauliches Entwicklungskonzept (ISEK), Maßnahmen (2020)",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Das ISEK sieht vor, Einzelhandel und Gastronomie in der Amberger Altstadt zu stärken.",
+      "quote": "Stärkung des Einzelhandels und der Gastronomie zur Steigerung der […] Belebtheit und Behebung von Leerständen in der Altstadt",
+      "url": "https://www.amberg.de/fileadmin/ISEK/ISEK_zusammenfassung_8.pdf",
+      "source": "Stadt Amberg: Integriertes Städtebauliches Entwicklungskonzept (ISEK), Maßnahmen (2020)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Eigentümer lassen Grundstücksanschlüsse und Grundstücksentwässerungsanlagen alle 20 Jahre ab Inbetriebnahme durch einen fachlich geeigneten Unternehmer prüfen und legen die Bestätigung binnen vier Wochen unaufgefordert der Stadt vor.",
+      "quote": "in Abständen von jeweils 20 Jahren ab Inbetriebnahme auf eigene Kosten durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen und das Ergebnis durch diesen bestätigen zu lassen […] Der Grundstückseigentümer hat dann der Stadt Amberg diese Bestätigung innerhalb von vier Wochen nach Abschluss der Prüfung unaufgefordert vorzulegen.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Gegen Rückstau aus der Entwässerungseinrichtung schützt sich in Amberg jeder Anschlussnehmer selbst.",
+      "quote": "Gegen den Rückstau des Abwassers aus der Entwässerungseinrichtung hat sich jeder Anschlussnehmer selbst zu schützen.",
+      "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf",
+      "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 9 Abs. 5",
+      "reused": false
+    },
+    {
+      "id": "a4",
+      "claim": "In der Paulanergasse wurde der Kanal im Inliner-Verfahren ohne Aufgraben über die Schächte saniert.",
+      "quote": "So sieht es aus, wenn ein Kanal im \"Inliner\"-Verfahren saniert wird: In der Paulanergasse und ihren Seitengassen in Ambergs Altstadt geschieht das gerade. Hier muss nichts aufgegraben werden, die Experten arbeiten unterirdisch über die Kanalschächte.",
+      "url": "https://www.onetz.de/oberpfalz/amberg/ambergs-altstadt-kanalsanierung-ohne-baugrube-umleitung-id5307926.html",
+      "source": "Onetz, 26.02.2026",
+      "reused": true
+    },
+    {
+      "id": "a5",
+      "claim": "Das Amberger Kanalnetz war 2020 rund 347 Kilometer lang.",
+      "quote": "die über ein 347 Kilometer langes Kanalnetz und die Kläranlage in Theuern erfolgt",
+      "url": "https://www.onetz.de/oberpfalz/amberg/pro-person-monat-114-euro-mehr-abwasser-amberg-teurer-id3116364.html",
+      "source": "Onetz, 18.10.2020 (Bericht aus dem Hauptverwaltungs- und Finanzausschuss)",
+      "reused": true
+    },
+    {
+      "id": "a7",
+      "claim": "Trinkwasser weich: Urspringer Quellwasser 3 °dH, Engelsdorfer Grundwasser 7 °dH.",
+      "quote": "Urspringer Quellwasser liegt bei 0,49 mmol/l bzw. 3 °dH und Engelsdorfer Grundwasser bei 1,23 mmol/l bzw. 7 °dH.",
+      "url": "https://www.stadtwerke-amberg.de/wasser-wasser-der-stadtwerke-amberg",
+      "source": "Stadtwerke Amberg: Wasserqualität",
+      "reused": true
+    },
+    {
+      "id": "a8",
+      "claim": "Das Wasserwerk Urspring versorgt das Altstadtgebiet, das Wasserwerk Engelsdorf das übrige Stadtgebiet.",
+      "quote": "für das Wasserwerk Urspring (Altstadtgebiet) und das Wasserwerk Engelsdorf (übriges Stadtgebiet)",
+      "url": "https://www.stadtwerke-amberg.de/wasser-wasser-der-stadtwerke-amberg",
+      "source": "Stadtwerke Amberg: Wasserqualität",
+      "reused": true
+    },
+    {
+      "id": "a15",
+      "claim": "Telefonvermittlung der Stadt Amberg: 09621 10-0; das Tiefbauamt sitzt in der Steinhofgasse 2.",
+      "quote": "Telefon-Vermittlung: 09621/10-0",
+      "url": "https://amberg.de/rathaus/aemter-referate/ansprechpartner",
+      "source": "Stadt Amberg: Ansprechpartner",
+      "reused": true
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Amberg",
+      "seoTitle": "Abflussreinigung Amberg – Fett und Haare statt Kalk",
+      "metaDescription": "Abflussreinigung in Amberg: Spüle oder Dusche läuft nicht ab? 24 h erreichbar. Weiches Wasser aus Urspring und Engelsdorf: woran es dann liegt.",
+      "intro": [
+        "Weiches Leitungswasser schont in Amberg Spül- und Waschmaschinen: Die Stadtwerke halten Enthärter und Klarspüler dort in der Regel für verzichtbar. Ihr Abfluss in Küche oder Bad setzt sich deshalb selten mit Kalk zu, sondern mit Fett, Kaffeesatz, Haaren und Pflegeresten.",
+        "Genau diese Pfropfen lösen wir mechanisch, vom Siphon bis zur Anschlussleitung. Sie erfahren dabei, woran es lag und welche Kleinigkeit im Alltag eine Wiederholung verhindert."
+      ],
+      "localServiceInfo": [
+        "Unsere Monteure reinigen Spülen, Waschbecken, Duschen und Badewannen in der Altstadt ebenso wie auf der Luitpoldhöhe, in Gailoh oder in Bernricht. Gearbeitet wird mit Saugglocke, Hand- oder Maschinenspirale; sitzt der Pfropfen tiefer, spülen wir die Leitung.",
+        "Sagen Sie uns am Telefon, welcher Ablauf betroffen ist, ob die Spülmaschine am selben Anschluss hängt und ob Sie schon ein Reinigungsmittel hineingegossen haben."
+      ],
+      "sections": [
+        {
+          "heading": "Weiches Wasser aus Urspring und Engelsdorf: woran Amberger Abflüsse trotzdem verstopfen",
+          "blocks": [
+            {
+              "p": "Amberg wird aus zwei Wasserwerken versorgt: Urspring liefert für das Altstadtgebiet, Engelsdorf für das übrige Stadtgebiet. Beide Wasser ordnen die Stadtwerke dem Härtebereich weich zu."
+            },
+            {
+              "p": "Für Ihre Abflüsse ist das eine gute Nachricht, denn Kalkkrusten wachsen in Siphon und Anschlussleitung nur langsam. Was den Durchgang trotzdem verengt, bringt der Alltag mit: erkaltetes Bratfett, Kaffeesatz und Speisereste in der Küche, verfilzte Haare mit Duschgel- und Shampooresten im Bad."
+            },
+            {
+              "p": "Diese Anzeichen kündigen eine Verstopfung oft Tage vorher an:"
+            },
+            {
+              "ul": [
+                "**Gluckern** im Spülbecken, während die Spülmaschine abpumpt",
+                "**Geruch** aus dem Überlauf des Waschbeckens, obwohl der Siphon sauber wirkt",
+                "**Ein grauer Rand** in der Duschtasse, weil das Wasser lange stehen bleibt"
+              ]
+            },
+            {
+              "p": "Betrifft es nur ein Becken, sitzt der Pfropfen meist im Siphon oder kurz dahinter. Melden sich Spüle und Waschbecken zugleich, liegt er in der gemeinsamen Leitung, und wir arbeiten uns von der nächsten Reinigungsöffnung aus vor."
+            }
+          ],
+          "factIds": ["f20", "a8"]
+        },
+        {
+          "heading": "Bratfett und Essensreste: was die Stadt Amberg im Ausguss nicht haben will",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Amberg führt eine lange Liste von Stoffen, die nicht in den Kanal dürfen. Für die Küche zählen vor allem zwei Einträge: Küchenabfälle und flüssige Stoffe, die erhärten."
+            },
+            {
+              "p": "Gemeint ist genau das, was nach dem Kochen gern im Ausguss verschwindet: Bratfett, Frittieröl, Soßen- und Essensreste. Warm wirkt Fett harmlos. In der kühleren Leitung wird es fest, legt sich an die Rohrwand und hält jeden Krümel, der nachkommt."
+            },
+            {
+              "ul": [
+                "**Essensreste** vom Teller in den Biomüll kratzen, bevor er in die Spüle kommt",
+                "**Siebe** in Spüle und Dusche einsetzen und nach Gebrauch leeren",
+                "**Kaffeesatz** nicht wegspülen, er setzt sich im Siphon ab wie feiner Schlamm"
+              ]
+            },
+            {
+              "p": "Ist der Abfluss schon zu, schieben Hausmittel das Fett oft nur ein Stück weiter. Dann lösen wir den Belag mit der Spirale oder spülen die Leitung frei, je nachdem, wie tief er sitzt."
+            }
+          ],
+          "factIds": ["f14"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir wohnen in einem Mehrfamilienhaus der Neuen Siedlung auf der Luitpoldhöhe. Warum gluckert unsere Spüle, wenn oben jemand abwäscht?",
+          "a": "Die Mehrfamilienhäuser an der Hans-Böckler- und der Dr.-Robert-Strell-Straße tauchen erstmals auf der Stadtkarte von 1967 auf. In Häusern dieser Art hängen die Küchen meist übereinander an einem gemeinsamen Strang. Gluckert es bei Ihnen, wenn oben Wasser abläuft, ist dieser Strang wahrscheinlich verengt. Geben Sie Ihrer Hausverwaltung Bescheid, wir reinigen ihn von der Reinigungsöffnung aus.",
+          "factIds": ["f28"]
+        },
+        {
+          "q": "Lohnt sich in Amberg ein Entkalker für den Abfluss?",
+          "a": "Meist nicht. Das Wasser aus Urspring hat etwa 3 °dH, das aus Engelsdorf etwa 7 °dH, beides gilt als weich. Kalk lagert sich im Siphon daher nur langsam ab. Läuft der Abfluss träge, stecken in der Regel Fett oder Haare dahinter. Schrauben Sie den Siphon ab oder lassen Sie die Leitung mechanisch reinigen.",
+          "factIds": ["a7"]
+        },
+        {
+          "q": "Die Stadtwerke sagen, ich brauche keinen Klarspüler. Kann meine Spülmaschine trotzdem den Abfluss verstopfen?",
+          "a": "Ja. Weiches Wasser schützt vor Kalk, nicht vor Essensresten. Spülmaschine und Spüle hängen oft am selben Anschluss, und alles, was die Maschine abpumpt, läuft dort durch. Sitzt der Anschluss voller Fett, drückt das Abwasser in die Spüle zurück. Wir reinigen den gemeinsamen Anschluss und sehen uns den Ablaufschlauch an.",
+          "factIds": ["f20"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Amberg",
+      "seoTitle": "Kanalreinigung Amberg – Grundleitung & Kontrollschacht",
+      "metaDescription": "Kanalreinigung in Amberg: Wasser steigt im Keller hoch? 24 h erreichbar. Wo laut Satzung Ihr Teil endet und warum der Kontrollschacht zählt.",
+      "intro": [
+        "Drückt in einem Amberger Keller Wasser aus dem Bodenablauf, sitzt die Ursache oft in der Grundleitung oder im Anschluss zum Straßenkanal. Dieses Stück gehört nach der Satzung der Stadt nicht zur öffentlichen Einrichtung, es ist Sache der Eigentümer.",
+        "Wir reinigen Grundleitung, Kontrollschacht und Anschlusskanal mit Hochdruck und, wo Wurzeln oder Verkrustungen sitzen, mit der Fräse. Danach fließt das Abwasser des ganzen Hauses wieder ab."
+      ],
+      "localServiceInfo": [
+        "Ob Einfamilienhaus in Karmensölden, Hofstelle in Speckmannshof oder Mehrfamilienhaus in der Altstadt: Wir öffnen den Kontrollschacht oder die Reinigungsöffnung im Keller und arbeiten uns von dort bis zum öffentlichen Kanal vor.",
+        "Hilfreich sind am Telefon diese Angaben: Gibt es einen Kontrollschacht und steht er voll Wasser, welche Abläufe im Keller sind betroffen, und wird in Ihrer Straße gerade gebaut? Falls vorhanden, legen Sie den Entwässerungsplan aus den Bauunterlagen bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Kontrollschacht, Anschlusskanal, Straßenkanal: wo in Amberg Ihre Leitung endet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Amberg zählt die Grundstücksanschlüsse nicht zur öffentlichen Einrichtung. Bau, Reparatur und Pflege liegen bei den Eigentümern. Wie viele Anschlüsse ein Grundstück bekommt, welchen Durchmesser sie haben und wo sie verlaufen, legt dagegen die Stadt fest."
+            },
+            {
+              "p": "Am Ende der privaten Anlage verlangt die Satzung einen Kontrollschacht. Er ist der Übergabepunkt und für uns der Hauptzugang: Von hier erreicht die Düse die Grundleitung zum Haus ebenso wie den Anschlusskanal Richtung Straße."
+            },
+            {
+              "p": "Gibt es keinen Kontrollschacht, endet die Grundstücksentwässerungsanlage an der Grenze zum öffentlichen Straßengrund. Gereinigt wird dann über eine Reinigungsöffnung im Keller oder über einen Hofablauf. Das ist meist möglich, aber aufwendiger."
+            },
+            {
+              "p": "Hinter dem Anschluss beginnt das städtische Netz, das 2020 rund 347 Kilometer lang war. Staut es sich dort, ist die Stadt zuständig. Ob die Ursache vor oder hinter Ihrer Grenze liegt, zeigt oft erst eine Kamerafahrt."
+            }
+          ],
+          "factIds": ["f3", "f2", "a5"]
+        },
+        {
+          "heading": "Mischwasser oder getrennte Kanäle: was in Amberg in welche Leitung darf",
+          "blocks": [
+            {
+              "p": "Die Amberger Satzung unterscheidet drei Arten von Kanälen. Mischwasserkanäle nehmen Regen- und Schmutzwasser gemeinsam auf. In einen Schmutzwasserkanal darf nur Schmutzwasser, in einen Regenwasserkanal nur Niederschlagswasser."
+            },
+            {
+              "p": "Für die Reinigung macht das einen Unterschied. Hängt Ihr Haus am Mischwasserkanal, treffen Splitt aus dem Hofablauf und Fett aus der Küche in derselben Grundleitung aufeinander und setzen sich gemeinsam ab."
+            },
+            {
+              "p": "Sind die Leitungen getrennt, verstopft oft nur eine von beiden. Spült die Toilette normal, aber der Hof steht nach einem Schauer unter Wasser, suchen wir zuerst in der Regenleitung."
+            },
+            {
+              "p": "Stellen Sie dabei einen Schaden am Anschluss fest, etwa ein eingebrochenes Rohr, verlangt die Satzung, dass Sie die Stadt unverzüglich informieren. Wir zeigen Ihnen die Stelle auf dem Bildschirm, damit Sie der Stadt genau beschreiben können, was los ist."
+            }
+          ],
+          "factIds": ["f1", "f13"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Muss die Stadt Amberg den Anschlusskanal unter der Straße reinigen?",
+          "a": "Den Anschluss nicht. Grundstücksanschlüsse gehören laut Amberger Satzung nicht zur öffentlichen Einrichtung, Bau und Unterhalt liegen beim Eigentümer. Die Stadt ist für den Straßenkanal selbst zuständig. Sitzt die Verstopfung dort, melden Sie das dem Tiefbauamt; liegt sie im Anschluss, reinigen wir ihn vom Kontrollschacht aus.",
+          "factIds": ["f3"]
+        },
+        {
+          "q": "Unser Hof in Speckmannshof hat keinen Kontrollschacht. Kommen Sie trotzdem an die Leitung?",
+          "a": "Ja. Wir gehen dann über eine Reinigungsöffnung im Keller, einen Bodenablauf oder ein abnehmbares Rohrstück hinein. Eigentlich verlangt die Satzung am Ende der privaten Leitung einen Kontrollschacht. Wird ohnehin am Rohr gearbeitet, lohnt es sich, ihn nachzurüsten, denn jede spätere Reinigung wird damit einfacher.",
+          "factIds": ["f2"]
+        },
+        {
+          "q": "Woher weiß ich, ob mein Haus in Gailoh an einem Mischwasserkanal hängt?",
+          "a": "Das steht im Entwässerungsplan Ihres Hauses, sonst gibt das Tiefbauamt der Stadt Auskunft. Die Satzung kennt Misch-, Schmutz- und Regenwasserkanäle. Für uns ist die Antwort wichtig: Gibt es zwei getrennte Leitungen, prüfen wir jede einzeln und finden schneller heraus, welche verstopft ist.",
+          "factIds": ["f1"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Amberg",
+      "seoTitle": "Hochdruckspülung Amberg – Sand, Fett & Schlamm lösen",
+      "metaDescription": "Hochdruckspülung in Amberg: Leitung setzt sich immer wieder zu? 24 h erreichbar. Auch wenn nach dem Umbau Sand und Zement im Rohr liegen.",
+      "intro": [
+        "Im Rahmen der Rattenbekämpfung spült die Stadt Amberg ihr Kanalnetz regelmäßig. Für die Leitungen auf Ihrem Grundstück gilt dasselbe Prinzip: Wo Fett, Sand und Schlamm liegen bleiben, wird es eng.",
+        "Mit der Hochdruckspülung holen wir solche Beläge von der ganzen Rohrwand, vom Fallrohr bis zum Kontrollschacht. Das Wasser löst, die Düse zieht den Schmutz zum Schacht, und am Ende läuft die Leitung wieder auf voller Breite."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Küchen- und Fallleitungen in Mehrfamilienhäusern, Grundleitungen unter Einfamilienhäusern in Eglsee oder Kleinraigering und Hofabläufe, die nach einem Umbau voll Sand stehen. Gearbeitet wird über Reinigungsöffnungen und Schächte, gegraben wird dafür nicht.",
+        "Sagen Sie uns, wie alt die Leitung ungefähr ist, ob zuletzt am Haus gebaut wurde und wo der Schacht liegt. Ist das Rohr sehr alt, sehen wir vor dem Spülen mit der Kamera nach."
+      ],
+      "sections": [
+        {
+          "heading": "Nach dem Umbau: Sand und Zementreste in Amberger Grundleitungen",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Amberg verbietet, feste Stoffe in den Kanal zu leiten, auch in zerkleinerter Form. Genannt werden unter anderem Schutt, Asche, Sand, Kies und Zement."
+            },
+            {
+              "p": "Auf Baustellen passiert es trotzdem schnell: Werkzeug wird am Hofablauf ausgewaschen, Zementschlämme läuft in den Bodenablauf, Fliesenkleber landet im Ausguss. Im Rohr setzt sich das Material ab und wird mit der Zeit hart."
+            },
+            {
+              "p": "Frischer Sand und Schlamm lassen sich gut ausspülen. Die Düse arbeitet sich gegen die Fließrichtung vor und schwemmt das Material zum Schacht, wo wir es herausholen. Ist Zement schon ausgehärtet, kommt zuerst die Fräse zum Einsatz, danach wird gespült."
+            },
+            {
+              "p": "Planen Sie nach einer Sanierung in der Altstadt oder einem Anbau in Lengenloh deshalb eine Spülung ein, bevor sich die Reste verfestigen. Eine anschließende Kamerafahrt zeigt, ob alles draußen ist."
+            }
+          ],
+          "factIds": ["f15"]
+        },
+        {
+          "heading": "Warum Amberg sein Kanalnetz spülen lässt und was das für Ihre Grundleitung heißt",
+          "blocks": [
+            {
+              "p": "Das städtische Merkblatt zur Rattenbekämpfung beschreibt beides: Das öffentliche Netz wird gespült, und bei Bedarf liegen dort Köder aus. Ratten nisten aber auch auf Privatgrundstücken, etwa in Entwässerungsanlagen."
+            },
+            {
+              "p": "Angelockt werden sie von dem, was liegen bleibt. Fett- und Speisereste in einer selten durchspülten Grundleitung bieten ihnen Futter und Deckung."
+            },
+            {
+              "p": "Eine Hochdruckspülung nimmt diesen Belag mit, statt nur einen Durchgang zu bohren. Druck und Düse stimmen wir auf Material und Zustand des Rohrs ab:"
+            },
+            {
+              "ul": [
+                "**Steinzeug und Kunststoff** vertragen eine kräftige Spülung, wenn die Verbindungen dicht sind",
+                "**Gusseisen** in älteren Häusern spülen wir mit angepasstem Druck",
+                "**Leitungen mit unklarem Zustand** sehen wir vorher mit der Kamera an"
+              ]
+            },
+            {
+              "p": "Bemerken Sie Ratten, melden Sie das der Stadt. Um die Leitung kümmern wir uns."
+            }
+          ],
+          "factIds": ["f22"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Spült die Stadt Amberg meinen Hausanschluss gleich mit?",
+          "a": "Nein. Die Stadt spült ihr öffentliches Kanalnetz. Der Grundstücksanschluss und die Leitungen auf Ihrem Grundstück gehören laut Satzung nicht dazu, um sie kümmern sich die Eigentümer. Wir spülen Ihre Leitung vom Kontrollschacht oder von der Reinigungsöffnung aus bis zum Straßenkanal.",
+          "factIds": ["f22", "f3"]
+        },
+        {
+          "q": "Unser Hof in Fiederhof steht nach jedem Gewitter unter Wasser. Hilft da eine Spülung?",
+          "a": "Oft ja. Bei Hofabläufen ist meist der Schlammfang voll oder die Leitung dahinter mit Erde und Splitt zugesetzt. Wir leeren den Sinkkasten, spülen die Leitung und prüfen, ob das Wasser wieder frei abläuft. Steht das Wasser dagegen auch auf der Straße, ist der öffentliche Kanal überlastet; dann hilft eine Spülung auf dem Grundstück nicht."
+        },
+        {
+          "q": "Darf ich nach dem Fliesen in Neubernricht den Eimer am Hofablauf auswaschen?",
+          "a": "Besser nicht. Die Amberger Entwässerungssatzung verbietet, Sand, Zement und andere feste Stoffe in den Kanal zu leiten. Kleber- und Zementreste setzen sich im Rohr ab und werden hart. Waschen Sie Werkzeug über einem Eimer aus und lassen Sie das Wasser absetzen. Ist schon etwas hineingelaufen, spülen wir die Leitung, bevor es fest wird.",
+          "factIds": ["f15"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Amberg",
+      "seoTitle": "Kanalinspektion Amberg – Kamera vor Abnahme & Hauskauf",
+      "metaDescription": "Kanalinspektion in Amberg: Abnahme oder Hauskauf steht an? 24 h erreichbar. Was die Satzung vor dem Zuschütten und alle 20 Jahre verlangt.",
+      "intro": [
+        "Wer in Amberg eine Grundleitung neu verlegt oder ändert, muss sie prüfen lassen, bevor der Graben geschlossen wird. So verlangt es die Entwässerungssatzung der Stadt, und die Bestätigung geht ohne Aufforderung an die Stadt.",
+        "Mit unserer Kamera sehen Sie, was im Rohr los ist: Risse, versetzte Muffen, Wurzeln oder Stellen ohne Gefälle. Jede Auffälligkeit wird mit Meterangabe festgehalten, die Aufnahmen bekommen Sie mit."
+      ],
+      "localServiceInfo": [
+        "Wir befahren Hausleitungen, Grundleitungen und Anschlusskanäle in ganz Amberg, vom Altbau in der Altstadt bis zum Neubau in Raigering oder Gärbershof. Vorher wird die Leitung gespült, damit Ablagerungen keine Schäden verdecken.",
+        "Nennen Sie uns den Anlass: Abnahme nach einem Umbau, die Prüfung nach Satzung, ein Hauskauf oder eine Leitung, die immer wieder verstopft. Liegt ein Entwässerungsplan vor, halten Sie ihn bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Abnahme vor dem Zuschütten: was Amberg bei neuen und geänderten Leitungen verlangt",
+          "blocks": [
+            {
+              "p": "Nach § 11 der Amberger Entwässerungssatzung wird eine neue oder geänderte Grundstücksentwässerung zweimal geprüft: vor dem Verdecken der Leitungen auf satzungsgemäße Errichtung und vor der Inbetriebnahme auf Mängelfreiheit."
+            },
+            {
+              "p": "Prüfen und bestätigen darf das ein fachlich geeigneter Betrieb, der am Bau selbst nicht beteiligt war. Fachlich geeignet heißt laut Satzung unter anderem: qualifizierte technische Leitung, sachkundiges Personal, passende Geräte, Kenntnis der Normen und eine interne Qualitätssicherung."
+            },
+            {
+              "p": "Sind Leitungen vor der Prüfung schon zugeschüttet, kann die Stadt anordnen, sie wieder freizulegen. Das bedeutet eine zweite Baustelle."
+            },
+            {
+              "p": "Mit der Kamera halten wir den Zustand der Leitung vor dem Verfüllen fest, mit Bildern und Meterangaben. Ob die Stadt für die förmliche Bestätigung einen bestimmten Nachweis erwartet, fragen Sie vorab beim Tiefbauamt; wir besprechen mit Ihnen, welche Unterlagen Sie brauchen."
+            }
+          ],
+          "factIds": ["f10", "f6"]
+        },
+        {
+          "heading": "Alle 20 Jahre und im Wasserschutzgebiet: Prüffristen der Stadt Amberg",
+          "blocks": [
+            {
+              "p": "Bestehende Anlagen lassen Eigentümer laut Satzung alle 20 Jahre ab Inbetriebnahme prüfen und legen die Bestätigung der Stadt vor. Für ältere Häuser galt beim Inkrafttreten der Satzung am 1. Januar 2014 eine Übergangsregel: Anlagen ohne Prüfung in den 15 Jahren davor waren spätestens fünf Jahre später fällig."
+            },
+            {
+              "p": "Wer damals nicht geprüft hat, ist also längst an der Reihe. Liegt das Grundstück in einem Wasserschutzgebiet, gelten zusätzlich die Festlegungen der jeweiligen Schutzgebietsverordnung."
+            },
+            {
+              "p": "Zeigt die Prüfung erhebliche Mängel, verlangt die Satzung eine Nachprüfung, und zwar binnen zwei Monaten nach Ausstellung der Bestätigung. Diese Frist kann auf Antrag verlängert werden."
+            },
+            {
+              "p": "Eine Kamerabefahrung vorab zeigt Ihnen, wo Sie stehen, bevor eine Frist läuft. Finden wir einen Schaden, planen wir mit Ihnen Reparatur oder Inliner, solange noch nichts drängt."
+            }
+          ],
+          "factIds": ["f32", "f12", "f11"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir kaufen ein Haus in Krumbach. Lohnt sich vorher eine Kamerafahrt durch die Abwasserleitung?",
+          "a": "Ja, wenn der Verkäufer zustimmt und Schacht oder Reinigungsöffnung zugänglich sind. Fragen Sie auch nach der Bestätigung der letzten Prüfung, die Eigentümer in Amberg alle 20 Jahre der Stadt vorlegen. Fehlt sie oder ist sie alt, zeigt die Kamera, ob an Grundleitung und Anschluss bald Arbeit ansteht.",
+          "factIds": ["f32"]
+        },
+        {
+          "q": "Unser Anbau in Schweighof ist fast fertig. Wann muss die Kamera durch die neue Leitung?",
+          "a": "Vor dem Zuschütten des Grabens und noch einmal vor der Inbetriebnahme. So sieht es die Amberger Satzung vor, geprüft von einem Betrieb, der nicht mitgebaut hat. Legen Sie den Termin mit Ihrer Baufirma fest, solange der Graben offen ist. Wir spülen die Leitung vorher und halten alles in Bildern fest.",
+          "factIds": ["f10"]
+        },
+        {
+          "q": "Reicht in Amberg die Kamera für die Prüfung nach 20 Jahren, oder braucht es eine Druckprüfung?",
+          "a": "Die Satzung verlangt eine Prüfung auf Mängelfreiheit durch einen fachlich geeigneten Unternehmer, schreibt aber kein bestimmtes Verfahren vor. Welche Prüfung die Stadt im Einzelfall erwartet, erfahren Sie beim Tiefbauamt. Die Kamerabefahrung ist in jedem Fall ein sinnvoller erster Schritt, denn sie zeigt Risse, Wurzeln und versetzte Muffen.",
+          "factIds": ["f6", "f32"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Amberg",
+      "seoTitle": "Rohrsanierung Amberg – Inliner auch in der Altstadt",
+      "metaDescription": "Rohrsanierung in Amberg: Rohr undicht oder eingebrochen? 24 h erreichbar. Mit Hinweisen zum Bodendenkmal Altstadt und zur Anzeige.",
+      "intro": [
+        "Die gesamte Amberger Altstadt ist als Bodendenkmal eingetragen. Wer dort eine Abwasserleitung im Boden austauschen oder neu verlegen will, greift nach Auskunft der Stadt in dieses Denkmal ein; den Antrag gibt es bei der Unteren Denkmalschutzbehörde.",
+        "Oft lässt sich das Graben ganz vermeiden. Ein Schlauchliner wird über vorhandene Schächte in das alte Rohr eingezogen und härtet dort zu einem neuen Rohr aus. Ob das geht, zeigt vorher die Kamera."
+      ],
+      "localServiceInfo": [
+        "Wir reparieren, kleiden aus oder verlegen neu: Grundleitungen unter Altstadthäusern, Anschlüsse auf der Luitpoldhöhe, Leitungen unter der Einfahrt in Unterammersricht oder Atzlricht. Am Anfang steht immer die Kamerabefahrung, damit Sie sehen, wie groß der Schaden ist.",
+        "Halten Sie, falls vorhanden, den Entwässerungsplan bereit und sagen Sie uns, ob das Haus unter Denkmalschutz steht oder in der Altstadt liegt. Dann denken wir die nötigen Anträge und Anzeigen von Anfang an mit."
+      ],
+      "sections": [
+        {
+          "heading": "Was die Stadt Amberg vor einer Rohrsanierung sehen will",
+          "blocks": [
+            {
+              "p": "Wird die Grundstücksentwässerung hergestellt oder geändert, verlangt die Amberger Satzung vorher Unterlagen in doppelter Ausfertigung: einen Lageplan, Grundrisse mit dem Leitungsverlauf und Längsschnitte aller Leitungen. Darin stehen unter anderem Gefälle, Schächte und die höchste Grundwasseroberfläche."
+            },
+            {
+              "p": "Begonnen werden darf erst, wenn die Stadt zugestimmt hat. Verweigert sie die Zustimmung nicht binnen drei Monaten nach Eingang der vollständigen Pläne schriftlich, gilt sie als erteilt."
+            },
+            {
+              "p": "Außerdem zeigt der Eigentümer den Beginn spätestens drei Tage vorher schriftlich an und nennt dabei die ausführende Firma. Das gilt auch für größere Unterhaltungsarbeiten, nicht nur für Neubauten."
+            },
+            {
+              "h3": "Was wir dafür beisteuern"
+            },
+            {
+              "p": "Sie bekommen von uns die Kamerabilder, eine Beschreibung von Schaden und Verfahren sowie Länge, Durchmesser und Lage der Leitung für die Pläne. Ob ein reiner Inliner als Änderung gilt, klären wir vorab gemeinsam mit Ihnen und der Stadt."
+            }
+          ],
+          "factIds": ["f7", "f8"]
+        },
+        {
+          "heading": "Inliner statt Graben: wie Amberg alte Kanäle saniert und was das für private Rohre heißt",
+          "blocks": [
+            {
+              "p": "Auch die Stadt setzt auf diese Technik: Unter der Paulanergasse und ihren Seitengassen wurde der Kanal Anfang 2026 von den Schächten aus ausgekleidet, ohne die Gasse aufzureißen."
+            },
+            {
+              "p": "Dasselbe Prinzip gibt es für private Leitungen. Ein harzgetränkter Schlauch wird in die gereinigte Leitung gezogen, an die Rohrwand gedrückt und gehärtet. Hof, Keller und Pflaster bleiben meist geschlossen, was in engen Altstadtgassen besonders hilft."
+            },
+            {
+              "p": "Nicht jedes Rohr eignet sich dafür. In der Luitpoldhöhe haben Eigentümer ihre Verbindung zum öffentlichen Netz teils selbst gebaut; laut Handlungskonzept der Stadt von 2022 sind dort manche Abschnitte marode oder für den heutigen Bedarf zu klein. Ein Liner macht ein zu enges Rohr nicht weiter, hier ist eine Neuverlegung oft die bessere Wahl."
+            },
+            {
+              "p": "Welche Lösung passt, entscheiden die Kamerabilder. Danach bekommen Sie ein schriftliches Angebot mit den einzelnen Arbeiten."
+            }
+          ],
+          "factIds": ["a4", "f29"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in der Amberger Altstadt einfach den Hof aufgraben, um die Leitung zu tauschen?",
+          "a": "Nicht ohne Weiteres. Die Altstadt ist als Bodendenkmal eingetragen, und der Austausch von Leitungen im Boden gilt als Eingriff. Den Antrag stellen Sie bei der Unteren Denkmalschutzbehörde. Archäologische Arbeiten gehören laut Stadt in Bauzeitenplan und Kostenrechnung, planen Sie sie früh ein. Mit einem Inliner bleibt der Boden oft unberührt.",
+          "factIds": ["f23"]
+        },
+        {
+          "q": "Wer darf in Amberg an meiner Grundstücksentwässerung arbeiten?",
+          "a": "Laut Entwässerungssatzung nur fachlich geeignete Unternehmer, und die Stadt kann den Nachweis der Eignung verlangen. Wir sind in die Handwerksrolle eingetragen und arbeiten mit eigenen Monteuren. Die Abnahme der fertigen Leitung bestätigt anschließend ein Betrieb, der am Bau nicht beteiligt war.",
+          "factIds": ["f5", "f10"]
+        },
+        {
+          "q": "Kann ich bei der Sanierung in Neuricht gleich die Drainage an den Kanal hängen?",
+          "a": "Nein. Die Amberger Satzung verbietet, Grund- und Quellwasser in die Entwässerungseinrichtung zu leiten, und eine Drainage führt genau solches Wasser. Wenn wir ohnehin an der Leitung arbeiten, prüfen wir mit der Kamera, ob alte Drainagerohre angeschlossen sind, und besprechen mit Ihnen, wie sich das ändern lässt.",
+          "factIds": ["f19"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Amberg",
+      "seoTitle": "WC-Verstopfung Amberg – Toilette, Fallrohr, Hebeanlage",
+      "metaDescription": "WC-Verstopfung in Amberg: Toilette läuft über? 24 h erreichbar. Welche Regeln der Stadt gelten und was bei Keller-WCs mit Hebeanlage hilft.",
+      "intro": [
+        "Speisereste gehören in Amberg in die Bio- oder Restmülltonne, nicht in die Toilette: Darum bittet die Stadt in ihrem Merkblatt zur Rattenbekämpfung. Was trotzdem dort landet, verstopft zuerst den WC-Anschluss und lockt dann Ratten an.",
+        "Steht das Wasser in der Schüssel, spülen Sie bitte nicht nach. Wir lösen die Verstopfung mit Saugglocke oder WC-Spirale und prüfen danach, ob auch das Fallrohr frei ist."
+      ],
+      "localServiceInfo": [
+        "Wir machen verstopfte Toiletten in Wohnungen, Praxen und Gaststätten wieder frei, ob in der Altstadt, in Raigering oder in Fuchsstein. Auch bei Keller-WCs mit Hebeanlage reinigen wir Anschluss und Leitung.",
+        "Sagen Sie uns, ob nur eine Toilette betroffen ist oder ob es auch in Dusche und Waschbecken gluckert, in welchem Stockwerk das WC liegt und ob eine Hebeanlage verbaut ist. Feuchttücher oder Hygieneartikel als vermutete Ursache dürfen Sie ruhig erwähnen."
+      ],
+      "sections": [
+        {
+          "heading": "Was die Stadt Amberg nicht in der Toilette sehen will",
+          "blocks": [
+            {
+              "p": "Zwei städtische Regeln betreffen die Toilette direkt. Die Entwässerungssatzung verbietet feste Stoffe im Kanal, auch zerkleinert, und nennt dabei ausdrücklich Faserstoffe und Pappe. Das Merkblatt zur Rattenbekämpfung bittet zusätzlich, Speiseabfälle nicht über das WC zu entsorgen."
+            },
+            {
+              "p": "Im Alltag geht es vor allem um diese Dinge:"
+            },
+            {
+              "ul": [
+                "**Feuchttücher und Küchenpapier:** Sie zerfallen nicht wie Toilettenpapier und verdrehen sich im Rohr zu festen Zöpfen.",
+                "**Wattepads, Binden, Tampons:** Sie quellen auf und bleiben an der ersten Engstelle hängen.",
+                "**Essensreste und Fett:** Sie setzen sich im Anschluss ab und ziehen Ratten an.",
+                "**Katzenstreu:** Sie bindet Wasser und verklumpt im Rohr."
+              ]
+            },
+            {
+              "p": "Ein Eimer mit Deckel neben der Toilette löst das meiste davon. Ist es schon passiert, holen wir den Pfropfen mit einer WC-Spirale heraus, die eine Schutzhülle hat und die Keramik nicht zerkratzt."
+            }
+          ],
+          "factIds": ["f15", "f21"]
+        },
+        {
+          "heading": "Keller-WC mit Hebeanlage: was die Amberger Satzung dazu regelt",
+          "blocks": [
+            {
+              "p": "Liegt ein WC tiefer als der Kanal in der Straße, fließt das Abwasser nicht von selbst ab. Fehlt das Gefälle, darf die Stadt Amberg laut Satzung den Einbau und Betrieb einer Hebeanlage verlangen. Die Anlage gehört dann zur privaten Grundstücksentwässerung."
+            },
+            {
+              "p": "Verstopft ein Keller-WC mit Hebeanlage, sitzt der Pfropfen oft am Zulauf der Pumpe oder in der Druckleitung dahinter. Schalten Sie die Anlage nicht ständig aus und ein, sondern benutzen Sie das WC nicht mehr, bis die Leitung frei ist. Wir reinigen Anschluss und Leitung; um einen Defekt an der Pumpe selbst kümmert sich der Hersteller oder Ihr Installateur."
+            },
+            {
+              "p": "Auch Rückstau aus dem Kanal zeigt sich zuerst am tiefsten Ablauf, oft also am Keller-WC. Gegen diesen Rückstau muss sich in Amberg jeder Anschlussnehmer selbst schützen, so steht es in der Satzung."
+            }
+          ],
+          "factIds": ["f4", "f33"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Amberg kleine Essensreste über die Toilette wegspülen?",
+          "a": "Nein. Die Stadt bittet ausdrücklich darum, Speisereste in die Bio- oder Restmülltonne zu geben. Auch klein geschnitten setzen sie sich im Rohr ab, und die Satzung verbietet feste Stoffe ebenso in zerkleinerter Form. Essensreste in der Leitung locken außerdem Ratten an.",
+          "factIds": ["f21", "f15"]
+        },
+        {
+          "q": "Unser Gäste-WC im Keller in Karmensölden pumpt nicht mehr ab. Was jetzt?",
+          "a": "Nicht weiter spülen und die Anlage nicht dauernd neu starten. Sehen Sie nach, ob eine Störungsanzeige leuchtet, und rufen Sie uns an. Wir machen WC-Anschluss und Leitung frei. Liegt ein technischer Defekt an der Pumpe vor, ist der Hersteller oder Ihr Installateur gefragt, denn die Hebeanlage gehört zur Entwässerung Ihres Hauses.",
+          "factIds": ["f4"]
+        },
+        {
+          "q": "In unserer Praxis in der Amberger Altstadt verstopfen die Toiletten ständig. Was hilft auf Dauer?",
+          "a": "Wo viele Menschen dieselben WCs nutzen, landen öfter Papierhandtücher und Hygieneartikel im Becken, und Urinstein verengt mit der Zeit den Anschluss. Ein Behälter in jeder Kabine und ein gut sichtbarer Hinweis helfen viel. Für Betriebe bieten wir außerdem eine regelmäßige Reinigung an, dann lassen sich die Termine planen."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Amberg",
+      "seoTitle": "Rohrwartung Amberg – feste Termine für Gastro & Gewerbe",
+      "metaDescription": "Rohrwartung in Amberg: Küche oder Betrieb verstopft immer wieder? 24 h erreichbar. Planbare Reinigung passend zu den Fettregeln der Stadt.",
+      "intro": [
+        "Sobald mit dem Abwasser Fette oder Öle abgeschwemmt werden können, etwa aus einer Gastroküche, schreibt die Amberger Entwässerungssatzung einen Fettabscheider vor. Die Leitungen davor und dahinter setzen sich trotzdem zu, nur langsamer.",
+        "Mit einer regelmäßigen Reinigung legen Sie fest, wann gearbeitet wird, statt am Freitagabend vor einem vollen Spülbecken zu stehen. Die Abstände bestimmen wir nach dem ersten Termin gemeinsam mit Ihnen."
+      ],
+      "localServiceInfo": [
+        "Wir betreuen Restaurantküchen und Cafés in der Altstadt, Betriebe im Gewerbegebiet West oder im Industriegebiet Nord und Wohnanlagen von Hausverwaltungen, von der Luitpoldhöhe bis Gailoh. Gereinigt werden Küchenstränge, Sammel- und Grundleitungen, meist mit Hochdruck.",
+        "Für die Planung brauchen wir die Art des Betriebs oder die Zahl der Wohnungen, die Stränge, die zuletzt Ärger gemacht haben, und Ihre ruhigen Zeiten. Das Leeren des Abscheiders übernimmt ein Entsorgungsbetrieb; wir reinigen die Leitungen davor und dahinter."
+      ],
+      "sections": [
+        {
+          "heading": "Fett, Hitze, Abscheider: was die Satzung Amberger Gastronomen vorgibt",
+          "blocks": [
+            {
+              "p": "Für Betriebe mit Küche ist die Entwässerungssatzung der Stadt Amberg deutlich. Abwasser aus Gewerbebetrieben darf nicht wärmer als 35 °C sein und keine aufschwimmenden Öle und Fette enthalten. Der Inhalt von Fettabscheidern darf ebenfalls nicht in den Kanal."
+            },
+            {
+              "p": "Wo Fette abgeschwemmt werden können, muss das Abwasser über einen Fettabscheider laufen. Er ist nach den Regeln der Technik zu betreiben und regelmäßig zu warten; die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen."
+            },
+            {
+              "p": "Die Leitung selbst nimmt der Abscheider nicht in Pflege. Zwischen Spülstraße und Abscheider kühlt heißes Spülwasser ab, Fett setzt sich an der Rohrwand fest und bindet Speisereste. Auch hinter dem Abscheider bildet sich mit der Zeit ein Belag."
+            },
+            {
+              "p": "Wir spülen diese Strecken in festen Abständen. Bei jedem Termin sehen Sie, wie viel sich abgesetzt hat, und danach richten wir den nächsten Abstand aus."
+            }
+          ],
+          "factIds": ["f16", "f17"]
+        },
+        {
+          "heading": "Gewerbegebiet West, Industriegebiet Nord, Altstadt: wie Amberger Betriebe ihre Leitungen fordern",
+          "blocks": [
+            {
+              "p": "Das städtebauliche Entwicklungskonzept der Stadt von 2020 nennt mehrere gewerbliche Schwerpunkte: das Gewerbegebiet West an der Nürnberger Straße, das Industriegebiet Nord und das Gewerbegebiet an der Bayreuther Straße in Ammersricht. Für die Altstadt setzt es auf mehr Einzelhandel und Gastronomie."
+            },
+            {
+              "p": "Jeder dieser Orte belastet die Leitungen anders:"
+            },
+            {
+              "ul": [
+                "**Gastronomie in der Altstadt:** Fett aus Küche und Spülmaschine, dazu Altbauten, in denen die Leitung oft nur über wenige Öffnungen erreichbar ist",
+                "**Betriebe in den Gewerbegebieten:** Sanitärräume mit vielen Nutzern, Kantinen, Waschplätze",
+                "**Wohnanlagen von Hausverwaltungen:** gemeinsame Fallrohre, in denen sich Fett aus vielen Küchen sammelt"
+              ]
+            },
+            {
+              "p": "Einen kleinen Vorteil hat Amberg: Das Leitungswasser ist weich, Kalkbeläge entstehen hier langsamer als in Regionen mit hartem Wasser. Dafür bleiben Fett und, in stark genutzten Toiletten, Urinstein die Hauptthemen."
+            },
+            {
+              "p": "Nach der ersten gründlichen Reinigung schlagen wir Ihnen einen Abstand vor, der zu Ihrem Betrieb passt, und legen die Termine auf Ruhetage oder Randzeiten."
+            }
+          ],
+          "factIds": ["f30", "f31", "a7"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Braucht mein Café in der Amberger Altstadt einen Fettabscheider?",
+          "a": "Wenn mit Ihrem Abwasser Fette oder Öle abgeschwemmt werden können, ja. So steht es in § 16 der Amberger Entwässerungssatzung. Ob Ihr Betrieb darunter fällt, klären Sie mit der Stadt. Wir reinigen die Leitungen zum Abscheider und dahinter, das Leeren übernimmt ein Entsorgungsbetrieb.",
+          "factIds": ["f17"]
+        },
+        {
+          "q": "Wir verwalten Mehrfamilienhäuser in mehreren Amberger Stadtteilen. Lohnt sich ein fester Reinigungsplan für die Küchenstränge?",
+          "a": "Wenn dieselben Stränge mehrmals im Jahr verstopfen, meist ja. Beim ersten Termin sehen wir, wie viel Fett sich abgesetzt hat, daraus ergibt sich der Abstand. Die Termine kündigen Sie den Mietern an, denn während der Spülung sollte im betroffenen Strang kein Wasser laufen."
+        },
+        {
+          "q": "Darf heißes Spülwasser aus unserer Gewerbeküche einfach in den Amberger Kanal?",
+          "a": "Nicht beliebig heiß. Die Satzung der Stadt verbietet Abwasser aus Gewerbebetrieben, das wärmer als 35 °C ist oder aufschwimmende Öle und Fette enthält. Heißes Wasser löst Fett ohnehin nur kurz, weiter hinten wird es wieder fest. Regelmäßige Spülungen halten die Leitung frei, ohne dass Sie auf heißes Wasser setzen müssen.",
+          "factIds": ["f16"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Amberg",
+      "seoTitle": "Rohrreinigung Notdienst Amberg – 24 h bei Rückstau",
+      "metaDescription": "Rohrreinigung Notdienst in Amberg: Abwasser im Keller? 24 h erreichbar. Was bei Vils-Hochwasser und Hangwasser vom Mariahilfberg hilft.",
+      "intro": [
+        "Abwasser im Keller, eine überlaufende Toilette, mehrere Abläufe, die gleichzeitig stehen: In solchen Fällen erreichen Sie uns in Amberg rund um die Uhr am Telefon. Gemeinsam klären wir, ob die Verstopfung im Haus sitzt oder ob der öffentliche Kanal überlastet ist.",
+        "Nach Starkregen ist diese Unterscheidung besonders wichtig. Neben der Vils fließen durch das Stadtgebiet auch Krumbach, Fiederbach und Ammerbach, und an allen vier hat die Stadt Überschwemmungsgebiete festgesetzt oder vorläufig gesichert."
+      ],
+      "localServiceInfo": [
+        "Unser Notdienst ist für die ganze Stadt da, von der Altstadt an der Vils über Krumbach und Fiederhof bis Oberammersricht. Unsere eigenen Monteure machen verstopfte WCs, Fallrohre und Grundleitungen wieder frei.",
+        "Nennen Sie am Telefon die Adresse, wo das Wasser austritt und seit wann, ob es gerade stark regnet und ob Strom oder Wohnräume betroffen sind. Dann sagen wir Ihnen, was Sie bis zu unserer Ankunft selbst tun können."
+      ],
+      "sections": [
+        {
+          "heading": "Hangwasser vom Mariahilfberg, Hochwasser der Vils: was Amberg schon erlebt hat",
+          "blocks": [
+            {
+              "p": "Beim extremen Niederschlag vom 2. September 2011 richtete Hangwasser vom Mariahilfberg zahlreiche Überschwemmungsschäden an. Ammersricht war eines von drei Schadenszentren. Von Oktober 2020 bis Dezember 2021 hat die Stadt dort zwei Rückhaltebecken gebaut, die ein hundertjährliches Regenereignis puffern sollen."
+            },
+            {
+              "p": "Auch die Vils hat eine Vorgeschichte. Das Wasserwirtschaftsamt Weiden nennt das Jahrhunderthochwasser von 1909, bei dem der Marktplatz nur mit Booten zu überqueren war, ein fünfzigjährliches Hochwasser 1970 und ein etwa zehnjährliches 2013. Der Fluss kann binnen weniger Stunden über die Ufer treten."
+            },
+            {
+              "p": "Steigt bei solchen Lagen Wasser aus dem Bodenablauf, drückt es meist aus dem überlasteten Kanal zurück. Dann hilft keine Reinigung im Haus."
+            },
+            {
+              "p": "Benutzen Sie kein Wasser mehr, schließen Sie einen vorhandenen Rückstauverschluss und informieren Sie die Stadt Amberg über ihre Zentrale, 09621 10-0. Uns rufen Sie an, wenn das Wasser im Haus nicht abläuft, obwohl draußen kein Regen mehr fällt, oder wenn nur Ihr Haus betroffen ist."
+            }
+          ],
+          "factIds": ["f24", "f25", "a15"]
+        },
+        {
+          "heading": "Rückstau in Amberg: wer haftet und was Sie der Stadt melden",
+          "blocks": [
+            {
+              "p": "Für Schäden durch Rückstau aus dem Kanal haftet die Stadt Amberg laut Entwässerungssatzung nicht, wenn die Störung auch bei ordnungsgemäßem Betrieb nicht zu vermeiden war. Gegen Rückstau schützt sich jeder Anschlussnehmer selbst."
+            },
+            {
+              "p": "Klären Sie deshalb nach einem Einsatz mit Ihrer Versicherung, was abgedeckt ist; Rückstauschäden laufen häufig über eine Elementarschadenversicherung. Fotos vom Wasserstand und eine Rechnung mit den einzelnen Arbeiten helfen bei der Meldung."
+            },
+            {
+              "p": "Muss nach einem Rohrbruch auf dem Grundstück sofort repariert werden, erlaubt die Satzung den Beginn ohne die sonst übliche Vorankündigung. Die schriftliche Anzeige an die Stadt folgt dann binnen 24 Stunden."
+            },
+            {
+              "p": "Wir machen zuerst die Leitung frei und zeigen Ihnen danach mit der Kamera, ob ein Schaden dahintersteckt. Ist eine Reparatur nötig, besprechen wir mit Ihnen, was die Stadt dafür wissen muss."
+            }
+          ],
+          "factIds": ["f18", "f33", "f9"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Mein Haus in Krumbach steht nah am Bach. Liegt es im Überschwemmungsgebiet?",
+          "a": "Das zeigen die Karten der Stadt Amberg. Am Krumbach und an der Vils sind die Überschwemmungsgebiete festgesetzt, an Fiederbach und Ammerbach vorläufig gesichert. Liegt Ihr Keller in einem dieser Bereiche, sollten Rückstauschutz und Abläufe dort besonders zuverlässig sein. Kommt trotzdem Wasser, erreichen Sie uns rund um die Uhr.",
+          "factIds": ["f27"]
+        },
+        {
+          "q": "Die Vils steigt, und in unserem Altstadtkeller kommt Wasser aus dem Bodenablauf. Was kann ich tun?",
+          "a": "Benutzen Sie im Haus kein Wasser mehr und bringen Sie Wertsachen nach oben. Das Wasserwirtschaftsamt beschreibt das Problem am Lederersteg: Dort mündet ein großer Regenwasserkanal in die Vils, der bei Hochwasser nicht mehr ungehindert ablaufen kann. Sinkt der Pegel, reinigen wir Ihre Leitung und prüfen, ob Schlamm zurückgeblieben ist.",
+          "factIds": ["f26"]
+        },
+        {
+          "q": "Muss ich der Stadt Amberg Bescheid geben, wenn mein Hausanschluss kaputt ist?",
+          "a": "Ja. Störungen und Schäden an Grundstücksanschlüssen und an der Entwässerung auf dem Grundstück sind der Stadt laut Satzung unverzüglich anzuzeigen. Wir machen die Leitung frei, zeigen Ihnen die Stelle auf dem Kamerabild und geben Ihnen die Angaben, die Sie für die Meldung brauchen.",
+          "factIds": ["f13"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Entwässerungssatzung vom 14.10.2013 (amberg.de/fileadmin/Stadtrecht/5306.pdf): Die Änderungstabelle am Ende des PDF ist leer. Vor der Freigabe prüfen, ob es eine neuere Fassung gibt; alle Paragrafen in den Texten beziehen sich auf diese Fassung.",
+    "Bestätigungen nach § 11 Abs. 3 (Abnahme) und § 12 Abs. 1 (20-Jahres-Prüfung) stellt laut Satzung ein „fachlich geeigneter Unternehmer“ aus (Anforderungen § 3 Nr. 14), bei der Abnahme einer, der nicht mitgebaut hat. Ob der Betrieb diese Bestätigungen ausstellen darf, klärt der Inhaber; die Texte versprechen nur Kamerabefahrung und Dokumentation, keine Bestätigung.",
+    "Rohrsanierung: Die FAQ sagt „Wir sind in die Handwerksrolle eingetragen“ (Inhaber am 2026-12-07). Kammer und Gewerk für das Impressum fehlen noch; Seite erst mit der Dienstseite „abwasserrohre-erneuern“ freigeben.",
+    "Bodendenkmal Altstadt (Bauherrenhilfe Bodendenkmal, PDF vom März 2023): Der Satz zur Genehmigungspflicht nach Art. 7 BayDSchG enthält im PDF Ligaturen und ist deshalb nicht wörtlich zitiert; zitiert sind der Eintrag als Bodendenkmal, das Beispiel „Austausch oder Neuverlegung von … Leitungen“ und der Antrag bei der Unteren Denkmalschutzbehörde. Ob ein Inliner ohne Bodeneingriff erlaubnisfrei ist, ist offen; der Text behauptet das nicht.",
+    "Faltblatt des Wasserwirtschaftsamts Weiden „Hochwasserschutz Amberg – Ergebnisse der Vorplanung“ ist undatiert (Datei auf dem Server zuletzt im Oktober 2024 geändert). Das dort geplante Schöpfwerk Mühlgasse/Lederersteg wird nicht erwähnt; der Text beschreibt nur, dass der Regenwasserkanal bei Hochwasser nicht frei abläuft. Stand der Planung prüfen.",
+    "Überschwemmungsgebiete: Vils und Krumbach festgesetzt, Fiederbach/Ammerbach vorläufig gesichert (Stadtseite, abgerufen 2026-12-07). Laut Amtsblatt Nr. 3 vom 06.02.2026 endet die vorläufige Sicherung spätestens am 16.02.2028; bei einer Festsetzung Notdienst-Intro und FAQ anpassen.",
+    "Für den städtischen Kanal wurde keine 24-Stunden-Störungsnummer gefunden. Der Notdienst-Text nennt die Zentrale der Stadt (09621 10-0) ohne Erreichbarkeitszeiten.",
+    "Hochwasserschutz Ammersricht: Bauzeit „Oktober 2020 bis Dezember 2021“ steht auf der Projektseite der Stadt; die tatsächliche Fertigstellung wurde nicht gesondert geprüft.",
+    "Luitpoldhöhe: Das Baujahr 1910 der ältesten Häuser beruht laut Handlungskonzept (April 2022) auf Angaben der Bewohner. Die FAQ nennt nur die Karte von 1967 für die Neue Siedlung.",
+    "ISEK (Maßnahmenkatalog, Datei vom März 2020): Gewerbegebiet West, Industriegebiet Nord, Gewerbegebiet Bayreuther Straße und das Ziel „Stärkung … der Gastronomie … in der Altstadt“ sind Planungsaussagen von 2020.",
+    "Rattenmerkblatt der Stadt (PDF vom Juli 2024): Spülung des Kanalnetzes und Bitte, keine Speiseabfälle in die Toilette zu geben. Auf Aktualität prüfen.",
+    "Gemeindeteile in Texten und FAQ (u. a. Speckmannshof, Fuchsstein, Atzlricht, Gärbershof, Schweighof, Neubernricht, Kleinraigering, Lengenloh, Eglsee, Neuricht) stammen aus districts-b.ts (Quelle Wikipedia, prüfen).",
+    "Keller-WC und Notdienst: Die Texte bieten nur die Reinigung von WC-Anschluss und Leitungen an, keine Wartung oder Reparatur von Hebeanlagen und Rückstauverschlüssen und kein Leeren von Fettabscheidern."
+  ]
+}

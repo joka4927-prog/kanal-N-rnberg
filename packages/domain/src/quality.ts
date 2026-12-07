@@ -1,4 +1,5 @@
-import type { BlogPost, City, CityLandingPage, ImageAsset, Service, SiteSettings, StaticPage } from './model'
+import type { BlogPost, City, CityLandingPage, CityServicePage, ImageAsset, Service, SiteSettings, StaticPage } from './model'
+import { paths } from './routing'
 import { SERP_LIMITS, descriptionWidthPx, titleWidthPx } from './serp'
 import { faqsToPlain, findPlaceholder, richTextToPlain, sectionsToPlain, wordCount, words } from './text'
 
@@ -119,8 +120,11 @@ export function jaccard(a: ReadonlySet<string>, b: ReadonlySet<string>): number 
   return intersection / (a.size + b.size - intersection)
 }
 
+/** The parts of a town page or a service page of a town that must be its own. */
+export type LocalPageText = Pick<CityLandingPage, 'intro' | 'localServiceInfo' | 'sections' | 'faqs'>
+
 /** The text that makes a city page unique: intro, local information, local sections and FAQs. */
-export function landingPageEditorialText(page: CityLandingPage): string {
+export function landingPageEditorialText(page: LocalPageText): string {
   return [richTextToPlain(page.intro), richTextToPlain(page.localServiceInfo), sectionsToPlain(page.sections), faqsToPlain(page.faqs)].join(
     '\n\n',
   )
@@ -132,27 +136,58 @@ export interface DuplicateMatch {
   similarity: number
 }
 
+interface Fingerprint {
+  id: string
+  shingles: Set<string>
+}
+
+const fingerprints = (pages: readonly (LocalPageText & { id: string })[], names: readonly string[]): Fingerprint[] =>
+  pages.map((page) => ({ id: page.id, shingles: shingles(neutralizeCityNames(landingPageEditorialText(page), names)) }))
+
+/**
+ * Pairs at or above the threshold: every pair of candidates, and every candidate against every reference.
+ * A reference is never reported as `pageId`, so it does not fail because of a candidate.
+ */
+function similarPairs(candidates: readonly Fingerprint[], references: readonly Fingerprint[], threshold: number): DuplicateMatch[] {
+  const matches: DuplicateMatch[] = []
+  candidates.forEach((a, i) => {
+    for (const b of [...candidates.slice(i + 1), ...references]) {
+      const similarity = jaccard(a.shingles, b.shingles)
+      if (similarity >= threshold) matches.push({ pageId: a.id, otherPageId: b.id, similarity })
+    }
+  })
+  return matches
+}
+
 /** Pairwise similarity of all city pages after neutralizing city names. */
 export function findNearDuplicates(
   pages: readonly CityLandingPage[],
   cities: readonly City[],
   threshold: number = QUALITY_LIMITS.nearDuplicateThreshold,
 ): DuplicateMatch[] {
-  const names = cities.map((c) => c.name)
-  const fingerprints = pages.map((page) => ({
-    id: page.id,
-    shingles: shingles(neutralizeCityNames(landingPageEditorialText(page), names)),
-  }))
-  const matches: DuplicateMatch[] = []
-  for (let i = 0; i < fingerprints.length; i++) {
-    for (let j = i + 1; j < fingerprints.length; j++) {
-      const a = fingerprints[i]!
-      const b = fingerprints[j]!
-      const similarity = jaccard(a.shingles, b.shingles)
-      if (similarity >= threshold) matches.push({ pageId: a.id, otherPageId: b.id, similarity })
-    }
-  }
-  return matches
+  return similarPairs(
+    fingerprints(
+      pages,
+      cities.map((c) => c.name),
+    ),
+    [],
+    threshold,
+  )
+}
+
+/**
+ * Service pages of towns compared with each other and with the town pages, after neutralizing town
+ * and service names (a page that only swaps „Kanalreinigung“ for „Abflussreinigung“ is caught).
+ * Only service pages are reported: a copied service page fails, its town page does not.
+ */
+export function findCityServiceDuplicates(
+  pages: readonly CityServicePage[],
+  townPages: readonly CityLandingPage[],
+  names: { cities: readonly City[]; services: readonly Service[] },
+  threshold: number = QUALITY_LIMITS.nearDuplicateThreshold,
+): DuplicateMatch[] {
+  const neutral = [...names.cities.map((c) => c.name), ...names.services.map((s) => s.shortTitle)]
+  return similarPairs(fingerprints(pages, neutral), fingerprints(townPages, neutral), threshold)
 }
 
 // ---------------------------------------------------------------------------
@@ -169,18 +204,17 @@ export interface CityPageContext {
   describePage?: (pageId: string) => string
 }
 
-export function validateCityLandingPage(page: CityLandingPage, ctx: CityPageContext): QualityReport {
-  const issues: QualityIssue[] = []
-  const { city } = ctx
+type LocalPage = LocalPageText & Pick<CityLandingPage, 'seoTitle' | 'metaDescription' | 'h1'>
 
-  if (!city) {
-    issues.push(error('city_missing', 'Die Seite ist mit keinem existierenden Ort verknüpft.'))
-    return report(`cityLandingPage:${page.id}`, issues)
-  }
-  if (city.isPrimary)
-    issues.push(
-      error('primary_city', `${city.name} ist der Hauptort und wird über die Startseite abgedeckt – keine eigene Ortsseite anlegen.`),
-    )
+/** Rules for every page about one town: metadata, H1 with the town, own text, local questions, no copies. */
+function checkLocalPage(
+  issues: QualityIssue[],
+  page: LocalPage,
+  city: City,
+  duplicates: readonly DuplicateMatch[],
+  pageId: string,
+  describePage?: (pageId: string) => string,
+) {
   if (city.coverage !== 'confirmed')
     issues.push(error('coverage_unconfirmed', `Das Einsatzgebiet ${city.name} ist vom Betrieb nicht als bedient bestätigt.`))
 
@@ -216,23 +250,67 @@ export function validateCityLandingPage(page: CityLandingPage, ctx: CityPageCont
       issues.push(error('faq_answer_too_short', `Antwort auf „${faq.question}“ ist zu kurz.`))
   }
 
-  const linkedServices = page.serviceIds.filter((id) => ctx.publishedServiceIds.has(id))
-  if (linkedServices.length === 0) issues.push(error('services_missing', 'Keine veröffentlichte Leistung ist mit der Seite verknüpft.'))
-
-  for (const match of ctx.duplicates) {
-    const other = match.pageId === page.id ? match.otherPageId : match.pageId
+  for (const match of duplicates) {
+    const other = match.pageId === pageId ? match.otherPageId : match.pageId
     issues.push(
       error(
         'near_duplicate',
-        `Text ist zu ${Math.round(match.similarity * 100)} % identisch mit ${ctx.describePage?.(other) ?? other} (nach Austausch der Ortsnamen).`,
+        `Text ist zu ${Math.round(match.similarity * 100)} % identisch mit ${describePage?.(other) ?? other} (nach Austausch der Ortsnamen).`,
       ),
     )
   }
 
   checkPlaceholders(issues, [page.seoTitle, page.metaDescription, page.h1, landingPageEditorialText(page)].join('\n'))
+}
+
+export function validateCityLandingPage(page: CityLandingPage, ctx: CityPageContext): QualityReport {
+  const issues: QualityIssue[] = []
+  const { city } = ctx
+
+  if (!city) {
+    issues.push(error('city_missing', 'Die Seite ist mit keinem existierenden Ort verknüpft.'))
+    return report(`cityLandingPage:${page.id}`, issues)
+  }
+  if (city.isPrimary)
+    issues.push(
+      error('primary_city', `${city.name} ist der Hauptort und wird über die Startseite abgedeckt – keine eigene Ortsseite anlegen.`),
+    )
+  checkLocalPage(issues, page, city, ctx.duplicates, page.id, ctx.describePage)
+
+  const linkedServices = page.serviceIds.filter((id) => ctx.publishedServiceIds.has(id))
+  if (linkedServices.length === 0) issues.push(error('services_missing', 'Keine veröffentlichte Leistung ist mit der Seite verknüpft.'))
   checkImages(issues, [page.heroImage])
 
   return report(`cityLandingPage:${city.slug}`, issues)
+}
+
+export interface CityServicePageContext {
+  city: City | undefined
+  /** The service if it is published in the current environment. */
+  service: Service | undefined
+  /** Near-duplicate matches involving this page (from findCityServiceDuplicates). */
+  duplicates: readonly DuplicateMatch[]
+  describePage?: (pageId: string) => string
+}
+
+export function validateCityServicePage(page: CityServicePage, ctx: CityServicePageContext): QualityReport {
+  const issues: QualityIssue[] = []
+  const { city, service } = ctx
+  if (!city || !service) {
+    if (!city) issues.push(error('city_missing', 'Die Seite ist mit keinem existierenden Ort verknüpft.'))
+    if (!service) issues.push(error('service_unpublished', 'Die Leistung der Seite ist nicht veröffentlicht.'))
+    return report(`cityServicePage:${page.id}`, issues)
+  }
+  if (city.isPrimary)
+    issues.push(
+      error('primary_city', `${city.name} ist der Hauptort; seine Leistungen stehen auf den Leistungsseiten – keine eigene Seite anlegen.`),
+    )
+  if (paths.cityService(service.slug, city.slug) === paths.city(city.slug))
+    issues.push(
+      error('service_is_town_page', `„${service.shortTitle} ${city.name}“ ist die Ortsseite selbst – keine eigene Seite anlegen.`),
+    )
+  checkLocalPage(issues, page, city, ctx.duplicates, page.id, ctx.describePage)
+  return report(`cityServicePage:${paths.cityService(service.slug, city.slug).slice(1, -1)}`, issues)
 }
 
 export function validateService(service: Service): QualityReport {

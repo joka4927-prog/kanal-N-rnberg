@@ -7,6 +7,8 @@
  * - a clearly fictitious test identity (never deployed, see scripts/build-fixtures.ts)
  * - Fürth, Erlangen and Zirndorf approved, confirmed and indexable
  * - every other city page is reset to "in_review" and every other city to "unverified" → must NOT be routed
+ * - service pages of towns (/kanalreinigung-fuerth/): approved and indexable for the three approved towns,
+ *   all others "in_review" → must NOT be routed
  *   (the scenario is independent of what the editors have approved in the live dataset)
  * - office addresses: Fürth confirmed (shown), Erlangen unconfirmed (must stay hidden), all others none
  * - one blog post kept "in_review" → must NOT be routed
@@ -23,6 +25,7 @@ type Snapshot = Record<string, unknown> & {
   cities: Doc[]
   services: Doc[]
   landingPages: Doc[]
+  cityServicePages?: Doc[]
   posts: Doc[]
   pages: Doc[]
 }
@@ -73,6 +76,12 @@ export function applyScenario(input: unknown): Snapshot {
 
   const approvedIds = new Set(SCENARIO.approvedCities.map((slug) => cityIdBySlug.get(slug)))
   for (const page of data.landingPages) {
+    const approved = approvedIds.has(page.cityId as string)
+    page.status = approved ? 'approved' : 'in_review'
+    page.indexingAllowed = approved
+  }
+
+  for (const page of data.cityServicePages ?? []) {
     const approved = approvedIds.has(page.cityId as string)
     page.status = approved ? 'approved' : 'in_review'
     page.indexingAllowed = approved

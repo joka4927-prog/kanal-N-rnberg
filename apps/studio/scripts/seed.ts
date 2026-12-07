@@ -17,6 +17,7 @@ import articlePhotos from './seed/articlePhotos.json' with { type: 'json' }
 import { author, categories, posts } from './seed/blog'
 import { LOCAL_POST_SLUGS } from './seed/blog-nuernberg'
 import { cityMediaBySlug } from './seed/cityMedia'
+import { cityServiceSeeds, loadTownServices } from './seed/cityServices'
 import { importCityMedia } from './seed/cityMediaImport'
 import { districtsBySlug } from './seed/districts'
 import { cities, regions } from './seed/geography'
@@ -217,6 +218,34 @@ async function main() {
     pageIds.set(lp.citySlug, pageId)
     await finish(pageId, 'sections', sections)
   }
+
+  // Services in towns (matched by town + service). Owner, 2026-12-07: one page per service and
+  // town, each with its own researched text; all may be indexed (owner, 2026-12-06).
+  for (const town of loadTownServices())
+    for (const page of cityServiceSeeds(town)) {
+      const cityId = need(cityIds, page.citySlug, 'Ort')
+      const serviceId = need(serviceIds, page.serviceSlug, 'Leistung')
+      await upsert(
+        'cityServicePage',
+        'city._ref == $cityId && service._ref == $serviceId',
+        { cityId, serviceId },
+        {
+          city: singleRef(cityId),
+          service: singleRef(serviceId),
+          h1: page.h1,
+          seoTitle: page.seoTitle,
+          metaDescription: page.metaDescription,
+          intro: page.intro,
+          localServiceInfo: page.localServiceInfo,
+          sections: page.sections,
+          faqs: page.faqs,
+          status: 'in_review',
+          indexingAllowed: true,
+          reviewNotes: page.reviewNotes,
+        },
+      )
+    }
+
   for (const s of services) await finish(need(serviceIds, s.slug, 'Leistung'), 'sections', s.sections)
   for (const post of posts) {
     const id = need(postIds, post.slug, 'Beitrag')

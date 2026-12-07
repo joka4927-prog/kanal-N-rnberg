@@ -1,5 +1,5 @@
 ---
-import { serviceCardText, type City, type Service, type SiteModel } from '@nsp/domain'
+import { paths, serviceCardText, type City, type Service, type SiteModel } from '@nsp/domain'
 import ServiceCard from './ServiceCard.astro'
 
 /**
@@ -16,9 +16,12 @@ interface Props {
 }
 const { site, services = site.services, place, includeEmergency = true, headingLevel = 'h3' } = Astro.props
 const emergency = includeEmergency ? site.emergencyService : undefined
+/** On a town page a card leads to the service page of that town where it exists (/kanalreinigung-fuerth/). */
 const cardText = (service: Service) => {
-  const { heading, headingIsLink, linkText } = serviceCardText(service, place)
-  return { title: heading, headingIsLink, linkText }
+  const local = place && !place.isPrimary ? site.cityServicePage(service.id, place.id) : undefined
+  const { heading, headingIsLink, linkText } = serviceCardText(service, place, local?.page)
+  const href = local && place ? paths.cityService(service.slug, place.slug) : (site.serviceHref(service.id) as string)
+  return { title: heading, headingIsLink, linkText, href }
 }
 // A last card on its own spans the row instead of leaving a gap (2 columns from sm, 3 from lg).
 const total = services.length + 1
@@ -26,19 +29,12 @@ const lastCard = [total % 2 === 1 && 'sm:col-span-2', total % 3 === 1 ? 'lg:col-
 const emergencyPending = site.env !== 'production' && !site.content.settings.emergencyServiceConfirmed
 ---
 
-<div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3" data-reveal-group>
+<div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" data-reveal-group>
   {services.map((service) => (
-    <ServiceCard
-      href={site.serviceHref(service.id) as string}
-      {...cardText(service)}
-      summary={service.summary}
-      icon={service.icon}
-      headingLevel={headingLevel}
-    />
+    <ServiceCard {...cardText(service)} summary={service.summary} icon={service.icon} headingLevel={headingLevel} />
   ))}
   {emergency && (
     <ServiceCard
-      href={site.serviceHref(emergency.id) as string}
       {...cardText(emergency)}
       summary={emergency.summary}
       icon="alert"

@@ -67,6 +67,12 @@ export const SITE_CONTENT_QUERY = defineQuery(/* groq */ `{
     ${REFS('services')}, ${REFS('relatedPosts')}, ${REFS('nearbyCities')},
     status, indexingAllowed, publishedAt, "updatedAt": _updatedAt
   },
+  "cityServicePages": *[_type == "cityServicePage" && defined(city._ref) && defined(service._ref)]{
+    "id": _id, "cityId": city._ref, "serviceId": service._ref, seoTitle, metaDescription, h1,
+    "intro": intro${RICH_TEXT}, "localServiceInfo": localServiceInfo${RICH_TEXT},
+    "sections": sections${SECTIONS}, "faqs": faqs${FAQS},
+    status, indexingAllowed, publishedAt, "updatedAt": _updatedAt
+  },
   "categories": *[_type == "blogCategory" && defined(slug.current)] | order(order asc){
     "id": _id, title, "slug": slug.current, description, order
   },

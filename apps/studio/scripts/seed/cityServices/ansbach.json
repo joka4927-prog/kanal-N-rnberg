@@ -1,0 +1,888 @@
+{
+  "citySlug": "ansbach",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "a4",
+      "claim": "Zum Netz gehören 40 Pumpwerke (inklusive der Entleerungspumpwerke der Regenbecken).",
+      "quote": "40 Pumpwerke inklusive der RÜB-Entleerungspumpwerke",
+      "url": "https://www.awean.de/de/Downloads/Downloads-und-Informationen/Geschaeftsbericht-awean-2025.pdf",
+      "source": "awean, Geschäftsbericht 2025",
+      "reused": true
+    },
+    {
+      "id": "a8",
+      "claim": "Das Ansbacher Trinkwasser hat rund 16 °dH, Härtebereich hart.",
+      "quote": "Die Gesamthärte des Ansbacher Trinkwassers beträgt circa 16° dH, die Karbonathärte circa 13° dH. Der Härtebereich ist „hart“",
+      "url": "https://www.stwan.de/Privatkunden/Wasser/FAQ/",
+      "source": "Stadtwerke Ansbach, FAQ Wasser",
+      "reused": true
+    },
+    {
+      "id": "a10",
+      "claim": "Störungsannahme der awean: 0981 8904-444.",
+      "quote": "Störungsannahme 0981/8904-444",
+      "url": "https://www.awean.de/",
+      "source": "awean, Startseite, Kontakt",
+      "reused": true
+    },
+    {
+      "id": "a11",
+      "claim": "Kanalauskunft: Antrag bei der awean mit Lageplan 1:1000, Bearbeitung bis zu 10 Arbeitstage, kostenpflichtig.",
+      "quote": "Antragsvoraussetzung ist die Beilage eines Lageplans im Maßstab 1:1000 […] Kanalauskunft von bis zu 10 Arbeitstagen. […] Die Kanalauskunft ist kostenpflichtig",
+      "url": "https://www.awean.de/de/Downloads/Downloads-und-Informationen/Antrag-auf-Erteilung-einer-Kanalauskunft.pdf",
+      "source": "awean, Antrag auf Erteilung einer Kanalauskunft",
+      "reused": true
+    },
+    {
+      "id": "f1",
+      "claim": "Der öffentliche Grundstücksanschluss (Anschlusskanal) reicht vom Kanal bis zur Grenze des städtischen Straßengrunds und gehört zur Entwässerungseinrichtung der awean.",
+      "quote": "Zur Entwässerungseinrichtung der awean gehören auch die im öffentlichen Straßengrund der Stadt Ansbach liegenden Teile der Grundstücksanschlüsse. […] sind die Leitungen vom Kanal bis zur Grenze des öffentlichen und im Eigentum der Stadt Ansbach befindlichen Straßengrundes.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 1 Abs. 4 und § 3",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "Private Grundstücksanschlüsse liegen auf Privatgrund; die Eigentümer stellen sie her, erneuern, ändern und unterhalten sie.",
+      "quote": "sind die Leitungen auf Privatgrund, die sich an dem öffentlichen Grundstücksanschluss anschließen. […] von den Grundstückseigentümern hergestellt, erneuert, geändert und unterhalten",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 3 und § 8 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Grundleitungen sind unzugänglich im Erdreich oder unter der Grundplatte verlegte Leitungen, die das Abwasser zum Anschlusskanal führen.",
+      "quote": "sind die im Erdbereich oder unter der Grundplatte unzugänglich verlegten Leitungen, die das Abwasser in der Regel dem Anschlusskanal zu führen.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 3",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Am Ende der Grundstücksentwässerungsanlage, möglichst nahe an der Grundstücksgrenze, ist ein Kontrollschacht zu errichten.",
+      "quote": "Am Ende der Grundstücksentwässerungsanlage, möglichst nahe an der Grundstücksgrenze, ist ein Kontrollschacht zu errichten.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 9 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Eigentümer müssen für Reinigung und Spülung sorgen und Verstopfungen, Verwurzelungen und Ablagerungen unverzüglich beseitigen; die Pflicht gilt auch für Benutzer der Grundstücke.",
+      "quote": "Er hat für die Reinigung und Spülung zu sorgen sowie Verstopfungen, insbesondere auch Verwurzelungen und Ablagerungen, unverzüglich zu beseitigen. […] Die Verpflichtungen nach den Absätzen 1 bis 5 gelten auch für die Benutzer der Grundstücke.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 12 Abs. 5 und 6",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Das Ansbacher Stadtgebiet wird überwiegend im Mischsystem entwässert.",
+      "quote": "Das Ansbacher Stadtgebiet wird überwiegend im Mischsystem entwässert.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Service-Blatt-zum-Rueckstauschutz.pdf",
+      "source": "awean: Service – Schutz vor Rückstau aus dem Kanalnetz",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Feste Stoffe, die zu Ablagerungen oder Verstopfungen führen können, darunter Schutt, Sand, Kies und Zement, dürfen nicht in die Entwässerungsanlage.",
+      "quote": "feste Stoffe - auch in zerkleinerter Form - die zu Ablagerungen oder Verstopfungen in Abwasserleitungen führen können […] Schutt, Asche, Müll, Sand, Kies, Schlacke, Faserstoffe, Zement",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Küchenabfälle und flüssige Stoffe, die erhärten, gehören zu den Stoffen, die nicht eingeleitet werden dürfen.",
+      "quote": "Küchenabfälle, Abfälle aus obst- und gemüseverarbeitenden Betrieben […] Treber, Hefe, flüssige Stoffe, die erhärten",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Papierabfälle, Textilien sowie Verbands- und Hygienematerial dürfen nicht in die Entwässerungsanlage.",
+      "quote": "Papierabfälle, Textilien, Verbands- und Hygienematerial",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Auf dem Privatgrundstück ist ein frei zugänglicher Kontrollschacht höchstens 5,00 m von der Grenze der öffentlichen Verkehrsfläche zu bauen; bei Grenzbebauung eine Kontrollmöglichkeit im Gebäude.",
+      "quote": "Auf dem Privatgrundstück ist ein frei zugänglicher Kontrollschacht zu bauen. Dieser darf max. 5,00 m Abstand zur Grenze der öffentlichen Verkehrfläche aufweisen. […] ist innerhalb des Gebäudes eine Kontrollmöglichkeit (Schacht mit Reinigungsöffnung) herzustellen.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Technisches-Merkblatt-zur-Kanalauskunft.pdf",
+      "source": "awean: Technisches Merkblatt zur Kanalauskunft",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Die awean kann die Überprüfung der Grundstücksanschlüsse durch TV-Inspektion und Dichtigkeitsprüfung nach DIN EN 1610 fordern.",
+      "quote": "awean kann die Überprüfung der Grundstücksanschlüsse durch TV Inspektion sowie durch eine Dichtigkeitsprüfung nach DIN EN 1610 fordern.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 8 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Neu hergestellte Grundstücksanschlüsse, Grundleitungen und Kontrollschächte sind nach DIN EN 1610 auf Dichtigkeit zu prüfen; darüber ist eine Niederschrift mit Lageplan zu fertigen.",
+      "quote": "Die Grundstücksanschlüsse, Grundleitungen sowie die Kontrollschächte sind entsprechend DIN EN 1610 einer Dichtigkeitsprüfung zu unterziehen. […] Über die Dichtigkeitsprüfung ist eine Niederschrift (Formblatt) mit ergänzendem Lageplan zu fertigen.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 11 Abs. 6",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Die awean hat ein Formblatt „Bestätigung der Dichtheit einer Grundstücksentwässerungsanlage“, das Bauherr und ausführende Firma unterschreiben.",
+      "quote": "Bestätigung der Dichtheit einer Grundstücksentwässerungsanlage […] (Dichtheitsprüfung nach § 11 Abs. 6 EWS) […] (Ort, Datum / Unterschrift Bauherr) […] (Ort, Datum / Unterschrift ausführende Firma)",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Formblatt-Dichtheitsnachweis.pdf",
+      "source": "awean: Formblatt Bestätigung der Dichtheit (2019)",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "2025 wurden die Planungen für den Anschluss von Neudorf und Dornberg über Schalkhausen an die Zentralkläranlage und für die Erschließung des Baugebiets Weinbergplateau II weitergeführt.",
+      "quote": "Die Planungen sowohl für die Anschlüsse der Stadtteile Neudorf und Dornberg über Schalkhausen an die Zentralkläranlage als auch für die abwassertechnische Erschließung des Baugebietes Weinbergplateau II wurden im Berichtsjahr weitergeführt.",
+      "url": "https://www.awean.de/de/Downloads/Downloads-und-Informationen/Geschaeftsbericht-awean-2025.pdf",
+      "source": "awean, Geschäftsbericht 2025",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Wird ein öffentlicher Kanal erneuert, kann die awean verlangen, mehrere Grundstücksanschlüsse eines Grundstücks zu einem zusammenzufassen.",
+      "quote": "Wird ein öffentlicher Kanal erneuert, kann awean verlangen, dass mehrere vorhandene Grundstücksanschlüsse eines Grundstückes auf diesem Grundstück zu einem Grundstücksanschluss zusammengefasst werden.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 8 Abs. 5",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Herstellung und Änderung von Grundstücksentwässerungsanlagen außerhalb von Gebäuden mit Anschluss an den öffentlichen Kanal sind anzeigepflichtig.",
+      "quote": "Nach dieser Satzung sind folgende Vorhaben anzeigenpflichtig: […] die Herstellung und Änderung der Grundstücksentwässerungsanlagen außerhalb von Gebäuden mit Anschluss an den öffentlichen Kanal oder Privatkanal",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 10 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Für Wohn- und Nebengebäude genügt die Anzeige: Übersichtslageplan 1:1000 spätestens vier Wochen vor Baubeginn, nach Abschluss Bestandslageplan der Grundleitungen 1:100, unterschrieben von einer planeingabeberechtigten Person.",
+      "quote": "Entsprechend der Entwässerungssatzung ist die Herstellung der Entwässerung von Wohn- und Nebengebäuden nicht genehmigungs- sondern lediglich anzeigepflichtig. Hierfür ist bei awean spätestens vier Wochen vor Baubeginn ein Übersichtslageplan M 1:1000 einzureichen […] ein Bestandslageplan der Grundleitungen M=1:100 einzureichen. Dieser Lageplan ist von einer planeingabeberechtigten Person zu unterschreiben.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Technisches-Merkblatt-zur-Kanalauskunft.pdf",
+      "source": "awean: Technisches Merkblatt zur Kanalauskunft",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Arbeiten an Grundstücksentwässerungsanlagen dürfen nur fachlich geeignete Unternehmer ausführen; die awean kann den Nachweis verlangen. Kriterien sind u. a. Sachkunde des Personals und interne Qualitätssicherung.",
+      "quote": "Die Grundstücksentwässerungsanlagen sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden. Die awean kann den Nachweis der fachlichen Eignung verlangen. […] die Sachkunde des eingesetzten Personals […] eine interne Qualitätssicherung (Weiterbildung, Kontrollen und Dokumentation)",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 3 und § 9 Abs. 7",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Mittelalterliche und frühneuzeitliche Befunde im Bereich der Altstadt und der Herrieder Vorstadt sind als Bodendenkmäler eingetragen (Stand 19.11.2026).",
+      "quote": "D-5-6629-0087 Mittelalterliche und frühneuzeitliche Befunde im Bereich der Altstadt von Ansbach. […] Mittelalterliche und frühneuzeitliche Befunde im Bereich der \"Herrieder Vorstadt\" von Ansbach. […] Bodendenkmäler - Stand 19.11.2026",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_561000.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Kreisfreie Stadt Ansbach (Stand 19.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Wer Erdarbeiten vornehmen will und weiß oder annehmen muss, dass dort Bodendenkmäler liegen, braucht eine Erlaubnis.",
+      "quote": "Wer auf einem Grundstück nach Bodendenkmälern graben oder zu einem anderen Zweck Erdarbeiten auf einem Grundstück vornehmen will, obwohl er weiß oder vermutet oder den Umständen nach annehmen muß, daß sich dort Bodendenkmäler befinden, bedarf der Erlaubnis.",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG-7",
+      "source": "Bayerisches Denkmalschutzgesetz, Art. 7 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Grund-, Sicker- und Quellwasser darf nicht in die öffentliche Entwässerung, das betrifft auch Hausdränagen.",
+      "quote": "Nach § 15, Abs. 2 Nr. 6, ist die Einleitung von Grund-, Sicker- und Quellwasser in die öffentliche Entwässerungsanlage verboten. Hierunter fallen auch die Hausdränagen",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Service-Blatt-zum-Rueckstauschutz.pdf",
+      "source": "awean: Service – Schutz vor Rückstau aus dem Kanalnetz",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "WC-Abwasser aus tief gelegenen Räumen ist im Allgemeinen per Hebeanlage über die Rückstauebene zu heben; Rückstauverschlüsse nur bei kleinem Benutzerkreis mit weiterem WC oberhalb, geeignet für fäkalienhaltiges Abwasser.",
+      "quote": "Fällt in tief gelegenen Räumen Abwasser aus WC-Anlagen an, muss es im Allgemeinen mittels einer Hebeanlage über die Rückstauebene gehoben werden. Rückstauverschlüsse dürfen nur dann eingesetzt werden, wenn der Benutzerkreis (z.B. im Einfamilienhaus) klein ist und diesem ein anderes WC oberhalb der Rückstauebene zur Verfügung steht. Die eingesetzten Rückstauverschlüsse müssen für fäkalienhaltiges Abwasser geeignet sein.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Service-Blatt-zum-Rueckstauschutz.pdf",
+      "source": "awean: Service – Schutz vor Rückstau aus dem Kanalnetz",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Besteht zum Kanal kein natürliches Gefälle, kann die awean den Einbau einer Hebeanlage verlangen.",
+      "quote": "Besteht zum Kanal kein natürliches Gefälle, so kann awean vom Grundstückseigentümer den Einbau und Betrieb einer Hebeanlage zur ordnungsgemäßen Entwässerung des Grundstückes verlangen",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 9 Abs. 5",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Die Reutervorstadt (Goethe-, Schiller-, Lessing-, Jüdthstraße) entstand im Wesentlichen zwischen 1900 und dem Ersten Weltkrieg; im westlichen Teil prägen Mietshäuser das Bild.",
+      "quote": "umfasst die Straßenräume der Goethe-, Schiller-, Lessing-, Jüdth- und Teile der Brauhausstraße […] Das Stadtviertel wurde von Johann Reuter einheitlich konzipiert und im Wesentlichen zwischen 1900 und dem Ausbruch des ersten Weltkriegs realisiert. […] Der westliche Teilbereich wird von Mietshäusern mit stark vereinheitlichten Gebäudegrößen bestimmt",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_561000.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Kreisfreie Stadt Ansbach, Ensemble Reutervorstadt (Stand 19.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Die Gartenstadt im Dombachtal, westlich der Herrieder Vorstadt, besteht aus Kleinsiedlungen der ersten Hälfte des 20. Jahrhunderts.",
+      "quote": "Das westlich der Herrieder Vorstadt gelegene Ensemble Gartenstadt Ansbach umfasst den ältesten und zentralen Bereich der in der ersten Hälfte des 20. Jahrhunderts angelegten Kleinsiedlungen im Dombachtal.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_561000.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Kreisfreie Stadt Ansbach, Ensemble Gartenstadt (Stand 19.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Die Beamtensiedlung zwischen Am Heimweg, Charlottenstraße, Blaulstraße und Markgrafenring wurde 1923 bis 1925 erbaut.",
+      "quote": "Die Siedlung wurde 1923-25 nach Plänen des Architekten Paul Glitz erbaut. […] zwischen Am Heimweg, Charlottenstraße, Blaulstraße und Markgrafenring",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_561000.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Kreisfreie Stadt Ansbach, Ensemble Beamtensiedlung (Stand 19.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Härtebereich „hart“, 2,9 Millimol Calciumcarbonat pro Liter.",
+      "quote": "Der Härtebereich ist „hart“ (2,9 Millimol Calciumcarbonat pro Liter).",
+      "url": "https://www.stwan.de/Privatkunden/Wasser/FAQ/",
+      "source": "Stadtwerke Ansbach, FAQ Wasser",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Das Ansbacher Trinkwasser kommt zu rund 60 Prozent aus Gersbach (zwölf Brunnen, drei Quellen), der Rest aus Schlauersbach (zehn Brunnen).",
+      "quote": "Das Ansbacher Trinkwasser stammt aus den Wassergewinnungsgebieten Gersbach (circa 60 Prozent) […] In Gersbach wird aus zwölf Brunnen und drei Quellen, in Schlauersbach aus zehn Brunnen gefördert",
+      "url": "https://www.stwan.de/Privatkunden/Wasser/FAQ/",
+      "source": "Stadtwerke Ansbach, FAQ Wasser",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Wo Öle oder Fette abgeschwemmt werden können, ist ein Fettabscheider vorgeschrieben; er ist regelmäßig zu warten, die awean kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten, wie z.B. Benzin, Benzol, Öle oder Fette mitabgeschwemmt werden können […] Fettabscheider abzuleiten. […] und regelmäßig zu warten. awean kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 16",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Räumgut aus Fettabscheidern darf nicht in die Entwässerungsanlage.",
+      "quote": "Räumgut aus Leichtstoff- und Fettabscheidern",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 15 Abs. 2 Nr. 12",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Gewerbliche und industrielle Schmutzwasserableitungen sind genehmigungspflichtig.",
+      "quote": "Gewerbliche und industrielle Schmutzwasserableitungen sind nach wie vor genehmigungspflichtig.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Technisches-Merkblatt-zur-Kanalauskunft.pdf",
+      "source": "awean: Technisches Merkblatt zur Kanalauskunft",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Überflutete Keller bei Starkregen gehen meist auf ungenügende oder nicht funktionsfähige Rückstausicherung zurück.",
+      "quote": "Meistens liegt die Ursache darin, dass die betroffenen Gebäude nur ungenügend gegen Rückstau gesichert sind oder vorhandene Sicherheitseinrichtungen nicht funktionsfähig sind.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Service-Blatt-zum-Rueckstauschutz.pdf",
+      "source": "awean: Service – Schutz vor Rückstau aus dem Kanalnetz",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Bei längerer Abwesenheit soll der Notverschluss eines Rückstauverschlusses geschlossen werden.",
+      "quote": "Bei längerer Abwesenheit (Urlaub etc.) soll der Notverschluss in jedem Fall geschlossen werden.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Service-Blatt-zum-Rueckstauschutz.pdf",
+      "source": "awean: Service – Schutz vor Rückstau aus dem Kanalnetz",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Starkregen kann überall auftreten, auch fernab von Flüssen oder in Hügellagen; das Wasser sammelt sich in Senken.",
+      "quote": "Solche Wetterlagen können überall in Bayern auftreten, auch fernab von Flüssen oder in Hügellagen. […] Das Wasser sucht sich den Weg bergab, sammelt sich in Senken und verursacht dort große Schäden",
+      "url": "https://www.ansbach.de/B%C3%BCrger/Umwelt-Natur/Wasser/Tipps-zum-Hochwasserschutz/",
+      "source": "Stadt Ansbach: Tipps zum Hochwasserschutz",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Hochwasserschutz Rezat: zwischen Voggenmühle/Kasernendamm und Residenz feste Bauwerke und mobile Elemente geplant; das Verfahren dauert an.",
+      "quote": "Im Bereich Voggenmühle/Kasernendamm bis Beginn Residenz (Planungsabschnitte PA06/07/08a) sollen daher Hochwasserschutzmaßnahmen […] teils auch aus erst im Hochwasserfall einzusetzenden mobilen Elementen […] Das wasserrechtliche Verfahren dauert derzeit noch an.",
+      "url": "https://www.ansbach.de/B%C3%BCrger/Umwelt-Natur/Wasser/Hochwasserschutz-Rezat/",
+      "source": "Stadt Ansbach: Hochwasserschutz Rezat (geprüft 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Öffnungszeiten der awean-Verwaltung: Montag und Dienstag 7.30–16.00 Uhr, Mittwoch bis Freitag 7.30–12.00 Uhr.",
+      "quote": "Öffnungszeiten der Verwaltung: […] Montag: […] 7.30 - 16.00 Uhr […] Mittwoch: […] 7.30 - 12.00 Uhr",
+      "url": "https://www.awean.de/",
+      "source": "awean, Startseite, Kontakt (geprüft 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Rückstauebene ist die Höhe der Straßenoberkante an der Anschlussstelle an die öffentliche Kanalisation.",
+      "quote": "ist die Höhe der Straßenoberkante an der Anschlussstelle der Grundstücksentwässerungsanlage an die öffentliche Kanalisation.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 3",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Hauseigentümer müssen alle Ablaufstellen unterhalb der Rückstauebene sichern und die Sicherungen betriebsfähig halten.",
+      "quote": "Die Hauseigentümer sind in eigener Verantwortung dazu verpflichtet, alle Ablaufstellen unterhalb der Rückstauebene mit geeigneten Sicherungen zu versehen und diese betriebsfähig zu halten.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Service-Blatt-zum-Rueckstauschutz.pdf",
+      "source": "awean: Service – Schutz vor Rückstau aus dem Kanalnetz",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Grundwasser aus Baugruben kann auf Antrag vorübergehend abgeleitet werden, auch in Mischwasserkanäle; Antrag mindestens drei Wochen vor der ersten Einleitung, Ende mit der Baumaßnahme.",
+      "quote": "wenn bei Durchführung von Baumaßnahmen auf einem Grundstück zur Trockenhaltung der Baugruben vorübergehend Grundwasser abgeleitet werden soll. Hier kann eine zeitweilige Ableitung des Grundwassers auch in Mischwasserkanäle gestattet werden. Unmittelbar nach Beendigung der Baumaßnahme ist die Grundwasserableitung wieder einzustellen. […] Der Antrag ist mindestens drei Wochen vor Beginn der ersten Einleitung einzureichen.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 14 Abs. 10",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Die awean darf Grundstücksentwässerungsanlagen überprüfen, Proben nehmen und verlangen, dass Anlagen keine anderen Einleiter stören.",
+      "quote": "awean ist berechtigt, die Grundstücksentwässerungsanlagen auf ihren vorschriftsmäßigen Zustand und ordnungsgemäßen Betrieb zu überprüfen, Abwasserproben zu entnehmen und Messungen durchzuführen. […] awean kann darüber hinaus jederzeit verlangen, dass die vom Grundstückseigentümer zu unterhaltenden Anlagen in einen Zustand gebracht werden, der Störungen anderer Einleiter und Beeinträchtigungen der öffentlichen Entwässerungsanlage ausschließt.",
+      "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/EWS-zum-01.01.2015-Anlage-2020.pdf",
+      "source": "awean: Entwässerungssatzung (EWS) vom 01.12.2014, § 12 Abs. 1 und 2",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Ansbach",
+      "seoTitle": "Abflussreinigung Ansbach – Kalk & Fett in Küche und Bad",
+      "metaDescription": "Abflussreinigung in Ansbach: Spüle oder Dusche läuft schlecht ab? 24 h erreichbar. Hartes Wasser, Altbauten in Gartenstadt und Beamtensiedlung.",
+      "intro": [
+        "In der Gartenstadt im Dombachtal und in der Beamtensiedlung am Markgrafenring stehen Häuser aus der ersten Hälfte des 20. Jahrhunderts. Wurden Küche oder Bad dort nie ganz erneuert, sind die Abflussrohre so alt wie das Haus.",
+        "Dazu kommt das Leitungswasser der Stadtwerke, das zum Härtebereich „hart“ zählt. Wir reinigen verstopfte Abflüsse mechanisch, ohne ätzende Mittel, und sagen Ihnen, was sich im Rohr festgesetzt hatte."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Spülen, Waschbecken, Duschen und Badewannen im ganzen Stadtgebiet, ob in Schalkhausen, Brodswinden oder Obereichenbach. Meist genügt die Spirale über den Siphon oder eine Reinigungsöffnung; sitzt der Belag tiefer, spülen wir die Leitung mit Wasserdruck.",
+        "Sagen Sie uns am Telefon, welcher Ablauf betroffen ist, ob andere Abläufe gluckern und ob schon ein chemischer Reiniger im Becken steht."
+      ],
+      "sections": [
+        {
+          "heading": "Wasser aus Gersbach und Schlauersbach: wie Kalk den Ansbacher Abfluss verengt",
+          "blocks": [
+            {
+              "p": "Das Trinkwasser in Ansbach stammt zum größten Teil aus Brunnen und Quellen im Gewinnungsgebiet Gersbach, der Rest aus Brunnen in Schlauersbach. Die Stadtwerke geben die Gesamthärte mit rund 16 °dH an. Das entspricht 2,9 Millimol Calciumcarbonat pro Liter, Härtebereich „hart“."
+            },
+            {
+              "p": "Im Abfluss zeigt sich das dort, wo warmes Wasser auf Seife, Duschgel oder Spülmittel trifft. Kalk lagert sich an der Rohrwand an, Haare und Fett finden daran Halt. Der Querschnitt schrumpft unauffällig, bis das Wasser eines Tages im Becken stehen bleibt."
+            },
+            {
+              "p": "Mit der Spirale öffnen wir den Pfropfen. Ist das Rohr innen stark verkalkt, hält das allein nicht lange. Dann tragen wir die harte Schicht mit einem Fräskopf ab und spülen die Leitung danach durch, damit der Abfluss seinen vollen Durchmesser zurückbekommt."
+            }
+          ],
+          "factIds": ["f28", "a8", "f27"]
+        },
+        {
+          "heading": "Gartenstadt und Beamtensiedlung: Küche und Bad in Ansbachs Siedlungshäusern",
+          "blocks": [
+            {
+              "p": "Westlich der Herrieder Vorstadt liegt im Dombachtal die Gartenstadt. Das Landesamt für Denkmalpflege führt ihren ältesten Teil als Ensemble von Kleinsiedlungen, die in der ersten Hälfte des 20. Jahrhunderts angelegt wurden. Die Beamtensiedlung zwischen Am Heimweg, Charlottenstraße, Blaulstraße und Markgrafenring entstand 1923 bis 1925."
+            },
+            {
+              "p": "In Häusern dieses Alters wurden Bäder und Küchen meist später eingebaut oder erneuert und an ältere Leitungen angeschlossen. Übergänge zwischen Rohrmaterialien, enge Bögen und wenig Gefälle sind die Stellen, an denen sich Haare und Fett zuerst sammeln."
+            },
+            {
+              "ul": [
+                "**Spüle:** Die Entwässerungssatzung der awean nennt Küchenabfälle und flüssige Stoffe, die erhärten, unter dem, was nicht in den Kanal darf. Dazu gehört auch Bratfett.",
+                "**Dusche und Wanne:** Ein Haarsieb hält das meiste zurück, bevor es den Siphon erreicht.",
+                "**Waschbecken:** Läuft nur dieses Becken schlecht ab, sitzt die Ursache meist im Siphon oder kurz dahinter."
+              ]
+            }
+          ],
+          "factIds": ["f25", "f26", "f8"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Liegt es am harten Ansbacher Wasser, wenn unsere Dusche immer schlechter abläuft?",
+          "a": "Oft spielt es mit. Bei rund 16 °dH bildet sich in warmen Leitungen ein Kalkbelag, an dem Haare und Seifenreste hängen bleiben. Ein Entkalker aus der Drogerie löst einen festen Pfropfen nicht auf. Wir öffnen die Leitung mechanisch und sagen Ihnen danach, ob vor allem Kalk oder Haare die Ursache waren.",
+          "factIds": ["a8"]
+        },
+        {
+          "q": "Erlaubt die awean, Bratfett mit heißem Wasser durch die Spüle zu spülen?",
+          "a": "Nein. Die Entwässerungssatzung der awean zählt flüssige Stoffe, die erhärten, zu dem, was nicht in den Kanal gehört. Heißes Wasser trägt das Fett nur ein Stück weiter, im kalten Rohr wird es wieder fest. Wischen Sie Pfannen und Teller vor dem Spülen mit Küchenpapier aus.",
+          "factIds": ["f8"]
+        },
+        {
+          "q": "Wir wohnen in einem Siedlungshaus in der Gartenstadt. Kommen Sie auch für ein einzelnes Waschbecken?",
+          "a": "Ja. Wir reinigen in allen Ansbacher Stadtteilen auch einzelne Abläufe, im kleinen Siedlungshaus genauso wie im Mehrfamilienhaus. In älteren Häusern ist eine Reinigungsöffnung im Keller oft ein guter Zugang. Sagen Sie uns, ob es so eine Öffnung gibt, dann können wir den Einsatz gut vorbereiten.",
+          "factIds": ["f25"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Ansbach",
+      "seoTitle": "Kanalreinigung Ansbach – Grundleitung & Kontrollschacht",
+      "metaDescription": "Kanalreinigung in Ansbach: Wasser im Keller? 24 h erreichbar. Wo Ihre Leitung laut awean-Satzung endet und was Sie reinigen müssen.",
+      "intro": [
+        "Unter einem Ansbacher Grundstück endet die Leitung des Eigentümers nicht an der Hauswand, sondern an der Grenze zum städtischen Straßengrund. Bis dorthin, unter Hof, Einfahrt und Vorgarten, sind Sie für Reinigung und Zustand zuständig.",
+        "Drückt im Keller Wasser aus dem Bodenablauf oder sind mehrere Stockwerke zugleich betroffen, sitzt die Verstopfung meist in genau diesem Abschnitt. Wir machen ihn wieder frei."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Grundleitungen, private Anschlussleitungen und Kontrollschächte im ganzen Stadtgebiet, etwa in Bernhardswinden, Claffheim oder Wallersdorf. Gespült wird mit Hochdruck vom Schacht oder einer Reinigungsöffnung aus, Wurzeln tragen wir mit dem Fräskopf ab.",
+        "Wichtig für uns: Wo liegt Ihr Kontrollschacht, kommt man an den Deckel heran, und steht darin Wasser? Nennen Sie uns auch das ungefähre Baujahr des Hauses."
+      ],
+      "sections": [
+        {
+          "heading": "Bis zum Straßengrund: wo die awean übernimmt und Ihre Leitung endet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der awean unterscheidet zwei Teile des Grundstücksanschlusses. Der öffentliche Teil, der Anschlusskanal, reicht vom Kanal bis zur Grenze des Straßengrunds, der der Stadt Ansbach gehört; er zählt zur Einrichtung der awean. Was sich auf Privatgrund daran anschließt, ist der private Grundstücksanschluss."
+            },
+            {
+              "p": "Den privaten Teil stellen laut Satzung die Eigentümer her, erneuern, ändern und unterhalten ihn. Dazu kommen die Grundleitungen, also die Rohre, die unzugänglich im Erdreich oder unter der Bodenplatte liegen und das Abwasser zum Anschlusskanal führen."
+            },
+            {
+              "ul": [
+                "**Straßenkanal und Anschlusskanal bis zum Straßengrund:** Hier ist die awean zuständig.",
+                "**Leitungen ab der Grundstücksgrenze bis ins Haus:** Hier sind Sie zuständig, und hier arbeiten wir.",
+                "**Kontrollschacht:** Er sitzt am Ende Ihrer Leitung, möglichst nahe an der Grundstücksgrenze. Von dort aus reinigen wir in Richtung Haus."
+              ]
+            }
+          ],
+          "factIds": ["f1", "f2", "f3", "f4"]
+        },
+        {
+          "heading": "Wurzeln und Ablagerungen: was die awean-Satzung von Ansbacher Eigentümern verlangt",
+          "blocks": [
+            {
+              "p": "Die Satzung der awean verpflichtet Eigentümer, ihre Grundstücksentwässerung in betriebssicherem Zustand zu halten. Sie sollen für Reinigung und Spülung sorgen und Verstopfungen, ausdrücklich auch Verwurzelungen und Ablagerungen, unverzüglich beseitigen. Die Pflicht gilt nach der Satzung auch für die Benutzer eines Grundstücks."
+            },
+            {
+              "p": "Wurzeln wachsen dort ein, wo eine Rohrverbindung nicht mehr dicht ist, oft unter Vorgärten mit altem Baumbestand. Sie halten Papier und Feststoffe fest, bis die Leitung zu ist."
+            },
+            {
+              "p": "Wir spülen die Leitung zuerst und entfernen Wurzeln dann mit dem Fräskopf. Weil sie durch die undichte Stelle wiederkommen, empfehlen wir danach die Kamera. So sehen Sie, ob Reinigen reicht oder die Verbindung repariert werden sollte. Liegt der Schaden im privaten Teil, besprechen wir mit Ihnen, ob eine Reparatur der Muffe oder eine Auskleidung sinnvoll ist."
+            }
+          ],
+          "factIds": ["f5"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Gehört der Kanal unter dem Gehweg zur awean, oder muss ich ihn reinigen lassen?",
+          "a": "Der Teil im öffentlichen Straßengrund gehört nach der Satzung zur Einrichtung der awean, das gilt auch für den Anschlusskanal bis zur Grenze des städtischen Grundes. Ihr Teil beginnt auf dem Privatgrundstück. Wie der öffentliche Kanal vor Ihrem Haus verläuft, beschreibt eine Kanalauskunft, die Sie bei der awean beantragen können.",
+          "factIds": ["f1", "a11"]
+        },
+        {
+          "q": "Schreibt die awean vor, wie oft ich meine Grundleitung reinigen lassen muss?",
+          "a": "Die Satzung der awean knüpft die Pflicht an den Zustand: Die Anlage soll betriebssicher sein, Verstopfungen, Wurzeln und Ablagerungen sind unverzüglich zu beseitigen. Läuft alles gut ab, achten Sie auf erste Zeichen wie Gluckern, Geruch aus dem Bodenablauf oder Wasser, das im Keller langsamer abfließt. Dann ist eine Reinigung sinnvoll.",
+          "factIds": ["f5"]
+        },
+        {
+          "q": "Kommen Sie für eine Kanalreinigung auch nach Wallersdorf oder Wolfartswinden?",
+          "a": "Ja, wir reinigen Kanäle im ganzen Stadtgebiet, auch in Ortsteilen am Rand wie Wallersdorf, Wolfartswinden oder Hohe Fichte. Für die Arbeit brauchen wir Zugang zu einem Schacht oder einer Reinigungsöffnung. Sagen Sie uns, ob ein Fahrzeug nahe an den Schacht heranfahren kann."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Ansbach",
+      "seoTitle": "Hochdruckspülung Ansbach – Sand, Fett & Belag ausspülen",
+      "metaDescription": "Hochdruckspülung in Ansbach: Sand oder Mörtel in der Leitung? 24 h erreichbar. Was die awean nicht im Kanal will und wo die Düse ansetzt.",
+      "intro": [
+        "Das Ansbacher Stadtgebiet wird überwiegend im Mischsystem entwässert, Regenwasser und Abwasser teilen sich also einen Kanal. Auf einem Grundstück am Mischkanal kann deshalb Sand vom Hof in dieselbe Leitung gelangen, die auch Küche und Bad entwässert.",
+        "Die Hochdruckspülung holt Sand, Mörtelreste und Beläge mit Wasserdruck aus dem Rohr, ohne Chemie und meist ohne Aufgraben. Hier lesen Sie, was laut Satzung nicht in den Kanal gehört und wo wir die Düse ansetzen."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Leitungen im Haus und auf dem Grundstück, vom Küchenstrang bis zum Kontrollschacht, in Pfaffengreuth, Kammerforst oder Untereichenbach genauso wie in der Kernstadt.",
+        "Sagen Sie uns, was Sie vermuten: Sand nach Bauarbeiten oder Starkregen, Fett aus der Küche oder einen Belag, der immer wiederkommt. Hilfreich ist auch, ob der Schachtdeckel frei zugänglich ist."
+      ],
+      "sections": [
+        {
+          "heading": "Sand, Kies, Zement: was die awean nicht im Kanal haben will",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der awean verbietet feste Stoffe, die zu Ablagerungen oder Verstopfungen in Abwasserleitungen führen können, auch in zerkleinerter Form. Genannt werden unter anderem Schutt, Sand, Kies und Zement."
+            },
+            {
+              "p": "In Grundleitungen landet so etwas trotzdem: Beim Umbau wird Mörtelwasser in den Bodenablauf gekippt, nach einem Gewitter schwemmt der Hofablauf Sand und Splitt ein. Das Schwere setzt sich unten im Rohr ab und bildet eine feste Sohle, auf der sich weiterer Schmutz sammelt. Weil in Ansbach überwiegend Mischwasser fließt, kann mit jedem starken Regen neues Material dazukommen."
+            },
+            {
+              "p": "Eine Spirale sticht durch so eine Schicht nur ein Loch. Die Düse arbeitet sich dagegen an der ganzen Rohrwand entlang und spült Sand und Mörtelreste zurück zum Schacht, wo wir sie herausholen. Was schon ausgehärtet ist, tragen wir mit dem Fräskopf ab."
+            }
+          ],
+          "factIds": ["f7", "f6"]
+        },
+        {
+          "heading": "Fünf Meter vor der Straße: der Kontrollschacht als Zugang für die Düse",
+          "blocks": [
+            {
+              "p": "Für die Spülung brauchen wir einen Zugang zur Leitung. Laut Merkblatt der awean ist auf dem Privatgrundstück ein frei zugänglicher Kontrollschacht zu bauen, höchstens 5,00 Meter von der Grenze der öffentlichen Verkehrsfläche entfernt. Wo das wegen einer Grenzbebauung nicht geht, ist im Gebäude eine Kontrollmöglichkeit herzustellen, also ein Schacht mit Reinigungsöffnung."
+            },
+            {
+              "p": "Von diesem Zugang aus führen wir den Schlauch in Richtung Haus. Der Wasserdruck zieht die Düse vorwärts, beim Zurückziehen spült sie den gelösten Schmutz in den Schacht. Pflaster und Rasen bleiben dabei in der Regel unberührt."
+            },
+            {
+              "p": "Räumen Sie den Deckel vor dem Termin frei. Steht ein Auto, ein Pflanzkübel oder eine Kiesschicht darauf, kommen wir nicht an die Leitung. Liegt der Schacht unter einer Fläche, die später gepflastert wurde, suchen wir gemeinsam mit Ihnen nach dem Deckel."
+            }
+          ],
+          "factIds": ["f10"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben in Brodswinden umgebaut, jetzt läuft der Bodenablauf schlecht – hilft eine Spülung gegen Mörtelreste?",
+          "a": "Meist ja, solange die Reste noch nicht fest sind. Die Düse spült losen Mörtel und Sand zum Schacht zurück. Ist Zement bereits ausgehärtet, setzen wir einen Fräskopf ein und spülen danach nach. Gießen Sie bis dahin bitte nichts mehr in den Ablauf, damit sich nicht noch mehr absetzt.",
+          "factIds": ["f7"]
+        },
+        {
+          "q": "Unser Haus in der Altstadt steht direkt an der Straße – wo setzen Sie die Düse an, wenn es keinen Schacht im Hof gibt?",
+          "a": "Bei Grenzbebauung sieht die awean eine Kontrollmöglichkeit im Gebäude vor, meist einen Schacht mit Reinigungsöffnung im Keller. Von dort aus spülen wir. Fehlt auch die, nutzen wir eine andere Öffnung, etwa am Fuß der Fallleitung. Sagen Sie uns beim Anruf, was Sie im Keller sehen.",
+          "factIds": ["f10"]
+        },
+        {
+          "q": "Unser Bauernhaus in Strüth ist über hundert Jahre alt – vertragen die Rohre eine Hochdruckspülung?",
+          "a": "Ein dichtes, unbeschädigtes Rohr verträgt den Druck, wenn Düse und Wassermenge zum Material passen. Heikel sind Risse und lose Scherben. Bei Leitungen dieses Alters fahren wir deshalb zuerst mit der Kamera durch und entscheiden dann mit Ihnen, ob gespült oder zuerst repariert wird."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Ansbach",
+      "seoTitle": "Kanalinspektion Ansbach – Kanal-TV für Hausanschluss",
+      "metaDescription": "Kanalinspektion in Ansbach: Leitung undicht oder Hauskauf? 24 h erreichbar. Wann die awean TV-Inspektion und DIN EN 1610 fordern kann.",
+      "intro": [
+        "Die awean plant, Neudorf und Dornberg über Schalkhausen an die Zentralkläranlage anzuschließen und das Baugebiet Weinbergplateau II zu erschließen (Stand Geschäftsbericht 2025). Wo am öffentlichen Netz gebaut wird, lohnt auch ein Blick in die eigene Leitung.",
+        "Die Kamera zeigt, was im Rohr los ist: Risse, Wurzeln, versetzte Verbindungen oder Ablagerungen. Sie erhalten die Aufnahmen mit Entfernungsangaben und wissen danach, ob Reinigen genügt."
+      ],
+      "localServiceInfo": [
+        "Wir befahren Hausanschlüsse und Grundleitungen mit der Kamera, in neueren Wohngebieten genauso wie in Schalkhausen, Höfstetten oder Kaltengreuth. Vorher spülen wir die Leitung, damit Ablagerungen keine Schäden verdecken.",
+        "Nennen Sie uns den Anlass: Hauskauf, Umbau, eine Anfrage der awean oder eine Leitung, die immer wieder verstopft. Haben Sie einen Entwässerungsplan, legen Sie ihn bereit."
+      ],
+      "sections": [
+        {
+          "heading": "TV-Inspektion und DIN EN 1610: was die awean von Ansbacher Grundstücken verlangen kann",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der awean erlaubt dem Kommunalunternehmen, Grundstücksanschlüsse per TV-Inspektion und mit einer Dichtigkeitsprüfung nach DIN EN 1610 überprüfen zu lassen. Für neu gebaute Anlagen ist die Prüfung ohnehin vorgesehen: Grundstücksanschlüsse, Grundleitungen und Kontrollschächte sind nach dieser Norm auf Dichtigkeit zu prüfen, und darüber wird eine Niederschrift mit Lageplan angefertigt."
+            },
+            {
+              "p": "Die awean hält dafür ein Formblatt bereit, die „Bestätigung der Dichtheit einer Grundstücksentwässerungsanlage“. Unterschreiben müssen es Bauherr und ausführende Firma."
+            },
+            {
+              "p": "Kamera und Dichtheitsprüfung sind zwei verschiedene Dinge. Die Kamera zeigt sichtbare Schäden und den Verlauf der Leitung, die Dichtheit weist erst eine Prüfung mit Wasser oder Luft nach. Die Befahrung ersetzt die Bestätigung also nicht, sie zeigt Ihnen aber vorher, wo Mängel sitzen. Auf Wunsch fahren wir die Leitung nach einer Reparatur ein zweites Mal ab, damit Sie den neuen Zustand belegen können."
+            }
+          ],
+          "factIds": ["f11", "f12", "f13"]
+        },
+        {
+          "heading": "Neuer Straßenkanal in Ansbach: wann die awean Hausanschlüsse zusammenlegen kann",
+          "blocks": [
+            {
+              "p": "Erneuert die awean einen öffentlichen Kanal, kann sie nach ihrer Satzung verlangen, dass mehrere Anschlüsse eines Grundstücks auf diesem Grundstück zu einem einzigen zusammengefasst werden. Dann wird ohnehin an Ihrer Leitung gearbeitet."
+            },
+            {
+              "p": "Gerade dann lohnt die Kamera im privaten Teil. Ist die Grundleitung dahinter rissig oder eingewachsen, lässt sich die Reparatur mit den Arbeiten an der Straße abstimmen, statt den Hof ein zweites Mal zu öffnen. Ähnliches gilt, wenn ein ganzer Ortsteil neu an die Zentralkläranlage angebunden wird, wie es für Neudorf und Dornberg geplant ist."
+            },
+            {
+              "p": "Auch vor dem Kauf eines älteren Hauses hilft die Befahrung, denn der Zustand der Abwasserleitung steht selten im Exposé. Sprechen Sie mit dem Verkäufer ab, dass Schacht und Reinigungsöffnung zugänglich sind, und fragen Sie nach alten Plänen."
+            }
+          ],
+          "factIds": ["f15", "f14"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die awean möchte eine TV-Inspektion unseres Hausanschlusses – was müssen wir tun?",
+          "a": "Rufen Sie uns an und nennen Sie uns den Wortlaut der Anfrage. Wir reinigen die Leitung, befahren sie mit der Kamera und dokumentieren Auffälligkeiten mit ihrer Position. Fordert die awean zusätzlich eine Dichtigkeitsprüfung nach DIN EN 1610, klären Sie mit ihr vorab, wer diese Prüfung durchführen darf.",
+          "factIds": ["f11"]
+        },
+        {
+          "q": "Wir bauen am Weinbergplateau II – brauchen wir für die neue Leitung einen Dichtheitsnachweis?",
+          "a": "Für neu hergestellte Grundstücksanschlüsse, Grundleitungen und Kontrollschächte sieht die Satzung der awean eine Dichtigkeitsprüfung nach DIN EN 1610 vor, festgehalten auf einem Formblatt der awean. Eine Kamerabefahrung vor der Prüfung zeigt, ob Verbindungen und Gefälle stimmen, solange der Graben noch offen ist.",
+          "factIds": ["f12", "f13", "f14"]
+        },
+        {
+          "q": "Lohnt sich eine Kamerainspektion, bevor wir ein Haus in Eyb kaufen?",
+          "a": "Ja, vor allem bei älteren Häusern. Leitungen unter Bodenplatte und Hof sieht man bei keiner Besichtigung. Die Befahrung zeigt Risse, Wurzeln oder abgesackte Stellen und wo genau sie liegen. Mit dem Ergebnis wissen Sie vor dem Kauf, ob Reinigen genügt oder eine Sanierung ansteht."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Ansbach",
+      "seoTitle": "Rohrsanierung Ansbach – Kanalsanierung & Schlauchliner",
+      "metaDescription": "Rohrsanierung in Ansbach: Leitung rissig oder eingewachsen? 24 h erreichbar. Anzeige bei der awean, Bodendenkmal in der Altstadt.",
+      "intro": [
+        "Wer in Ansbach eine Grundleitung neu verlegt oder ihren Verlauf ändert, muss das vorher bei der awean anzeigen. In der Altstadt kommt hinzu, dass der Boden als Bodendenkmal eingetragen ist und Erdarbeiten dort eine Erlaubnis brauchen können.",
+        "Wir sanieren private Abwasserleitungen: Wir reparieren einzelne Schadstellen, kleiden Rohre mit dem Schlauchliner aus oder verlegen sie neu. Welcher Weg passt, zeigt vorher die Kamera."
+      ],
+      "localServiceInfo": [
+        "Wir sanieren Leitungen unter Häusern, Höfen und Einfahrten im ganzen Stadtgebiet, von der Altstadt und der Herrieder Vorstadt bis nach Neuses und Winterschneidbach. Grundlage ist immer eine Kamerabefahrung mit Bericht.",
+        "Für die Planung helfen uns das Baujahr, ein vorhandener Entwässerungsplan und die Lage des Kontrollschachts. Sagen Sie uns auch, ob das Haus in der Altstadt steht oder unter Denkmalschutz."
+      ],
+      "sections": [
+        {
+          "heading": "Anzeige bei der awean: was vor dem Umbau einer Ansbacher Grundstücksentwässerung einzureichen ist",
+          "blocks": [
+            {
+              "p": "Nach der Entwässerungssatzung der awean ist es anzeigepflichtig, Grundstücksentwässerungsanlagen außerhalb von Gebäuden herzustellen oder zu ändern, wenn sie an den öffentlichen Kanal angeschlossen sind. Für Wohn- und Nebengebäude genügt nach dem Merkblatt der awean diese Anzeige, eine Genehmigung ist nicht nötig."
+            },
+            {
+              "ul": [
+                "**Vor Baubeginn:** spätestens vier Wochen vorher einen Übersichtslageplan im Maßstab 1:1000 einreichen, auf dem Anschlusskanal und Kontrollschacht eingezeichnet sind.",
+                "**Nach Abschluss:** einen Bestandslageplan der Grundleitungen im Maßstab 1:100, unterschrieben von einer planeingabeberechtigten Person.",
+                "**Bei Fragen zum Verfahren:** Ob schon das Auskleiden mit einem Schlauchliner als Änderung gilt, klären Sie am besten vorab mit der awean."
+              ]
+            },
+            {
+              "p": "Wir stimmen den Ablauf mit Ihnen ab und liefern die Kamerabilder und Entfernungsangaben, die Ihr Planer für die Unterlagen braucht. So geht keine Zeit verloren, wenn die awean Rückfragen hat."
+            }
+          ],
+          "factIds": ["f16", "f17"]
+        },
+        {
+          "heading": "Bodendenkmal Altstadt und Herrieder Vorstadt: wann Graben in Ansbach eine Erlaubnis braucht",
+          "blocks": [
+            {
+              "p": "Das Landesamt für Denkmalpflege führt mittelalterliche und frühneuzeitliche Befunde im Bereich der Altstadt und der Herrieder Vorstadt als Bodendenkmäler (Stand November 2026). Nach dem Bayerischen Denkmalschutzgesetz braucht eine Erlaubnis, wer Erdarbeiten vornehmen will und weiß oder annehmen muss, dass dort Bodendenkmäler liegen."
+            },
+            {
+              "p": "Für eine neue Grundleitung im offenen Graben heißt das: Klären Sie früh mit der Denkmalschutzbehörde der Stadt, was gilt. Oft ist der Weg ohne Graben einfacher. Beim Schlauchliner wird ein harzgetränkter Schlauch über einen Schacht in die alte Leitung gezogen und härtet dort aus, der Boden darüber bleibt in der Regel zu."
+            },
+            {
+              "p": "Ob das alte Rohr für einen Liner stabil genug ist, zeigt die Kamerabefahrung. Ist es eingebrochen oder stimmt das Gefälle nicht, bleibt nur die Neuverlegung, und dann wird die Frage nach der Erlaubnis wichtig."
+            }
+          ],
+          "factIds": ["f19", "f20"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Keller ist feucht – dürfen wir die Hausdränage an den awean-Kanal anschließen, wenn die Leitung sowieso neu kommt?",
+          "a": "Nein. Grund-, Sicker- und Quellwasser darf laut awean nicht in die öffentliche Entwässerung, und das gilt ausdrücklich auch für Hausdränagen. Bei Rückstau im Kanal würde Abwasser sonst in die Dränage gedrückt und an die Kellerwand gelangen. Für die Feuchtigkeit braucht es eine eigene Lösung; die Abwasserleitung erneuern wir getrennt davon.",
+          "factIds": ["f21"]
+        },
+        {
+          "q": "Dürfen wir beim Erneuern der Leitung Grundwasser aus der Baugrube in den awean-Kanal pumpen?",
+          "a": "Grundsätzlich nicht. Für Baugruben kann die awean auf Antrag eine vorübergehende Ableitung genehmigen, auch in einen Mischwasserkanal. Den Antrag stellen Sie spätestens drei Wochen vor der ersten Einleitung. Sobald die Baumaßnahme beendet ist, muss die Ableitung wieder eingestellt werden.",
+          "factIds": ["f39"]
+        },
+        {
+          "q": "Wen lässt die awean an einer Grundstücksentwässerung arbeiten?",
+          "a": "Nach ihrer Entwässerungssatzung nur fachlich geeignete Unternehmer, und die awean kann den Nachweis der Eignung verlangen. Als Kriterien nennt die Satzung unter anderem die Sachkunde des Personals und eine interne Qualitätssicherung. Unser Betrieb ist in die Handwerksrolle eingetragen; welche Unterlagen die awean im Einzelfall sehen möchte, klären wir vor Beginn.",
+          "factIds": ["f18"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Ansbach",
+      "seoTitle": "WC-Verstopfung Ansbach – Toilette & Fallleitung frei",
+      "metaDescription": "WC-Verstopfung in Ansbach: Toilette läuft nicht ab? 24 h erreichbar. Was laut awean nicht ins WC darf und was für Toiletten im Keller gilt.",
+      "intro": [
+        "In der Ansbacher Reutervorstadt rund um Goethe-, Schiller- und Lessingstraße stehen Mietshäuser aus der Zeit zwischen 1900 und dem Ersten Weltkrieg. In solchen Häusern teilen sich mehrere Wohnungen eine Fallleitung, und eine verstopfte Toilette oben kann unten zum Problem werden.",
+        "Wir machen verstopfte Toiletten wieder frei, durch die Schüssel oder über eine Revisionsöffnung, und prüfen, ob die Leitung dahinter durchgängig ist."
+      ],
+      "localServiceInfo": [
+        "Wir lösen WC-Verstopfungen in Mehrfamilienhäusern der Kernstadt ebenso wie in Einfamilienhäusern in Höfstetten, Kaltengreuth oder Wolfartswinden. Meist reinigen wir durch die Keramik hindurch, ohne die Toilette abzubauen.",
+        "Sagen Sie uns am Telefon, ob nur ein WC betroffen ist oder auch Wasser in Dusche und Waschbecken steigt, in welchem Stockwerk es passiert und ob die Toilette im Keller liegt."
+      ],
+      "sections": [
+        {
+          "heading": "Hygienematerial und Textilien: was die awean-Satzung aus dem WC verbannt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der awean zählt Papierabfälle, Textilien sowie Verbands- und Hygienematerial zu den festen Stoffen, die nicht in den Kanal gelangen dürfen. Gemeint ist alles, was sich im Wasser nicht auflöst und in Rohren hängen bleibt, auch Dinge, die harmlos wirken, wie Wattestäbchen oder Zahnseide."
+            },
+            {
+              "p": "Im Alltag sind das vor allem Feuchttücher, Binden, Tampons, Wattepads und Küchenrolle. Feuchttücher verbinden sich in der Leitung zu zähen Strängen, an denen Papier hängen bleibt. Im öffentlichen Netz arbeiten 40 Pumpwerke (Stand 2025), und auch um deren Pumpen können sich solche Stränge wickeln."
+            },
+            {
+              "ul": [
+                "**Ein Eimer mit Deckel** neben der Toilette nimmt Hygieneartikel und Tücher auf.",
+                "**Küchenrolle und Taschentücher** gehören in den Müll, auch wenn sie dünn sind.",
+                "**Ist etwas Festes hineingefallen,** etwa ein Spielzeug, nicht nachspülen, sondern anrufen."
+              ]
+            }
+          ],
+          "factIds": ["f9", "a4"]
+        },
+        {
+          "heading": "Toilette im Ansbacher Keller: Hebeanlage oder Rückstauverschluss nach Vorgabe der awean",
+          "blocks": [
+            {
+              "p": "Liegt ein WC tiefer als die Rückstauebene, muss sein Abwasser nach dem Service-Blatt der awean im Allgemeinen über eine Hebeanlage über diese Ebene gehoben werden. Ein Rückstauverschluss ist nur zulässig, wenn wenige Personen das WC nutzen, etwa im Einfamilienhaus, und ihnen eine weitere Toilette oberhalb der Rückstauebene zur Verfügung steht. Er muss für fäkalienhaltiges Abwasser geeignet sein."
+            },
+            {
+              "p": "Auch wo zum Kanal kein natürliches Gefälle besteht, kann die awean nach ihrer Satzung eine Hebeanlage verlangen."
+            },
+            {
+              "p": "Verstopft eine Toilette im Keller, spülen Sie bitte nicht nach: Was nicht abläuft, staut sich im Raum oder in der Anlage. Wir reinigen die Leitung vom WC aus und sagen Ihnen, ob die Störung in der Leitung sitzt oder an der Hebeanlage. Bei Bedarf sehen wir uns die Leitung danach mit der Kamera an."
+            }
+          ],
+          "factIds": ["f22", "f23"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "In unserem Mietshaus in der Goethestraße steigt beim Spülen im Erdgeschoss Wasser hoch – wen sollen wir anrufen?",
+          "a": "Steigt Wasser in einer unteren Wohnung, wenn oben gespült wird, sitzt die Verstopfung meist in der gemeinsamen Fall- oder Grundleitung. Die gehört zum Gebäude, zuständig ist also Vermieter oder Hausverwaltung. Melden Sie es dort sofort und nutzen Sie bis dahin wenig Wasser. Die Verwaltung kann uns direkt beauftragen.",
+          "factIds": ["f24"]
+        },
+        {
+          "q": "Erlaubt die awean Feuchttücher im WC, wenn „spülbar“ auf der Packung steht?",
+          "a": "Die Satzung der awean schließt Textilien und Hygienematerial aus dem Kanal aus, und auch als spülbar verkaufte Tücher zerfallen im Abwasser kaum. Werfen Sie Tücher deshalb in den Müll. Hängt schon ein Zopf in der Leitung, holen wir ihn mit der Spirale heraus.",
+          "factIds": ["f9"]
+        },
+        {
+          "q": "Unser WC in Kaltengreuth gluckert, wenn die Waschmaschine abpumpt – ist das schon eine Verstopfung?",
+          "a": "Gluckern zeigt, dass Luft in der Leitung nicht frei entweichen kann. Ursache kann ein beginnender Pfropfen in der gemeinsamen Leitung sein oder eine fehlende Belüftung. Läuft das WC noch normal ab, ist es kein Notfall, aber ein guter Anlass, die Leitung bald reinigen zu lassen."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Ansbach",
+      "seoTitle": "Rohrwartung Ansbach – Fettleitungen planmäßig reinigen",
+      "metaDescription": "Rohrwartung in Ansbach: Küchenleitung setzt sich immer wieder zu? 24 h erreichbar. Was die awean-Satzung Betrieben mit Fettabscheider vorgibt.",
+      "intro": [
+        "Eine Gastronomieküche in der Ansbacher Altstadt, ein Betrieb in Brodswinden oder ein Mietshaus mit vielen Parteien: Überall dort fließt mehr durch die Leitungen als in einem Einfamilienhaus, und eine Verstopfung trifft den Alltag hart.",
+        "Mit regelmäßiger Reinigung legen Sie den Termin selbst fest. Wir reinigen Küchenstränge, Sammel- und Grundleitungen in Abständen, die sich nach Ihrem Betrieb richten."
+      ],
+      "localServiceInfo": [
+        "Wir warten Leitungen für Restaurants, Bäckereien, Praxen, Betriebe und Hausverwaltungen im ganzen Stadtgebiet, in der Altstadt rund um den Johann-Sebastian-Bach-Platz ebenso wie in Elpersdorf oder Wengenstadt.",
+        "Für ein erstes Gespräch brauchen wir die Art des Betriebs oder die Zahl der Wohnungen, die Stränge, die bisher verstopft waren, und ob ein Fettabscheider eingebaut ist."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider nach awean-Satzung: was Ansbacher Küchenbetriebe selbst organisieren",
+          "blocks": [
+            {
+              "p": "Wo mit dem Abwasser Öle oder Fette abgeschwemmt werden können, verlangt die Entwässerungssatzung der awean, dass es über einen Fettabscheider abgeleitet wird. Die Abscheider sind nach den Regeln der Technik zu betreiben und regelmäßig zu warten. Die awean kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen."
+            },
+            {
+              "p": "Was der Abscheider zurückhält, darf nicht in den Kanal: Die Satzung führt Räumgut aus Fettabscheidern ausdrücklich unter den verbotenen Stoffen. Wer Leitungen und Abscheider im selben Rhythmus betreuen lässt, hat beides im Blick."
+            },
+            {
+              "ul": [
+                "**Leerung und Generalinspektion des Abscheiders:** Damit beauftragen Sie einen Entsorgungsfachbetrieb.",
+                "**Leitungen von Spüle, Kombidämpfer und Bodenabläufen bis zum Abscheider:** Die reinigen wir regelmäßig, damit Fett nicht schon vorher festsitzt.",
+                "**Leitung hinter dem Abscheider bis zum Kontrollschacht:** Setzen sich dort Reste ab, spülen wir sie mit."
+              ]
+            }
+          ],
+          "factIds": ["f29", "f30"]
+        },
+        {
+          "heading": "Hartes Wasser mit 16 °dH: Wartungsabstände für Ansbacher Mietshäuser und Praxen",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke Ansbach geben die Gesamthärte des Trinkwassers mit rund 16 °dH an. In Leitungen, durch die viel warmes Wasser fließt, etwa in Mietshäusern mit vielen Bädern oder in Praxen mit oft genutzten Waschbecken, wächst deshalb eine Kalkschicht. In Urinalen und WC-Anschlüssen verbindet sie sich mit Urinstein."
+            },
+            {
+              "p": "Wie oft gereinigt wird, legen wir nach dem ersten Termin fest: Ist die Leitung beim nächsten Mal fast sauber, wird der Abstand länger, sonst kürzer. So richtet sich der Plan nach Ihrer Leitung und nicht nach einem starren Kalender. Feste Kalkschichten tragen wir mit dem Fräskopf ab."
+            },
+            {
+              "p": "Planen Sie neue Abläufe, etwa eine zweite Spülstrecke in der Küche? Gewerbliche Schmutzwasserableitungen sind bei der awean genehmigungspflichtig. Mit der Kamera zeigen wir Ihnen, wie die vorhandenen Leitungen verlaufen, damit Ihr Planer die Unterlagen erstellen kann."
+            }
+          ],
+          "factIds": ["a8", "f31"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben ein Lokal am Johann-Sebastian-Bach-Platz – leeren Sie auch unseren Fettabscheider?",
+          "a": "Nein, Leerung und Generalinspektion des Abscheiders übernimmt ein Entsorgungsfachbetrieb. Wir kümmern uns um die Leitungen davor und dahinter und stimmen die Reinigung zeitlich auf die Leerung ab. So muss die Küche nur einmal pausieren.",
+          "factIds": ["f29"]
+        },
+        {
+          "q": "Wir verwalten Mietshäuser in Meinhardswinden und Eyb, deren Küchenstränge immer wieder zugehen – lohnt sich ein Wartungsplan?",
+          "a": "Wenn dieselben Stränge mehrmals im Jahr Ärger machen, meist ja. Wir reinigen die betroffenen Leitungen gründlich, sehen beim nächsten Termin nach, wie viel sich angesammelt hat, und legen danach den Abstand fest. Informieren Sie die Mieter vorab mit einem Aushang, damit am Termin niemand Wasser laufen lässt."
+        },
+        {
+          "q": "Darf die awean in unserem Betrieb die Abwasseranlage kontrollieren?",
+          "a": "Ja. Die Satzung erlaubt der awean, Grundstücksentwässerungsanlagen auf vorschriftsmäßigen Zustand und Betrieb zu prüfen und Proben zu nehmen. Sie kann verlangen, dass Anlagen so instand gesetzt werden, dass andere Einleiter nicht gestört werden. Eine Kamerabefahrung mit Bericht zeigt Ihnen vorher, in welchem Zustand Ihre Leitungen sind.",
+          "factIds": ["f40"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Ansbach",
+      "seoTitle": "Rohrreinigung Notdienst Ansbach – Rückstau im Keller",
+      "metaDescription": "Rohrreinigung Notdienst in Ansbach: Abwasser im Keller? 24 h erreichbar. Wann die Störungsannahme der awean hilft und wann wir.",
+      "intro": [
+        "Nach einem Gewitter drückt Abwasser durch den Bodenablauf in den Keller, oder die Toilette läuft über und nichts geht mehr ab. Ob die Ursache in Ihrer Leitung sitzt oder im Ansbacher Straßenkanal, entscheidet, wen Sie zuerst anrufen.",
+        "Wir sind rund um die Uhr telefonisch erreichbar und helfen, wenn die Verstopfung im Haus oder auf dem Grundstück liegt. Für den öffentlichen Kanal ist die awean zuständig."
+      ],
+      "localServiceInfo": [
+        "Unser Notdienst ist für das ganze Stadtgebiet da, von der Altstadt an der Rezat über Wasserzell und Dombach im Loch bis nach Hohe Fichte. Wir öffnen verstopfte Toiletten, Fall- und Grundleitungen mit Spirale oder Hochdruck.",
+        "Am Telefon helfen uns drei Angaben: aus welchem Ablauf das Wasser kommt, ob es gerade regnet oder geregnet hat und ob Steckdosen oder Geräte in der Nähe sind. Im Mietshaus sagen Sie uns bitte, wer den Keller aufschließt."
+      ],
+      "sections": [
+        {
+          "heading": "Störungsannahme 0981 8904-444 oder unser Notdienst: wer bei Rückstau in Ansbach hilft",
+          "blocks": [
+            {
+              "p": "Für Störungen am öffentlichen Kanal nennt die awean eine eigene Störungsannahme unter 0981 8904-444. Die Verwaltung des Kommunalunternehmens ist montags und dienstags von 7.30 bis 16 Uhr besetzt, mittwochs bis freitags von 7.30 bis 12 Uhr."
+            },
+            {
+              "p": "Als Rückstauebene gilt laut Entwässerungssatzung die Höhe der Straßenoberkante an der Stelle, an der Ihr Grundstück angeschlossen ist. Jeder Ablauf darunter kann bei Rückstau Abwasser ins Haus lassen. Laufen Keller bei Starkregen voll, liegt das nach dem Service-Blatt der awean meistens an fehlender oder nicht funktionierender Sicherung. Diese Sicherung ist Sache des Hauseigentümers."
+            },
+            {
+              "p": "Drückt dagegen bei trockenem Wetter Abwasser aus dem Bodenablauf, ist meist die eigene Grundleitung verstopft. Das ist ein Fall für unseren Notdienst. Wir arbeiten uns mit Spirale oder Hochdruck bis zur Verstopfung vor, damit das Wasser wieder abfließt."
+            }
+          ],
+          "factIds": ["a10", "f36", "f37", "f32", "f38"]
+        },
+        {
+          "heading": "Hügellagen, Senken, Rezat: wo Starkregen Ansbacher Keller trifft",
+          "blocks": [
+            {
+              "p": "Die Stadt Ansbach weist darauf hin, dass Starkregen überall in Bayern auftreten kann, auch fernab von Flüssen oder in Hügellagen. Das Wasser sucht sich den Weg bergab und sammelt sich in Senken, wo es große Schäden anrichtet. Grundstücke am Fuß eines Hangs oder in einer Mulde trifft es deshalb zuerst."
+            },
+            {
+              "p": "Entlang der Rezat zwischen Voggenmühle, Kasernendamm und Residenz sollen später feste Schutzwände und mobile Elemente, die erst im Hochwasserfall aufgebaut werden, die Altstadt sichern. Das Verfahren dafür läuft noch. Bis dahin gilt für Häuser in Flussnähe dasselbe wie überall: Abläufe unter der Rückstauebene brauchen eine funktionierende Sicherung."
+            },
+            {
+              "p": "Steht Wasser im Keller: kein Wasser mehr in Küche, Bad oder Waschmaschine laufen lassen, Strom im Raum abschalten, wenn Wasser an Steckdosen kommt, und Wertvolles nach oben tragen. Dann rufen Sie uns an."
+            }
+          ],
+          "factIds": ["f34", "f35"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Keller nahe der Rezat steht nach dem Gewitter unter Wasser – kommt das aus dem Kanal oder vom Fluss?",
+          "a": "Das zeigt der Weg des Wassers. Drückt es aus Bodenablauf, Waschbecken oder Keller-WC, kommt es aus dem Kanal, also als Rückstau. Fließt es über Treppe, Lichtschacht oder Tür herein, ist es Oberflächenwasser. Läuft der Kanal wieder ab, Ihre Leitung aber nicht, helfen wir mit der Reinigung."
+        },
+        {
+          "q": "Wir fahren in den Urlaub – was rät die awean für den Rückstauverschluss im Keller?",
+          "a": "Laut Service-Blatt der awean soll der Notverschluss bei längerer Abwesenheit in jedem Fall geschlossen sein. Beachten Sie dabei die Bedienungsanleitung des Herstellers. Ist die Leitung vor dem Verschluss verstopft und das Wasser steht, reinigen wir sie für Sie.",
+          "factIds": ["f33"]
+        },
+        {
+          "q": "Wie hoch liegt die Rückstauebene bei meinem Haus in Eyb?",
+          "a": "Nach der Satzung der awean ist es die Höhe der Straßenoberkante an der Anschlussstelle Ihres Grundstücks. Liegt Ihr Kellerboden tiefer als die Straße vor dem Haus, liegen auch die Kellerabläufe darunter. Den genauen Wert finden Sie in den Bauunterlagen, sonst kann ihn ein Vermesser bestimmen.",
+          "factIds": ["f37"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Alle Zitate aus der Entwässerungssatzung stammen aus der Fassung vom 01.12.2014 (gültig ab 01.01.2015, Datei „EWS-zum-01.01.2015-Anlage-2020“), die die awean weiter zum Download anbietet. Die aktuelle EWS vom 01.12.2024 (gültig ab 01.01.2025) ist ein Scan ohne Textebene; nur ihre erste Seite wurde angesehen (§ 1 Abs. 4 gleichlautend). Vor Freigabe prüfen, ob §§ 3, 8, 9, 10, 11, 12, 14, 15 und 16 unverändert sind.",
+    "Für die Störungsannahme der awean (0981 8904-444) nennt die Website keine Zeiten, nur die Öffnungszeiten der Verwaltung. Der Text behauptet deshalb keine Erreichbarkeit der awean rund um die Uhr.",
+    "Die Satzung (Fassung 2014) nennt keine wiederkehrende Prüffrist für private Leitungen, nur das Recht der awean, TV-Inspektion und Dichtigkeitsprüfung zu fordern. Die Seiten behaupten keine Frist; prüfen, ob die Fassung 2025 eine einführt.",
+    "Ob die awean für die Dichtigkeitsprüfung (Formblatt) oder für Arbeiten an der Grundstücksentwässerung bestimmte Qualifikationsnachweise verlangt, ist offen. Die Seiten versprechen keine Bestätigung der Dichtheit; die Seite Rohrsanierung nennt nur den vom Inhaber bestätigten Eintrag in der Handwerksrolle.",
+    "Neudorf/Dornberg (Anschluss über Schalkhausen) und Baugebiet Weinbergplateau II sind laut Geschäftsbericht 2025 in Planung; Stand vor Freigabe prüfen.",
+    "Hochwasserschutz Rezat (Voggenmühle/Kasernendamm bis Residenz): Verfahren lief laut Stadt am 07.12.2026 noch.",
+    "Bodendenkmäler (D-5-6629-0087 Altstadt, Herrieder Vorstadt) und Ensembles (Gartenstadt, Beamtensiedlung, Reutervorstadt): Denkmalliste Stand 19.11.2026.",
+    "Gewerbegebiete und Gastronomiestandorte sind nicht belegt; die Seite Rohrwartung nennt Altstadt, Brodswinden, Elpersdorf und Wengenstadt nur als Einsatzorte, nicht als Gewerbeschwerpunkte."
+  ]
+}

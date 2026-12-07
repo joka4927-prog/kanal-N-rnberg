@@ -168,6 +168,28 @@ export interface CityLandingPage {
   updatedAt: string
 }
 
+/**
+ * One service in one town, e.g. „Kanalreinigung Fürth“ at /kanalreinigung-fuerth/ (owner, 2026-12-07).
+ * Needs its own researched local text: pages that only swap the town or service name are doorway pages.
+ */
+export interface CityServicePage {
+  id: string
+  cityId: string
+  serviceId: string
+  seoTitle: string
+  metaDescription: string
+  h1: string
+  intro: RichText
+  /** What we do for this service in this town and what to tell us when calling. */
+  localServiceInfo: RichText
+  sections: ContentSection[]
+  faqs: FaqItem[]
+  status: PublicationStatus
+  indexingAllowed: boolean
+  publishedAt?: string
+  updatedAt: string
+}
+
 export interface BlogCategory {
   id: string
   title: string
@@ -369,6 +391,7 @@ export interface SiteContent {
   cities: City[]
   services: Service[]
   landingPages: CityLandingPage[]
+  cityServicePages: CityServicePage[]
   categories: BlogCategory[]
   authors: Author[]
   posts: BlogPost[]

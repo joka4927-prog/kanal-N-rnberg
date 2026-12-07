@@ -138,6 +138,21 @@ export const structure: StructureResolver = (S) =>
                       statusList(S, 'cityLandingPage', 'Freigegeben', 'approved'),
                     ]),
                 ),
+              S.listItem()
+                .title('Leistungen in Orten')
+                .icon(DocumentTextIcon)
+                .child(
+                  S.list()
+                    .title('Leistungen in Orten')
+                    .items([
+                      S.listItem()
+                        .title('Alle Leistungen in Orten')
+                        .child(S.documentTypeList('cityServicePage').title('Alle Leistungen in Orten')),
+                      statusList(S, 'cityServicePage', 'Entwürfe', 'draft'),
+                      statusList(S, 'cityServicePage', 'In Prüfung', 'in_review'),
+                      statusList(S, 'cityServicePage', 'Freigegeben', 'approved'),
+                    ]),
+                ),
             ]),
         ),
       S.listItem()

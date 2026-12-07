@@ -1,0 +1,970 @@
+{
+  "citySlug": "feucht",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f6",
+      "claim": "Teilgebiet Röthenbacher Straße: großteils 1960 bis 1969.",
+      "quote": "Teilgebiet 9 – Röthenbacher Straße […] Ein Großteil der Gebäude stammt aus der Zeit zwischen 1960 und 1969",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Bekanntmachungen/Bekanntmachungen_2026/260410_W%C3%A4rmeplanung_Feucht_Gasleitung.pdf",
+      "source": "Markt Feucht: Kommunale Wärmeplanung, Stand 10.04.2026",
+      "reused": true
+    },
+    {
+      "id": "f9",
+      "claim": "2014 wurden in der Weißenseesiedlung Kanalnetz und Hausanschlüsse erneuert.",
+      "quote": "Voraussichtlich bis Ende November werden dort Kanalnetz und Versorgungsleitungen erneuert. […] Denn alle Hausanschlüsse werden bei der Gelegenheit gleich neu gemacht",
+      "url": "https://n-land.de/lokales/feucht/markt-feucht-laesst-neue-kanalrohre-verlegen",
+      "source": "N-LAND / Der Bote: Markt Feucht lässt neue Kanalrohre verlegen, 18.10.2014",
+      "reused": true
+    },
+    {
+      "id": "f10",
+      "claim": "Ab November 2022 grabenlose Kanalsanierung in gut 20 Straßenzügen.",
+      "quote": "führt im Auftrag des Markt Feucht in den nächsten drei Monaten, an einzelnen Tagen, abschnittsweise Kanalsanierungsarbeiten in Teilen des Ortsgebietes durch. Die Straßen müssen dafür nicht aufgegraben werden.",
+      "url": "https://web.archive.org/web/20260311230227/https://www.feucht.de/markt-feucht/aktuelles/archiv/672/kanalsanierung-in-teilen-des-ortsgebietes-feucht",
+      "source": "Markt Feucht: Kanalsanierung in Teilen des Ortsgebietes, 03.11.2022 (archivierte Fassung)",
+      "reused": true
+    },
+    {
+      "id": "f13",
+      "claim": "Wasserhärte 4,9 °dH, weich.",
+      "quote": "Gesamthärte 4,9°dH = Härtebereich weich (0 - 8,4 °dH)",
+      "url": "https://www.feucht-gw.de/strom-wasser/wasser/produktinformation-formulare",
+      "source": "Feuchter Gemeindewerke: Trinkwasser, Prüfbericht Stand 09.10.2026",
+      "reused": true
+    },
+    {
+      "id": "f14",
+      "claim": "Störungsnummer Kläranlage Markt Feucht: 0171 5361586.",
+      "quote": "Störungsdienste […] Kläranlage: Markt Feucht Mobiltelefon: 0171 5361586",
+      "url": "https://www.feucht.de/leben-in-feucht/gesundheit-soziales/notfalllagen",
+      "source": "Markt Feucht: Notfalllagen",
+      "reused": true
+    },
+    {
+      "id": "f17",
+      "claim": "Die Grundstücksanschlüsse gehören nicht zur öffentlichen Entwässerungseinrichtung des Marktes Feucht; der Grundstückseigentümer stellt den Grundstücksanschluss her und unterhält ihn (EWS § 1 Abs. 4, § 8 Abs. 1).",
+      "quote": "Zur Entwässerungseinrichtung des Marktes Feucht gehören nicht die Grundstücks […] Der Grundstücksanschluss wird vom Grundstückseigentümer hergestellt",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Fehlt der Kontrollschacht, endet der Grundstücksanschluss an der Grenze zum öffentlichen Straßengrund; der Kontrollschacht ist der Übergabeschacht für Kontrolle und Wartung (EWS § 3 Nr. 9 und 11).",
+      "quote": "Ist entgegen § 9 Abs. 3 Satz 1 kein Kontrollschacht vorhanden, endet der Grundstücksanschluss an der Grenze des öffentlichen Straßengrundes […] ist ein Übergabeschacht, der zur Kontrolle und Wartung der Anlage dient",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Der Eigentümer muss für Reinigung und Spülung sorgen und Verstopfungen, auch Verwurzelungen und Ablagerungen, unverzüglich beseitigen (EWS § 12 Abs. 7).",
+      "quote": "Er hat für die Reinigung und Spülung zu sorgen, sowie Verstopfungen, insbesondere auch Verwurzelungen und Ablagerungen, unverzüglich zu beseitigen.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "In Mischwasserkanäle dürfen Schmutz- und Niederschlagswasser, in Schmutzwasserkanäle nur Schmutzwasser und in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden (EWS § 14 Abs. 1 und 2).",
+      "quote": "In Mischwasserkanäle dürfen Schmutzwasser und Niederschlagswasser eingeleitet werden. […] In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Die Kanalisation von Feucht ist etwa 68 km lang (Stand 2026).",
+      "quote": "Die Kanalisation von Feucht ist etwa 68 km lang.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Bekanntmachungen/Bekanntmachungen_2026/260410_W%C3%A4rmeplanung_Feucht_Gasleitung.pdf",
+      "source": "Markt Feucht: Kommunale Wärmeplanung, Stand 10.04.2026",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "In der Kläranlage Feucht werden jährlich rund 1.400.000 m³ Abwasser gereinigt (Stand 2026).",
+      "quote": "Jährlich werden in der Kläranlage Feucht rund 1.400.000 m³ Abwasser gereinigt.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Bekanntmachungen/Bekanntmachungen_2026/260410_W%C3%A4rmeplanung_Feucht_Gasleitung.pdf",
+      "source": "Markt Feucht: Kommunale Wärmeplanung, Stand 10.04.2026",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Moosbach liegt etwa drei Kilometer östlich von Feucht, ist der größte Ortsteil und locker bebaut, mit großen Grundstücken, viel Grün und Wald ringsum.",
+      "quote": "liegt etwa drei Kilometer östlich von Feucht und ist der größte Ortsteil […] Locker bebaut, auf vergleichsweise großen Grundstücken mit viel Grün in den Gärten und von Wald umgeben",
+      "url": "https://www.feucht.de/markt-feucht/ortsteile",
+      "source": "Markt Feucht: Ortsteile",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Für die Abwasserentsorgung ist beim Markt Feucht das Bauamt zuständig.",
+      "quote": "Zuständiges Amt Markt Feucht - Bauamt",
+      "url": "https://www.feucht.de/rathaus-service/buergerservice/dienstleistungen/592/abwasserentsorgung-durchfuehrung",
+      "source": "Markt Feucht: Abwasserentsorgung, Durchführung",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Die Kläranlage Feucht hat hinter der Rechenanlage einen Sandfang, in dem sich Kies, Sand und Steine absetzen.",
+      "quote": "Der Sandfang befindet sich hinter der Rechenanlage. In diesem Becken setzen sich mineralische Stoffe wie Kies, Sand und Steine ab, die im Anschluss entsorgt werden.",
+      "url": "https://www.feucht.de/rathaus-service/gemeindeeinrichtungen/klaeranlage",
+      "source": "Markt Feucht: Kläranlage",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Feste Stoffe wie Schutt, Asche, Sand, Kies, Faserstoffe und Zement dürfen nicht in die Entwässerungseinrichtung (EWS § 15 Abs. 2 Nr. 7).",
+      "quote": "feste Stoffe, auch in zerkleinerter Form […] Schutt, Asche, Sand, Kies, Faserstoffe, Zement",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Vor dem ersten Gebrauch sind neue Grundstücksentwässerungsanlagen von Bau- und Fremdstoffen zu reinigen und durchzuspülen (EWS § 11 Abs. 8).",
+      "quote": "sind alle Teile von Bau- und sonstigen Fremdstoffen, die etwa hineingelangt sind, zu reinigen und die Leitungen durchzuspülen",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Das Feuchter Trinkwasser kommt aus fünf Brunnen bis 252 m Tiefe im Keupersandstein; das Tiefenwasser hat eine geringe Mineralisation und Härte.",
+      "quote": "von 5 verschiedenen Brunnen aus Tiefen von bis zu 252 Metern unser Wasser für die Marktgemeinde Feucht aus den Grundwasserleitern des Keupersandsteines an das Tageslicht gefördert. Das Tiefenwasser zeichnet sich durch eine geringe Mineralisation und Härte aus.",
+      "url": "https://www.feucht-gw.de/strom-wasser/wasser/info-allgemeines",
+      "source": "Feuchter Gemeindewerke: Wasserversorgung Feucht kurz erklärt",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Küchenabfälle und flüssige Stoffe, die erhärten, dürfen nicht in die Entwässerungseinrichtung (EWS § 15 Abs. 2 Nr. 7).",
+      "quote": "Küchenabfälle, Abfälle aus obst- und gemüseverarbeitenden Betrieben […] Treber, Hefe, flüssige Stoffe, die erhärten",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Teilgebiet Ortsmitte: Wohnbebauung und öffentliche Gebäude, die meisten Gebäude aus den 1980er Jahren.",
+      "quote": "Das Teilgebiet 1 – Ortsmitte ist geprägt von Wohnbebauung und öffentlichen Gebäuden. […] Die meisten Gebäude wurden in den 1980er Jahren errichtet.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Bekanntmachungen/Bekanntmachungen_2026/260410_W%C3%A4rmeplanung_Feucht_Gasleitung.pdf",
+      "source": "Markt Feucht: Kommunale Wärmeplanung, Stand 10.04.2026",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Wiederkehrende Prüfung bei Hausabwasser alle 25 Jahre; Bestätigung innerhalb von vier Wochen vorlegen; bei erheblichen Mängeln Nachprüfung binnen zwei Monaten (EWS § 12 Abs. 1).",
+      "quote": "in Abständen von jeweils 25 Jahren ab Inbetriebnahme bei einer […] die Bestätigung innerhalb von vier […] Bei erheblichen Mängeln ist innerhalb von zwei Monaten nach Ausstellung der Bestätigung eine Nachprüfung",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Für Anlagen in Wasserschutzgebieten bleiben die Festlegungen der Schutzgebietsverordnung unberührt (EWS § 12 Abs. 1).",
+      "quote": "für Anlagen in Wasserschutzgebieten bleiben die Festlegungen in der jeweiligen Schutzgebietsverordnung unberührt",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "In Moosbach sind Bohrungen wegen des Wasserschutzes kaum möglich.",
+      "quote": "Da Bohrungen in Moosbach aufgrund des Wasserschutzes kaum möglich sind",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Bekanntmachungen/Bekanntmachungen_2026/260410_W%C3%A4rmeplanung_Feucht_Gasleitung.pdf",
+      "source": "Markt Feucht: Kommunale Wärmeplanung, Stand 10.04.2026",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Neue oder geänderte Anlagen sind vor dem Verdecken und vor der Inbetriebnahme durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit, insbesondere Dichtigkeit, zu prüfen (EWS § 11 Abs. 4).",
+      "quote": "vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit (insbesondere Dichtigkeit) durch einen fachlich geeigneten Unternehmer prüfen",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Bei begründetem Verdacht auf einen schadhaften Grundstücksanschluss kann der Markt das Freilegen anordnen (EWS § 12 Abs. 8).",
+      "quote": "Besteht begründeter Verdacht eines schadhaften Grundstücksanschlusses, dann hat der Grundstückseigentümer diesen auf Anordnung des Marktes Feucht freilegen zu lassen.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Die Kanalsanierung ab November 2022 betraf u. a. Anwesen in Erlenweg, Lohweg, Nerrether Weg, Röthenbacher Straße, Sandweg und Zeidlersiedlung.",
+      "quote": "Betroffen sind hiervon einzelne Anwesen in den Straßenzügen Bogenstraße, Brückkanalstraße, Erlenweg, Flurstraße, Gerberweg, Lohweg, Nerrether Weg, Röthenbacher Straße, Sandweg […] Sperberweg und Zeidlersiedlung.",
+      "url": "https://web.archive.org/web/20260311230227/https://www.feucht.de/markt-feucht/aktuelles/archiv/672/kanalsanierung-in-teilen-des-ortsgebietes-feucht",
+      "source": "Markt Feucht: Kanalsanierung in Teilen des Ortsgebietes, 03.11.2022 (archivierte Fassung)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Für die Erneuerung 2014 waren Untere Kellerstraße, Weißensee- und Friedrich-Stoer-Straße aufgerissen.",
+      "quote": "Die Untere Kellerstraße, Weißensee- und die Friedrich-Stoer-Straße sind aufgerissen",
+      "url": "https://n-land.de/lokales/feucht/markt-feucht-laesst-neue-kanalrohre-verlegen",
+      "source": "N-LAND / Der Bote: Markt Feucht lässt neue Kanalrohre verlegen, 18.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Teilgebiet Weißensee: durchmischter Bestand mit hohem Anteil an Mehrfamilienhäusern, die meisten Gebäude von 1950 bis 1959.",
+      "quote": "Teilgebiet 16 – Weißensee weist einen sehr durchmischten Gebäudebestand auf. […] jedoch mit hohem Anteil an Mehrfamilienhäusern. Die meisten Gebäude stammen aus dem Zeitraum von 1950 bis 1959",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Bekanntmachungen/Bekanntmachungen_2026/260410_W%C3%A4rmeplanung_Feucht_Gasleitung.pdf",
+      "source": "Markt Feucht: Kommunale Wärmeplanung, Stand 10.04.2026",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Herstellung und Änderung der Grundstücksentwässerung außerhalb von Gebäuden sind genehmigungspflichtig; einzureichen sind u. a. Lageplan 1:1000 mit Kanal laut Kanalauskunft, Grundrisspläne 1:100 und Längsschnitte mit höchster Grundwasseroberfläche (EWS § 10 Abs. 1 Nr. 1, Abs. 2).",
+      "quote": "die Herstellung und Änderung der Grundstücksentwässerungsanlage außerhalb von Gebäuden mit Anschluss an den gemeindlichen Kanal […] Aktueller Lageplan des zu entwässernden Grundstücks im Maßstab 1:1000 […] gemäß Kanalauskunft, und dem Anschlusskanal […] Grundriss- und Flächenpläne im Maßstab 1:100 […] höchste Grundwasseroberfläche zu ersehen",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Begonnen werden darf erst nach Zustimmung des Marktes; der Beginn ist spätestens drei Werktage vorher schriftlich anzuzeigen, der Unternehmer ist zu benennen (EWS § 10 Abs. 5, § 11 Abs. 1).",
+      "quote": "Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage und des Grundstücksanschlusses darf erst begonnen werden, wenn die Zustimmung nach Abs. 4 erteilt worden ist. […] drei Werktage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Alte, nicht mehr benutzte Grundleitungen sind von der öffentlichen Entwässerungseinrichtung abzutrennen (EWS § 13 Abs. 3).",
+      "quote": "Alte, nicht mehr benutzte Grundleitungen und Kanäle sind von der öffentlichen Entwässerungseinrichtung abzutrennen.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Grundwasser darf grundsätzlich nicht in den Kanal; für Baugruben kann eine vorübergehende Ableitung, auch in Mischwasserkanäle, genehmigt werden; Antrag mindestens drei Wochen vorher (EWS § 15 Abs. 11).",
+      "quote": "Die Einleitung von Grundwasser oder sonstigem Fremdwasser in die öffentliche Entwässerungseinrichtung ist nach § 15 Abs. 2 Nr. 6 grundsätzlich verboten. […] vorübergehend Grundwasser abgeleitet werden soll. Hier kann eine zeitweilige Ableitung des Grundwassers auch in Mischwasserkanäle […] Der Antrag ist mindestens drei Wochen vor Beginn der ersten Einleitung einzureichen.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "In Moosbach und den anderen Ortsteilen gibt es zahlreiche Baudenkmäler; in Hahnhof steht der Sandsteinbau des früheren Hammerwerks mit Mühle unter Denkmalschutz.",
+      "quote": "ein Schloss, eine Quelle, zahlreiche Baudenkmäler und die Bürgerhalle […] Im Ortsteil Hahnhof, an der Straße nach Altdorf gelegen, befand sich früher eine Schmiede und ein Hammerwerk mit Mühle. Der Sandsteinbau steht heute unter Denkmalschutz.",
+      "url": "https://www.feucht.de/markt-feucht/ortsteile",
+      "source": "Markt Feucht: Ortsteile",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Wer ein Baudenkmal verändern will, braucht eine Erlaubnis (Art. 6 Abs. 1 BayDSchG).",
+      "quote": "Baudenkmäler beseitigen, verändern oder an einen anderen Ort verbringen oder […] will, bedarf der Erlaubnis, soweit in Abs. 2 und 3 nichts anderes bestimmt ist.",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG-6",
+      "source": "Bayerisches Denkmalschutzgesetz, Art. 6 (gesetze-bayern.de)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Arbeiten an der Grundstücksentwässerung dürfen nur fachlich geeignete Unternehmer ausführen; der Markt kann einen Nachweis verlangen (EWS § 9 Abs. 6).",
+      "quote": "geeignete Unternehmer ausgeführt werden. Der Markt Feucht kann den Nachweis der fachlichen Eignung verlangen.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Papierabfälle, Textilien, Verbands- und Hygienematerial dürfen nicht in die Entwässerungseinrichtung (EWS § 15 Abs. 2 Nr. 7).",
+      "quote": "Papierabfälle, Textilien, Verbands- und Hygienematerial",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Die Rechenanlage der Kläranlage siebt Verunreinigungen größer als 6 bzw. 8 mm aus, darunter Hygieneartikel und Textilien.",
+      "quote": "Dort werden Verunreinigungen, die größer als 6 bzw. 8 mm sind (dazu gehören z.B. Hygieneartikel, Speisereste, Textilien und Verpackungsmaterial) über automatische Rechen ausgesiebt.",
+      "url": "https://www.feucht.de/rathaus-service/gemeindeeinrichtungen/klaeranlage",
+      "source": "Markt Feucht: Kläranlage",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Zwei Schneckenpumpen mit je 160 Litern pro Sekunde führen das Abwasser der Kläranlage zu.",
+      "quote": "Das Abwasser wird durch zwei Schneckenpumpen mit je 160 Liter/Sekunde der Kläranlage zugeführt.",
+      "url": "https://www.feucht.de/rathaus-service/gemeindeeinrichtungen/klaeranlage",
+      "source": "Markt Feucht: Kläranlage",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Fehlt ausreichendes Gefälle, kann der Markt eine Hebeanlage verlangen; sie gehört zur Grundstücksentwässerungsanlage (EWS § 3 Nr. 10, § 9 Abs. 4).",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage […] Besteht zum Kanal kein ausreichendes Gefälle, so kann der Markt Feucht vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Bei fetthaltigem Abwasser aus Geschirrspülmaschinen von Gewerbebetrieben wird die Genehmigung nur mit vorgeschaltetem Fettabscheider erteilt (EWS § 15 Abs. 13).",
+      "quote": "Bei Anfall von fetthaltigem Abwasser aus Geschirrspülmaschinen von Industrie […] kann die Genehmigung nur erteilt werden, wenn entsprechende Fettabscheidervorrichtungen vorgeschaltet werden",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Abscheider sind regelmäßig zu warten und zu entleeren; der Markt kann einen Nachweis verlangen; das Abscheidegut ist schadlos zu entsorgen (EWS § 16 Abs. 2).",
+      "quote": "zu betreiben und regelmäßig zu warten und zu entleeren. Der Markt Feucht kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung […] Das Abscheidegut ist schadlos zu entsorgen.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Herstellung und Änderung der Entwässerung in Gebäuden mit gewerblichem Abwasser sind genehmigungspflichtig (EWS § 10 Abs. 1 Nr. 7).",
+      "quote": "die Herstellung und Änderung sämtlicher Entwässerungseinrichtungen innerhalb von Gebäuden, die gewerbliche, industrielle und ähnliche nicht",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Abwasser aus Gewerbebetrieben mit aufschwimmenden Ölen und Fetten darf nicht eingeleitet werden (EWS § 15 Abs. 2 Nr. 14 b).",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben, […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Industrie- und Gewerbeflächen machen 7 % der ausgewerteten Fläche aus; drei Teilgebiete heißen Nördl. Industriestraße, Industriestraße 1 und Industriestraße 2 (Stand 2026).",
+      "quote": "Industrie- und Gewerbeflächen (7 %) […] 18 Nördl. Industriestraße",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Bekanntmachungen/Bekanntmachungen_2026/260410_W%C3%A4rmeplanung_Feucht_Gasleitung.pdf",
+      "source": "Markt Feucht: Kommunale Wärmeplanung, Stand 10.04.2026",
+      "reused": false
+    },
+    {
+      "id": "f55",
+      "claim": "Das Abwasser in der Feuchter Kanalisation hat im Winter durchschnittlich etwa 10,5 °C, im August höchstens 18,5 °C (Stand 2026).",
+      "quote": "Die Durchschnittstemperatur des Abwassers im Winter liegt in einem Bereich von 10,5 °C, die höchste Temperatur liegt im August bei 18,5°C.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Bekanntmachungen/Bekanntmachungen_2026/260410_W%C3%A4rmeplanung_Feucht_Gasleitung.pdf",
+      "source": "Markt Feucht: Kommunale Wärmeplanung, Stand 10.04.2026",
+      "reused": false
+    },
+    {
+      "id": "f56",
+      "claim": "Bei gewerblichem oder industriellem Abwasser ist die wiederkehrende Prüfung alle 10 Jahre fällig (EWS § 12 Abs. 1).",
+      "quote": "10 Jahren ab Inbetriebnahme bei der Ableitung von gewerblichem oder industriel",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f57",
+      "claim": "Die Kläranlage des Marktes ist unter 09128 9167-470 erreichbar und montags bis donnerstags 7:00–11:30 und 13:00–15:30 Uhr, freitags 7:00–11:30 Uhr geöffnet.",
+      "quote": "09128 9167-470 […] Montag: 07:00 bis 11:30, 13:00 bis 15:30 Uhr […] Donnerstag: 07:00 bis 11:30, 13:00 bis 15:30 Uhr […] Freitag: 07:00 bis 11:30 Uhr",
+      "url": "https://www.feucht.de/rathaus-service/verwaltung/aemter-sachgebiete/206559/klaeranlage",
+      "source": "Markt Feucht: Ämter & Sachgebiete – Kläranlage",
+      "reused": false
+    },
+    {
+      "id": "f58",
+      "claim": "Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerung sind dem Markt unverzüglich anzuzeigen (EWS § 12 Abs. 3).",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den […] unverzüglich dem Markt Feucht anzuzeigen",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f59",
+      "claim": "Gemeindliche Kanalschachtdeckel dürfen nur vom Markt ermächtigte Personen öffnen (EWS § 12 Abs. 9).",
+      "quote": "Das Öffnen eines gemeindlichen Kanalschachtdeckels sowie das Einsteigen in […] dürfen nur durch die Personen erfolgen, die der Markt Feucht hierzu ermächtigt hat",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f60",
+      "claim": "Der Markt haftet nicht für Schäden aus unvermeidbaren Betriebsstörungen, ausdrücklich auch nicht für Rückstauschäden (EWS § 18 Abs. 1).",
+      "quote": "nicht für Schäden, die auf solchen Betriebsstörungen beruhen […] Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    },
+    {
+      "id": "f61",
+      "claim": "Am 01.08.2024 traf eine Gewitterzelle Feucht; die Feuerwehr arbeitete bis Mitternacht rund 40 Einsatzstellen mit überfluteten Kellern oder tief liegenden Räumen ab.",
+      "quote": "Am 01. August 2024 gegen 15:30 Uhr entlud sich über dem Ortsgebiet von Feucht eine heftige Gewitterzelle. […] Insgesamt mussten bis Mitternacht rund 40 Einsatzstellen abgearbeitet werden. Immer handelte es sich um überflutetet Keller oder tiefliegende Räume.",
+      "url": "https://feuerwehr-feucht.de/2024/08/07/unwetterzelle-sorgt-fuer-dutzende-einsaetze-im-ortsgebiet-am-01-08-2024/",
+      "source": "Freiwillige Feuerwehr Markt Feucht: Unwetterzelle sorgt für dutzende Einsätze im Ortsgebiet am 01.08.2024 (07.08.2024)",
+      "reused": false
+    },
+    {
+      "id": "f62",
+      "claim": "Zwei Regenwetterpumpen leiten Regenwasser mit einem Spülstoß in das Frachtenausgleichsbecken der Kläranlage.",
+      "quote": "Weiterhin gibt es zwei Regenwetterpumpen. Diese veranlassen durch einen Spülstoss, dass das Regenwasser in das Frachtenausgleichsbecken weiter geleitet wird",
+      "url": "https://www.feucht.de/rathaus-service/gemeindeeinrichtungen/klaeranlage",
+      "source": "Markt Feucht: Kläranlage",
+      "reused": false
+    },
+    {
+      "id": "f63",
+      "claim": "Muss wegen Gefahr in Verzug sofort gearbeitet werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen (EWS § 11 Abs. 1).",
+      "quote": "Muss wegen Gefahr in Verzug mit den Arbeiten sofort begonnen werden, so ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf",
+      "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Feucht",
+      "seoTitle": "Abflussreinigung Feucht – Spüle, Fett & weiches Wasser",
+      "metaDescription": "Abflussreinigung in Feucht: Spüle läuft schlecht ab? 24 h erreichbar. Was weiches Wasser und die Satzung des Marktes damit zu tun haben.",
+      "intro": [
+        "Das Trinkwasser in Feucht kommt aus Tiefbrunnen im Keupersandstein und bringt kaum Kalk mit. Bleibt hier die Küchenspüle stehen, liegt das deshalb selten an Kalkringen, sondern meist an dem, was mit dem Spülwasser in den Ausguss gelangt.",
+        "Unten lesen Sie, welche Küchenreste die Entwässerungssatzung des Marktes ausdrücklich nennt und wie unsere Monteure Spüle, Dusche oder Waschtisch wieder frei bekommen."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Abflüsse in Küche und Bad im ganzen Gemeindegebiet, in der Ortsmitte ebenso wie in Moosbach, Weiherhaus oder Hahnhof. Meist reicht die Spirale vom Siphon aus, bei langen Küchenleitungen kommt eine Spülung dazu.",
+        "Am Telefon hilft uns: Ist nur ein Becken betroffen oder sind es mehrere? Hängt die Spülmaschine am selben Abfluss? Steht schon ein Reiniger im Becken?"
+      ],
+      "sections": [
+        {
+          "heading": "Weiches Wasser aus dem Keupersandstein: was das für Abflüsse in Feucht bedeutet",
+          "blocks": [
+            {
+              "p": "Die Feuchter Gemeindewerke fördern das Trinkwasser aus fünf Brunnen, die bis zu 252 Meter tief in den Keupersandstein reichen. Dieses Tiefenwasser ist von Natur aus arm an Mineralien. Der Prüfbericht vom 9. Oktober 2026 nennt 4,9 °dH, also den Härtebereich weich."
+            },
+            {
+              "p": "Für Ihre Leitungen heißt das: Dicke Kalkringe, die ein Rohr Jahr für Jahr enger machen, sind hier die Ausnahme. Ein zäher Abfluss hat in Feucht meist eine weiche Ursache, etwa Fett oder Speisereste, und die lässt sich mechanisch gut lösen."
+            },
+            {
+              "p": "Wir setzen deshalb zuerst Saugglocke und Spirale ein. Scharfe Abflussreiniger braucht es dafür nicht. Sie greifen eher Dichtungen an, als einen Pfropfen aus Fett ganz zu lösen."
+            }
+          ],
+          "factIds": ["f28", "f13"]
+        },
+        {
+          "heading": "Küchenabfälle und erhärtende Stoffe: was der Markt Feucht im Ausguss verbietet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Marktes Feucht zählt feste Stoffe auf, die zu Ablagerungen oder Verstopfungen führen können und deshalb nicht in die Kanalisation dürfen. Für die Küche sind zwei Einträge wichtig:"
+            },
+            {
+              "ul": [
+                "**Küchenabfälle:** Speisereste, Schalen und Kaffeesatz gehören in den Abfall, nicht in den Ausguss.",
+                "**Flüssige Stoffe, die erhärten:** Bratfett und Frittieröl werden im kühlen Rohr fest. Lassen Sie sie abkühlen und entsorgen Sie sie mit dem Hausmüll."
+              ]
+            },
+            {
+              "p": "In der Ortsmitte stammen nach der Wärmeplanung des Marktes die meisten Häuser aus den 1980er Jahren. In Küchen dieser Zeit hängen Spüle und Spülmaschine häufig an einem gemeinsamen Anschluss. Setzt sich dort Fett ab, steht bald auch das Wasser der Maschine im Becken."
+            },
+            {
+              "p": "Wir öffnen dann den Siphon, reinigen die Leitung bis zur Fallleitung und zeigen Ihnen, wo sich der Belag gesammelt hatte."
+            }
+          ],
+          "factIds": ["f29", "f30"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Muss ich in Feucht meinen Abfluss entkalken, wenn das Wasser so weich ist?",
+          "a": "Selten. Bei 4,9 °dH, wie sie der Prüfbericht der Feuchter Gemeindewerke vom Oktober 2026 nennt, setzt sich in Abflussrohren kaum Kalk ab. Läuft ein Becken trotzdem zäh ab, sitzt meist ein weicher Pfropfen im Siphon oder kurz dahinter. Den lösen wir mit Spirale oder Saugglocke, ein Entkalker hilft dagegen wenig.",
+          "factIds": ["f13"]
+        },
+        {
+          "q": "Darf ich in Feucht Bratfett in die Spüle gießen, wenn ich heißes Wasser hinterherlaufen lasse?",
+          "a": "Nein. Die Entwässerungssatzung des Marktes zählt flüssige Stoffe, die erhärten, zu dem, was nicht in den Kanal darf. Heißes Wasser schiebt das Fett nur ein Stück weiter. Im kühleren Rohr wird es wieder fest und hält dann Speisereste und Kaffeesatz fest.",
+          "factIds": ["f29"]
+        },
+        {
+          "q": "Unser Haus in der Feuchter Ortsmitte ist aus den 1980ern – warum gluckert die Spüle, wenn die Spülmaschine abpumpt?",
+          "a": "Dann teilen sich Spüle und Maschine vermutlich eine Leitung, die durch Fettbelag enger geworden ist. Das Gluckern ist Luft, die das abgepumpte Wasser vor sich herschiebt. Wir reinigen die gemeinsame Leitung mit Spirale oder Spülung. Kommt das Geräusch bald zurück, zeigt die Kamera, ob das Rohr irgendwo durchhängt.",
+          "factIds": ["f30"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Feucht",
+      "seoTitle": "Kanalreinigung Feucht – Grundleitung bis Straßenkanal",
+      "metaDescription": "Kanalreinigung in Feucht bei Nürnberg: Kellerablauf staut zurück? 24 h erreichbar. Wo Ihre Strecke im 68-km-Kanalnetz des Marktes endet.",
+      "intro": [
+        "Zwischen jedem Haus in Feucht und dem Straßenkanal liegt ein Stück Leitung, das die Entwässerungssatzung nicht zur öffentlichen Einrichtung des Marktes zählt. Staut sich Wasser im Kellerablauf oder in der untersten Toilette, sitzt die Verstopfung oft genau dort oder in der Grundleitung unter dem Haus.",
+        "Auf dieser Seite geht es darum, wie weit Ihre Zuständigkeit reicht, was die Satzung zur Reinigung verlangt und warum Wurzeln in den grünen Gärten von Moosbach eine Rolle spielen können."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Grundleitungen, Anschlusskanäle und Kontrollschächte in Feucht, Moosbach, Weiherhaus und Hahnhof. Gearbeitet wird vom Schacht oder einer Reinigungsöffnung aus, mit der Hochdruckdüse und bei Wurzeln mit dem Fräskopf.",
+        "Schauen Sie vor dem Anruf, wenn möglich, in den Kontrollschacht: Steht dort Wasser? Sagen Sie uns außerdem, welche Abläufe betroffen sind und ob Bäume in der Nähe der Leitung wachsen."
+      ],
+      "sections": [
+        {
+          "heading": "Vom Hausablauf bis zum Straßenkanal: Ihre Strecke im Markt Feucht",
+          "blocks": [
+            {
+              "p": "Der Markt Feucht betreibt ein Kanalnetz von etwa 68 Kilometern, durch das jedes Jahr rund 1,4 Millionen Kubikmeter Abwasser zur Kläranlage fließen (Wärmeplanung des Marktes, Stand April 2026). Die Anschlüsse der Grundstücke gehören nach der Entwässerungssatzung ausdrücklich nicht zu dieser öffentlichen Einrichtung, sie stellt der Eigentümer her."
+            },
+            {
+              "p": "Der Kontrollschacht ist laut Satzung der Übergabeschacht, über den die Anlage kontrolliert und gewartet wird. Fehlt er, zieht die Satzung die Grenze zwischen Anschlusskanal und Hausentwässerung am öffentlichen Straßengrund. Zuständig bleiben Sie für beide Teile."
+            },
+            {
+              "p": "Wir reinigen deshalb nicht nur die Grundleitung unter dem Haus, sondern auch den Anschlusskanal unter Gehweg und Straße bis zum öffentlichen Kanal. Danach sagen wir Ihnen, ob eine Kamerabefahrung sinnvoll ist."
+            }
+          ],
+          "factIds": ["f21", "f22", "f17", "f18"]
+        },
+        {
+          "heading": "Wurzeln in Moosbacher Gärten: was die Feuchter Satzung dazu verlangt",
+          "blocks": [
+            {
+              "p": "Moosbach liegt etwa drei Kilometer östlich des Hauptorts und ist der größte Ortsteil. Der Markt beschreibt ihn als locker bebaut, mit vergleichsweise großen Grundstücken, viel Grün in den Gärten und Wald ringsum."
+            },
+            {
+              "p": "Wo Bäume und Hecken nahe an einer Grundleitung stehen, suchen ihre Wurzeln Feuchtigkeit. Durch eine undichte Muffe wachsen feine Wurzeln ins Rohr, verzweigen sich dort und fangen Papier und Schmutz ab."
+            },
+            {
+              "p": "Die Entwässerungssatzung des Marktes Feucht nimmt Eigentümer hier in die Pflicht: Sie müssen für Reinigung und Spülung sorgen und Verstopfungen, ausdrücklich auch Verwurzelungen und Ablagerungen, unverzüglich beseitigen lassen."
+            },
+            {
+              "p": "Wir fräsen eingewachsene Wurzeln aus dem Rohr und spülen die Reste zum Schacht. Weil sie an derselben Stelle wieder einwachsen, lohnt sich danach ein Blick mit der Kamera auf die Muffe."
+            }
+          ],
+          "factIds": ["f23", "f19"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Gibt es in Feucht einen Mischkanal oder getrennte Kanäle für Regen- und Schmutzwasser?",
+          "a": "Die Satzung des Marktes kennt beides: Mischwasserkanäle für Schmutz- und Regenwasser sowie getrennte Schmutz- und Regenwasserkanäle. Welche Art in Ihrer Straße liegt, weiß das Bauamt des Marktes. Wichtig ist das bei jeder Reinigung und jedem Umbau, denn in einen Schmutzwasserkanal darf nur Schmutzwasser.",
+          "factIds": ["f20", "f24"]
+        },
+        {
+          "q": "Unser Kontrollschacht im Hof steht voll Wasser – muss der Markt Feucht das freimachen?",
+          "a": "Meist nicht. Steht der Schacht voll, liegt das Hindernis in der Regel zwischen Schacht und Straßenkanal, also im Anschlusskanal, und dafür sind nach der Feuchter Satzung Sie zuständig. Wir spülen ihn vom Schacht aus frei. Zeigt sich dabei, dass der Straßenkanal selbst zurückstaut, melden Sie das dem Markt.",
+          "factIds": ["f17", "f18"]
+        },
+        {
+          "q": "Bei uns in Moosbach stehen alte Birken nahe der Grundleitung – wie oft sollte gespült werden?",
+          "a": "Eine feste Frist nennt die Feuchter Satzung nicht, sie verlangt aber, Verwurzelungen unverzüglich zu beseitigen. Nach der ersten Reinigung fahren wir mit der Kamera durch. Aus dem Bild ergibt sich, ob ein regelmäßiger Termin reicht oder ob die undichte Muffe besser repariert wird.",
+          "factIds": ["f19"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Feucht",
+      "seoTitle": "Hochdruckspülung Feucht – Sand, Schlamm & Bauschutt",
+      "metaDescription": "Hochdruckspülung in Feucht bei Nürnberg: Sand oder Zementschlamm im Rohr? 24 h erreichbar. Welche Baustoffe die Satzung im Kanal verbietet.",
+      "intro": [
+        "In der Feuchter Kläranlage gibt es hinter dem Rechen ein eigenes Becken, in dem sich Kies, Sand und Steine aus dem Abwasser absetzen. Was dort ankommt, ist auf dem Weg nicht selten schon in einer Grundleitung liegen geblieben und hat sie verengt.",
+        "Hier erfahren Sie, wann eine Hochdruckspülung solche Ablagerungen aus Ihren Leitungen holt, welche Baustoffe die Satzung des Marktes im Kanal verbietet und was nach einem Umbau zu tun ist."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Leitungen in Feucht, Moosbach, Weiherhaus und Hahnhof frei, von der Fallleitung im Haus bis zum Anschlusskanal. Der Wasserdruck zieht die Düse durch das Rohr, beim Zurückziehen spült sie Sand, Schlamm und Fettbelag zum Schacht.",
+        "Erzählen Sie uns beim Anruf, ob am Haus zuletzt gebaut oder gefliest wurde, wo ein Schacht oder eine Reinigungsöffnung zugänglich ist und wie alt die Leitung ungefähr ist."
+      ],
+      "sections": [
+        {
+          "heading": "Sand, Kies und Steine: was der Sandfang der Feuchter Kläranlage zeigt",
+          "blocks": [
+            {
+              "p": "Die Kläranlage des Marktes Feucht hat hinter der Rechenanlage einen Sandfang. In diesem Becken setzen sich Kies, Sand und Steine ab und werden anschließend entsorgt. Dass es dieses Becken braucht, zeigt, wie viel mineralisches Material mit dem Abwasser unterwegs ist."
+            },
+            {
+              "p": "In private Leitungen gelangt Sand vor allem über Hofabläufe, Lichtschächte und Kellertreppen. Er sinkt dort ab, wo das Rohr wenig Gefälle hat, und bildet mit Fett und Papier eine feste Bank."
+            },
+            {
+              "p": "Eine Spirale bohrt durch so eine Bank nur ein Loch. Die Hochdruckdüse spült den Querschnitt dagegen bis an die Rohrwand frei und schiebt das Material zum Schacht, wo wir es herausholen."
+            }
+          ],
+          "factIds": ["f25"]
+        },
+        {
+          "heading": "Nach dem Umbau in Feucht: Zement und Schutt gehören nicht in den Kanal",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Marktes Feucht verbietet feste Stoffe, die Ablagerungen oder Verstopfungen verursachen können. Ausdrücklich genannt sind unter anderem Schutt, Asche, Sand, Kies, Faserstoffe und Zement. Auf Baustellen geraten genau diese Stoffe leicht in den nächsten Ablauf, etwa wenn Eimer und Werkzeug ausgewaschen werden."
+            },
+            {
+              "p": "Für neue oder geänderte Leitungen schreibt die Satzung außerdem vor, sie vor dem ersten Gebrauch von Bau- und Fremdstoffen zu reinigen und durchzuspülen."
+            },
+            {
+              "ul": [
+                "**Vor dem Einzug:** Wir spülen neue Leitungen durch, bevor sie zum ersten Mal Abwasser führen.",
+                "**Nach Fliesen- oder Estricharbeiten:** Zementschlamm wird hart, wenn er liegen bleibt. Gespült ist er leichter entfernt als später gefräst.",
+                "**Mit Bildbeleg:** Auf Wunsch zeigt die Kamera danach, dass das Rohr frei ist."
+              ]
+            }
+          ],
+          "factIds": ["f26", "f27"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Nach einem Gewitter ist Sand in unserem Kellerablauf in Feucht – hilft da eine Spülung?",
+          "a": "Ja, Sand ist ein typischer Fall für Hochdruck. Er setzt sich dort ab, wo die Leitung wenig Gefälle hat, und eine Spirale schiebt ihn nur hin und her. Wir spülen vom Schacht oder der Reinigungsöffnung aus und holen das Material heraus, statt es Richtung Straßenkanal weiterzudrücken."
+        },
+        {
+          "q": "Wir haben in Weiherhaus gefliest und die Eimer im Bodenablauf ausgespült – ist das schlimm?",
+          "a": "Zement zählt die Feuchter Satzung zu den Stoffen, die nicht in den Kanal dürfen, weil er Ablagerungen bildet. Solange der Schlamm noch weich ist, lässt er sich ausspülen. Melden Sie sich deshalb bald, wenn der Ablauf danach langsamer wird, und gießen Sie bis dahin nichts mehr nach.",
+          "factIds": ["f26"]
+        },
+        {
+          "q": "Verträgt ein Steinzeugrohr aus den 1960ern an der Röthenbacher Straße eine Hochdruckspülung?",
+          "a": "Intakte Steinzeugrohre halten eine passend eingestellte Spülung aus. Nach der Wärmeplanung des Marktes stammt an der Röthenbacher Straße ein Großteil der Häuser aus den Jahren 1960 bis 1969. Bei Leitungen in diesem Alter schauen wir bei Verdacht auf Risse zuerst mit der Kamera nach und wählen Druck und Düse danach.",
+          "factIds": ["f6"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Feucht",
+      "seoTitle": "Kanalinspektion Feucht – Kamera-Befund & Prüffristen",
+      "metaDescription": "Kanalinspektion in Feucht bei Nürnberg: Prüfung fällig oder Hauskauf? 24 h erreichbar. Fristen der Feuchter Satzung und Hinweise für Moosbach.",
+      "intro": [
+        "Hausbesitzer in Feucht müssen ihre Abwasserleitungen nach der Entwässerungssatzung des Marktes in festen Abständen prüfen lassen und die Bestätigung beim Markt einreichen. Auch vor einem Hauskauf oder nachdem der Kanal in Ihrer Straße saniert wurde, lohnt der Blick ins Rohr.",
+        "Unten finden Sie die Fristen der Feuchter Satzung, den Hinweis zum Wasserschutz in Moosbach und was unsere Kamerabefahrung Ihnen zeigt."
+      ],
+      "localServiceInfo": [
+        "Wir fahren Grundleitungen und Anschlusskanäle in Feucht, Moosbach, Hahnhof und Weiherhaus mit der Kamera ab und halten jede Auffälligkeit mit Bild und Entfernungsangabe fest. Vorher wird die Leitung gespült, damit Ablagerungen keine Schäden verdecken.",
+        "Nennen Sie uns den Anlass, etwa Prüfpflicht, Hauskauf oder wiederkehrende Verstopfung, und ob ein Entwässerungsplan vorliegt. Ob der Markt unseren Bericht als Bestätigung annimmt, klären wir vor dem Termin mit Ihnen."
+      ],
+      "sections": [
+        {
+          "heading": "25 Jahre, vier Wochen, zwei Monate: die Prüffristen im Markt Feucht",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Marktes Feucht verlangt, Grundstücksentwässerung und Anschlusskanal bei Hausabwasser alle 25 Jahre ab Inbetriebnahme von einem fachlich geeigneten Unternehmer auf Mängel prüfen zu lassen, insbesondere auf Dichtigkeit."
+            },
+            {
+              "p": "Die Bestätigung legen Sie dem Markt innerhalb von vier Wochen nach der Prüfung unaufgefordert vor. Werden erhebliche Mängel gefunden, ist binnen zwei Monaten nach der Bestätigung eine Nachprüfung fällig."
+            },
+            {
+              "p": "Bei Neubau und Umbau greift die Prüfung schon früher: Leitungen sind zu prüfen, bevor sie verdeckt und bevor sie in Betrieb genommen werden."
+            },
+            {
+              "p": "Unsere Kamera zeigt Risse, Versätze, Wurzeln und Ablagerungen. Ob der Markt in Ihrem Fall zusätzlich eine Druckprüfung erwartet, klären Sie am besten vorab mit dem Bauamt."
+            }
+          ],
+          "factIds": ["f31", "f34", "f24"]
+        },
+        {
+          "heading": "Wasserschutz in Moosbach und neue Inliner in Feuchter Straßen",
+          "blocks": [
+            {
+              "p": "Für Grundstücke in Wasserschutzgebieten verweist die Feuchter Satzung auf die jeweilige Schutzgebietsverordnung, deren Festlegungen unberührt bleiben. In Moosbach sind nach der Wärmeplanung des Marktes Bohrungen wegen des Wasserschutzes kaum möglich. Wer dort wohnt, fragt vor der Prüfung beim Markt nach, ob für sein Grundstück eigene Vorgaben gelten."
+            },
+            {
+              "p": "Ab November 2022 hat der Markt seine Kanäle in zahlreichen Straßen grabenlos saniert, unter anderem im Lohweg, im Sandweg, im Erlenweg und an der Röthenbacher Straße. Für das Leitungsstück vom Haus bis zum Straßenkanal bleibt nach der Satzung der Eigentümer zuständig."
+            },
+            {
+              "p": "Eine Kamerabefahrung zeigt, ob Ihr Anschluss zum erneuerten Straßenkanal passt oder ob Wurzeln, Risse und Versätze den nächsten Ärger ankündigen."
+            }
+          ],
+          "factIds": ["f32", "f33", "f10", "f36", "f17"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir kaufen ein Haus in der Zeidlersiedlung – lohnt sich vorher eine Kamera in der Grundleitung?",
+          "a": "Ja. Fragen Sie den Verkäufer zuerst nach der letzten Bestätigung, die die Feuchter Satzung alle 25 Jahre verlangt. Fehlt sie oder ist sie alt, zeigt eine Kamerabefahrung den Zustand vor der Unterschrift. Schacht und Reinigungsöffnung müssen dafür zugänglich sein, sprechen Sie den Termin also mit dem Verkäufer ab.",
+          "factIds": ["f31"]
+        },
+        {
+          "q": "Kann der Markt Feucht verlangen, dass ich meinen Hausanschluss aufgrabe?",
+          "a": "Ja. Besteht begründeter Verdacht auf einen schadhaften Anschluss, kann der Markt nach seiner Satzung anordnen, dass Sie ihn freilegen lassen. Eine Kamerabefahrung vorher klärt den Verdacht oft schon oder ortet die Schadstelle so genau, dass nur dort gegraben werden muss.",
+          "factIds": ["f35"]
+        },
+        {
+          "q": "Gilt in Moosbach wegen des Wasserschutzes eine kürzere Prüffrist?",
+          "a": "Das hängt davon ab, ob Ihr Grundstück in einem Schutzgebiet liegt. Für solche Grundstücke lässt die Feuchter Entwässerungssatzung die Festlegungen der Schutzgebietsverordnung unberührt, dort können also andere Fristen stehen. Fragen Sie beim Markt nach, bevor Sie sich auf die 25 Jahre verlassen.",
+          "factIds": ["f32", "f33"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Feucht",
+      "seoTitle": "Rohrsanierung Feucht – Kanalsanierung für Hausbesitzer",
+      "metaDescription": "Rohrsanierung in Feucht: Leitung undicht oder eingewachsen? 24 h erreichbar. Mit den Unterlagen, die der Markt vor Baubeginn verlangt.",
+      "intro": [
+        "In der Feuchter Weißenseesiedlung stammen die meisten Häuser aus den 1950er Jahren. Den Kanal in der Straße hat der Markt dort 2014 samt Hausanschlüssen erneuert, die Leitungen unter Keller und Garten können dagegen so alt sein wie das Haus.",
+        "Hier lesen Sie, wann sich eine Kanalsanierung auf dem eigenen Grundstück lohnt und welche Unterlagen der Markt Feucht vor Baubeginn sehen will."
+      ],
+      "localServiceInfo": [
+        "Unsere Monteure kleiden schadhafte Leitungen mit dem Schlauchliner aus, tauschen kurze Stücke oder verlegen neue Rohre, in der Weißenseesiedlung ebenso wie in Moosbach, Hahnhof oder Weiherhaus. Am Anfang steht immer die Kamera, danach bekommen Sie ein schriftliches Angebot.",
+        "Halten Sie beim Anruf, wenn vorhanden, Entwässerungsplan und Baujahr bereit und sagen Sie uns, ob Keller, Einfahrt oder Garten über der Leitung liegen."
+      ],
+      "sections": [
+        {
+          "heading": "Weißenseesiedlung: neuer Straßenkanal, ältere Leitungen auf dem Grundstück",
+          "blocks": [
+            {
+              "p": "Im Herbst 2014 ließ der Markt Feucht in der Weißenseesiedlung Kanalnetz und Versorgungsleitungen erneuern. Untere Kellerstraße, Weißensee- und Friedrich-Stoer-Straße waren dafür aufgerissen, und die Hausanschlüsse wurden bei dieser Gelegenheit gleich neu gemacht."
+            },
+            {
+              "p": "Die Häuser selbst sind deutlich älter. Laut Wärmeplanung des Marktes stammen in diesem Teilgebiet die meisten Gebäude aus den Jahren 1950 bis 1959, darunter viele Mehrfamilienhäuser. In Grund- und Fallleitungen aus dieser Zeit können Muffen undicht werden, Gussrohre rosten mit den Jahren von innen."
+            },
+            {
+              "p": "Ob eine Leitung ausgekleidet, an einer Stelle repariert oder neu verlegt werden sollte, entscheidet der Kamerabefund. In Mehrfamilienhäusern planen wir die Arbeit so, dass die Bewohner möglichst kurz auf Bad und Küche verzichten."
+            }
+          ],
+          "factIds": ["f9", "f37", "f38"]
+        },
+        {
+          "heading": "Kanalsanierung auf dem Grundstück: was der Markt Feucht vorher sehen will",
+          "blocks": [
+            {
+              "p": "Wer die Grundstücksentwässerung außerhalb des Gebäudes herstellt oder ändert, braucht nach der Feuchter Satzung eine Genehmigung. Zum Antrag gehören unter anderem:"
+            },
+            {
+              "ul": [
+                "**Lageplan 1:1000** mit dem gemeindlichen Kanal laut Kanalauskunft und dem Anschlusskanal",
+                "**Grundrisspläne 1:100**, aus denen der Verlauf der Leitungen hervorgeht",
+                "**Längsschnitte** aller Leitungen, die auch die höchste Grundwasseroberfläche zeigen"
+              ]
+            },
+            {
+              "p": "Begonnen werden darf erst nach der Zustimmung des Marktes. Den Start zeigen Sie spätestens drei Werktage vorher schriftlich an und nennen dabei die ausführende Firma. Alte Grundleitungen, die nicht mehr gebraucht werden, sind vom öffentlichen Kanal abzutrennen und zu verschließen."
+            },
+            {
+              "p": "Ob schon das Auskleiden einer Leitung als Änderung gilt, beantwortet das Bauamt. Verlauf und Tiefen aus unserer Kamerabefahrung geben wir Ihnen für den Antrag mit."
+            }
+          ],
+          "factIds": ["f39", "f40", "f41", "f24"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Beim Austausch der Grundleitung in Feucht steht Grundwasser in der Baugrube – wohin damit?",
+          "a": "Grundwasser darf nach der Satzung des Marktes grundsätzlich nicht in den Kanal. Für Baugruben kann der Markt auf Antrag erlauben, es vorübergehend abzuleiten, auch in einen Mischwasserkanal. Den Antrag stellen Sie mindestens drei Wochen vor der ersten Einleitung, planen Sie das also vor dem Baggertermin ein.",
+          "factIds": ["f42"]
+        },
+        {
+          "q": "Unser Haus in Moosbach steht unter Denkmalschutz – brauchen wir für neue Abwasserrohre eine Erlaubnis?",
+          "a": "Möglicherweise. Nach dem Bayerischen Denkmalschutzgesetz braucht eine Erlaubnis, wer ein Baudenkmal verändern will. Moosbach hat laut Markt zahlreiche Baudenkmäler, und in Hahnhof, wo früher ein Hammerwerk mit Mühle stand, ist der Sandsteinbau geschützt. Klären Sie Arbeiten an Wand und Boden deshalb vorher mit der Denkmalbehörde.",
+          "factIds": ["f43", "f44"]
+        },
+        {
+          "q": "Darf in Feucht jede Firma an meiner Grundstücksentwässerung arbeiten?",
+          "a": "Nein. Die Feuchter Satzung lässt Arbeiten an der Grundstücksentwässerung nur durch fachlich geeignete Unternehmer zu, und der Markt kann einen Nachweis der Eignung verlangen. Fragen Sie im Zweifel beim Bauamt, welche Unterlagen es sehen möchte. Wir zeigen Ihnen gern, welche Nachweise wir dazu vorlegen können.",
+          "factIds": ["f45", "f24"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Feucht",
+      "seoTitle": "WC-Verstopfung Feucht – Toilette & Hebeanlage im Keller",
+      "metaDescription": "WC-Verstopfung in Feucht: Toilette läuft über? 24 h erreichbar. Was laut Satzung nicht ins WC darf und wann eine Hebeanlage nötig ist.",
+      "intro": [
+        "Was in Feucht durch die Toilette gespült wird, kommt am Ende bei zwei Schneckenpumpen und dem Rechen der Kläranlage an. Feuchttücher und Hygieneartikel bleiben aber oft schon vorher hängen, im WC-Anschluss, in der Fallleitung oder vor der Hebeanlage im Keller.",
+        "Diese Seite zeigt, was die Feuchter Satzung im WC verbietet, wann eine Hebeanlage dazugehört und wie wir eine verstopfte Toilette wieder frei bekommen."
+      ],
+      "localServiceInfo": [
+        "Wir lösen WC-Verstopfungen in Feucht, Moosbach, Weiherhaus und Hahnhof, von der Schüssel über die Fallleitung bis zur Grundleitung. Dafür nutzen wir eine WC-Spirale mit Schutzhülle, die die Keramik schont, oder arbeiten von der Reinigungsöffnung aus.",
+        "Wichtig für uns: Entwässert das WC im Keller über eine Hebeanlage? Gluckern Dusche oder Waschbecken mit? Hängen mehrere Wohnungen an derselben Leitung?"
+      ],
+      "sections": [
+        {
+          "heading": "Feuchttuch, Binde, Wattepad: was die Feuchter Satzung im WC verbietet",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Marktes Feucht nennt Stoffe, die zu Ablagerungen oder Verstopfungen führen können und deshalb nicht in den Kanal dürfen. Dazu gehören ausdrücklich Papierabfälle, Textilien sowie Verbands- und Hygienematerial."
+            },
+            {
+              "p": "Feuchttücher gehören genau in diese Gruppe. Sie lösen sich im Wasser kaum auf und verdrehen sich an Bögen und Abzweigen zu festen Zöpfen."
+            },
+            {
+              "p": "In der Kläranlage befördern zwei Schneckenpumpen mit je 160 Litern pro Sekunde das Abwasser in die Anlage, danach siebt ein automatischer Rechen alles aus, was größer als sechs bzw. acht Millimeter ist. Bis dorthin muss ein Tuch aber erst durch Ihre Leitung und den Straßenkanal."
+            },
+            {
+              "p": "Ein Eimer mit Deckel neben dem WC ist deshalb die einfachste Vorbeugung."
+            }
+          ],
+          "factIds": ["f46", "f47", "f48"]
+        },
+        {
+          "heading": "Keller-WC mit Hebeanlage: was in Feucht dazugehört",
+          "blocks": [
+            {
+              "p": "Fehlt zum Kanal das nötige Gefälle, kann der Markt Feucht nach seiner Satzung verlangen, dass Eigentümer eine Hebeanlage einbauen und betreiben. Sie zählt dann zur Grundstücksentwässerung, also zu Ihrem Teil der Anlage."
+            },
+            {
+              "p": "Feuchttücher und Hygieneartikel machen einer Hebeanlage besonders zu schaffen. Sie wickeln sich um das Pumpenrad oder setzen sich im Zulauf fest. Steht das Keller-WC voll, obwohl oben alles abläuft, sitzt die Ursache oft in der Zulauf- oder in der Druckleitung."
+            },
+            {
+              "p": "Brummt die Pumpe, ohne abzupumpen, benutzen Sie die Abläufe im Keller nicht weiter und rufen Sie uns an. Wir reinigen die Leitungen vor und hinter der Hebeanlage und sagen Ihnen, wenn die Pumpe selbst geprüft werden sollte."
+            }
+          ],
+          "factIds": ["f49"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Feucht Feuchttücher ins WC werfen, wenn „spülbar“ auf der Packung steht?",
+          "a": "Besser nicht. Die Satzung des Marktes Feucht verbietet Textilien sowie Verbands- und Hygienematerial im Kanal, und auch als spülbar beworbene Tücher zerfallen im Rohr kaum. Werfen Sie sie in den Restmüll, dann bleiben WC-Anschluss, Grundleitung und Hebeanlage frei.",
+          "factIds": ["f46"]
+        },
+        {
+          "q": "Unser WC in Moosbach steht voll, Dusche und Waschbecken gluckern – was jetzt?",
+          "a": "Dann sitzt die Verstopfung wahrscheinlich hinter dem WC in der gemeinsamen Leitung. Spülen Sie nicht nach und benutzen Sie möglichst kein Wasser mehr. Wir arbeiten uns mit der Spirale vom WC oder von der Reinigungsöffnung bis zum Hindernis vor und prüfen danach, ob alle Abläufe wieder frei sind."
+        },
+        {
+          "q": "Wir bauen in Weiherhaus ein Gäste-WC im Keller – brauchen wir eine Hebeanlage?",
+          "a": "Das hängt davon ab, ob das Abwasser mit Gefälle zum Kanal fließen kann. Fehlt das Gefälle, kann der Markt Feucht nach seiner Satzung eine Hebeanlage verlangen. Sie gehört dann zu Ihrer Grundstücksentwässerung, und gerade an diesem WC haben Feuchttücher nichts verloren.",
+          "factIds": ["f49"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Feucht",
+      "seoTitle": "Rohrwartung Feucht – Gewerbeküche, Betrieb & Mietshaus",
+      "metaDescription": "Rohrwartung in Feucht bei Nürnberg: Küche oder Betrieb verstopft immer wieder? 24 h erreichbar. Mit der Fettabscheider-Pflicht aus der Satzung.",
+      "intro": [
+        "Im Winter fließt das Abwasser durch Feuchts Kanäle nach der Wärmeplanung des Marktes mit durchschnittlich etwa 10,5 Grad. Fett aus Gewerbeküchen und Kantinen wird bei solchen Temperaturen fest und setzt sich Schicht um Schicht in den Leitungen ab.",
+        "Hier lesen Sie, welche Pflichten die Feuchter Satzung Betrieben mit fetthaltigem Abwasser macht und wie wir Leitungen in Gewerbe, Gastronomie und Mietshäusern regelmäßig reinigen."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Küchen-, Sammel- und Grundleitungen für Betriebe an der Industriestraße, für Gaststätten und Kantinen und für Hausverwaltungen in Feucht und Moosbach. Die Abstände richten sich danach, wie schnell sich die Leitungen bei Ihnen zusetzen.",
+        "Nennen Sie uns die Art des Betriebs, die Zahl der Küchen oder Wohnungen und die letzten Verstopfungen. Fettabscheider leeren wir nicht, wir reinigen die Leitungen davor und dahinter."
+      ],
+      "sections": [
+        {
+          "heading": "Fett aus Feuchter Gewerbeküchen: was die Satzung von Betrieben verlangt",
+          "blocks": [
+            {
+              "p": "Für gewerbliche Küchen ist die Entwässerungssatzung des Marktes Feucht deutlich. Fällt fetthaltiges Abwasser aus Geschirrspülmaschinen an, wird die Einleitung nur genehmigt, wenn Fettabscheider vorgeschaltet sind. Gewerbliches Abwasser mit aufschwimmenden Ölen und Fetten darf nicht in den Kanal."
+            },
+            {
+              "p": "Die Abscheider müssen regelmäßig gewartet und entleert werden, und der Markt kann einen Nachweis darüber verlangen. Wer die Entwässerung in einem Gewerbegebäude neu herstellt oder ändert, braucht außerdem eine Genehmigung."
+            },
+            {
+              "p": "Unser Teil ist die Leitung: von Spüle und Spülmaschine bis zum Abscheider und vom Abscheider weiter zum Kanal. Wird sie in festen Abständen gespült, kommt das Fett im Abscheider an, statt sich vorher im Rohr festzusetzen."
+            }
+          ],
+          "factIds": ["f50", "f53", "f51", "f52"]
+        },
+        {
+          "heading": "Industriestraße, Gastronomie, Mietshäuser: Wartungsplan für Feucht",
+          "blocks": [
+            {
+              "p": "Industrie- und Gewerbeflächen machen nach der Wärmeplanung des Marktes rund 7 Prozent der untersuchten Fläche aus, drei Teilgebiete der Planung tragen den Namen Industriestraße. Werkstätten, Sozialräume und Kantinen hängen dort oft an langen Sammelleitungen."
+            },
+            {
+              "p": "Im August erreicht das Abwasser in den Feuchter Kanälen nach derselben Planung rund 18,5 Grad, im Winter liegt es bei etwa 10,5. Eine Reinigung im Herbst schickt die Leitungen deshalb frei in die kalte Jahreszeit, in der Fett besonders leicht erstarrt."
+            },
+            {
+              "ul": [
+                "**Erster Termin:** gründliche Hochdruckspülung, auf Wunsch mit Kamerabild.",
+                "**Zweiter Termin:** Wir sehen nach, wie viel sich angesammelt hat, und legen danach den Abstand fest.",
+                "**Ruhige Zeiten:** Termine stimmen wir auf die Öffnungszeiten der Küche oder auf die Mieter ab."
+              ]
+            }
+          ],
+          "factIds": ["f54", "f55"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir eröffnen ein Café in Feucht – brauchen wir einen Fettabscheider?",
+          "a": "Wenn fetthaltiges Abwasser aus einer gewerblichen Spülmaschine anfällt, verlangt die Satzung des Marktes Feucht einen vorgeschalteten Fettabscheider, sonst wird die Einleitung nicht genehmigt. Die Entwässerung im Gebäude ist bei Gewerbe ohnehin genehmigungspflichtig. Klären Sie das vor dem Umbau mit dem Bauamt.",
+          "factIds": ["f50", "f52", "f24"]
+        },
+        {
+          "q": "Leert ihr auch unseren Fettabscheider in Feucht?",
+          "a": "Nein, das Leeren und Entsorgen des Abscheiderinhalts übernehmen wir nicht. Die Feuchter Satzung verlangt, dass Abscheider regelmäßig gewartet und entleert werden und das Abscheidegut schadlos entsorgt wird. Wir reinigen die Zu- und Ablaufleitungen, damit das Abwasser den Abscheider erreicht und dahinter frei abfließt.",
+          "factIds": ["f51"]
+        },
+        {
+          "q": "Muss ein Betrieb in Feucht die Abwasserleitung öfter prüfen lassen als ein Wohnhaus?",
+          "a": "Ja. Bei gewerblichem oder industriellem Abwasser verlangt die Satzung des Marktes Feucht die Prüfung alle zehn Jahre ab Inbetriebnahme, bei Hausabwasser erst nach 25 Jahren. Die regelmäßige Reinigung ersetzt diese Prüfung nicht. Sie lässt sich aber gut mit der Kamerabefahrung verbinden, weil das Rohr dafür ohnehin sauber sein muss.",
+          "factIds": ["f56", "f31"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Feucht",
+      "seoTitle": "Rohrreinigung Notdienst Feucht – 24 h bei Rückstau",
+      "metaDescription": "Rohrreinigung Notdienst in Feucht bei Nürnberg: Abwasser im Keller? 24 h erreichbar. Mit der Störungsnummer der Kläranlage des Marktes.",
+      "intro": [
+        "Am 1. August 2024 entlud sich über Feucht eine heftige Gewitterzelle. Die Feuerwehr arbeitete bis Mitternacht rund 40 Einsatzstellen ab, immer ging es um überflutete Keller oder tief liegende Räume.",
+        "Abwasser im Keller kommt aber nicht nur nach Gewittern, oft genügt eine verstopfte Grundleitung. Diese Seite hilft Ihnen zu unterscheiden, wann wir die richtige Adresse sind und wann der Markt."
+      ],
+      "localServiceInfo": [
+        "Unser Notdienst ist rund um die Uhr telefonisch erreichbar, für Feucht, Moosbach, Weiherhaus, Hahnhof und die Gauchsmühle. Unsere Monteure öffnen verstopfte WC-, Fall- und Grundleitungen mit Spirale oder Hochdruck.",
+        "Sagen Sie uns am Telefon die Adresse, wo das Wasser austritt, ob es nach Regen kam oder bei trockenem Wetter und ob der Kontrollschacht auf dem Grundstück voll steht."
+      ],
+      "sections": [
+        {
+          "heading": "Störungsnummer, Kläranlage, eigener Schacht: wer in Feucht wofür zuständig ist",
+          "blocks": [
+            {
+              "p": "Unter den Störungsdiensten nennt der Markt Feucht für die Kläranlage die Mobilnummer 0171 5361586. Die Kläranlage selbst erreichen Sie unter 09128 9167-470. Geöffnet ist sie montags bis donnerstags von 7 bis 11.30 Uhr und von 13 bis 15.30 Uhr, freitags von 7 bis 11.30 Uhr."
+            },
+            {
+              "p": "Die Feuchter Satzung verpflichtet Eigentümer, Störungen und Schäden am eigenen Anschluss und an der Grundstücksentwässerung unverzüglich dem Markt anzuzeigen. Halten Sie dafür fest, wann das Wasser kam und wo es austrat."
+            },
+            {
+              "p": "Ihren eigenen Kontrollschacht auf dem Grundstück öffnen wir. Steht er voll, liegt das Hindernis Richtung Straße. Ist er leer, während im Haus das Wasser steigt, sitzt es weiter oben in Ihrer Leitung."
+            }
+          ],
+          "factIds": ["f14", "f57", "f58"]
+        },
+        {
+          "heading": "Nach dem Gewitter vom August 2024: wenn Feuchter Keller volllaufen",
+          "blocks": [
+            {
+              "p": "Bei Regen kommt in Feucht auch Regenwasser an der Kläranlage an. Dort leiten zwei Regenwetterpumpen es mit einem Spülstoß in ein Ausgleichsbecken, damit nicht zu viel Schmutz auf einmal in die Reinigung gelangt."
+            },
+            {
+              "p": "In den Kanälen davor kann es bei einem Wolkenbruch eng werden. Dann drückt Wasser in Abläufe zurück, die tiefer liegen als die Straße. Wie am 1. August 2024 stehen dann vor allem Keller und tief liegende Räume unter Wasser."
+            },
+            {
+              "p": "Steht das Wasser schon, lassen Sie kein weiteres laufen, meiden Sie Steckdosen im nassen Bereich und machen Sie Fotos für die Versicherung. Nach dem Abpumpen spülen wir die Grundleitung, damit Sand und Schlamm aus dem Rückstau nicht liegen bleiben."
+            }
+          ],
+          "factIds": ["f61", "f62"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Dürfen wir in Feucht den Kanaldeckel vor dem Haus öffnen, um nachzusehen?",
+          "a": "Nein. Die Feuchter Satzung erlaubt das Öffnen eines gemeindlichen Kanalschachtdeckels nur Personen, die der Markt dazu ermächtigt hat. Ihren eigenen Kontrollschacht auf dem Grundstück dürfen Sie öffnen. Steht er voll Wasser, beschreiben Sie uns das am Telefon, damit wir die passende Technik mitbringen.",
+          "factIds": ["f59"]
+        },
+        {
+          "q": "Muss ich dem Markt Feucht Bescheid geben, wenn die Grundleitung nachts aufgegraben werden muss?",
+          "a": "Ja. Muss wegen Gefahr in Verzug sofort an der Grundstücksentwässerung gearbeitet werden, verlangt die Feuchter Satzung, den Beginn innerhalb von 24 Stunden schriftlich anzuzeigen. Im Notfall reicht aber meist, die Leitung frei zu machen. Gegraben wird erst, wenn die Kamera einen Schaden zeigt.",
+          "factIds": ["f63"]
+        },
+        {
+          "q": "Zahlt der Markt Feucht, wenn nach Starkregen Abwasser in unseren Keller gedrückt hat?",
+          "a": "Nur in engen Grenzen. Nach seiner Entwässerungssatzung haftet der Markt nicht für Rückstauschäden aus Betriebsstörungen, die sich auch bei ordnungsgemäßem Betrieb nicht vermeiden lassen. Ob Ihre Versicherung zahlt, hängt vom Vertrag ab. Dokumentieren Sie den Schaden mit Fotos und melden Sie ihn früh.",
+          "factIds": ["f60"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Entwässerungssatzung vom 7. April 2015 (in Kraft 01.05.2015) ist die Fassung auf feucht.de; ob es spätere Änderungen gibt, mit dem Bauamt klären.",
+    "Wasserschutz Moosbach: Die Wärmeplanung (Stand 10.04.2026) sagt nur, dass Bohrungen in Moosbach wegen des Wasserschutzes kaum möglich sind. Die Schutzgebietsverordnung (Wasserschutzgebiet „Neues Wasserwerk“ der Feuchter Gemeindewerke) war online nicht auffindbar; ob Wohngrundstücke in Moosbach darin liegen und welche Prüffristen sie nennt, ist offen. Die Seite verweist deshalb nur auf die Satzungsregel.",
+    "Die Störungsnummer 0171 5361586 steht auf feucht.de unter „Störungsdienste – Kläranlage“. Ob sie auch für einen verstopften Straßenkanal gedacht ist, vor Freigabe beim Markt nachfragen. Die angegebenen Zeiten (09128 9167-470) sind Öffnungszeiten der Kläranlage, kein Bereitschaftsdienst.",
+    "Kläranlage Feucht: Website nennt eine Belastung von ca. 20.000 EGW, die Wärmeplanung ca. 21.800 EW; nicht verwendet. Netzlänge (etwa 68 km), Jahresmenge (rund 1,4 Mio. m³) und Abwassertemperaturen stammen aus der Wärmeplanung, nicht aus einem Kanalkataster des Marktes.",
+    "Kanalinspektion: Ob der Markt einen Kamerabericht des Betriebs als Bestätigung eines „fachlich geeigneten Unternehmers“ (EWS § 3 Nr. 18, § 11 Abs. 4, § 12 Abs. 1) annimmt oder eine Druckprüfung verlangt, ist offen; die Texte versprechen keinen Dichtheitsnachweis. Der Betrieb muss sagen, welche Nachweise er vorlegen kann (Rohrsanierung, Frage 3).",
+    "Weißenseesiedlung 2014: Belegt sind Erneuerung von Kanalnetz und allen Hausanschlüssen (N-LAND, 18.10.2014). Wie weit die neuen Hausanschlüsse auf die Grundstücke reichen, steht dort nicht; der Text behauptet nur, dass Leitungen unter Keller und Garten so alt sein können wie das Haus.",
+    "Kanalsanierung 2022: Die Meldung auf feucht.de ist gelöscht, Quelle ist die Kopie im Internet Archive. Die Meldung nennt die ausführende Firma; sie wird bewusst nicht genannt.",
+    "Industriestraße: Belegt sind nur die Namen von drei Teilgebieten der Wärmeplanung und der Flächenanteil von 7 %. Welche Betriebe dort Fett ins Abwasser leiten, ist nicht recherchiert. Der Gewerbepark Nürnberg-Feucht-Wendelstein wurde nicht erwähnt, weil unklar ist, wer dort den Kanal betreibt.",
+    "Hebeanlage: Die Seite bietet nur die Reinigung der Leitungen vor und hinter der Hebeanlage an. Wartung oder Reparatur der Pumpe gehört nicht zu den bestätigten Leistungen.",
+    "Denkmalschutz: „zahlreiche Baudenkmäler“ und der Sandsteinbau in Hahnhof stammen von der Ortsteil-Seite des Marktes. Ob ein bestimmtes Haus ein Baudenkmal ist, zeigt der Bayerische Denkmal-Atlas.",
+    "Nicht verwendet: Einsatzliste der Feuerwehr Feucht mit „Unwetter 31.05.2026 – Keller unter Wasser, Röthenbacher Straße“ (Tabellenzeile, Zitat schwer prüfbar) und die Einwohnerzahl 13.532 (Stichtag 30.06.2026).",
+    "Ratschlag Bratfett und Frittieröl „mit dem Hausmüll“ entsorgen ist allgemein gehalten; die Abfallregeln des Landkreises Nürnberger Land wurden nicht geprüft."
+  ]
+}

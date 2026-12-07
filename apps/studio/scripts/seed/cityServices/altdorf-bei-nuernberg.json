@@ -1,0 +1,911 @@
+{
+  "citySlug": "altdorf-bei-nuernberg",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Die Entwässerungssatzung der Stadt Altdorf verbietet, Küchenabfälle und flüssige Stoffe, die erhärten, in die Entwässerungseinrichtung einzuleiten (§ 15 Abs. 2 Nr. 7).",
+      "quote": "Küchenabfälle, Schlachtabfälle, Treber, Hefe, flüssige Stoffe, die erhärten",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "Die Satzung verbietet feste Stoffe, auch zerkleinert, darunter Schutt, Asche, Sand, Kies, Faserstoffe und Zement (§ 15 Abs. 2 Nr. 7).",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Verboten sind außerdem Benzin und Öl, Lösemittel sowie Farbstoffe, die das Abwasser deutlich verfärben (§ 15 Abs. 2 Nr. 1 und 4).",
+      "quote": "feuergefährliche oder zerknallfähige Stoffe wie Benzin oder Öl, […] Farbstoffe, soweit sie zu einer deutlichen Verfärbung des Abwassers in der Sammelkläranlage oder des Gewässers führen, Lösemittel",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Das Einleitungsverbot gilt ausdrücklich auch für infektiöse Stoffe und Medikamente (§ 15 Abs. 2 Nr. 2).",
+      "quote": "Dieses Verbot gilt insbesondere für […] infektiöse Stoffe, Medikamente",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Fehlt ausreichendes Gefälle zum Kanal, kann die Stadt Einbau und Betrieb einer Hebeanlage verlangen (§ 9 Abs. 4).",
+      "quote": "Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Gegen Rückstau aus der Entwässerungseinrichtung muss sich jeder Anschlussnehmer selbst schützen (§ 9 Abs. 5).",
+      "quote": "Gegen den Rückstau des Abwassers aus der Entwässerungseinrichtung hat sich jeder Anschlussnehmer selbst zu schützen.",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Die Stadt haftet nicht für Schäden aus unvermeidbaren Betriebsstörungen, insbesondere nicht für Rückstauschäden (§ 18 Abs. 1).",
+      "quote": "Die Stadt haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen, […] Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerungsanlage muss der Eigentümer unverzüglich der Stadt anzeigen (§ 12 Abs. 3).",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich der Stadt anzuzeigen.",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Vor Herstellung oder Änderung der Grundstücksentwässerungsanlage sind der Stadt Unterlagen dreifach einzureichen, bei beteiligtem Abwasser-Zweckverband vierfach, u. a. Lageplan 1:1.000 und Längsschnitte 1:100 (§ 10 Abs. 1).",
+      "quote": "Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird sind der Stadt folgende Unterlagen in dreifacher bzw. im Falle eines beteiligten Abwasser-Zweckverbandes in vierfacher Ausfertigung einzureichen […] Lageplan des zu entwässernden Grundstücks im Maßstab 1:1.000 […] Längsschnitte aller Leitungen mit Darstellung der Entwässerungsgegenstände im Maßstab 1:100",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Die Zustimmung gilt als erteilt, wenn die Stadt sie nicht binnen drei Monaten nach vollständigen Unterlagen schriftlich verweigert; vorher darf nicht begonnen werden (§ 10 Abs. 2 und 3).",
+      "quote": "Die Zustimmung gilt als erteilt, wenn die Stadt nicht innerhalb von drei Monaten nach Zugang der vollständigen Planunterlagen ihre Zustimmung schriftlich verweigert. […] Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage darf erst begonnen werden, wenn die Zustimmung nach Abs. 2 erteilt worden ist oder als erteilt gilt.",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Beginn von Herstellung, Änderung oder größeren Unterhaltungsarbeiten ist spätestens drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers (§ 11 Abs. 1 Satz 1).",
+      "quote": "Der Grundstückseigentümer hat der Stadt den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen.",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Muss wegen Gefahr im Verzug sofort gearbeitet werden, ist der Beginn binnen 24 Stunden schriftlich anzuzeigen (§ 11 Abs. 1 Satz 2).",
+      "quote": "Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Vor dem Verdecken der Leitungen und vor Inbetriebnahme muss ein fachlich geeigneter Unternehmer prüfen, der nicht an der Bauausführung beteiligt war (§ 11 Abs. 3).",
+      "quote": "vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "In Wasserschutzgebieten gilt die Schutzgebietsverordnung; regelt sie nichts, ist die Dichtheit alle fünf Jahre per Sichtprüfung und alle zehn Jahre per Druckprobe oder gleichwertigem Verfahren nachzuweisen (§ 12 Abs. 1).",
+      "quote": "ist dort nichts geregelt ist die Dichtheit wiederkehrend alle fünf Jahre durch Sichtprüfung und alle zehn Jahre durch Druckprobe oder ein anderes gleichwertiges Verfahren nachzuweisen",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Festgestellte Mängel sind unverzüglich zu beseitigen; bei erheblichen Mängeln ist binnen sechs Monaten nach der Bestätigung eine Nachprüfung fällig, die Frist ist auf Antrag verlängerbar (§ 12 Abs. 1).",
+      "quote": "Festgestellte Mängel hat der Grundstückseigentümer unverzüglich beseitigen zu lassen. Bei erheblichen Mängeln ist innerhalb von sechs Monaten nach Ausstellung der Bestätigung eine Nachprüfung durchzuführen. Die Frist für die Nachprüfung kann auf Antrag verlängert werden.",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Wo Fette oder Leichtflüssigkeiten mitabgeschwemmt werden können, ist ein Fett- bzw. Leichtflüssigkeitsabscheider vorgeschrieben; die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen; das Abscheidegut ist schadlos zu entsorgen (§ 16).",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten (z. B. Benzin, Öle oder Fette) mitabgeschwemmt werden können, ist das Abwasser über in die Grundstücksentwässerungsanlage eingebaute Leichtflüssigkeits- bzw. Fettabscheider abzuleiten. […] Die Stadt kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen. Das Abscheidegut ist schadlos zu entsorgen.",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Abwasser aus Gewerbebetrieben darf nicht wärmer als +35 °C sein und keine aufschwimmenden Öle und Fette enthalten (§ 15 Abs. 2 Nr. 11).",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als +35 °C ist, […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Im städtischen Gebiet gehören die Grundstücksanschlüsse nicht zur öffentlichen Entwässerungseinrichtung; der Eigentümer stellt sie her und unterhält sie (§ 1 Abs. 3, § 8 Abs. 1).",
+      "quote": "Zur Entwässerungseinrichtung gehören nicht die Grundstücksanschlüsse. […] Der Grundstücksanschluss wird vom Grundstückseigentümer hergestellt, verbessert, erneuert, geändert und unterhalten",
+      "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf",
+      "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Im Gebiet des KZV „Schwarzachgruppe“ gehört der Grundstücksanschluss im Straßengrund und bis höchstens 1 m hinter der Grundstücksgrenze zur öffentlichen Einrichtung; der Verband stellt ihn her und unterhält ihn (EWS KZV § 1 Abs. 3, § 8 Abs. 1).",
+      "quote": "Zur Entwässerungseinrichtung gehören zusätzlich zu den im öffentlichen Straßengrund liegenden Teilen der Grundstücksanschlüsse auch die im Grundstück des Grundstückseigentümers liegenden Teile der Grundstücksanschlüsse bis zu maximal 1 m Entfernung, gemessen ab der Grundstücksgrenze. […] Der Grundstücksanschluss wird vom Zweckverband hergestellt, verbessert, erneuert, geändert und unterhalten sowie stillgelegt und beseitigt.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV „Schwarzachgruppe“: Entwässerungssatzung vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Im KZV-Gebiet ist die Prüfbestätigung binnen vier Wochen nach Abschluss der Prüfung unaufgefordert dem Verband vorzulegen (EWS KZV § 12 Abs. 1).",
+      "quote": "Der Grundstückseigentümer hat dem Zweckverband die Bestätigung innerhalb von vier Wochen nach Abschluss der Prüfung unaufgefordert vorzulegen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV „Schwarzachgruppe“: Entwässerungssatzung vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Das Verbandsgebiet des KZV reicht von der Autobahnrastanlage Feucht bis Weinhof (Stadt Altdorf), umfasst rund 200 km Abwasserleitungen und ist mit wenigen Ausnahmen im Mischsystem gebaut.",
+      "quote": "erstreckt sich von der Autobahnrastanlage Feucht bis nach Weinhof (Stadt Altdorf). […] Die Länge der im Verbandsgebiet verlegten Abwasserleitungen beträgt ca. 200 km. […] Die Abwasseranlage des Kanalisations-Zweckverbandes ist mit wenigen Ausnahmen im Mischsystem",
+      "url": "https://www.kzv-schwarzachgruppe.de/wir-ueber-uns.html",
+      "source": "KZV „Schwarzachgruppe“: Wir über uns (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Beim KZV kann die Dichtheit bestehender Leitungen per Kamerabefahrung oder Wasser-/Luftprüfung nachgewiesen werden; neue Leitungen müssen mit Wasser oder Luft geprüft werden.",
+      "quote": "Der Nachweis für bestehende Abwasserleitungen kann entweder über eine optische Inspektion mittels Kanalbefahrung oder über eine Prüfung mit Wasser bzw. Luft erfolgen. Für neu hergestellte Abwasserleitungen muss die Prüfung mittels Wasser bzw. Luft erfolgen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/dichtheitspruefung.html",
+      "source": "KZV „Schwarzachgruppe“: Dichtheitsprüfung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Auch bei Gemeinschaftskanälen, etwa bei Reihenhäusern oder Garagenhöfen, müssen die Grundstückseigentümer die Prüfung veranlassen.",
+      "quote": "Auch bei Gemeinschaftskanälen (wie z.B. bei Reihenhäusern oder Garagenhöfen) sind die Überprüfungen durch die Grundstückseigentümer zu veranlassen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/dichtheitspruefung.html",
+      "source": "KZV „Schwarzachgruppe“: Dichtheitsprüfung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Die Kläranlage des KZV ist Montag bis Donnerstag von 7:00 bis 16:00 Uhr und freitags von 7:00 bis 11:30 Uhr besetzt.",
+      "quote": "Kläranlage Dienstzeit Montag -Donnerstag 7:00 - 16:00 Freitag 7:00 - 11:30",
+      "url": "https://www.kzv-schwarzachgruppe.de/dienstzeiten-telefon.html",
+      "source": "KZV „Schwarzachgruppe“: Dienstzeiten & Telefon (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Wer Regenwasser aus einer Zisterne für die Toilettenspülung nutzt, muss das vorher beim KZV anzeigen.",
+      "quote": "Die Verwendung von Regenwasser aus Zisternen für die Toilettenspülung oder Waschmaschine etc. als Brauchwasser, bzw. zur Gartenbewässerung ist vor Nutzung beim KZV anzuzeigen",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Wir%20ueber%20uns_final.pdf",
+      "source": "KZV „Schwarzachgruppe“: Infoblatt „Wir über uns“ (PDF, ohne Datum)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Die Stadt Altdorf kündigte für die zweite Jahreshälfte 2026 eine Kanalumverlegung in der Pulverturmgasse an.",
+      "quote": "Kanalumverlegung in der Pulverturmgasse (Ausführungszeit 2. Jahreshälfte 2026).",
+      "url": "https://www.altdorf.de/eigene_dateien/stadtblick/stadtblick_januar_26_epaper.pdf",
+      "source": "Stadt Altdorf: Stadtblick, Januar 2026",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "An der städtischen Kläranlage werden 2026 die Arbeiten an einem neuen Rechengebäude und Sandfang abgeschlossen.",
+      "quote": "Städtische Kläranlage: Wir können in diesem Jahr die Arbeiten am neuen Rechengebäude und Sandfang abschließen.",
+      "url": "https://www.altdorf.de/eigene_dateien/stadtblick/stadtblick_februar_26_epaper.pdf",
+      "source": "Stadt Altdorf: Stadtblick, Februar 2026 (Grußwort des Bürgermeisters)",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Die Stadtwerke Altdorf beobachten, dass auf längere Trockenperioden häufig Starkregenereignisse folgen (Juli 2026).",
+      "quote": "Auf längere Trockenperioden folgen häufig Starkregenereignisse, die kaum zur Grundwasserneubildung beitragen.",
+      "url": "https://www.altdorf.de/eigene_dateien/stadtblick/stadtblick_juli_26_epaper.pdf",
+      "source": "Stadt Altdorf: Stadtblick, Juli 2026 (Beitrag der Stadtwerke Altdorf)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Am 5. und 6. Juni 2021 wurden die Feuerwehren der Stadt 77 Mal alarmiert, vor allem wegen vollgelaufener Keller; Schwerpunkte waren Waldspitze und Weinhof.",
+      "quote": "Die Feuerwehren der Stadt wurden am Samstag (5. Juni 2021) und Sonntag (6. Juni 2021) insgesamt sage und schreibe 77 Mal alarmiert. […] hauptsächlich vollgelaufene Keller leer zu pumpen […] Laut dem Kommandanten der Feuerwehr bildeten die beiden Schwerpunkte die Altdorfer Ortsteile Waldspitze und Weinhof.",
+      "url": "https://www.infranken.de/lk/nuernberg/unwetter-in-altdorf-bei-nuernberg-feuerwehr-muss-77-mal-ausruecken-art-5219916",
+      "source": "inFranken.de: Unwetter in Altdorf bei Nürnberg: Feuerwehr muss 77 Mal ausrücken (08.06.2021)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Beim Unwettereinsatz im Juni 2021 in und um Altdorf berichtete das THW von einem Ablaufschacht, der durch Schlamm und Gestrüpp verstopft war.",
+      "quote": "Dieser Schacht war jedoch durch Schlamm und Gestrüpp verstopft",
+      "url": "https://www.infranken.de/lk/nuernberg/unwetter-in-altdorf-bei-nuernberg-feuerwehr-muss-77-mal-ausruecken-art-5219916",
+      "source": "inFranken.de: Unwetter in Altdorf bei Nürnberg: Feuerwehr muss 77 Mal ausrücken (08.06.2021)",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Die historische Altstadt von Altdorf ist als Bodendenkmal mit mittelalterlichen und frühneuzeitlichen Befunden eingetragen.",
+      "quote": "Mittelalterliche und frühneuzeitliche Befunde im Bereich der historischen Altstadt von Altdorf b.Nürnberg.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_574112.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Altdorf b. Nürnberg (Stand 03.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Erdarbeiten, wo Bodendenkmäler bekannt oder zu vermuten sind, brauchen eine Erlaubnis; erlaubnisfrei ist das Erneuern von Abwasserleitungen einschließlich Hausanschlüssen vollständig in bestehenden Leitungsgräben (Art. 7 Abs. 1 und 3 BayDSchG).",
+      "quote": "Wer auf einem Grundstück nach Bodendenkmälern graben oder zu einem anderen Zweck Erdarbeiten auf einem Grundstück vornehmen will, obwohl er weiß oder vermutet oder den Umständen nach annehmen muß, daß sich dort Bodendenkmäler befinden, bedarf der Erlaubnis. […] Medien-, Wasser-, Abwasser-, Strom-, Wasserstoff- und Gasversorgungsleitungen einschließlich Leerrohren und Hausanschlüssen vollständig in bestehenden Leitungsgräben",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG-7",
+      "source": "Bayerisches Denkmalschutzgesetz, Art. 7 (Fassung gültig ab 01.05.2026)",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Nach der Zerstörung 1552/53 wurde Altdorf auf den mittelalterlichen Baulinien wieder aufgebaut; die Nordseite des Unteren Marktes nach dem Stadtbrand von 1871 erneut.",
+      "quote": "nachdem Altdorf 1552/53 im 2. Markgrafenkrieg durch Albrecht Alcibiades eingeäschert worden war, durchwegs auf den Baulinien des mittelalterlichen Stadtgrundrisses […] der historisierende Wiederaufbau der Nordseite des Unteren Marktes, nach einem letzten großen Stadtbrand von 1871",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_574112.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Altdorf b. Nürnberg, Ensemble Altstadt (Stand 03.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Am Marktplatz stehen Gasthäuser in Gebäuden mit Kern von 1553 (Unterer Markt) und von 1646/47 (Oberer Markt), laut Denkmalliste dendrodatiert.",
+      "quote": "Oberer Markt 5. Gasthaus, dreigeschossiger traufständiger Satteldachbau mit Aufzugerker, Sandsteinquaderfassade, dendro.dat. 1646/47 […] Unterer Markt 16. Gasthaus, zweigeschossiger giebelständiger Steildachbau mit verputztem Fachwerkgiebel, im Kern von 1553 (dendro.dat.)",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_574112.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Altdorf b. Nürnberg (Stand 03.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Ludersheim und Teile von Röthenbach bekommen ihr Wasser vom Zweckverband Gruppe Winkelhaid, Adelheim, Eismannsberg, Hegnenberg, Oberrieden, Pühlheim, Raschbach und Unterrieden vom Wasserzweckverband Hammerbachtal (Stand September 2023).",
+      "quote": "Zweckverband Wasserversorgung Gruppe Winkelhaid (Ortsteile Ludersheim, teilw. Röthenbach) Wasserzweckverband Hammerbachtal (Ortsteile Adelheim, Eismannsberg, Hegnenberg, Oberrieden, Pühlheim, Raschbach, Unterrieden)",
+      "url": "https://www.altdorf.de/eigene_dateien/aktuell/2023/august/zahlenspiegel_2023.pdf",
+      "source": "Stadt Altdorf: Zahlenspiegel 2023 (Stand September 2023)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Die Stadt beschreibt ihr Gebiet als Mittelgebirgslandschaft auf 400 bis 700 m Höhe (Zahlenspiegel 2023).",
+      "quote": "Mittelgebirgslandschaft 400 – 700 m ü. M.",
+      "url": "https://www.altdorf.de/eigene_dateien/aktuell/2023/august/zahlenspiegel_2023.pdf",
+      "source": "Stadt Altdorf: Zahlenspiegel 2023 (Stand September 2023)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Bei Regen führt der KZV Niederschlagswasser über Regenbecken, Stauraumkanäle und Entlastungsbauwerke und kann bis zu 7000 m³ Abwasser zwischenspeichern.",
+      "quote": "Bei Regenwetter bzw. Starkniederschlägen wird das Niederschlagswasser über Regenbecken, Stauraumkanäle und Entlastungsbauwerke geführt. Bis zu 7000 m3 Abwasser können hier gespeichert und nach Abklingen des Regens dem Klärwerk zugeführt und gereinigt werden.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Wir%20ueber%20uns_final.pdf",
+      "source": "KZV „Schwarzachgruppe“: Infoblatt „Wir über uns“ (PDF, ohne Datum)",
+      "reused": false
+    },
+    {
+      "id": "d4",
+      "claim": "In der Amtszeit von Bürgermeister Jakob Uebler (1884–1887) wurde die Abwasserkanalisation der Stadt ausgeführt; 1880 hatte Altdorf 3.260 Einwohner.",
+      "quote": "1880 […] Die Einwohnerschaft Altdorfs beträgt 3.260 Personen. […] Bürgermeister Jakob Uebler, Tierarzt und Landtagsabgeordneter. Die Abwasserkanalisation der Stadt wird durchgeführt.",
+      "url": "http://altdorf.de/eigene_dateien/gemeindeinfo-tourismus/geschichte/relaunch_2012/06_neueregeschichte_1789-1.weltkrieg_relaunch_2012.pdf",
+      "source": "Stadtarchiv Altdorf: Stadtgeschichte 1789 bis Erster Weltkrieg (2012)",
+      "reused": true
+    },
+    {
+      "id": "d6",
+      "claim": "Die städtische Kläranlage steht im Ortsteil Rasch.",
+      "quote": "zum Wertstoffhof der Staatsstraße in Richtung Osten zur Kläranlage der Stadt Alt- dorf im Ortsteil Rasch",
+      "url": "https://www.nuernberger-land.de/fileadmin/user_upload/serviceleistungen/SG_21.2/Altdorf_Wertstoffhof/5165.006_EW_1_Erlaeuterung.pdf",
+      "source": "Landkreis Nürnberger Land: Erläuterungsbericht Wertstoffhof Altdorf",
+      "reused": true
+    },
+    {
+      "id": "d12",
+      "claim": "Das Altdorfer Trinkwasser hat 7,7 °dH (weich), Untersuchung vom 23.03.2026.",
+      "quote": "Die Wasserhärte entspricht dem Härtebereich\"weich\" 7,7°dH=1,37mmol/l",
+      "url": "https://www.stadtwerke-altdorf.de/fileadmin/user_upload/2026_Maerz_Trinkwasseranalyse.pdf",
+      "source": "Stadtwerke Altdorf: Trinkwasseranalyse März 2026",
+      "reused": true
+    },
+    {
+      "id": "d14",
+      "claim": "Zum Gebiet des Zweckverbands Schwarzachgruppe gehören die Altdorfer Ortsteile Grünsberg, Weinhof, Stürzelhof, Prackenfels, Lochmannshof und Prethalmühle.",
+      "quote": "die Ortsteile Grünsberg, Weinhof, Stürzelhof, Prackenfels, Lochmannshof und Prethalmühle der Stadt Altdorf",
+      "url": "https://www.kzv-schwarzachgruppe.de/faekalschlammentsorgung/faekal.html",
+      "source": "KZV Schwarzachgruppe: Satzung vom 28.06.2023",
+      "reused": true
+    },
+    {
+      "id": "d15",
+      "claim": "Notfall-Telefon der Kläranlage des Zweckverbands Schwarzachgruppe: 0170 7849301.",
+      "quote": "Notfall-Telefon: 0170 /7849301",
+      "url": "https://www.kzv-schwarzachgruppe.de/dienstzeiten-telefon.html",
+      "source": "KZV Schwarzachgruppe: Dienstzeiten & Telefon",
+      "reused": true
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Altdorf bei Nürnberg",
+      "seoTitle": "Abflussreinigung Altdorf bei Nürnberg – Küche & Bad",
+      "metaDescription": "Abflussreinigung in Altdorf bei Nürnberg: Spüle oder Dusche läuft schlecht ab? 24 h erreichbar. Was laut Stadtsatzung nicht in den Ausguss darf.",
+      "intro": [
+        "Bratfett, Kaffeesatz und Speisereste machen in Altdorf nicht nur dem Siphon zu schaffen: Die Entwässerungssatzung der Stadt von 2019 zählt Küchenabfälle und Stoffe, die im Rohr erhärten, ausdrücklich zu dem, was nicht in den Kanal gehört.",
+        "Steht die Spüle trotzdem, holen wir den Pfropfen mechanisch heraus, vom Siphon bis in die Anschlussleitung hinter der Fliesenwand. Was in Küche und Bad sonst noch tabu ist und welches Wasser in Ihrem Ortsteil aus dem Hahn kommt, lesen Sie weiter unten."
+      ],
+      "localServiceInfo": [
+        "In Altdorf reinigen wir verstopfte Abflüsse an Spüle, Waschbecken, Badewanne und Dusche, in der Kernstadt genauso wie in Rasch, Hagenhausen oder Unterrieden. Meist genügt die Spirale; sitzt die Ablagerung tiefer, spülen wir die Leitung mit Hochdruck nach.",
+        "Nennen Sie uns am Telefon Straße und Ortsteil, welcher Ablauf betroffen ist und ob ein zweiter mitgluckert. Sagen Sie auch, ob schon ein chemischer Reiniger im Becken steht, damit wir uns vor Spritzern schützen können."
+      ],
+      "sections": [
+        {
+          "heading": "Was die Altdorfer Entwässerungssatzung in Küchenausguss und Waschbecken verbietet",
+          "blocks": [
+            {
+              "p": "Paragraf 15 der Satzung zählt auf, was nicht in die städtische Kanalisation gelangen darf. Für Küche und Bad sind vor allem diese Punkte wichtig:"
+            },
+            {
+              "ul": [
+                "**Küchenabfälle** wie Speisereste und Kaffeesatz, auch wenn sie zerkleinert sind.",
+                "**Flüssige Stoffe, die erhärten:** Bratfett und Frittieröl werden im kühlen Rohr fest und halten alles fest, was danach kommt.",
+                "**Lösemittel und Farbstoffe,** die das Abwasser deutlich verfärben, zum Beispiel aus dem Pinselauswaschen.",
+                "**Benzin und Öl,** auch kleine Mengen aus Werkstatt oder Garage."
+              ]
+            },
+            {
+              "p": "Wer sich daran hält, schont den eigenen Abfluss gleich mit. Wischen Sie Pfannen mit Küchenpapier aus, bevor sie ins Spülbecken kommen, und legen Sie ein Haarsieb in Dusche und Waschbecken."
+            },
+            {
+              "p": "Ist der Ablauf schon zu, lösen wir den Pfropfen mit der Spirale und spülen nach, bis das Wasser wieder frei läuft. Danach zeigen Sie wir Ihnen, was im Rohr saß, damit Sie wissen, woher die Verstopfung kam."
+            }
+          ],
+          "factIds": ["f1", "f3"]
+        },
+        {
+          "heading": "Stadtwerke, Hammerbachtal oder Winkelhaid: Wie hart ist das Wasser, das in Ihren Altdorfer Abfluss fließt?",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke Altdorf haben ihr Wasser am 23. März 2026 untersuchen lassen: 7,7 °dH, Härtebereich „weich“. Wo dieses Wasser ankommt, setzt sich in Siphon und Duschrinne weniger Kalk ab als in Gegenden mit hartem Wasser."
+            },
+            {
+              "p": "Nicht jeder Ortsteil hängt aber an den Stadtwerken. Laut Zahlenspiegel 2023 der Stadt versorgt der Wasserzweckverband Hammerbachtal unter anderem Eismannsberg, Pühlheim und Unterrieden, die Gruppe Winkelhaid beliefert Ludersheim und Teile von Röthenbach. Die Härte dort nennt Ihnen der jeweilige Versorger."
+            },
+            {
+              "p": "Für die Reinigung macht das einen Unterschied. Bei weichem Wasser besteht ein Pfropfen meist aus Haaren, Seife und Fett, den die Spirale gut greift. Hartes Wasser hinterlässt dagegen Krusten, die wir mit der Fräse abtragen, bevor wir spülen."
+            },
+            {
+              "p": "Wenn Sie Ihren Versorger kennen, sagen Sie es uns beim Anruf. Dann haben wir das passende Werkzeug gleich dabei."
+            }
+          ],
+          "factIds": ["d12", "f35"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Altdorf heißes Bratfett mit viel Wasser in den Ausguss kippen?",
+          "a": "Nein. Die Entwässerungssatzung der Stadt verbietet flüssige Stoffe, die im Kanal erhärten, und Bratfett gehört dazu. Heißes Wasser schiebt das Fett nur ein Stück weiter, bis es im kalten Rohr fest wird. Lassen Sie es in der Pfanne abkühlen und wischen Sie es mit Küchenpapier aus.",
+          "factIds": ["f1"]
+        },
+        {
+          "q": "Ich wohne in Eismannsberg – gilt die Wasserhärte der Stadtwerke Altdorf auch für mich?",
+          "a": "Nein. Eismannsberg bekommt sein Wasser laut Zahlenspiegel der Stadt vom Wasserzweckverband Hammerbachtal, nicht von den Stadtwerken. Den Härtegrad erfahren Sie bei diesem Verband. Für Ihren Abfluss heißt das: Finden wir Kalkkrusten im Siphon oder in der Leitung, tragen wir sie mechanisch ab.",
+          "factIds": ["f35"]
+        },
+        {
+          "q": "Darf ich in Altdorf Pinsel mit Verdünnung im Waschbecken auswaschen?",
+          "a": "Nein. Lösemittel stehen in der städtischen Entwässerungssatzung auf der Liste der Stoffe, die nicht in den Kanal dürfen, ebenso Farbstoffe, die das Abwasser deutlich verfärben. Reste geben Sie bei einer Sammelstelle für Problemabfälle ab. Ist der Abfluss danach verklebt, reinigen wir ihn mechanisch.",
+          "factIds": ["f3"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Altdorf bei Nürnberg",
+      "seoTitle": "Kanalreinigung Altdorf bei Nürnberg – Grundleitung & Schacht",
+      "metaDescription": "Kanalreinigung in Altdorf bei Nürnberg: Kellerablauf staut zurück? 24 h erreichbar. Wo Ihre Leitung endet: Stadtkanal oder Netz des KZV.",
+      "intro": [
+        "Im Gebiet des Kanalisations-Zweckverbands „Schwarzachgruppe“ gehört der Hausanschluss bis einen Meter hinter der Grundstücksgrenze zum öffentlichen Netz. In der Altdorfer Kernstadt dagegen zählt die Satzung der Stadt den Grundstücksanschluss gar nicht zur öffentlichen Einrichtung.",
+        "Wer reinigt und wer zahlt, hängt also davon ab, wo Ihr Haus steht und an welcher Stelle das Hindernis sitzt. Wir reinigen Grundleitungen und Hausanschlüsse über Kontrollschacht oder Reinigungsöffnung und messen mit der Kamera nach, an welchem Meter es hing."
+      ],
+      "localServiceInfo": [
+        "Grundleitungen unter Keller und Hof reinigen wir in ganz Altdorf, ob in Grünsberg und Weinhof im Verbandsgebiet oder in Rasch, Ludersheim und der Kernstadt. Gespült wird mit Hochdruck vom Schacht aus; Wurzeln und harte Krusten tragen wir mit der Fräse ab.",
+        "Sagen Sie uns beim Anruf, wo der Kontrollschacht liegt, ob er frei zugänglich ist und welcher Ablauf im Haus zuerst übergelaufen ist. Ein Entwässerungsplan aus den Bauunterlagen hilft, ist aber keine Bedingung."
+      ],
+      "sections": [
+        {
+          "heading": "Ein Meter hinter der Grenze: Wo in Grünsberg, Weinhof und Prackenfels Ihre Leitung endet",
+          "blocks": [
+            {
+              "p": "Der KZV „Schwarzachgruppe“ entsorgt nach seiner Satzung von 2023 auch sechs Altdorfer Ortsteile, darunter Grünsberg, Weinhof und Prackenfels. Dort gilt die Entwässerungssatzung des Verbands von 2017."
+            },
+            {
+              "p": "Danach gehört der Grundstücksanschluss im Straßengrund und auf Ihrem Grundstück bis höchstens einen Meter hinter der Grenze zur öffentlichen Einrichtung. Diesen Abschnitt stellt der Verband her und unterhält ihn."
+            },
+            {
+              "p": "Im übrigen Altdorf ist es anders: Die Satzung der Stadt zählt die Grundstücksanschlüsse ausdrücklich nicht zur öffentlichen Entwässerungseinrichtung. Herstellen und unterhalten muss sie der Eigentümer."
+            },
+            {
+              "p": "Für die Reinigung heißt das: Wir zeigen Ihnen auf dem Kamerabild, wie viele Meter hinter dem Schacht das Hindernis saß. Liegt es im öffentlichen Abschnitt, melden Sie es dem Betreiber. Liegt es in Ihrem Teil, ist die Leitung nach unserer Spülung wieder frei."
+            }
+          ],
+          "factIds": ["d14", "f19", "f18"]
+        },
+        {
+          "heading": "Mischsystem im KZV-Netz: Wenn Dachwasser und Abwasser dieselbe Grundleitung nutzen",
+          "blocks": [
+            {
+              "p": "Das Netz des Zweckverbands reicht von der Autobahnrastanlage Feucht bis nach Weinhof und umfasst rund 200 Kilometer Abwasserleitungen. Bis auf wenige Ausnahmen ist es als Mischsystem gebaut, Schmutz- und Regenwasser fließen also gemeinsam ab."
+            },
+            {
+              "p": "Für Starkregen hält der Verband nach eigenen Angaben Regenbecken und Stauraumkanäle bereit, die bis zu 7000 Kubikmeter aufnehmen. Auf Ihrem Grundstück gibt es solche Puffer meist nicht: Wasser vom Hof, aus der Dachrinne und aus dem Bad kann sich dieselbe Grundleitung teilen."
+            },
+            {
+              "p": "Mit dem Regen gelangen Sand, Laub und Splitt vom Hof in die Leitung. Setzen sie sich an einem Bogen oder einer abgesackten Stelle ab, staut sich bald auch das Abwasser aus dem Haus."
+            },
+            {
+              "p": "Mit Hochdruck treiben wir das Material zum Schacht zurück und holen es dort heraus. Ob danach ein Schaden bleibt, zeigt die Kamera im selben Termin."
+            }
+          ],
+          "factIds": ["f21", "f37"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Der Kontrollschacht in Lochmannshof steht bis oben voll – wen rufe ich zuerst an?",
+          "a": "Steht der Schacht voll, sitzt das Hindernis hinter ihm, also Richtung Straße. Dieser Abschnitt gehört teils Ihnen und teils dem Zweckverband: Sein Teil beginnt einen Meter vor der Grundstücksgrenze. Rufen Sie uns an, wir spülen vom Schacht aus und zeigen Ihnen, auf welchem Abschnitt es hing.",
+          "factIds": ["f19"]
+        },
+        {
+          "q": "Die Kamera zeigt einen Riss im Hausanschluss in der Altdorfer Kernstadt – muss ich das melden?",
+          "a": "Ja. Nach der Entwässerungssatzung der Stadt müssen Eigentümer Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerungsanlage unverzüglich der Stadt anzeigen. Unsere Aufnahmen mit Meterangabe können Sie dafür verwenden. Danach besprechen wir, ob eine Reparatur genügt oder das Rohr ausgekleidet werden sollte.",
+          "factIds": ["f8"]
+        },
+        {
+          "q": "Altdorf liegt zwischen 400 und 700 Metern Höhe – warum steht trotzdem Wasser in meiner Grundleitung?",
+          "a": "Weil es auf das Gefälle der Leitung ankommt, nicht auf die Lage des Hauses. Die Stadt beschreibt ihr Gebiet als Mittelgebirgslandschaft zwischen 400 und 700 Metern. Ist ein Rohrstück abgesackt oder verschoben, bleibt dort Wasser stehen, und Sand setzt sich ab. Die Kamera zeigt solche Mulden.",
+          "factIds": ["f36"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Altdorf bei Nürnberg",
+      "seoTitle": "Hochdruckspülung Altdorf bei Nürnberg – Sand, Fett, Schlamm",
+      "metaDescription": "Hochdruckspülung in Altdorf bei Nürnberg: Schlamm oder Sand im Rohr? 24 h erreichbar. Was nach Umbau und Starkregen im Rohr liegt.",
+      "intro": [
+        "In der städtischen Kläranlage in Rasch wird 2026 ein neuer Sandfang fertig. Er hält Sand und Splitt zurück, die mit dem Abwasser aus Altdorf ankommen; ein Teil davon bleibt allerdings schon vorher in Hausleitungen und Schächten liegen.",
+        "Eine Hochdruckspülung löst solche Ablagerungen und treibt sie zum Schacht, wo wir sie herausholen. Diese Seite zeigt, wie Sand, Schlamm und Baustoffe in Altdorfer Leitungen gelangen und was die Satzung dazu sagt."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Leitungen in ganz Altdorf mit Hochdruck: Fallrohre im Mehrfamilienhaus in der Kernstadt, Grundleitungen in Hagenhausen oder Röthenbach und Hofabläufe in Ziegelhütte. Druck und Düse stellen wir auf Rohrmaterial und Zustand ein.",
+        "Sagen Sie uns am Telefon, ob kürzlich gebaut oder renoviert wurde und ob Wasser von außen eingedrungen ist. Wichtig ist auch, wo der nächste Schacht oder die Reinigungsöffnung liegt."
+      ],
+      "sections": [
+        {
+          "heading": "Fliesenkleber, Estrich, Zement: Was die Altdorfer Satzung bei Bauarbeiten aus dem Kanal fernhält",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Altdorf verbietet, feste Stoffe in den Kanal einzuleiten, auch wenn sie zerkleinert sind. Ausdrücklich genannt werden unter anderem Schutt, Asche, Sand, Kies, Faserstoffe und Zement."
+            },
+            {
+              "p": "Bei Umbauten passiert es trotzdem: Eimer mit Fliesenkleber werden im Waschbecken ausgespült, Estrichreste laufen über den Bodenablauf ab. Sand und Kies setzen sich im nächsten Bogen ab, Zement bindet im Rohr ab und wird hart."
+            },
+            {
+              "p": "Lose Ablagerungen holt die Hochdruckspülung heraus. Was bereits ausgehärtet ist, tragen wir zuerst mit der Fräse ab und spülen dann nach. Bei älteren Rohren sehen wir vorher mit der Kamera nach, ob sie die Spülung vertragen."
+            },
+            {
+              "p": "Damit es nicht so weit kommt, reinigen Sie Werkzeug und Eimer auf der Baustelle in einem Fass. Lassen Sie den Schlamm absetzen und geben Sie den Bodensatz nicht in den Abfluss."
+            }
+          ],
+          "factIds": ["f2"]
+        },
+        {
+          "heading": "Nach dem Unwetter im Juni 2021: Schlamm in Altdorfer Schächten und Grundleitungen",
+          "blocks": [
+            {
+              "p": "Bei den Unwettern im Juni 2021 berichtete das THW aus seinem Einsatz in und um Altdorf von einem Ablaufschacht, der durch Schlamm und Gestrüpp verstopft war. Das Wasser konnte dort nicht mehr abfließen, wo es normalerweise hinläuft."
+            },
+            {
+              "p": "Was dort im Großen passierte, geschieht auf vielen Grundstücken im Kleinen: Regen schwemmt Erde, Laub und Sand in Hofabläufe, Lichtschächte und die Grundleitung. Trocknet der Schlamm an, wird er zäh und verengt das Rohr Stück für Stück."
+            },
+            {
+              "p": "Nach einem Starkregen lohnt deshalb ein Blick in den Kontrollschacht. Steht dort Schlamm oder fließt das Wasser langsamer als sonst, spülen wir die Leitung frei, bevor sich die Ablagerung festsetzt."
+            },
+            {
+              "p": "Gleichzeitig sehen wir uns Hofablauf und Lichtschacht an, denn dort beginnt der Weg des Schlamms meistens."
+            }
+          ],
+          "factIds": ["f30"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben in Hagenhausen das Bad renoviert, seitdem läuft die Dusche träge – was ist da los?",
+          "a": "Oft gelangen beim Umbau Fliesenkleber, Fugenmörtel oder Zementschlamm in den Ablauf. Die Altdorfer Satzung verbietet solche Stoffe im Kanal, weil sie im Rohr hart werden. Wir prüfen mit der Kamera, wie fest der Belag sitzt, tragen ihn mit der Fräse ab und spülen die Leitung danach durch.",
+          "factIds": ["f2"]
+        },
+        {
+          "q": "Kann ich den Hofablauf in Ziegelhütte nach dem Gewitter selbst mit dem Gartenschlauch freispülen?",
+          "a": "Den Schlammeimer unter dem Gitter können Sie selbst herausnehmen und leeren, das hilft oft schon. Schieben Sie den Schlamm aber nicht mit dem Schlauch in die Leitung, dort setzt er sich im nächsten Bogen wieder ab. Läuft das Wasser danach weiter schlecht ab, spülen wir die Leitung vom Schacht aus."
+        },
+        {
+          "q": "Landet der Sand aus meiner Leitung später im neuen Sandfang der Kläranlage in Rasch?",
+          "a": "Nicht, wenn wir spülen. Die Düse treibt das gelöste Material zum Schacht zurück, und dort holen wir es heraus. So gelangt es weder in den Straßenkanal noch zur städtischen Kläranlage in Rasch, deren neues Rechengebäude mit Sandfang 2026 fertig wird.",
+          "factIds": ["f27", "d6"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Altdorf bei Nürnberg",
+      "seoTitle": "Kanalinspektion Altdorf bei Nürnberg – Kamera & Prüfpflicht",
+      "metaDescription": "Kanalinspektion in Altdorf bei Nürnberg: Prüfung fällig oder Hauskauf? 24 h erreichbar. Was Stadt und KZV beim Dichtheitsnachweis verlangen.",
+      "intro": [
+        "Im Netz des Zweckverbands „Schwarzachgruppe“, zu dem etwa Weinhof gehört, darf der Zustand bestehender Abwasserleitungen mit einer Kamerabefahrung nachgewiesen werden. Neu verlegte Leitungen müssen dort dagegen mit Wasser oder Luft geprüft werden.",
+        "Wir fahren Ihre Leitung mit der Kamera ab und halten jeden Befund mit Meterangabe fest. Was Stadt oder Verband danach von Ihnen erwarten und wann eine Prüfung ansteht, erklären wir auf dieser Seite."
+      ],
+      "localServiceInfo": [
+        "Kamerabefahrungen machen wir in ganz Altdorf, unter Altbauten in der Kernstadt ebenso wie in Stürzelhof, Adelheim oder Oberwellitzleithen. Vorher spülen wir die Leitung, damit die Kamera auch feine Risse zeigt.",
+        "Sagen Sie uns, wofür Sie den Befund brauchen: für die Prüfung nach Satzung, einen Hauskauf oder weil eine Leitung immer wieder verstopft. Wenn Sie einen Entwässerungsplan haben, legen Sie ihn für den Termin bereit."
+      ],
+      "sections": [
+        {
+          "heading": "Dichtheitsnachweis beim KZV „Schwarzachgruppe“: Kamerabild für alte Leitungen, Druckprobe für neue",
+          "blocks": [
+            {
+              "p": "Der Kanalisations-Zweckverband beschreibt auf seiner Website, wie Eigentümer die Dichtheit belegen. Für bestehende Leitungen genügt entweder eine optische Inspektion mit der Kamera oder eine Prüfung mit Wasser oder Luft. Neu hergestellte Leitungen müssen mit Wasser oder Luft geprüft werden."
+            },
+            {
+              "p": "Liegt das Ergebnis vor, ist die Bestätigung nach der Satzung des Verbands binnen vier Wochen unaufgefordert dort vorzulegen. Wer die Frist kennt, plant den Termin so, dass der Bericht rechtzeitig fertig ist."
+            },
+            {
+              "p": "Unser Teil ist die Kamerabefahrung mit Bericht: untersuchte Abschnitte, Rohrmaterial, Auffälligkeiten mit Position und auf Wunsch das Video. Die Satzung verlangt für die Bestätigung einen fachlich geeigneten Unternehmer. Ob unser Bericht dafür genügt, klären Sie vor dem Termin mit dem Verband."
+            },
+            {
+              "p": "Zeigt die Kamera Schäden, besprechen wir mit Ihnen, ob eine Reparatur, ein Inliner oder ein neues Rohr sinnvoll ist."
+            }
+          ],
+          "factIds": ["f22", "f20"]
+        },
+        {
+          "heading": "Kanalumverlegung in der Pulverturmgasse 2026: Ihr eigener Anschluss gleich mit im Blick",
+          "blocks": [
+            {
+              "p": "Für die zweite Jahreshälfte 2026 hat die Stadt Altdorf eine Kanalumverlegung in der Pulverturmgasse angekündigt; die Anwohner sollen rechtzeitig über den genauen Zeitraum informiert werden."
+            },
+            {
+              "p": "Für Eigentümer dort ist das ein guter Anlass, die eigene Leitung bis zum Kontrollschacht mit der Kamera ansehen zu lassen. Zeigt sie Risse oder Versätze, lässt sich eine Reparatur mit der Baustelle in der Straße abstimmen, statt später ein zweites Mal aufzugraben. Ist alles in Ordnung, haben Sie einen aktuellen Befund für Ihre Unterlagen."
+            },
+            {
+              "p": "Wird Ihre Grundstücksentwässerung dabei geändert, schreibt die Satzung der Stadt eine Prüfung vor, bevor die Leitungen zugeschüttet und in Betrieb genommen werden. Prüfen muss ein fachlich geeigneter Unternehmer, der nicht an der Bauausführung beteiligt war."
+            },
+            {
+              "p": "Dasselbe gilt in jeder Altdorfer Straße, in der die Stadt am Kanal baut."
+            }
+          ],
+          "factIds": ["f26", "f13"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Mein Grundstück in Altdorf liegt im Wasserschutzgebiet – wie oft muss die Leitung geprüft werden?",
+          "a": "Dann gelten kürzere Abstände als die üblichen 20 Jahre, und zwar nach der jeweiligen Schutzgebietsverordnung. Regelt diese nichts, verlangt die Satzung der Stadt alle fünf Jahre eine Sichtprüfung und alle zehn Jahre eine Druckprobe oder ein gleichwertiges Verfahren. Ob Ihr Grundstück betroffen ist, sagt Ihnen die Stadtverwaltung.",
+          "factIds": ["f14"]
+        },
+        {
+          "q": "In Lochmannshof teilen wir uns mit dem Nachbarn eine Abwasserleitung – wer muss die Prüfung beauftragen?",
+          "a": "Die Eigentümer selbst. Der Zweckverband „Schwarzachgruppe“ stellt klar, dass auch bei Gemeinschaftskanälen, etwa bei Reihenhäusern oder Garagenhöfen, die Grundstückseigentümer die Prüfung veranlassen. Vereinbaren Sie einen gemeinsamen Termin, dann fahren wir die ganze Leitung in einem Zug ab.",
+          "factIds": ["f23"]
+        },
+        {
+          "q": "Ich kaufe ein älteres Haus am Altdorfer Marktplatz – was sollte die Kamera vor dem Kauf zeigen?",
+          "a": "Vor allem Material und Zustand der Grundleitung, Risse, Versätze und Wurzeln und wohin die Leitung führt. Bitten Sie den Verkäufer, den Kontrollschacht zugänglich zu machen, und fragen Sie nach der letzten Prüfbestätigung. Unseren Bericht können Sie in die Verhandlung mitnehmen."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Altdorf bei Nürnberg",
+      "seoTitle": "Rohrsanierung Altdorf bei Nürnberg – Inliner & Neuverlegung",
+      "metaDescription": "Rohrsanierung in Altdorf bei Nürnberg: Rohr gerissen oder undicht? 24 h erreichbar. Mit Zustimmung der Stadt und Regeln für die Altstadt.",
+      "intro": [
+        "Bevor in Altdorf eine Grundleitung erneuert oder neu verlegt wird, will die Stadt Pläne sehen: Die Entwässerungssatzung verlangt sie in dreifacher Ausfertigung, bei einem beteiligten Abwasser-Zweckverband in vierfacher. Begonnen werden darf erst, wenn die Zustimmung vorliegt oder als erteilt gilt.",
+        "Wir reparieren einzelne Schadstellen, kleiden Leitungen mit dem Schlauchliner aus oder verlegen sie neu, je nach Kamerabefund. Hier lesen Sie, welche Schritte die Stadt vorgibt und was rund um den Marktplatz zusätzlich gilt."
+      ],
+      "localServiceInfo": [
+        "Rohrsanierungen übernehmen wir in ganz Altdorf, in der Altstadt rund um Oberen und Unteren Markt ebenso wie in Oberrieden, Unterrieden oder Wappeltshofen. Grundlage ist immer eine Kamerabefahrung, deren Bilder Sie bekommen.",
+        "Erzählen Sie uns, was die Kamera oder eine Prüfung schon gezeigt hat und ob ein Umbau ansteht. Haben Sie einen Entwässerungsplan oder einen Prüfbericht, schicken Sie ihn vorab, dann wird unser Angebot genauer."
+      ],
+      "sections": [
+        {
+          "heading": "Zustimmung, Anzeige, Prüfung: So läuft ein Leitungstausch mit der Stadt Altdorf",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Altdorf legt für Änderungen an der Grundstücksentwässerung eine feste Reihenfolge fest. Wir planen die Arbeiten so, dass jeder Schritt zur richtigen Zeit erledigt ist:"
+            },
+            {
+              "ul": [
+                "**Unterlagen einreichen:** unter anderem Lageplan im Maßstab 1:1.000 und Längsschnitte der Leitungen im Maßstab 1:100, dreifach oder bei beteiligtem Abwasser-Zweckverband vierfach.",
+                "**Zustimmung abwarten:** Verweigert die Stadt sie nicht binnen drei Monaten nach Eingang der vollständigen Pläne schriftlich, gilt sie als erteilt. Vorher wird nicht gebaut.",
+                "**Beginn anzeigen:** spätestens drei Tage vorher schriftlich, mit Namen der ausführenden Firma.",
+                "**Prüfen lassen:** Vor dem Zuschütten und vor der Inbetriebnahme prüft ein fachlich geeigneter Unternehmer, der nicht am Bau beteiligt war."
+              ]
+            },
+            {
+              "p": "Den letzten Punkt nehmen wir genau: Eine Leitung, die wir verlegt haben, nehmen wir nicht selbst ab. Wir lassen den Graben aber offen und die Leitung zugänglich, bis die Prüfung erledigt ist."
+            }
+          ],
+          "factIds": ["f9", "f10", "f11", "f13"]
+        },
+        {
+          "heading": "Bauen am Oberen und Unteren Markt: Bodendenkmal Altstadt und Sanierung ohne neuen Graben",
+          "blocks": [
+            {
+              "p": "Die Denkmalliste des Bayerischen Landesamts für Denkmalpflege führt die historische Altdorfer Altstadt als Bodendenkmal mit mittelalterlichen und frühneuzeitlichen Befunden. Nach der Zerstörung im 2. Markgrafenkrieg 1552/53 wurde die Stadt auf den alten Baulinien wieder aufgebaut, die Nordseite des Unteren Marktes noch einmal nach dem Stadtbrand von 1871."
+            },
+            {
+              "p": "Wer dort Erde bewegt, braucht nach Art. 7 des Bayerischen Denkmalschutzgesetzes eine Erlaubnis, wenn Bodendenkmäler bekannt oder zu vermuten sind. Erlaubnisfrei ist es dagegen, Abwasserleitungen und Hausanschlüsse vollständig in bestehenden Leitungsgräben zu erneuern."
+            },
+            {
+              "p": "Für Ihr Haus bedeutet das: Ein Schlauchliner kleidet die alte Leitung von innen aus und kommt in der Regel ohne neuen Graben aus. Muss die Leitung einen neuen Weg nehmen, sprechen Sie früh mit der Denkmalbehörde, bevor der Bagger kommt. Wir liefern Ihnen dafür die Kamerabilder und einen Plan des geplanten Verlaufs."
+            }
+          ],
+          "factIds": ["f31", "f33", "f32"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Der Prüfbericht für mein Haus in Altdorf nennt erhebliche Mängel – wie viel Zeit bleibt mir?",
+          "a": "Mängel sind nach der städtischen Satzung unverzüglich zu beseitigen. Bei erheblichen Mängeln ist binnen sechs Monaten nach Ausstellung der Bestätigung eine Nachprüfung fällig; die Frist lässt sich auf Antrag verlängern. Planen Sie die Sanierung deshalb gleich nach dem Befund, wir stimmen die Schritte mit Ihnen ab.",
+          "factIds": ["f15"]
+        },
+        {
+          "q": "Unser Haus am Unteren Markt wurde nach dem Stadtbrand von 1871 neu aufgebaut – woraus sind die Rohre?",
+          "a": "Das zeigt erst die Kamera. Die städtische Kanalisation entstand zwischen 1884 und 1887, Häuser aus der Zeit davor wurden also nachträglich angeschlossen. Welches Material dabei verlegt wurde und was spätere Umbauten ergänzt haben, sehen wir bei der Befahrung. Danach wissen Sie, welche Abschnitte erneuert werden sollten.",
+          "factIds": ["d4", "f33"]
+        },
+        {
+          "q": "Muss ich der Stadt Altdorf Bescheid geben, wenn nur ein kurzes Rohrstück getauscht wird?",
+          "a": "Die Satzung verlangt eine schriftliche Anzeige spätestens drei Tage vor Beginn, wenn die Anlage geändert wird oder größere Unterhaltungsarbeiten anstehen, zusammen mit dem Namen der Firma. Ob Ihr Fall dazugehört, klären Sie vorab kurz mit der Stadt. Wir sagen Ihnen vorher, welches Stück wir austauschen.",
+          "factIds": ["f11"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Altdorf bei Nürnberg",
+      "seoTitle": "WC-Verstopfung Altdorf bei Nürnberg – Toilette & Fallrohr",
+      "metaDescription": "WC-Verstopfung in Altdorf bei Nürnberg: Toilette läuft über? 24 h erreichbar. Was die Satzung zu Medikamenten und Hebeanlagen sagt.",
+      "intro": [
+        "Die Entwässerungssatzung der Stadt Altdorf erlaubt in der Toilette weniger, als viele denken: Medikamente und Faserstoffe stehen ausdrücklich auf der Liste der verbotenen Stoffe. Feuchttücher, Wattepads und Binden verhaken sich trotzdem täglich in WC-Anschlüssen und Fallrohren.",
+        "Wir machen die Toilette mit Werkzeug frei, das die Keramik schont, und reinigen bei Bedarf die Leitung dahinter. Was bei Toiletten im Keller anders ist und was die Stadt dort verlangen kann, steht weiter unten."
+      ],
+      "localServiceInfo": [
+        "Verstopfte Toiletten machen wir in ganz Altdorf frei, im Altstadthaus ebenso wie in Hegnenberg, Raschbach oder Adelheim. Sitzt das Hindernis hinter dem WC-Anschluss, arbeiten wir uns über die Revisionsöffnung mit der Spirale bis zur Fallleitung vor.",
+        "Sagen Sie uns am Telefon, ob nur ein WC betroffen ist oder auch Dusche und Waschbecken gluckern, ob die Toilette im Keller steht und ob dort eine Hebeanlage arbeitet. Bitte spülen Sie bis zu unserem Eintreffen nicht mehr."
+      ],
+      "sections": [
+        {
+          "heading": "Toilette im Keller: Hebeanlage nach Altdorfer Satzung und was Feuchttücher dort anrichten",
+          "blocks": [
+            {
+              "p": "Liegt ein WC tiefer als der Kanal oder fehlt das Gefälle, kann die Stadt Altdorf nach ihrer Entwässerungssatzung den Einbau und Betrieb einer Hebeanlage verlangen. Eine Pumpe hebt das Abwasser dann in die Leitung zur Straße."
+            },
+            {
+              "p": "Für Feuchttücher und Hygieneartikel ist das eine empfindliche Stelle im Haus. Sie lösen sich nicht auf, wickeln sich um das Laufrad der Pumpe und legen sie still. Dann staut sich das Abwasser im Sammelbehälter, und das Keller-WC läuft über."
+            },
+            {
+              "p": "Wir reinigen die Leitungen vor und hinter der Hebeanlage. Pumpe und Steuerung selbst gehören in die Hände des Herstellers oder Ihres Installateurs; sagen Sie uns deshalb beim Anruf, ob eine Hebeanlage im Spiel ist."
+            },
+            {
+              "p": "Ein Eimer mit Deckel neben dem WC nimmt Tücher und Binden auf und schont die Pumpe."
+            }
+          ],
+          "factIds": ["f5"]
+        },
+        {
+          "heading": "Medikamente, Fasern, Hygieneartikel: Was nach Altdorfer Satzung nicht durchs WC darf",
+          "blocks": [
+            {
+              "p": "Die Satzung der Stadt nennt Medikamente gleich neben infektiösen Stoffen unter dem, was nicht in den Kanal eingeleitet werden darf. Auch feste Stoffe wie Faserstoffe sind verboten, selbst wenn sie zerkleinert sind."
+            },
+            {
+              "ul": [
+                "**Feuchttücher und Kosmetiktücher** zerfallen nicht wie Toilettenpapier, sondern verdrehen sich im Rohr zu Zöpfen.",
+                "**Wattestäbchen und Wattepads** bleiben an Muffen und Kanten hängen und fangen weiteres Papier ab.",
+                "**Tabletten, Tropfen und Säfte** gehören nach der Satzung ebenfalls nicht in die Toilette.",
+                "**Katzenstreu** quillt im Wasser auf und setzt den WC-Anschluss zu."
+              ]
+            },
+            {
+              "p": "Was dennoch durchkommt, holt in der Kernstadt erst der Rechen der Kläranlage in Rasch heraus; für ihn wird 2026 ein neues Rechengebäude fertig. Bis dorthin kommen Tücher aber oft gar nicht."
+            },
+            {
+              "p": "Hängt ein Zopf im Bogen hinter dem WC, ziehen wir ihn mit der WC-Spirale heraus. Sitzt er tiefer, reinigen wir die Fallleitung über die Revisionsöffnung."
+            }
+          ],
+          "factIds": ["f4", "f2", "f27", "d6"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wer zahlt in Altdorf, wenn das Keller-WC nach einem Gewitter überläuft?",
+          "a": "Laut Entwässerungssatzung haftet die Stadt nicht für Rückstauschäden, die sich auch bei ordnungsgemäßem Bau und Betrieb des Kanals nicht vermeiden lassen. Ob Ihre Versicherung einspringt, regelt Ihr Vertrag. Fotografieren Sie den Schaden, bevor Sie aufräumen, und heben Sie unsere Rechnung mit den einzelnen Arbeiten auf.",
+          "factIds": ["f7"]
+        },
+        {
+          "q": "Darf ich in Weinhof die Toilette mit Regenwasser aus der Zisterne spülen?",
+          "a": "Das ist möglich, muss aber vorher dem Kanalisations-Zweckverband „Schwarzachgruppe“ angezeigt werden. Wer Zisternenwasser für die Toilettenspülung oder die Waschmaschine nutzt, beeinflusst die Berechnung von Schmutz- und Niederschlagswasser, deshalb will der Verband davon wissen.",
+          "factIds": ["f25"]
+        },
+        {
+          "q": "Gluckert in Hegnenberg die Dusche, sobald jemand das WC spült – was bedeutet das?",
+          "a": "Dann ist die gemeinsame Leitung hinter beiden Abläufen teilweise zu, und die Luft sucht sich ihren Weg über den Siphon der Dusche. Spülen Sie möglichst nicht mehr, bis die Leitung frei ist. Wir reinigen sie über die Revisionsöffnung und prüfen danach, ob alle Abläufe wieder ruhig laufen."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Altdorf bei Nürnberg",
+      "seoTitle": "Rohrwartung Altdorf bei Nürnberg – Gastronomie & Gewerbe",
+      "metaDescription": "Rohrwartung in Altdorf bei Nürnberg: Küchenleitung setzt sich zu? 24 h erreichbar. Mit Satzungsregeln zu Fettabscheider und 35-Grad-Grenze.",
+      "intro": [
+        "Am Altdorfer Marktplatz wird in Gasthäusern gekocht, deren Mauern aus dem 16. und 17. Jahrhundert stammen. Abwasserleitungen kamen dort erst viel später hinzu und müssen heute das Fett einer Profiküche aufnehmen.",
+        "Mit einer Rohrwartung reinigen wir Küchenstränge, Grundleitungen und Sanitärleitungen in Abständen, die wir mit Ihnen festlegen. Das passt für Gastronomie und Betriebe ebenso wie für Hausverwaltungen mit vielen Mietparteien."
+      ],
+      "localServiceInfo": [
+        "Regelmäßige Rohrreinigung bieten wir in ganz Altdorf an, für Gasthäuser rund um den Marktplatz, Betriebe in Ludersheim und Rasch und Wohnanlagen in der Kernstadt. Gereinigt wird meist mit Hochdruck, auf Wunsch mit Kamerakontrolle danach.",
+        "Nennen Sie uns die Art des Betriebs, welche Leitungen bisher Ärger gemacht haben und ob ein Fettabscheider eingebaut ist. Termine legen wir in ruhige Zeiten, etwa vor der Mittagsküche oder auf den Ruhetag."
+      ],
+      "sections": [
+        {
+          "heading": "§ 16 der Altdorfer Satzung: Fettabscheider-Pflicht und was wir an der Leitung übernehmen",
+          "blocks": [
+            {
+              "p": "Wo mit dem Abwasser Fette oder Öle abgeschwemmt werden können, muss es nach der Entwässerungssatzung der Stadt Altdorf über einen Fett- oder Leichtflüssigkeitsabscheider laufen. Die Stadt kann sich nachweisen lassen, dass Eigenkontrolle, Wartung, Entleerung und Generalinspektion ordnungsgemäß erfolgen."
+            },
+            {
+              "p": "Die Leerung des Abscheiders übernimmt ein Entsorgungsbetrieb, das gehört nicht zu unseren Leistungen. Wir kümmern uns um die Leitungen: von Spüle, Spülmaschine und Bodenablauf bis zum Abscheider und von dort weiter bis zum Kontrollschacht."
+            },
+            {
+              "p": "Gerade die Zulaufleitung setzt sich in Küchen schnell zu, weil heißes Spülwasser abkühlt und das Fett an der Rohrwand liegen bleibt. Auf unserer Rechnung steht, welche Leitung wir wann gereinigt haben. So ergänzt sie Ihre Unterlagen zum Abscheider."
+            }
+          ],
+          "factIds": ["f16"]
+        },
+        {
+          "heading": "35 Grad und aufschwimmendes Fett: Grenzen für Gewerbeabwasser in Altdorf",
+          "blocks": [
+            {
+              "p": "Abwasser aus Gewerbebetrieben darf nach § 15 der Altdorfer Satzung nicht wärmer als 35 Grad sein und keine aufschwimmenden Öle und Fette enthalten. Heißes Wasser aus der Spülstraße und Fett aus der Fritteuse sind deshalb ein Thema für jede Gastronomie."
+            },
+            {
+              "p": "In der Altstadt kommt das Alter der Häuser dazu. Zwei Gasthäuser am Marktplatz stehen laut Denkmalliste in Gebäuden, die dendrochronologisch auf 1553 und auf 1646/47 datiert sind. Wie die Leitungen in solchen Häusern verlaufen, zeigt oft erst die Kamera."
+            },
+            {
+              "p": "Bei der Wartung spülen wir die Küchenleitung mit Hochdruck, bevor sich das Fett zu einem festen Belag verdichtet. Beim ersten Termin sehen wir nach, wie viel sich angesammelt hat, und legen danach den Abstand fest."
+            }
+          ],
+          "factIds": ["f17", "f34"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir betreiben ein Lokal in der Altdorfer Altstadt – wie oft sollte die Küchenleitung gereinigt werden?",
+          "a": "Die Satzung der Stadt nennt dafür keinen Rhythmus. Es hängt von Speisekarte, Zahl der Essen, Spülmaschine und Abscheider ab. Beim ersten Termin spülen wir die Leitung gründlich, beim zweiten sehen wir, wie viel Fett sich gesammelt hat. Danach richtet sich der Abstand, den wir mit Ihnen vereinbaren."
+        },
+        {
+          "q": "Leeren Sie in Altdorf auch den Fettabscheider unseres Restaurants?",
+          "a": "Nein, die Leerung übernimmt ein Entsorgungsbetrieb, denn das Abscheidegut muss nach der Satzung schadlos entsorgt werden. Wir reinigen die Leitungen davor und dahinter. Legen Sie den Leerungstermin und unsere Reinigung zusammen, dann ist die ganze Strecke auf einmal sauber.",
+          "factIds": ["f16"]
+        },
+        {
+          "q": "Lohnt sich eine Rohrwartung für eine Wohnanlage mit vielen Parteien in Rasch?",
+          "a": "Wenn derselbe Strang immer wieder verstopft, ja. Wir reinigen ihn gründlich und sehen mit der Kamera nach, ob ein Schaden dahintersteckt. Danach plant die Hausverwaltung feste Termine, die sie den Mietern vorher ankündigen kann. Das ist ruhiger als ein Notruf am Wochenende."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Altdorf bei Nürnberg",
+      "seoTitle": "Rohrreinigung Notdienst Altdorf bei Nürnberg – Tag & Nacht",
+      "metaDescription": "Rohrreinigung Notdienst in Altdorf bei Nürnberg: Abwasser im Keller? 24 h erreichbar. Mit Notfallnummer des KZV für Weinhof und Grünsberg.",
+      "intro": [
+        "Am 5. und 6. Juni 2021 wurden die Altdorfer Feuerwehren 77 Mal alarmiert, meist wegen vollgelaufener Keller; die Schwerpunkte lagen in Waldspitze und Weinhof. Abwasser im Keller kann aber auch bei trockenem Wetter kommen, wenn die eigene Leitung verstopft ist.",
+        "Wir sind rund um die Uhr telefonisch erreichbar. Diese Seite hilft Ihnen zu entscheiden, ob Sie uns, die Stadt oder den Zweckverband anrufen, und was die Satzung im Ernstfall von Ihnen verlangt."
+      ],
+      "localServiceInfo": [
+        "Unser Notdienst nimmt Anrufe aus ganz Altdorf an, aus der Kernstadt ebenso wie aus Waldspitze, Ludersheim oder Stürzelhof. Steht Abwasser im Keller oder läuft das WC über, machen wir die Leitung mit Spirale oder Hochdruck wieder frei.",
+        "Nennen Sie am Telefon Straße und Ortsteil, wo das Wasser austritt und ob es gerade regnet. Sagen Sie auch, ob Strom in der Nähe ist und wer uns vor Ort die Tür öffnet."
+      ],
+      "sections": [
+        {
+          "heading": "Stadtkanal, KZV-Netz oder eigene Leitung: Wen Sie in Altdorf im Notfall anrufen",
+          "blocks": [
+            {
+              "p": "Regnet es nicht und ist nur Ihr Haus betroffen, sitzt das Hindernis meist in der eigenen Leitung. Dann sind wir die richtige Nummer, Tag und Nacht."
+            },
+            {
+              "p": "Drückt bei Starkregen Wasser aus dem Straßenkanal zurück, ist der Betreiber gefragt:"
+            },
+            {
+              "ul": [
+                "**Grünsberg, Weinhof, Stürzelhof, Prackenfels, Lochmannshof, Prethalmühle:** Kanalisations-Zweckverband „Schwarzachgruppe“, Notfall-Telefon 0170 7849301. Die Kläranlage des Verbands ist montags bis donnerstags von 7 bis 16 Uhr und freitags bis 11.30 Uhr besetzt.",
+                "**Kernstadt und übrige Ortsteile:** Stadt Altdorf. Melden Sie den Rückstau der Stadtverwaltung; besteht Gefahr für Menschen oder Gebäude, wählen Sie 112."
+              ]
+            },
+            {
+              "p": "Ist der Straßenkanal überlastet, warten wir mit der Reinigung, bis er wieder abfließt, denn vorher drückt das Wasser von draußen nach. Danach holen wir Schlamm und Sand aus Ihrer Grundleitung, damit der nächste Regen freie Bahn hat."
+            }
+          ],
+          "factIds": ["d14", "d15", "f24"]
+        },
+        {
+          "heading": "Rückstau nach Starkregen: Was die Altdorfer Satzung Hauseigentümern abverlangt",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke Altdorf beobachten, dass auf längere Trockenperioden häufig Starkregen folgt. Für Häuser mit Räumen unter Straßenniveau heißt das: Der Kanal kann sich in kurzer Zeit füllen und das Abwasser zurückdrücken."
+            },
+            {
+              "p": "Nach der Entwässerungssatzung der Stadt muss sich jeder Anschlussnehmer selbst gegen Rückstau schützen. Nach dem Einsatz gehen wir mit Ihnen durch, welche Bodenabläufe, Duschen und Toiletten bei Ihnen unter Straßenniveau liegen."
+            },
+            {
+              "p": "Solange das Wasser steht, gilt: nichts mehr spülen oder laufen lassen, den Strom im Keller abschalten, wenn Wasser an Steckdosen oder Geräte kommt, und Wertsachen nach oben bringen. Fotos vom Schaden helfen später bei der Versicherung."
+            },
+            {
+              "p": "Rufen Sie uns an, sobald das Wasser nicht mehr steigt. Dann klären wir am Telefon, ob es aus Ihrer Leitung oder aus dem Kanal kommt."
+            }
+          ],
+          "factIds": ["f28", "f6"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "In Waldspitze steht nach dem Gewitter Wasser im Keller – lohnt der Anruf, solange es noch regnet?",
+          "a": "Ja, rufen Sie an, wir klären am Telefon, woher das Wasser kommt. Drückt es aus dem Straßenkanal, bringt eine Reinigung erst etwas, wenn der Kanal wieder abfließt. Danach spülen wir Schlamm aus Ihrer Grundleitung. Steht Wasser an Stromleitungen oder an der Heizung, wählen Sie zuerst 112.",
+          "factIds": ["f29"]
+        },
+        {
+          "q": "Gilt das Notfall-Telefon des KZV auch für mein Haus in der Altdorfer Kernstadt?",
+          "a": "Nein. Die Nummer gehört zum Kanalisations-Zweckverband „Schwarzachgruppe“, der nur sechs Altdorfer Ortsteile entsorgt, darunter Grünsberg und Weinhof. In der Kernstadt betreibt die Stadt den Kanal. Ist dagegen nur Ihre eigene Leitung verstopft, erreichen Sie uns rund um die Uhr.",
+          "factIds": ["d14", "d15"]
+        },
+        {
+          "q": "Muss ich der Stadt Altdorf melden, dass nachts an meiner Leitung gearbeitet wurde?",
+          "a": "Eine reine Reinigung nennt die Satzung dabei nicht. Muss wegen Gefahr im Verzug sofort gebaut werden, etwa weil ein Rohr gebrochen ist, verlangt sie eine schriftliche Anzeige bei der Stadt binnen 24 Stunden nach Beginn. Unsere Rechnung mit den einzelnen Arbeiten hilft Ihnen dabei.",
+          "factIds": ["f12"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Kein 24-Stunden-Störungstelefon der Stadt Altdorf für den städtischen Kanal gefunden (die Störungsnummern der Stadtwerke gelten für Wasser und Strom). Der Notdienst-Text verweist deshalb auf die Stadtverwaltung und bei Gefahr auf 112 – bei der Stadt nachfragen, ob es eine Bereitschaftsnummer gibt.",
+    "Das „Notfall-Telefon“ des KZV steht auf dessen Website unter der Kläranlage. Ob es auch für Störungen im Kanalnetz gilt, beim KZV bestätigen lassen.",
+    "KZV-Gebiet: Satzung 2023 und Zahlenspiegel nennen sechs Altdorfer Ortsteile, das undatierte Infoblatt „Wir über uns“ nur fünf (ohne Stürzelhof). Verwendet wurde die Satzung.",
+    "Neueste Entwässerungssatzung des KZV auf dessen Website ist die vom 23.10.2017 – prüfen, ob es eine spätere Änderung gibt (§ 1 Abs. 3: 1-m-Regel; § 12: Vorlage binnen vier Wochen).",
+    "Wasserhärte der Zweckverbände Hammerbachtal und Winkelhaid nicht gefunden; die Seite verweist auf den jeweiligen Versorger.",
+    "Welche Altdorfer Grundstücke in Wasserschutzgebieten liegen, nicht gefunden; die Seite verweist auf die Stadtverwaltung.",
+    "Ob der Betrieb „fachlich geeigneter Unternehmer“ im Sinn von § 3 Nr. 13 EWS ist und Prüfbestätigungen ausstellen darf, ist offen. Die Seiten versprechen das nicht und raten, vorab bei Stadt oder KZV zu klären, ob der Kamerabericht genügt.",
+    "Pulverturmgasse: Ausführung war für die 2. Jahreshälfte 2026 angekündigt (Stadtblick Januar 2026) – vor Veröffentlichung prüfen, ob die Arbeiten laufen, verschoben oder abgeschlossen sind, und den Abschnitt ggf. anpassen.",
+    "Art. 7 Abs. 3 BayDSchG (Fassung ab 01.05.2026) erlaubt das Erneuern von Abwasserleitungen in bestehenden Leitungsgräben ohne Erlaubnis – die rechtliche Zusammenfassung im Rohrsanierungs-Text redaktionell gegenlesen lassen.",
+    "THW-Bericht Juni 2021 (Hochdruckspülung): Der verstopfte Ablaufschacht wird im Artikel keinem Ortsteil zugeordnet, nur dem Einsatz „in und um Altdorf“. Der Text nennt deshalb keinen Ort.",
+    "Rohrwartung: Die zwei Gasthäuser am Marktplatz werden nur über ihre Baudaten aus der Denkmalliste erwähnt, ohne Namen oder Hausnummer – so lassen, damit keine Kundenbeziehung angedeutet wird.",
+    "Denkmalliste (Stand 03.12.2026) wird laufend aktualisiert; die Zitate beim jährlichen Check erneut prüfen."
+  ]
+}

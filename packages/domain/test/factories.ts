@@ -1,4 +1,15 @@
-import type { BlogPost, City, CityLandingPage, HomePage, RichText, Service, SiteContent, SiteSettings, StaticPage } from '../src/model'
+import type {
+  BlogPost,
+  City,
+  CityLandingPage,
+  CityServicePage,
+  HomePage,
+  RichText,
+  Service,
+  SiteContent,
+  SiteSettings,
+  StaticPage,
+} from '../src/model'
 
 /** Deterministic factories for domain tests. */
 
@@ -141,6 +152,36 @@ export function landingPage(
   }
 }
 
+/** A service page of a town that passes every quality rule, with text unique to the seed. */
+export function cityServicePage(
+  id: string,
+  serviceId: string,
+  cityId: string,
+  h1: string,
+  seed: string,
+  overrides: Partial<CityServicePage> = {},
+): CityServicePage {
+  return {
+    id,
+    cityId,
+    serviceId,
+    seoTitle: `${h1} – Grundleitung und Hausanschluss`,
+    metaDescription: `${h1}: was vor Ort gilt, wer für den Kanal zuständig ist und wie eine Anfrage abläuft – sachlich erklärt.`,
+    h1,
+    intro: paragraph(lorem(`${seed}intro`, 60)),
+    localServiceInfo: paragraph(lorem(`${seed}info`, 40)),
+    sections: [{ key: 'a', heading: `Vor Ort: ${h1}`, body: paragraph(lorem(`${seed}local`, 90)) }],
+    faqs: [
+      { question: `Was gilt für ${h1}?`, answer: lorem(`${seed}faqa`, 20) },
+      { question: `Wer ist zuständig (${h1})?`, answer: lorem(`${seed}faqb`, 20) },
+    ],
+    status: 'approved',
+    indexingAllowed: true,
+    updatedAt: '2026-12-07T10:00:00Z',
+    ...overrides,
+  }
+}
+
 export function post(id: string, slug: string, overrides: Partial<BlogPost> = {}): BlogPost {
   return {
     id,
@@ -200,6 +241,7 @@ export function content(overrides: Partial<SiteContent> = {}): SiteContent {
       landingPage('lp-zirndorf', 'zirndorf', 'Zirndorf', 'beta'),
       landingPage('lp-erlangen', 'erlangen', 'Erlangen', 'gamma'),
     ],
+    cityServicePages: [],
     categories: [{ id: 'cat', title: 'Rohrreinigung', slug: 'rohrreinigung', order: 10 }],
     authors: [{ id: 'author', name: 'Redaktion', isOrganization: true }],
     posts: [

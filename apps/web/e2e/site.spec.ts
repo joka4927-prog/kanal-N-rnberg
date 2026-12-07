@@ -56,6 +56,42 @@ test.describe('city landing pages', () => {
     })
   }
 
+  test(
+    '3c · service page of a town: reached from the town page, own H1, breadcrumb and sitemap entry',
+    { tag: '@smoke' },
+    async ({ page, request }) => {
+      await page.goto('/rohrreinigung-fuerth/')
+      await page.locator('#leistungen').getByRole('link', { name: 'Kanalreinigung Fürth', exact: true }).click()
+      await expect(page).toHaveURL('/kanalreinigung-fuerth/')
+      await expect(page.locator('h1')).toHaveText('Kanalreinigung Fürth')
+      await expect(page).toHaveTitle(/^Kanalreinigung Fürth – /)
+      await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /^index, follow/)
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'http://127.0.0.1:8790/kanalreinigung-fuerth/')
+      await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /^Kanalreinigung in Fürth/)
+      const crumbs = page.getByRole('navigation', { name: 'Brotkrümelnavigation' })
+      await expect(crumbs.getByRole('link')).toHaveText(['Startseite', 'Einsatzgebiete', 'Fürth'])
+      const jsonLd = (await page.locator('script[type="application/ld+json"]').allTextContents()).map((j) => JSON.parse(j))
+      const trail = jsonLd.find((j) => j['@type'] === 'BreadcrumbList')
+      expect(trail.itemListElement.map((i: { name: string }) => i.name)).toEqual([
+        'Startseite',
+        'Einsatzgebiete',
+        'Fürth',
+        'Kanalreinigung',
+      ])
+      expect(jsonLd.find((j) => j['@type'] === 'Service')).toMatchObject({ name: 'Kanalreinigung Fürth', areaServed: { name: 'Fürth' } })
+      await expect(page.locator('#rueckruf input[name="location"]')).toHaveValue('Fürth')
+      await expect(page.getByRole('link', { name: 'Rohrreinigung Fürth', exact: true }).first()).toHaveAttribute(
+        'href',
+        '/rohrreinigung-fuerth/',
+      )
+
+      const sitemap = await (await request.get('/sitemap.xml')).text()
+      expect(sitemap).toContain('/kanalreinigung-fuerth/')
+      expect(sitemap).not.toContain('/kanalreinigung-schwabach/')
+      expect((await page.goto('/kanalreinigung-schwabach/'))?.status()).toBe(404)
+    },
+  )
+
   test('5 · nearby-city links are generated and work', async ({ page }) => {
     await page.goto('/rohrreinigung-fuerth/')
     const links = page.locator('[data-nearby-cities] a')

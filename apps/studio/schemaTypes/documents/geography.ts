@@ -368,3 +368,127 @@ export const cityLandingPage = defineType({
     }),
   },
 })
+
+interface ServiceLookup {
+  shortTitle?: string
+  slug?: string
+}
+
+/** One service in one town, e.g. „Kanalreinigung Fürth“ at /kanalreinigung-fuerth/ (owner, 2026-12-07). */
+export const cityServicePage = defineType({
+  name: 'cityServicePage',
+  title: 'Leistung im Ort',
+  type: 'document',
+  icon: DocumentTextIcon,
+  groups: [
+    { name: 'content', title: 'Inhalt', default: true },
+    { name: 'seo', title: 'SEO' },
+    { name: 'workflow', title: 'Freigabe' },
+  ],
+  fields: [
+    defineField({
+      name: 'city',
+      title: 'Ort',
+      type: 'reference',
+      to: [{ type: 'city' }],
+      group: 'content',
+      description: 'Nicht Nürnberg: dessen Leistungen stehen auf den Leistungsseiten.',
+      options: { filter: 'isPrimary != true' },
+      validation: (rule) => rule.required(),
+    }),
+    defineField({
+      name: 'service',
+      title: 'Leistung',
+      type: 'reference',
+      to: [{ type: 'service' }],
+      group: 'content',
+      description:
+        'Die URL entsteht aus Leistung und Ort: /kanalreinigung-fuerth/. Nicht „Rohrreinigung“ – das ist die Ortsseite. Pro Leistung und Ort nur eine Seite.',
+      validation: (rule) =>
+        rule.required().custom(async (value, context) => {
+          const ref = (value as { _ref?: string } | undefined)?._ref
+          const cityRef = (context.document?.city as { _ref?: string } | undefined)?._ref
+          if (!ref || !cityRef) return true
+          const client = context.getClient({ apiVersion: API_VERSION })
+          const id = context.document?._id.replace(/^drafts\./, '') ?? ''
+          const duplicates = await client.fetch<number>(
+            'count(*[_type == "cityServicePage" && service._ref == $ref && city._ref == $cityRef && !(_id in [$id, $draftId])])',
+            { ref, cityRef, id, draftId: `drafts.${id}` },
+          )
+          if (duplicates > 0) return 'Für diese Leistung in diesem Ort existiert bereits eine Seite.'
+          const service = await client.fetch<ServiceLookup | null>('*[_id == $ref][0]{shortTitle, "slug": slug.current}', { ref })
+          if (service?.slug === 'rohrreinigung') return '„Rohrreinigung {Ort}“ ist die Ortsseite – keine eigene Seite anlegen.'
+          return true
+        }),
+    }),
+    defineField({
+      name: 'h1',
+      title: 'Hauptüberschrift (H1)',
+      type: 'string',
+      group: 'content',
+      description: 'Suchbegriff und Ort, z. B. „Kanalreinigung Fürth“. Links auf diese Seite verwenden genau diesen Text.',
+      validation: (rule) =>
+        rule.required().custom(async (value, context) => {
+          const ref = (context.document?.city as { _ref?: string } | undefined)?._ref
+          if (!value || !ref) return true
+          const city = await context.getClient({ apiVersion: API_VERSION }).fetch<CityLookup | null>('*[_id == $ref][0]{name}', { ref })
+          if (city?.name && !String(value).toLowerCase().includes(city.name.toLowerCase()))
+            return `Die H1 sollte den Ort „${city.name}“ nennen.`
+          return true
+        }),
+    }),
+    defineField({
+      name: 'intro',
+      title: 'Einleitung',
+      type: 'richText',
+      group: 'content',
+      description: 'Eigener Text für diese Leistung in diesem Ort – nie aus einer anderen Seite kopieren oder nur den Ort tauschen.',
+      validation: (rule) => rule.required(),
+    }),
+    defineField({
+      name: 'localServiceInfo',
+      title: 'Leistung vor Ort',
+      type: 'richText',
+      group: 'content',
+      description: 'Was wir für diese Leistung im Ort tun und was Anrufer uns sagen sollten. Keine Preise, keine Anfahrtszeiten.',
+      validation: (rule) => rule.required(),
+    }),
+    defineField({
+      name: 'sections',
+      title: 'Örtliche Abschnitte',
+      type: 'array',
+      group: 'content',
+      description: 'Belegte örtliche Angaben, die zu dieser Leistung passen (Quellen unter dem Abschnitt).',
+      of: [{ type: 'contentSection' }],
+      validation: (rule) => rule.min(1).error('Mindestens ein örtlicher Abschnitt ist erforderlich.'),
+    }),
+    faqsField('content', 'Mindestens zwei Fragen zu dieser Leistung in diesem Ort.'),
+    seoTitleField(),
+    metaDescriptionField(),
+    statusField('workflow'),
+    defineField({
+      name: 'indexingAllowed',
+      title: 'Indexierung erlaubt',
+      type: 'boolean',
+      group: 'workflow',
+      description: 'Der Build prüft zusätzlich Einsatzgebiet und Qualitätsregeln; Seiten, die sie nicht bestehen, bleiben „noindex“.',
+      initialValue: false,
+    }),
+    defineField({ name: 'publishedAt', title: 'Veröffentlicht am', type: 'datetime', group: 'workflow' }),
+    defineField({
+      name: 'reviewNotes',
+      title: 'Prüfhinweise (intern)',
+      type: 'text',
+      rows: 4,
+      group: 'workflow',
+      description: 'Quellen und offene Punkte. Erscheint nie auf der Website.',
+    }),
+  ],
+  preview: {
+    select: { title: 'h1', status: 'status', indexing: 'indexingAllowed' },
+    prepare: ({ title, status, indexing }) => ({
+      title: title ?? 'Leistung im Ort',
+      subtitle: `${{ draft: 'Entwurf', in_review: 'In Prüfung', approved: 'Freigegeben', archived: 'Archiviert' }[status as string] ?? status}${indexing ? ' · indexierbar' : ''}`,
+    }),
+  },
+})

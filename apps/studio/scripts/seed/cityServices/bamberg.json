@@ -1,0 +1,982 @@
+{
+  "citySlug": "bamberg",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Wasserhärte: Gaustadt 17,9 °dH, Inselgebiet 18,0 °dH, Berggebiet 18,2 °dH (hart), Bamberg-Ost 13,1 °dH (mittel); Prüfberichte April 2026.",
+      "quote": "Gaustadt 17,9° dH Härtebereich 3 = HART […] Inselgebiet 18,0° dH Härtebereich 3 = HART […] Berggebiet 18,2° dH Härtebereich 3 = HART […] Bamberg-Ost 13,1° dH Härtebereich 2 = MITTEL",
+      "url": "https://www.stadtwerke-bamberg.de/wasser/haertegrade",
+      "source": "Stadtwerke Bamberg: Wasserhärtegrade und Trinkwasseranalysen",
+      "reused": true
+    },
+    {
+      "id": "f2",
+      "claim": "Telefon der Abteilung Entwässerung: 0951 87-7200.",
+      "quote": "Abteilung Entwässerung Margaretendamm 40 96052 Bamberg Telefon: 0951 87-7200",
+      "url": "https://www.stadt.bamberg.de/B%C3%BCrgerservice/%C3%84mter/Bamberg-Service-/Entw%C3%A4sserung/Kanalneubau/",
+      "source": "Stadt Bamberg, Bamberg Service: Abteilung Entwässerung",
+      "reused": true
+    },
+    {
+      "id": "f3",
+      "claim": "Der Grundstücksanschluss gehört in Bamberg nicht zur öffentlichen Einrichtung; gegen Rückstau schützt sich jeder Eigentümer selbst.",
+      "quote": "Zur Entwässerungseinrichtung gehören nicht die Grundstücksanschlüsse. […] Gegen den Rückstau des Abwassers aus der Entwässerungsanlage hat sich jeder Grundstückseigentümer selbst zu schützen.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Entwässerungssatzung der Stadt Bamberg",
+      "reused": true
+    },
+    {
+      "id": "f4",
+      "claim": "Bamberg-Ost und die Gartenstadt erhalten Fernwasser aus dem Donau-Lech-Gebiet, das Inselgebiet Grundwasser aus dem Stadtwald und den Hirschaider Büschen, Gaustadt Grundwasser aus Brunnen in Gaustadt (Stand 12/2026).",
+      "quote": "Bamberg Ost und Gartenstadt […] Fernwasser aus dem Donau-Lech-Gebiet […] Inselgebiet […] Grundwasser aus dem Stadtwald und Hirschaider Büschen […] Grundwasser aus den Brunnen in Gaustadt",
+      "url": "https://www.stadtwerke-bamberg.de/wasser/haertegrade",
+      "source": "Stadtwerke Bamberg: Wasserhärtegrade und Trinkwasseranalysen",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Die Stadtwerke raten, Waschmittel nach Härtebereich und Herstellerangabe zu dosieren; mehr Waschmittel verbessert das Ergebnis in der Regel nicht.",
+      "quote": "Richten Sie sich nach dem Härtebereich Ihrer Versorgungszone und der Dosierempfehlung des Waschmittelherstellers. Eine höhere Dosierung als empfohlen verbessert das Waschergebnis in der Regel nicht.",
+      "url": "https://www.stadtwerke-bamberg.de/wasser/haertegrade",
+      "source": "Stadtwerke Bamberg: Wasserhärtegrade und Trinkwasseranalysen",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Die Bamberger Satzung verbietet feste Stoffe auch in zerkleinerter Form im Kanal und nennt ausdrücklich Küchenabfälle und flüssige Stoffe, die erhärten.",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Müll […] Küchenabfälle […] flüssige Stoffe, die erhärten",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 17 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Unter den verbotenen festen Stoffen nennt die Satzung Lumpen und Faserstoffe.",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Müll, Lumpen […] Faserstoffe",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 17 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Unter den verbotenen festen Stoffen nennt die Satzung Schutt, Asche, Sand, Kies und Zement.",
+      "quote": "Schutt, Asche, Sand, Kies, Faserstoffe, Zement",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 17 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Treber und Hefe zählen nach der Satzung zu den festen Stoffen, die nicht in den Kanal dürfen.",
+      "quote": "Abfälle aus Obst und Gemüse verarbeitenden Betrieben, Treber, Hefe",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 17 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Abwasser aus Industrie- und Gewerbebetrieben darf nicht wärmer als 35 °C sein und keine aufschwimmenden Öle und Fette enthalten.",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als +35 °C ist, […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 17 Abs. 2 Nr. 11",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Abscheider sind regelmäßig zu warten; die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "quote": "Die Abscheider sind nach dem Stand der Technik zu errichten, zu betreiben und regelmäßig zu warten. Die Stadt kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 18",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Gaststätten, Imbisse, Metzgereien und Einrichtungen mit warmer Essensausgabe müssen einen Fettabscheider einbauen; der Einbau ist genehmigungspflichtig.",
+      "quote": "Folgende Betriebe sind zum Einbau einer Fettabscheideranlage verpflichtet: […] Gaststätten / Imbisseinrichtungen […] Einrichtungen, in denen warmes Essen ausgegeben wird […] Der Einbau eines Fettabscheiders ist genehmigungspflichtig.",
+      "url": "https://www.stadt.bamberg.de/media/custom/1829_302_1.PDF?1456213830",
+      "source": "Stadt Bamberg: Hinweise für den Einbau einer Fettabscheideranlage (PDF vom 14.12.2017)",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Für Betrieb und regelmäßige Entleerung des Fettabscheiders ist der Betreiber verantwortlich, z. B. der Gaststättenpächter.",
+      "quote": "Für den Betrieb und die regelmäßige Entleerung der Fettabscheideranlagen ist der Betreiber der Einrichtung verantwortlich, in der öl- oder fetthaltiges Abwasser anfällt (z.B. der Gaststättenpächter).",
+      "url": "https://www.stadt.bamberg.de/media/custom/1829_302_1.PDF?1456213830",
+      "source": "Stadt Bamberg: Hinweise für den Einbau einer Fettabscheideranlage (PDF vom 14.12.2017)",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Abwasser von Gläserspüleinrichtungen darf nicht über den Fettabscheider geleitet werden.",
+      "quote": "Die Abwässer von Gläserspüleinrichtungen dürfen nicht über eine Fettabscheideranlage geleitet werden.",
+      "url": "https://www.stadt.bamberg.de/media/custom/1829_302_1.PDF?1456213830",
+      "source": "Stadt Bamberg: Hinweise für den Einbau einer Fettabscheideranlage (PDF vom 14.12.2017)",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Öle und Fette dürfen nicht in die Kanalisation, weil Fettablagerungen den Abfluss behindern und starke Gerüche verursachen können.",
+      "quote": "Organische Öle und Fette dürfen nicht in die öffentliche Kanalisation eingeleitet werden. Es besteht sonst die Gefahr von Fettablagerungen, die den Abwasserabfluss behindern und zu erheblichen Geruchsbelästigungen führen können.",
+      "url": "https://www.stadt.bamberg.de/media/custom/1829_302_1.PDF?1456213830",
+      "source": "Stadt Bamberg: Hinweise für den Einbau einer Fettabscheideranlage (PDF vom 14.12.2017)",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Für den Grundstücksanschluss verlangt Bamberg Service mindestens 20 ‰ Gefälle bzw. 0,7 m/s Fließgeschwindigkeit.",
+      "quote": "zum Grundstücksanschluss […] Gefälle […] (mindestens 20 ‰ bzw. 0,7 m/s)",
+      "url": "https://www.stadt.bamberg.de/media/custom/2730_1048_1.PDF?1783426225",
+      "source": "Bamberg Service: Antrag auf Entwässerungsgenehmigung (Formular, Stand 07.07.2026)",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Stand 2006: Der städtische Betrieb reinigte die Kanäle in bedarfsgerechten Intervallen nach Gefälle und Verschmutzungsgrad, mit fünf kombinierten Spül- und drei Saugfahrzeugen.",
+      "quote": "Für die Aufgaben stehen fünf kombinierte Spülfahrzeuge und drei Saugfahrzeuge zur Verfügung. In Abhängigkeit vom Gefälle der Kanäle und vom Verschmutzungsgrad erfolgt die Reinigung in bedarfsgerechten Intervallen.",
+      "url": "https://kanalbau.com/files/kanalbau/upload/pdf/presseinfo/0610.pdf",
+      "source": "Güteschutz Kanalbau, Presseinformation Oktober 2006",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Stand 2006: Zum Bamberger Netz gehören zahlreiche Sonderbauwerke wie Pumpwerke, Regenbecken, Stauraumkanäle und Düker mit hohem Unterhaltungsaufwand.",
+      "quote": "Hinzu kommen zahlreiche Sonderbauwerke wie Pumpwerke, Regenbecken, Stauraumkanäle oder Düker, die einen hohen Unterhaltungsaufwand erfordern.",
+      "url": "https://kanalbau.com/files/kanalbau/upload/pdf/presseinfo/0610.pdf",
+      "source": "Güteschutz Kanalbau, Presseinformation Oktober 2006",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Stand 2011: Abwasser von ca. 18.000 Privatgrundstücken fließt über das 340 km lange öffentliche Mischwasser-Kanalnetz mit ca. 60 Sonderbauwerken zur Kläranlage.",
+      "quote": "Auf den ca. 18.000 Privatgrundstücken im Stadtgebiet wird das anfallende Abwasser gesammelt. […] über das 340 km lange öffentliche Mischwasser-Kanalnetz mit ca. 60 Sonderbauwerken zur Kläranlage transportiert werden.",
+      "url": "https://kanalbau.com/files/kanalbau/upload/pdf/presseinfo/1103.pdf",
+      "source": "Güteschutz Kanalbau, Presseinformation März 2011",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Fehlt der Kontrollschacht, endet der Grundstücksanschluss an der Grenze des öffentlichen Straßengrundes.",
+      "quote": "Ist entgegen § 10 Abs. 3 S. 1 EWS kein Kontrollschacht vorhanden, endet der Grundstücksanschluss an der Grenze des öffentlichen Straßengrundes zu privaten Grundstücken.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 3 Nr. 9",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Ohne schriftliche Genehmigung der Stadt dürfen Schachtabdeckungen und Einlaufroste der öffentlichen Entwässerungseinrichtung nicht geöffnet werden.",
+      "quote": "Ohne besondere schriftliche Genehmigung der Stadt ist es nicht gestattet, Arbeiten an der Entwässerungseinrichtung vorzunehmen, insbesondere Schachtabdeckungen und Einlaufroste zu öffnen",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 24",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Im Trennsystem verlangt Bamberg Service je einen Kontrollschacht für Schmutz- und Regenwasser.",
+      "quote": "(im Trennsystem getrennt für Schmutz- und Regenwasseranschluss jeweils einen Schacht)",
+      "url": "https://www.stadt.bamberg.de/media/custom/2730_1048_1.PDF?1783426225",
+      "source": "Bamberg Service: Antrag auf Entwässerungsgenehmigung (Formular, Stand 07.07.2026)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "In undichte Leitungen können Wurzeln einwachsen; das kann die Leitung verstopfen und zu Rückstau ins Gebäude führen.",
+      "quote": "In undichte Leitungen können z.B. Wurzeln einwachsen oder Boden eindringen. Beides kann die Abwasserleitung verstopfen […] würde zu einem Rückstau ins Gebäude führen.",
+      "url": "https://www.stadt.bamberg.de/media/custom/1829_10259_1.PDF?1456213842",
+      "source": "Stadt Bamberg: Merkblatt zur Prüfungs- und Nachweispflicht (aufgestellt 18.08.2014)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Wird Boden in undichte Leitungen eingespült, können Hohlräume, Geländeeinbrüche oder Gebäudesetzungen entstehen.",
+      "quote": "Wird Boden in die Entwässerungsanlage eingespült kann es zu Hohlraumbildungen kommen, im schlimmsten Fall zu Geländeeinbrüchen oder Gebäudesetzungen.",
+      "url": "https://www.stadt.bamberg.de/media/custom/1829_10259_1.PDF?1456213842",
+      "source": "Stadt Bamberg: Merkblatt zur Prüfungs- und Nachweispflicht (aufgestellt 18.08.2014)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Grund- und Quellwasser aus Drainageanschlüssen oder undichten Rohren kann die öffentliche Kanalisation überlasten.",
+      "quote": "Fließt sauberes Grund- und Quellwasser durch Drainagenanschlüsse oder undichte Rohrleitungen in die Abwasseranlagen kann es zu einer Überlastung der öffentlichen Kanalisation kommen.",
+      "url": "https://www.stadt.bamberg.de/media/custom/1829_10259_1.PDF?1456213842",
+      "source": "Stadt Bamberg: Merkblatt zur Prüfungs- und Nachweispflicht (aufgestellt 18.08.2014)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Die Satzung gilt seit 01.06.2014; bestehende Anlagen ohne Prüfung in den 15 Jahren davor waren spätestens fünf Jahre danach (also bis 2019) zu prüfen.",
+      "quote": "Diese Satzung tritt am 01.06.2014 in Kraft. […] bei denen nicht nachgewiesen wird, dass sie in den letzten 15 Jahren vor Inkrafttreten der Satzung nach den zur Zeit der Prüfung geltenden Rechtsvorschriften geprüft wurden, sind spätestens fünf Jahre nach Inkrafttreten der Satzung zu prüfen.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 27",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Prüfung der privaten Anlagen alle 20 Jahre durch einen fachlich geeigneten Unternehmer; auf Verlangen vollständige Dokumentation; Bestätigung der Mängelbeseitigung binnen zwei Monaten, Frist auf Antrag verlängerbar.",
+      "quote": "in Abständen von jeweils 20 Jahren ab Inbetriebnahme auf eigene Kosten durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen zu lassen. […] auf Verlangen ist die vollständige Dokumentation der Prüfung nachzureichen. […] Über die Mängelbeseitigung ist der Stadt innerhalb von zwei Monaten nach Abschluss der Prüfung eine Bestätigung des damit beauftragten Unternehmens vorzulegen […] Die Frist für die Nachprüfung kann auf Antrag verlängert werden.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 14 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Neue Anlagen sind vor dem Verdecken und vor Inbetriebnahme von einem nicht am Bau beteiligten Fachkundigen zu prüfen; als qualifiziert gelten Private Sachverständige der Wasserwirtschaft.",
+      "quote": "Die Qualifikation für Begutachtungen gilt durch die Bestellung zum Privaten Sachverständigen der Wasserwirtschaft, Bereich Grundstücksentwässerung, als nachgewiesen. […] vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten Fachkundigen im Prüfungs- und Nachweisverfahren prüfen",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 3 Nr. 18 und § 13 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Für den Tiefbrunnen II in Gaustadt wurde im Juli 1971 ein Wasserschutzgebiet festgesetzt.",
+      "quote": "Tiefbrunnen II im Detail […] Festsetzung Wasserschutzgebiet im Juli 1971",
+      "url": "https://stadtwerke-bamberg.de/fileadmin/user_upload/Dokumente/Wasser/Infoveranstaltung_TB2_Gaustadt_Praesentation_01_Stadtwerke_Bamberg_20230424.pdf",
+      "source": "Stadtwerke Bamberg: Anwohnerinformation zum Trinkwasserschutz in Gaustadt (Präsentation vom 24.04.2023)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "In Wasserschutzgebieten bleiben die Festlegungen der jeweiligen Schutzgebietsverordnung unberührt.",
+      "quote": "Für Anlagen in Wasserschutzgebieten bleiben die Festlegungen in der jeweiligen Schutzgebietsverordnung unberührt.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 14 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Für die Abnahme neu gebauter Grundleitungen stellt Bamberg Service ein Formular zur Dichtheitsprüfung mit Wasser bereit.",
+      "quote": "Dichtheitsprüfung mit Wasser […] Abnahme der neu gebauten Grundleitungen",
+      "url": "https://www.stadt.bamberg.de/media/custom/2730_1049_1.PDF?1528793779",
+      "source": "Bamberg Service: Formular „Dichtheitsprüfung mit Wasser“ (PDF, Stand 01.10.2025)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Herstellung und Änderung von Grundstücksanschluss und Grundstücksentwässerungsanlage sind genehmigungspflichtig; begonnen werden darf erst nach der Genehmigung.",
+      "quote": "Nach dieser Satzung bedürfen einer Genehmigung: […] die Herstellung und Änderung des Grundstücksanschlusses und der Grundstücksentwässerungsanlage innerhalb und außerhalb von Gebäuden; […] Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage darf erst begonnen werden, wenn die Genehmigung nach Abs. 2 erteilt worden ist.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, §§ 11 und 12 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Zum Antrag gehören u. a. ein Lageplan 1:1.000, Pläne 1:100 und eine Kopie der vorab einzuholenden Kanalauskunft über Art, Nennweite und Führung des Kanals.",
+      "quote": "Lageplan des zu entwässernden Grundstücks im Maßstab 1:1.000, […] Grundriss- und Flächenpläne im Maßstab 1:100 […] Kopie der vorab bei der Stadt einzuholenden Kanalauskunft über Art, Nennweite und Führung der Entwässerungseinrichtung",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Beginn von Herstellung, Änderung oder größeren Unterhaltungsarbeiten ist drei Tage vorher schriftlich anzuzeigen; bei Gefahr im Verzug innerhalb von 24 Stunden.",
+      "quote": "Der Grundstückseigentümer hat der Stadt den Beginn des Herstellens, des Änderns und des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen. Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 13 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Der öffentliche Kanal darf nicht angeschlagen werden; der Anschluss wird gemeinsam mit Bamberg Service vor Ort abgenommen.",
+      "quote": "Der öffentliche Kanal darf nicht „angeschlagen“ werden, der Anschluss an den öffentlichen Kanal ist gemeinsam mit Bamberg Service vor Ort abzunehmen!",
+      "url": "https://www.stadt.bamberg.de/media/custom/2730_1048_1.PDF?1783426225",
+      "source": "Bamberg Service: Antrag auf Entwässerungsgenehmigung (Formular, Stand 07.07.2026)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Dränwasser von Bauwerken darf nicht in die öffentliche Kanalisation eingeleitet werden.",
+      "quote": "Dränwasser von Bauwerken darf nicht in die öffentliche Kanalisation eingeleitet werden.",
+      "url": "https://www.stadt.bamberg.de/media/custom/2730_1048_1.PDF?1783426225",
+      "source": "Bamberg Service: Antrag auf Entwässerungsgenehmigung (Formular, Stand 07.07.2026)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Straßenschäden durch Verlegen oder Betrieb der Anschlusskanäle, auch später, haben die Eigentümer zu beheben.",
+      "quote": "Straßenschäden (z. B. Setzungen, Aufbrüche usw.), die durch das Verlegen oder den Betrieb der Anschlusskanäle auch zu einem späteren Zeitpunkt entstehen, sind von den Grundstückseigentümern zu beheben.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 9 Abs. 7",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Arbeiten an der Grundstücksentwässerungsanlage dürfen nur fachlich geeignete Unternehmer ausführen; die Stadt kann den Nachweis verlangen.",
+      "quote": "Die Grundstücksentwässerungsanlage sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden. Die Stadt kann den Nachweis der fachlichen Eignung verlangen.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 10 Abs. 6",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Kontrollschacht: Einsteigschacht mit mindestens DN/ID 1000; bei Grenzbebauung Schacht im Gebäude mindestens 600 × 800 mm bei höchstens 0,8 m Tiefe.",
+      "quote": "Einsteigschacht, Innendurchmesser ≥ DN/ID 1000 […] bei Grenzbebauung: Kontrollschacht innerhalb des Gebäudes ≥ 600 mm x 800 mm (bei Tiefe von max. 0,8 m)",
+      "url": "https://www.stadt.bamberg.de/media/custom/2730_1048_1.PDF?1783426225",
+      "source": "Bamberg Service: Antrag auf Entwässerungsgenehmigung (Formular, Stand 07.07.2026)",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Wer vor der Genehmigung mit Herstellung oder Änderung beginnt, kann mit Geldbuße belegt werden.",
+      "quote": "kann mit Geldbuße belegt werden, wer vorsätzlich […] entgegen § 12 Abs. 3 Satz 1 vor Genehmigung der Stadt mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage beginnt",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 25 Abs. 1 Nr. 3",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Eine nötige Hebeanlage gehört zur Grundstücksentwässerungsanlage; bei zu geringem Gefälle kann die Stadt ihren Einbau verlangen.",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks […] Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 3 Nr. 10 und § 10 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Rückstauebene ist die Straßenoberkante an der Anschlussstelle, wenn nicht im Einzelfall eine andere Ebene festgesetzt ist.",
+      "quote": "Rückstauebene ist die Höhe der Straßenoberkante an der Anschlussstelle, soweit nicht im Einzelfall eine andere – in der Regel höhere – Ebene festgesetzt wird.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 10 Abs. 5",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Schadensersatz gegen die Stadt für Schäden durch fehlende oder mangelhafte Rückstausicherung ist ausgeschlossen.",
+      "quote": "Schadensersatzansprüche gegen die Stadt für Schäden, die infolge einer fehlenden oder mangelhaften Rückstausicherung entstanden sind, werden ausgeschlossen.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 10 Abs. 5",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Das Klärwerk reinigt auch Abwasser aus Hallstadt, Bischberg, Litzendorf und Kemmern, ist für rund 220.000 Einwohnerwerte ausgelegt, verarbeitet täglich 25.000 bis 120.000 m³ und leitet in die Regnitz.",
+      "quote": "bevor es wieder in die Regnitz gelangt. […] Wir reinigen nicht nur das Abwasser aus dem Stadtgebiet Bamberg, sondern auch aus der Stadt Hallstadt und den Gemeinden Bischberg, Litzendorf und Kemmern. […] Die Kläranlage ist für rund 220.000 Einwohnerwerte ausgelegt und verarbeitet täglich zwischen 25.000 und 120.000 Kubikmeter Abwasser.",
+      "url": "https://www.stadt.bamberg.de/B%C3%BCrgerservice/%C3%84mter/Bamberg-Service-/Entw%C3%A4sserung/Kl%C3%A4rwerk/",
+      "source": "Stadt Bamberg, Bamberg Service: Klärwerk",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Bamberg Service holt Windelsäcke ab; die Windelsackabholung wird bei der Stadt an- und abgemeldet.",
+      "quote": "Zum Leistungsspektrum gehören außerdem die Abholung der Windelsäcke […] An- und Abmeldung von Müllgefäßen sowie der Windelsackabholung",
+      "url": "https://www.stadt.bamberg.de/B%C3%BCrgerservice/%C3%84mter/Bamberg-Service-/Abfallwirtschaft/",
+      "source": "Stadt Bamberg, Bamberg Service: Abfallwirtschaft und -beratung",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Beim Unwetter am 26. Juli 2025 standen im Babenberger Viertel mehrere Keller und Straßen unter Wasser.",
+      "quote": "Heftige Unwetter forderten am Samstag (26. Juli 2025) den Einsatz von Feuerwehr und Polizei […] Vor allem das Babenberger Viertel habe es dabei stärker erwischt. Dort standen demnach gleich mehrere Keller und Straßen unter Wasser.",
+      "url": "https://www.infranken.de/lk/bamberg/blaulicht/unwetter-einsaetze-bamberg-feuerwehr-starkregen-geisfelder-unterfuehrung-ueberflutet-sperrung-art-6247382",
+      "source": "inFranken.de: Unwetter in Bamberg – Feuerwehr-Einsätze am 26.07.2025 (veröffentlicht 29.07.2025)",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Am 26. Juli 2025 zählte die Feuerwehr Bamberg von ca. 19.30 bis 23.15 Uhr elf Einsätze; auf dem Münchner Ring drückte hoher Kanaldruck einen Gullideckel heraus.",
+      "quote": "Nach Angaben der Feuerwehr kam es im Zeitraum von circa 19.30 bis 23.15 Uhr zu insgesamt elf Einsätzen. […] ein herausgespülter Gullideckel auf dem Münchner Ring. […] Durch den Starkregen und den hohen Kanaldruck drückte es diesen immer wieder aus der Halterung",
+      "url": "https://www.infranken.de/lk/bamberg/blaulicht/unwetter-einsaetze-bamberg-feuerwehr-starkregen-geisfelder-unterfuehrung-ueberflutet-sperrung-art-6247382",
+      "source": "inFranken.de: Unwetter in Bamberg – Feuerwehr-Einsätze am 26.07.2025 (veröffentlicht 29.07.2025)",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Der Tiefensammler soll das Netz vor Hochwasser aus dem Main-Donau-Kanal schützen und Überflutungen der Eisenbahnunterführungen vermeiden, die zuletzt zunahmen.",
+      "quote": "Zum einen schützt der Tiefensammler das vorhandene Kanalnetz vor einem Hochwasser aus dem Main-Donau-Kanal. […] So können u. a. die Überflutungen der Eisenbahnunterführungen, wie es sie in den vergangenen Jahren zunehmend gab, zukünftig vermieden werden.",
+      "url": "https://www.stadt.bamberg.de/B%C3%BCrgerservice/%C3%84mter/Bamberg-Service-/Entw%C3%A4sserung/Mischwasserbehandlung-Bamberg-Ost/",
+      "source": "Stadt Bamberg, Bamberg Service: Mischwasserbehandlung Bamberg Ost – Tiefensammler",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und Grundstücksentwässerungsanlagen sind der Stadt unverzüglich anzuzeigen.",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, […] unverzüglich der Stadt anzuzeigen.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 14 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Die Satzung gilt auch für Wohnungs- und Teileigentümer; mehrere Berechtigte haften als Gesamtschuldner.",
+      "quote": "gelten auch für Teileigentümer, Erbbauberechtigte, Wohnungseigentümer, […] Von mehreren dinglich Berechtigten ist jeder berechtigt und verpflichtet; sie haften als Gesamtschuldner.",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 2 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Bei Änderung eines städtischen Kanals oder einer Straße kann die Stadt verlangen, dass Anschlusskanäle geändert oder an anderer Stelle angeschlossen werden.",
+      "quote": "Die Stadt kann verlangen, dass vorhandene Anschlusskanäle stillgelegt oder ausgebaut werden und dass der Anschluss an anderer Stelle oder an einen anderen städtischen Kanal vorgenommen wird",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 9 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Aufgebrochene Straßen sind wiederherzustellen; die Standfestigkeit der Verfüllung ist der Stadt durch Druckproben nachzuweisen.",
+      "quote": "Der frühere Zustand aufgebrochener Straßen ist wieder herzustellen. Dabei ist der Stadt die Standfestigkeit der Verfüllung durch geeignete Druckproben nachzuweisen",
+      "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588",
+      "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 9 Abs. 6",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Bamberg",
+      "seoTitle": "Abflussreinigung Bamberg – Kalkbelag in Küche & Bad",
+      "metaDescription": "Abflussreinigung in Bamberg: Spüle oder Dusche läuft langsam ab? 24 h erreichbar. Mit den Härtegraden von Gaustadt bis Bamberg-Ost.",
+      "intro": [
+        "In Gaustadt, im Inselgebiet und im Berggebiet ist das Leitungswasser hart, in Bamberg-Ost mittelhart. Das merken Sie nicht nur am Wasserkocher, sondern auch am Abfluss von Waschbecken, Dusche und Spüle.",
+        "Kalkkrusten machen Siphon und Anschlussleitung rau und eng, bis Haare, Seifenreste und Fett darin hängen bleiben. Wir reinigen solche Abflüsse mechanisch und erklären Ihnen, was in Ihrem Stadtteil gegen neuen Belag hilft."
+      ],
+      "localServiceInfo": [
+        "Wir machen verstopfte Abflüsse in Küche und Bad in jedem Bamberger Stadtteil frei, ob in der Wunderburg, in Bug oder in der Gartenstadt. Dafür nehmen wir Saugglocke, Handspirale oder eine kleine Maschinenspirale und spülen zum Schluss mit viel Wasser nach.",
+        "Sagen Sie uns am Telefon, welcher Ablauf steht, ob andere Becken mitgluckern und ob schon ein chemischer Reiniger im Rohr ist. Nennen Sie auch Ihren Stadtteil, dann wissen wir, mit welcher Wasserhärte wir rechnen."
+      ],
+      "sections": [
+        {
+          "heading": "Gaustadt hart, Bamberg-Ost mittel: was die vier Wasserzonen für Ihren Abfluss bedeuten",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke Bamberg versorgen die Stadt in vier Zonen. Nach den Prüfberichten vom April 2026 hat das Wasser in Gaustadt 17,9 °dH, im Inselgebiet 18,0 °dH und im Berggebiet 18,2 °dH, liegt also im Härtebereich hart. Bamberg-Ost kommt mit 13,1 °dH auf mittel."
+            },
+            {
+              "p": "Gespeist werden die Zonen aus unterschiedlichen Quellen: Gaustadt aus eigenen Brunnen, das Inselgebiet aus Grundwasser vom Stadtwald und den Hirschaider Büschen. Nach Bamberg-Ost und in die Gartenstadt fließt Fernwasser aus dem Donau-Lech-Gebiet."
+            },
+            {
+              "ul": [
+                "**Hartes Wasser:** Am Waschtisch und an der Spüle wachsen Krusten schneller. Nehmen Sie den Siphon dort öfter auseinander.",
+                "**Waschmaschine:** Die Stadtwerke raten, nach Härtebereich und Herstellerangabe zu dosieren. Mehr Pulver wäscht in der Regel nicht sauberer, es bleibt nur als Rückstand im Abfluss.",
+                "**Fester Belag:** Hat sich Kalk mit Seife zu einer harten Schicht verbunden, löst ihn die Spirale oder eine Spülung, ein Hausmittel meist nicht."
+              ]
+            }
+          ],
+          "factIds": ["f1", "f4", "f5"]
+        },
+        {
+          "heading": "Küchenabfälle und erhärtende Stoffe: das Spülen-Verbot der Bamberger Entwässerungssatzung",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Bamberg verbietet, feste Stoffe in den Kanal zu geben, auch wenn sie zerkleinert sind. Küchenabfälle stehen ausdrücklich in der Liste, ebenso flüssige Stoffe, die erhärten."
+            },
+            {
+              "p": "Für den Haushalt heißt das vor allem: kein Bratfett und kein Frittieröl in den Ausguss. Warm fließt es noch, im kühlen Rohr wird es fest und hält Kaffeesatz, Reis und Nudelreste fest. Kaltes Wasser hinterher macht das Fett nur schneller hart."
+            },
+            {
+              "p": "Fett nehmen Sie mit Küchenpapier auf und geben es in den Restmüll. Ein Sieb in der Spüle fängt Essensreste ab, bevor sie im Siphon landen."
+            },
+            {
+              "p": "Läuft die Spüle trotzdem nur noch zäh ab, reinigen wir die Leitung vom Siphon bis zum Fallrohr. Geschirrspüler und Spüle hängen oft am selben Anschluss, deshalb testen wir danach beide mit reichlich Wasser."
+            }
+          ],
+          "factIds": ["f6"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Warum setzt sich mein Abfluss in Gaustadt schneller zu als bei Freunden in Bamberg-Ost?",
+          "a": "Gaustadt bekommt Wasser aus eigenen Brunnen mit 17,9 °dH, Bamberg-Ost dagegen Fernwasser mit 13,1 °dH (Prüfberichte April 2026). Mehr Kalk bedeutet schneller wachsende Krusten im Siphon und im ersten Stück Leitung. Ein Sieb und ein regelmäßig gereinigter Siphon bremsen das; sitzt der Belag fest, lösen wir ihn mechanisch.",
+          "factIds": ["f1", "f4"]
+        },
+        {
+          "q": "Unsere Waschmaschine im Keller in Wildensorg drückt beim Abpumpen Wasser aus dem Bodenablauf – was ist da los?",
+          "a": "Meist ist die Leitung hinter dem Ablauf durch Waschmittelreste, Flusen und Kalk verengt. Die Maschine pumpt in kurzer Zeit mehr Wasser hinein, als durchpasst. Dosieren Sie nach dem Härtebereich Ihrer Zone, wie es die Stadtwerke empfehlen, und lassen Sie die Leitung mit der Spirale oder einer Spülung reinigen.",
+          "factIds": ["f5"]
+        },
+        {
+          "q": "Darf ich in Bamberg einen Essensreste-Zerkleinerer an die Spüle anschließen?",
+          "a": "Das passt nicht zu den Regeln der Stadt. Die Bamberger Entwässerungssatzung schließt feste Stoffe ausdrücklich auch in zerkleinerter Form aus und nennt Küchenabfälle beim Namen. Reste gehören in den Abfall, nicht in die Leitung. Ist durch einen Zerkleinerer schon Brei im Rohr, spülen wir ihn heraus.",
+          "factIds": ["f6"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Bamberg",
+      "seoTitle": "Kanalreinigung Bamberg – Grundleitung bis Straßenkanal",
+      "metaDescription": "Kanalreinigung in Bamberg: Wasser steigt im Kellerablauf hoch? 24 h erreichbar. Zugang über Ihren Schacht, denn Straßendeckel bleiben zu.",
+      "intro": [
+        "Rund 18.000 Privatgrundstücke leiten ihr Abwasser in das öffentliche Bamberger Netz, das Güteschutz Kanalbau 2011 als Mischwasser-Kanalnetz beschrieb. Regen von Dach und Hof und Schmutzwasser aus dem Haus teilen sich dort dasselbe Rohr.",
+        "Die Leitung vom Haus bis zur Einmündung in den Straßenkanal ist in Bamberg Sache der Eigentümer. Setzt sie sich mit Sand, Fett oder Wurzeln zu, machen wir sie mit Hochdruck oder Fräse wieder frei."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Grundleitungen, Hofleitungen und Hausanschlüsse in allen Teilen der Stadt, in Wildensorg und Kramersfeld ebenso wie in der Inselstadt oder in Gereuth. Den gelösten Schlamm saugen wir am Schacht ab.",
+        "Beim Anruf helfen uns drei Angaben: ob es einen Kontrollschacht gibt und wo er liegt, ob er gerade voll steht und welche Abläufe im Haus betroffen sind. Bei einem Mehrfamilienhaus sagen Sie uns bitte auch, wer den Kellerschlüssel hat."
+      ],
+      "sections": [
+        {
+          "heading": "Warum in Bamberg vom Kontrollschacht aus gereinigt wird und nicht vom Straßendeckel",
+          "blocks": [
+            {
+              "p": "Der Grundstücksanschluss gehört in Bamberg nicht zur städtischen Entwässerungseinrichtung. Eine Verstopfung unter Gehweg oder Fahrbahn fällt deshalb meist in Ihren Bereich. Den Deckel im Straßenraum dürfen trotzdem weder Sie noch wir öffnen: Die Entwässerungssatzung verbietet das ohne schriftliche Genehmigung der Stadt, ebenso das Öffnen von Einlaufrosten."
+            },
+            {
+              "p": "Gereinigt wird deshalb von Ihrer Seite. Gut geht das über den Kontrollschacht am Ende der privaten Leitung: Von dort erreicht die Düse die Grundleitung unter dem Haus ebenso wie das Stück bis zur Einmündung in den Straßenkanal."
+            },
+            {
+              "p": "Ablagerungen spülen wir zum Schacht zurück und saugen sie dort ab, damit sie nicht in den öffentlichen Kanal wandern. Harte Krusten tragen wir vorher mit der Fräse ab. Zum Schluss läuft ein Probespülgang mit viel Wasser, und Sie sehen im Schacht, dass es wieder fließt."
+            }
+          ],
+          "factIds": ["f3", "f21"]
+        },
+        {
+          "heading": "Rund 60 Sonderbauwerke im Mischwasser-Netz: was sich in Bamberger Grundleitungen sammelt",
+          "blocks": [
+            {
+              "p": "Laut Güteschutz Kanalbau floss das Abwasser der Stadt 2011 durch ein öffentliches Mischwasser-Kanalnetz mit rund 60 Sonderbauwerken zur Kläranlage. Ist Ihr Haus an einen Mischkanal angeschlossen, läuft meist auch das Regenwasser von Dach und Hof durch die Grundleitung. Mit ihm kommen Sand, Splitt und Laub hinein."
+            },
+            {
+              "p": "Wo ein Grundstück im Trennsystem entwässert, sieht das Antragsformular von Bamberg Service je einen Kontrollschacht für Schmutz- und für Regenwasser vor. Wir reinigen dann beide Leitungen getrennt."
+            },
+            {
+              "h3": "Wurzeln im Merkblatt der Stadt Bamberg"
+            },
+            {
+              "p": "Das Merkblatt der Stadt zur Prüfpflicht nennt Wurzeln, die in undichte Leitungen einwachsen, als Grund für Verstopfung und Rückstau ins Gebäude. Wir fräsen sie heraus und spülen nach. Eine Kamerafahrt danach zeigt, welche Verbindung undicht ist, denn ohne Reparatur wachsen die Wurzeln nach."
+            }
+          ],
+          "factIds": ["f19", "f22", "f23"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Seit in unserer Straße in der Wunderburg am Kanal gebaut wurde, gluckert der Kellerablauf – hängt das zusammen?",
+          "a": "Das kann sein. Wird ein städtischer Kanal geändert, kann die Stadt nach ihrer Satzung verlangen, dass Anschlüsse umgelegt oder an anderer Stelle angeschlossen werden. Auch Baustellenschmutz kann in die Leitung geraten. Fragen Sie bei Bamberg Service nach, was an Ihrem Anschluss gemacht wurde. Bleibt das Gluckern, spülen wir die Grundleitung und sehen mit der Kamera nach.",
+          "factIds": ["f51"]
+        },
+        {
+          "q": "Unser Haus in Bug hat keinen Kontrollschacht – wie kommen Sie dann an die Leitung?",
+          "a": "Über eine Reinigungsöffnung im Keller oder einen Bodenablauf. Ohne Schacht endet der Grundstücksanschluss nach der Bamberger Satzung an der Grenze zum Straßengrund; für das Stück bis zum Straßenkanal bleiben Sie trotzdem zuständig. Steht ohnehin ein Umbau an, lohnt es sich, einen Schacht nachzurüsten.",
+          "factIds": ["f20", "f3"]
+        },
+        {
+          "q": "Bei uns in Kramersfeld läuft das Regenwasser vom Dach in dieselbe Leitung wie das Abwasser – setzt die sich schneller zu?",
+          "a": "Oft ja. Mit dem Regen gelangen Sand, Moos und Splitt in die Grundleitung und setzen sich dort ab, wo das Gefälle gering ist oder Rohre versetzt liegen. Eine Hochdruckspülung holt das Material zum Schacht, wo wir es absaugen. Laubfangkörbe an den Fallrohren halten einen Teil davon schon oben zurück."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Bamberg",
+      "seoTitle": "Hochdruckspülung Bamberg – Sand, Fett & Zement lösen",
+      "metaDescription": "Hochdruckspülung in Bamberg: Leitung setzt sich immer wieder zu? 24 h erreichbar. Mit dem Mindestgefälle, das Bamberg Service vorgibt.",
+      "intro": [
+        "Sand vom Hof, Zementreste vom Umbau, Fett aus der Küche: Genau diese Stoffe dürfen nach der Bamberger Entwässerungssatzung nicht in den Kanal. Gelangen sie trotzdem hinein, setzen sie sich in flachen Abschnitten der Hausleitung ab.",
+        "Die Hochdruckspülung löst solche Beläge mit Wasser von der Rohrwand und schwemmt sie zum Schacht zurück. Danach ist wieder der ganze Querschnitt frei, nicht nur ein schmaler Durchgang durch den Pfropfen."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Fallrohre, Grundleitungen und Hausanschlüsse in ganz Bamberg, zum Beispiel in Gaustadt, in Bamberg-Nord oder in der Gärtnerstadt. Druck, Wassermenge und Düse stellen wir auf Rohrmaterial und Alter der Leitung ein.",
+        "Sagen Sie uns, wann das Haus gebaut wurde, welche Leitung Ärger macht und ob zuletzt gebaut oder renoviert wurde. Mörtelreste brauchen eine andere Düse als Fett, und bei alten Rohren sehen wir vorher mit der Kamera nach."
+      ],
+      "sections": [
+        {
+          "heading": "Schutt, Sand, Zement, Fett: die Verbotsliste der Bamberger Satzung",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Bamberg nennt unter den verbotenen festen Stoffen ausdrücklich Schutt, Asche, Sand, Kies und Zement. In ihren Hinweisen zum Fettabscheider schließt die Stadt auch Öle und Fette aus und begründet das mit Fettablagerungen, die den Abfluss behindern und zu erheblichen Gerüchen führen können."
+            },
+            {
+              "p": "In der Hausleitung sieht das so aus: Sand und Splitt aus Hof- und Kellerabläufen sammeln sich an Tiefpunkten. Zementwasser, das beim Umbau in einen offenen Ablauf läuft, härtet im Rohr aus. Fett legt sich als Ring an die Wand und wird mit jedem Abwasch dicker."
+            },
+            {
+              "p": "Weiche Ablagerungen wie Fett, Schlamm und Sand löst der Wasserstrahl. Ausgehärteten Mörtel tragen wir zuerst mit der Fräse ab und spülen danach nach. Das Spülgut holen wir am Schacht heraus, statt es in den Straßenkanal zu schieben."
+            }
+          ],
+          "factIds": ["f8", "f15"]
+        },
+        {
+          "heading": "20 Promille laut Bamberg Service: warum flache Leitungen verschlammen",
+          "blocks": [
+            {
+              "p": "Für neue Grundstücksanschlüsse verlangt Bamberg Service im Antrag auf Entwässerungsgenehmigung mindestens 20 Promille Gefälle, ersatzweise 0,7 Meter pro Sekunde Fließgeschwindigkeit. Der Gedanke dahinter: Nur zügig fließendes Abwasser nimmt Sand und Schwebstoffe mit."
+            },
+            {
+              "p": "Ältere Leitungen liegen nicht immer so steil, und abgesackte Rohrstücke bilden Mulden. Dort bleibt Material liegen, bis nur noch ein schmaler Spalt frei ist."
+            },
+            {
+              "p": "Die Stadt geht mit ihrem eigenen Netz ähnlich vor. Schon 2006 reinigte der damalige Entsorgungs- und Baubetrieb die öffentlichen Kanäle in Abständen, die sich nach Gefälle und Verschmutzung richteten, mit fünf kombinierten Spül- und drei Saugfahrzeugen. Für Ihre Grundleitung gilt dasselbe Prinzip: Wo sie flach liegt oder sich oft zusetzt, lohnt eine Spülung in geplanten Abständen. Wie viel Sand am Schacht zurückkommt, zeigt uns, wann der nächste Termin sinnvoll ist."
+            }
+          ],
+          "factIds": ["f16", "f17"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Spült Bamberg Service auch die Leitung auf meinem Grundstück?",
+          "a": "Nein. Die Stadt reinigt das öffentliche Netz. Die Leitungen auf Ihrem Grundstück und der Anschluss bis zum Straßenkanal gehören in Bamberg nicht zur städtischen Einrichtung; ihre Reinigung beauftragen Sie selbst. Wir spülen vom Kontrollschacht oder einer Reinigungsöffnung aus bis zur Einmündung in den Kanal.",
+          "factIds": ["f3"]
+        },
+        {
+          "q": "Unsere Einfahrt in Wildensorg hat einen Hofablauf – muss der auch mal gespült werden?",
+          "a": "Hofabläufe nehmen bei jedem Regen Sand und Splitt auf. Setzt sich der Schlammeimer zu, staut sich das Wasser auf der Einfahrt, oder der Sand wandert in die Grundleitung. Leeren Sie den Eimer deshalb regelmäßig. Ist die Leitung dahinter schon belegt, spülen wir sie frei und saugen den Sand am Schacht ab."
+        },
+        {
+          "q": "Wir übernehmen ein Haus aus den Sechzigern in Bruckertshof – sollen wir die Leitungen vor dem Einzug spülen lassen?",
+          "a": "Wenn die Leitungen lange wenig benutzt wurden oder Sie ohnehin eine Kamerafahrt planen, ja. Vor jeder Kamerafahrt muss das Rohr sauber sein, sonst verdecken Ablagerungen Risse und Versätze. Beides lässt sich in einem Termin erledigen, und Sie wissen danach, in welchem Zustand die Grundleitung ist."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Bamberg",
+      "seoTitle": "Kanalinspektion Bamberg – Prüfpflicht & Kamera-Befund",
+      "metaDescription": "Kanalinspektion in Bamberg: Prüfung nach der Satzung fällig? 24 h erreichbar. Mit den Fristen der Stadt und dem Schutzgebiet in Gaustadt.",
+      "intro": [
+        "Bamberger Eigentümer müssen Grundstücksanschluss und private Abwasserleitungen alle 20 Jahre prüfen lassen. Für Anlagen, die 2014 schon bestanden und lange nicht geprüft waren, lief die Übergangsfrist der Satzung bereits 2019 ab.",
+        "Unsere Kamera zeigt, wie es in Grundleitung und Hausanschluss aussieht. Sie bekommen die Aufnahmen mit Meterangaben und einen Bericht. Ob er bei der Stadt als Nachweis genügt, klären wir vor dem Termin mit Ihnen."
+      ],
+      "localServiceInfo": [
+        "Wir befahren Abwasserleitungen in allen Stadtteilen mit der Kamera, ob in der Wunderburg, im Berggebiet oder in Hirschknock. Ist die Leitung verschmutzt, spülen wir sie vorher, damit nichts verdeckt bleibt.",
+        "Halten Sie für das Gespräch bereit: Baujahr des Hauses, vorhandene Entwässerungspläne, das Datum der letzten Prüfung und die Lage von Kontrollschacht oder Reinigungsöffnungen. Sagen Sie uns auch, ob der Befund an Bamberg Service gehen soll."
+      ],
+      "sections": [
+        {
+          "heading": "Übergangsfrist 2019, 20-Jahres-Turnus, zwei Monate für Mängel: die Bamberger Prüffristen",
+          "blocks": [
+            {
+              "p": "Die geltende Entwässerungssatzung der Stadt Bamberg ist seit dem 1. Juni 2014 in Kraft. Anlagen, die damals schon bestanden und in den 15 Jahren davor nicht geprüft worden waren, hätten spätestens fünf Jahre später geprüft sein müssen, also bis Mitte 2019."
+            },
+            {
+              "ul": [
+                "**Regelfall:** alle 20 Jahre ab Inbetriebnahme eine Prüfung auf Mängelfreiheit durch einen fachlich geeigneten Unternehmer.",
+                "**Unterlagen:** Auf Verlangen der Stadt ist die vollständige Dokumentation der Prüfung nachzureichen.",
+                "**Mängel:** unverzüglich beseitigen lassen und die Bestätigung der beauftragten Firma innerhalb von zwei Monaten nach der Prüfung vorlegen."
+              ]
+            },
+            {
+              "p": "Ob wir als prüfende Firma für Ihren Nachweis infrage kommen oder ob die Stadt besondere Qualifikationen sehen will, besprechen wir offen vor dem Auftrag. Die Kamerafahrt mit Bericht ist in jedem Fall die Grundlage, auf der Sie entscheiden."
+            }
+          ],
+          "factIds": ["f26", "f27"]
+        },
+        {
+          "heading": "Vor dem Zuschütten und bei Drainagen: zwei Bamberger Regeln, bei denen die Kamera hilft",
+          "blocks": [
+            {
+              "h3": "Neubau und Umbau: Prüfung vor dem Verdecken nach Bamberger Satzung"
+            },
+            {
+              "p": "Wer neu baut oder die Entwässerung ändert, muss die Leitungen nach der Satzung vor dem Verdecken und vor der Inbetriebnahme prüfen lassen, und zwar von einem Fachkundigen, der nicht am Bau beteiligt war. Als nachgewiesen gilt diese Qualifikation bei Privaten Sachverständigen der Wasserwirtschaft. Eine Kamerafahrt vor dem Termin zeigt, ob noch nachgebessert werden muss."
+            },
+            {
+              "h3": "Kellerdrainagen im Bamberger Merkblatt"
+            },
+            {
+              "p": "Die Stadt weist in ihrem Merkblatt darauf hin, dass Grund- und Quellwasser über Drainageanschlüsse oder undichte Rohre die öffentliche Kanalisation überlasten kann. Bei der Befahrung sehen wir, ob und wo eine Drainage in die Grundleitung mündet. Was mit diesem Anschluss geschehen soll, klären Sie direkt mit Bamberg Service. Auf den Aufnahmen ist außerdem zu erkennen, ob an Muffen Wasser in das Rohr eintritt."
+            }
+          ],
+          "factIds": ["f28", "f25"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Reicht in Bamberg die Kamerafahrt, oder will die Stadt eine Prüfung mit Wasser sehen?",
+          "a": "Die Satzung verlangt alle 20 Jahre eine Prüfung auf Mängelfreiheit durch einen fachlich geeigneten Unternehmer. Für die Abnahme neu gebauter Grundleitungen stellt Bamberg Service ein eigenes Formular zur Dichtheitsprüfung mit Wasser bereit. Fragen Sie dort vorab, was für Ihr Haus gilt; die Kamera zeigt in jedem Fall, wo Schäden sitzen.",
+          "factIds": ["f31", "f27"]
+        },
+        {
+          "q": "Ich verkaufe meine Doppelhaushälfte in der Gartenstadt – hilft ein aktueller Kamerabericht?",
+          "a": "Ja. Ein Bericht mit Aufnahmen zeigt, in welchem Zustand Grundleitung und Hausanschluss sind, und beantwortet eine Frage, die sonst offen bliebe. Liegt die letzte satzungsgemäße Prüfung mehr als 20 Jahre zurück, wissen Sie zugleich, was ansteht. Planen Sie die Befahrung vor den Besichtigungen ein, damit Schacht und Öffnungen frei sind.",
+          "factIds": ["f27"]
+        },
+        {
+          "q": "Gilt in Gaustadt wegen der Trinkwasserbrunnen eine strengere Prüfpflicht?",
+          "a": "Das hängt davon ab, ob Ihr Grundstück im Wasserschutzgebiet liegt. Für den Tiefbrunnen II der Stadtwerke wurde dort im Juli 1971 eines festgesetzt. Die Bamberger Satzung lässt die Festlegungen der jeweiligen Schutzgebietsverordnung ausdrücklich unberührt; welche für Ihre Adresse gelten, sagt Ihnen die Stadt. Die Kamerafahrt läuft im Schutzgebiet genauso ab.",
+          "factIds": ["f29", "f30"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Bamberg",
+      "seoTitle": "Rohrsanierung Bamberg – Genehmigung & Kanalauskunft",
+      "metaDescription": "Rohrsanierung in Bamberg: Leitung undicht oder eingebrochen? 24 h erreichbar. Mit Genehmigung, Kanalauskunft und Anzeigefrist der Stadt.",
+      "intro": [
+        "Wer in Bamberg einen Hausanschluss oder eine Grundleitung neu herstellt oder ändert, braucht dafür eine Genehmigung der Stadt, innerhalb wie außerhalb des Gebäudes. Größere Arbeiten an der Leitung sind außerdem drei Tage vorher schriftlich anzuzeigen.",
+        "Wir sanieren private Abwasserleitungen mit Kurzliner, Schlauchliner oder Neuverlegung, je nachdem, was die Kamera zeigt. Welche Unterlagen Bamberg Service für Ihr Vorhaben sehen will, klären wir mit Ihnen, bevor gebaut wird."
+      ],
+      "localServiceInfo": [
+        "Wir erneuern Grundleitungen, Hofleitungen und Hausanschlüsse in allen Stadtteilen, etwa in der Inselstadt, in der Theuerstadt oder in Bruckertshof. Wo das alte Rohr noch trägt, kleiden wir es von innen aus, statt Hof oder Kellerboden zu öffnen.",
+        "Für eine erste Einschätzung brauchen wir das Baujahr, vorhandene Pläne und, falls es eine gibt, die letzte Kamerabefahrung. Sagen Sie uns auch, ob das Haus unter Denkmalschutz steht und ob im Keller Grundwasser drückt."
+      ],
+      "sections": [
+        {
+          "heading": "Genehmigung, Kanalauskunft, drei Tage Vorlauf: der Bamberger Weg zur neuen Leitung",
+          "blocks": [
+            {
+              "p": "Die Bamberger Entwässerungssatzung macht die Herstellung und Änderung von Grundstücksanschluss und Grundstücksentwässerungsanlage genehmigungspflichtig. Begonnen werden darf erst, wenn die Genehmigung vorliegt; ein früherer Start kann als Ordnungswidrigkeit mit Geldbuße geahndet werden."
+            },
+            {
+              "ul": [
+                "**Kanalauskunft:** vorab bei der Stadt einholen. Sie nennt Art, Nennweite und Führung des öffentlichen Kanals; eine Kopie gehört zum Antrag.",
+                "**Antrag:** mit Lageplan im Maßstab 1:1.000 sowie Plänen im Maßstab 1:100 einreichen.",
+                "**Anzeige:** den Beginn spätestens drei Tage vorher schriftlich melden und die ausführende Firma nennen.",
+                "**Anschluss:** Der öffentliche Kanal darf nicht einfach angeschlagen werden. Die Einbindung wird gemeinsam mit Bamberg Service vor Ort abgenommen."
+              ]
+            },
+            {
+              "p": "Arbeiten an der privaten Entwässerung dürfen nach der Satzung nur fachlich geeignete Unternehmen ausführen; die Stadt kann den Nachweis verlangen. Wir legen Ihnen vorab offen, welche Unterlagen wir dafür beibringen."
+            }
+          ],
+          "factIds": ["f32", "f40", "f33", "f34", "f35", "f38"]
+        },
+        {
+          "heading": "Hohlräume, Straßenschäden, Kellerdrainage: wann in Bamberg Reinigen nicht mehr reicht",
+          "blocks": [
+            {
+              "p": "Das Merkblatt der Stadt zur Prüfpflicht beschreibt, was undichte Leitungen anrichten können: Wird Boden eingespült, entstehen Hohlräume, im schlimmsten Fall bis zu Geländeeinbrüchen oder Setzungen am Gebäude. Spätestens dann hilft keine Spülung mehr."
+            },
+            {
+              "p": "Auch unter dem Gehweg tragen Bamberger Eigentümer Verantwortung. Sackt die Straße ab, weil der Anschlusskanal undicht ist, muss nach der Satzung der Eigentümer den Schaden beheben, auch wenn er erst Jahre nach dem Bau auftritt."
+            },
+            {
+              "p": "In alten Häusern kommt eine weitere Frage hinzu: Hängt eine Kellerdrainage am Abwasserrohr? Im Antragsformular stellt Bamberg Service klar, dass Dränwasser von Bauwerken nicht in die öffentliche Kanalisation darf. Wer saniert, sollte diesen Anschluss deshalb gleich mit klären."
+            },
+            {
+              "p": "Welches Verfahren passt, entscheidet der Kamerabefund: Kurzliner für einzelne Schadstellen, Schlauchliner für eine durchgehend rissige Leitung, Neuverlegung bei eingebrochenen Rohren oder falschem Gefälle."
+            }
+          ],
+          "factIds": ["f24", "f37", "f36"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in der Inselstadt wird ohnehin saniert – sollen wir den fehlenden Kontrollschacht gleich mit einbauen?",
+          "a": "Das bietet sich an, weil der Boden dann schon offen ist. Das Antragsformular von Bamberg Service nennt die Maße: einen Einsteigschacht mit mindestens 1.000 Millimetern Innendurchmesser auf Privatgrund oder, bei Bebauung bis an die Grenze, einen Schacht im Gebäude von mindestens 600 mal 800 Millimetern bei höchstens 0,8 Metern Tiefe.",
+          "factIds": ["f39"]
+        },
+        {
+          "q": "Brauche ich für einen Schlauchliner in Bamberg auch eine Genehmigung, obwohl nichts aufgegraben wird?",
+          "a": "Das klären Sie vorab mit Bamberg Service. Genehmigungspflichtig sind nach der Satzung Herstellung und Änderung der Anlage; größere Unterhaltungsarbeiten müssen zumindest drei Tage vorher schriftlich angezeigt werden. Ein Anruf in der Abteilung Entwässerung schafft Klarheit, bevor der Termin steht.",
+          "factIds": ["f32", "f34"]
+        },
+        {
+          "q": "Muss für einen neuen Hausanschluss in der Theuerstadt die Straße aufgerissen werden?",
+          "a": "Für die Leitung auf dem Grundstück nicht unbedingt; oft lässt sie sich unter der Kellerdecke neu führen oder von innen auskleiden. Muss der Anschluss unter der Straße erneuert werden, ist die Straße danach wieder herzustellen, und die Stadt verlangt mit Druckproben einen Nachweis, dass die Verfüllung trägt. Solche Auflagen besprechen wir, bevor Sie sich für ein Verfahren entscheiden.",
+          "factIds": ["f52"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Bamberg",
+      "seoTitle": "WC-Verstopfung Bamberg – Feuchttücher & Keller-WC",
+      "metaDescription": "WC-Verstopfung in Bamberg: Toilette läuft über oder spült nicht ab? 24 h erreichbar. Mit dem, was die Satzung zu Feuchttüchern sagt.",
+      "intro": [
+        "Was in Bamberg die Toilette hinuntergeht, durchläuft Fallrohr, Grundleitung und ein Netz mit Pumpwerken und Dükern, bevor es im Klärwerk ankommt. Feuchttücher, Wattepads und Hygieneartikel bleiben oft schon im eigenen Haus hängen.",
+        "Wir lösen Verstopfungen in WC, Anschluss und Fallleitung und sagen Ihnen, wo sie saß. Steigt das Wasser in der Schüssel, spülen Sie bitte nicht noch einmal nach."
+      ],
+      "localServiceInfo": [
+        "Wir machen verstopfte Toiletten in Wohnungen, Häusern und Betrieben in ganz Bamberg frei, auch in Bughof, Gereuth oder im Norden der Stadt. Je nach Lage arbeiten wir mit WC-Saugglocke, Spirale mit Schutzhülle oder über eine Revisionsöffnung.",
+        "Sagen Sie uns am Telefon, ob nur ein WC betroffen ist oder auch Dusche und Waschbecken gluckern, auf welchem Stockwerk es liegt und ob im Keller eine Hebeanlage arbeitet. In Mietshäusern hilft es, wenn die Hausverwaltung Bescheid weiß."
+      ],
+      "sections": [
+        {
+          "heading": "Lumpen und Faserstoffe: was die Bamberger Satzung zu Feuchttüchern sagt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt Bamberg verbietet, feste Stoffe in den Kanal zu geben, auch zerkleinert. Ausdrücklich genannt sind Lumpen und Faserstoffe. Feuchttücher aus Vlies, Wattepads und Binden gehören genau in diese Gruppe, denn ihre Fasern lösen sich im Wasser kaum auf."
+            },
+            {
+              "p": "Im Haus verfangen sie sich am WC-Anschluss oder im ersten Bogen der Fallleitung. Kommen sie weiter, treffen sie im öffentlichen Netz auf Pumpwerke, Regenbecken, Stauraumkanäle und Düker. Diese Sonderbauwerke erfordern laut Güteschutz Kanalbau ohnehin einen hohen Unterhaltungsaufwand (Stand 2006)."
+            },
+            {
+              "ul": [
+                "**Feuchttücher und Kosmetiktücher:** in einen Eimer mit Deckel neben dem WC, dann in den Restmüll.",
+                "**Binden, Tampons, Wattestäbchen:** ebenfalls in den Restmüll.",
+                "**Toilettenpapier:** gehört als einziges Papier in die Schüssel. Küchenrolle und Taschentücher zerfallen langsamer."
+              ]
+            },
+            {
+              "p": "Sind Feuchttücher trotzdem im Rohr, ziehen wir sie mit der Spirale heraus, statt sie weiter in die Leitung zu drücken. Ein kleines Schild im Gäste-WC erinnert Besucher daran."
+            }
+          ],
+          "factIds": ["f7", "f18"]
+        },
+        {
+          "heading": "Keller-WC unter der Bamberger Rückstauebene: wann eine Hebeanlage nötig ist",
+          "blocks": [
+            {
+              "p": "Als Rückstauebene gilt in Bamberg die Straßenoberkante an der Anschlussstelle, sofern die Stadt im Einzelfall nichts anderes festlegt. Eine Toilette im Keller liegt meist darunter. Staut sich der Kanal, kann Abwasser dort zurückdrücken."
+            },
+            {
+              "p": "Die Satzung zählt eine nötige Hebeanlage ausdrücklich zur privaten Grundstücksentwässerung. Fehlt zum Kanal ausreichendes Gefälle, kann die Stadt ihren Einbau sogar verlangen. Die Anlage pumpt das Abwasser über die Rückstauebene, bevor es zur Straße fließt."
+            },
+            {
+              "p": "Feuchttücher sind für Hebeanlagen besonders lästig, weil sie sich um das Pumpenrad wickeln können. Steht das Keller-WC, machen wir die Leitung bis zur Anlage frei und holen heraus, was den Zulauf versperrt. Danach testen wir mit mehreren Spülungen, ob das Wasser wieder zügig abläuft."
+            },
+            {
+              "p": "Solange das Wasser in der Schüssel steht, spülen Sie das Keller-WC bitte nicht weiter. Sagen Sie uns beim Anruf, ob die Anlage einen Alarm zeigt."
+            }
+          ],
+          "factIds": ["f42", "f41"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben ein Baby – wohin in Bamberg mit Windeln und Pflegetüchern?",
+          "a": "In den Restmüll oder in den Windelsack: Bamberg Service holt Windelsäcke eigens ab, die Abholung melden Sie bei der Stadt an. In die Toilette gehören Windeln nicht, auch keine als kompostierbar beworbenen. Das gilt ebenso für feuchte Pflegetücher.",
+          "factIds": ["f45"]
+        },
+        {
+          "q": "Wohin fließt in Bamberg eigentlich, was ich die Toilette hinunterspüle?",
+          "a": "Über das öffentliche Kanalnetz ins Klärwerk Bamberg. Nach Angaben von Bamberg Service (Stand Dezember 2026) ist es für rund 220.000 Einwohnerwerte ausgelegt, reinigt auch das Abwasser mehrerer Nachbargemeinden und verarbeitet täglich zwischen 25.000 und 120.000 Kubikmeter. Das gereinigte Wasser fließt danach in die Regnitz. Feuchttücher und andere Fasern gehören deshalb in den Restmüll.",
+          "factIds": ["f44"]
+        },
+        {
+          "q": "Im Mehrfamilienhaus in Gaustadt gluckert unser Bad, wenn oben jemand spült – ist das eine WC-Verstopfung?",
+          "a": "Eher sitzt das Hindernis nicht im WC selbst, sondern in der gemeinsamen Fallleitung. Das Wasser von oben drückt Luft durch die Geruchsverschlüsse, weil es unten nicht schnell genug abfließt. Geben Sie der Hausverwaltung Bescheid und nutzen Sie bis zur Reinigung wenig Wasser. Wir reinigen den Strang über eine Revisionsöffnung im Keller."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Bamberg",
+      "seoTitle": "Rohrwartung Bamberg – Gastronomie & Hausverwaltung",
+      "metaDescription": "Rohrwartung in Bamberg: Küchenleitung oder Strang setzt sich ständig zu? 24 h erreichbar. Mit den Fettabscheider-Regeln der Stadt.",
+      "intro": [
+        "Jede Gaststätte, jeder Imbiss und jede Einrichtung mit warmer Essensausgabe muss in Bamberg ihr fetthaltiges Abwasser über einen Fettabscheider leiten. So steht es in den Hinweisen der Stadt zum Einbau solcher Anlagen.",
+        "Der Abscheider hält Fett zurück, die Leitungen davor und dahinter setzen sich trotzdem zu. Wir reinigen sie in Abständen, die zu Ihrem Betrieb passen, und legen die Termine so, dass Küche und Gäste möglichst wenig davon merken."
+      ],
+      "localServiceInfo": [
+        "Wir übernehmen die regelmäßige Rohrreinigung für Gaststätten und Imbisse, für Betriebe und für Hausverwaltungen in allen Stadtteilen, ob in der Inselstadt, in Bamberg-Ost oder in Kramersfeld. Das Leeren des Fettabscheiders gehört nicht dazu.",
+        "Nennen Sie uns die Art des Betriebs oder die Zahl der Wohnungen, die Stränge, die schon Ärger gemacht haben, und wo Abscheider und Kontrollschacht liegen. Dann schlagen wir einen ersten Termin für eine gründliche Reinigung vor."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider und Gläserspüle: was die Stadt Bamberg von Gastronomen verlangt",
+          "blocks": [
+            {
+              "p": "Zum Einbau eines Fettabscheiders verpflichtet die Stadt Bamberg Metzgereien, Gaststätten, Imbisse und alle Einrichtungen, in denen warmes Essen ausgegeben wird. Betrieb und regelmäßige Entleerung liegen nach den Hinweisen der Stadt (Stand 2017) beim Betreiber, also etwa beim Pächter der Gaststätte."
+            },
+            {
+              "p": "Die Satzung verlangt außerdem, Abscheider regelmäßig zu warten. Die Stadt kann sich Eigenkontrolle, Wartung, Entleerung und Generalinspektion nachweisen lassen."
+            },
+            {
+              "p": "Eine Vorgabe aus den Bamberger Hinweisen betrifft jede Schankstube: Das Abwasser von Gläserspülern darf nicht über den Fettabscheider laufen. Es braucht also eine eigene Leitung, in der sich Kalk und Belag ebenso absetzen wie in der Küchenleitung."
+            },
+            {
+              "p": "Wir reinigen die Zuleitungen von Spüle, Kombidämpfer und Bodenablauf bis zum Abscheider und spülen die Leitung dahinter bis zum Kontrollschacht. Das Leeren und Entsorgen des Abscheiderinhalts übernimmt ein Entsorgungsbetrieb."
+            }
+          ],
+          "factIds": ["f12", "f13", "f11", "f14"]
+        },
+        {
+          "heading": "Gesamtschuldner nach Bamberger Satzung: warum Wohnanlagen gemeinsam planen sollten",
+          "blocks": [
+            {
+              "p": "Die Bamberger Entwässerungssatzung gilt nicht nur für Alleineigentümer. Sie bindet ausdrücklich auch Wohnungs- und Teileigentümer, und mehrere Berechtigte haften als Gesamtschuldner. Für eine Eigentümergemeinschaft heißt das: Eine verstopfte gemeinsame Grundleitung ist Sache aller."
+            },
+            {
+              "p": "Für Hausverwaltungen lohnt sich deshalb ein Plan statt vieler Einzeleinsätze. Wir nehmen auf, welche Stränge sich wiederholt zusetzen, reinigen sie gründlich und legen danach mit Ihnen fest, wie oft wir wiederkommen."
+            },
+            {
+              "p": "Ein Faktor dabei ist das Wasser. Für Inselgebiet, Berggebiet und Gaustadt geben die Stadtwerke den Härtebereich hart an, für Bamberg-Ost mittel. In Küchensträngen mit hartem Wasser wachsen Krusten schneller, der Abstand zwischen zwei Terminen kann dort kürzer ausfallen."
+            },
+            {
+              "p": "Ein Aushang im Treppenhaus, dass Fett und Feuchttücher nicht in den Abfluss gehören, kann helfen, die Abstände zu verlängern."
+            }
+          ],
+          "factIds": ["f50", "f1"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir brauen in unserer Gaststätte selbst – was darf vom Sudhaus in Bamberg in den Kanal?",
+          "a": "Treber und Hefe nicht: Die Bamberger Entwässerungssatzung zählt beide zu den festen Stoffen, die nicht eingeleitet werden dürfen. Für gewerbliches Abwasser schließt sie außerdem Temperaturen über 35 °C und aufschwimmende Fette aus. Fragen Sie bei Bamberg Service nach, welche Bedingungen für Ihren Betrieb gelten; die Leitungen halten wir mit regelmäßiger Spülung frei.",
+          "factIds": ["f9", "f10"]
+        },
+        {
+          "q": "Muss unsere Hausverwaltung in Bamberg-Ost die Rohre regelmäßig reinigen lassen?",
+          "a": "Die Bamberger Satzung verlangt vor allem, die private Anlage alle 20 Jahre durch einen fachlich geeigneten Unternehmer prüfen zu lassen. Regelmäßige Reinigung ist dort sinnvoll, wo sich ein Strang immer wieder zusetzt, und lässt sich gut mit der Prüfung verbinden, weil die Kamera ein sauberes Rohr braucht.",
+          "factIds": ["f27"]
+        },
+        {
+          "q": "Unser Café in der Wunderburg gibt nur Kuchen und Suppe aus – brauchen wir einen Fettabscheider?",
+          "a": "Nach den Hinweisen der Stadt sind auch Einrichtungen verpflichtet, in denen warmes Essen ausgegeben wird. Ob das für Ihr Angebot gilt, klären Sie mit Bamberg Service; der Einbau ist dort genehmigungspflichtig. Unabhängig davon halten wir Ihre Küchenleitung mit regelmäßiger Reinigung frei.",
+          "factIds": ["f12"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Bamberg",
+      "seoTitle": "Rohrreinigung Notdienst Bamberg – Rückstau & Starkregen",
+      "metaDescription": "Rohrreinigung Notdienst in Bamberg: Abwasser drückt in den Keller? 24 h erreichbar. Mit Meldepflicht und Nummer von Bamberg Service.",
+      "intro": [
+        "Am 26. Juli 2025 standen im Babenberger Viertel nach einem Starkregen mehrere Keller und Straßen unter Wasser, berichtete die Feuerwehr. Drückt bei Ihnen Abwasser aus dem Bodenablauf oder läuft die Toilette über, lassen Sie sofort kein Wasser mehr laufen.",
+        "Unser Notdienst ist rund um die Uhr telefonisch erreichbar. Wir klären mit Ihnen, ob die Verstopfung in Ihrer Leitung sitzt oder der Straßenkanal voll ist, und machen Ihre Leitung mit Spirale, Hochdruck oder Fräse wieder frei."
+      ],
+      "localServiceInfo": [
+        "Wir sind für Notfälle in allen Bamberger Stadtteilen da, von Gaustadt und Bug bis Bamberg-Ost und in die Wunderburg. Ob überlaufende Toilette, verstopfte Fallleitung oder Rückstau im Keller: Wir beheben die Verstopfung und zeigen Ihnen, wo sie saß.",
+        "Am Telefon helfen uns vier Angaben: Straße und Hausnummer, der Raum, in dem das Wasser steht, ob es draußen gerade regnet und wer uns den Keller aufschließt. In dringenden Fällen rufen Sie bitte an, statt das Formular zu nutzen."
+      ],
+      "sections": [
+        {
+          "heading": "26. Juli 2025, Münchner Ring: wenn der Bamberger Straßenkanal zurückdrückt",
+          "blocks": [
+            {
+              "p": "Wie schnell das Netz bei Starkregen unter Druck gerät, zeigte der Abend des 26. Juli 2025. Die Feuerwehr zählte zwischen etwa 19.30 und 23.15 Uhr elf Einsätze. Auf dem Münchner Ring drückte der hohe Kanaldruck einen Gullideckel immer wieder aus seiner Halterung."
+            },
+            {
+              "p": "In so einem Moment steigt Abwasser in jedem Ablauf, der tiefer liegt als die Straße. Eine Reinigung Ihrer Leitung hilft dann nicht. Lassen Sie kein Wasser laufen, betreten Sie keinen Keller, in dem das Wasser an Steckdosen oder Geräte reicht, und bringen Sie Wertsachen nach oben."
+            },
+            {
+              "p": "Fließt das Wasser ab, sobald der Regen nachlässt, und bleibt der Ablauf danach trotzdem verstopft, kommen wir und machen ihn frei."
+            },
+            {
+              "p": "Langfristig soll der Tiefensammler Bamberg Ost das Netz entlasten. Die Stadt nennt als Ziel unter anderem, das Kanalnetz vor Hochwasser aus dem Main-Donau-Kanal zu schützen und die Überflutungen der Eisenbahnunterführungen zu vermeiden, die es in den vergangenen Jahren zunehmend gab."
+            }
+          ],
+          "factIds": ["f46", "f47", "f48"]
+        },
+        {
+          "heading": "Störung an der eigenen Leitung: was Bamberger Eigentümer der Stadt melden müssen",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung verpflichtet Eigentümer, Störungen und Schäden an Grundstücksanschluss und privater Entwässerung unverzüglich der Stadt anzuzeigen. Zuständig ist die Abteilung Entwässerung von Bamberg Service, Telefon 0951 87-7200."
+            },
+            {
+              "p": "Den Kanaldeckel auf der Straße heben Sie bitte nicht selbst an, auch wenn dort Wasser steht. Das erlaubt die Satzung nur mit schriftlicher Genehmigung der Stadt."
+            },
+            {
+              "p": "Halten Sie fest, was passiert ist: Fotos vom Wasserstand, die Uhrzeit und welche Räume betroffen sind. Notieren Sie auch, wann das Wasser zu steigen begann und ob es draußen regnete. Das brauchen Sie für die Meldung an die Stadt und für Ihre Versicherung."
+            },
+            {
+              "p": "Für die Meldung ist auch wichtig, wo die Ursache lag. Nach unserem Einsatz wissen Sie, ob die Verstopfung in Ihrer Leitung saß, etwa in der Grundleitung unter dem Keller, oder ob das Wasser aus dem Straßenkanal kam."
+            }
+          ],
+          "factIds": ["f49", "f2", "f21"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Gibt es bei Bamberg Service eine Nummer, wenn nachts der Kanal in unserer Straße überläuft?",
+          "a": "Die Abteilung Entwässerung erreichen Sie unter 0951 87-7200. Ob es außerhalb der Bürozeiten eine eigene Störungsnummer gibt, fragen Sie dort vorab nach. Besteht Gefahr für Menschen, etwa in einer überfluteten Unterführung, wählen Sie 112. Für Ihre eigene Leitung erreichen Sie uns rund um die Uhr.",
+          "factIds": ["f2"]
+        },
+        {
+          "q": "Darf ich bei einem Rohrbruch in Bamberg am Wochenende sofort reparieren lassen?",
+          "a": "Ja, wenn Gefahr im Verzug ist. Die Bamberger Satzung verlangt dann, den Beginn der Arbeiten binnen eines Tages schriftlich bei der Stadt anzuzeigen. Sonst gilt eine Anzeige spätestens drei Tage vorher. Wir sagen Ihnen nach dem ersten Blick in die Leitung, ob repariert werden muss oder eine Reinigung reicht.",
+          "factIds": ["f34"]
+        },
+        {
+          "q": "Wer zahlt in Bamberg, wenn nach Starkregen Abwasser aus dem Bodenablauf im Keller kommt?",
+          "a": "Die Stadt schließt in ihrer Satzung Schadensersatz für Schäden aus, die durch eine fehlende oder mangelhafte Rückstausicherung entstehen. Eine funktionierende Sicherung ist also Sache der Eigentümer. Ob Ihre Versicherung zahlt, hängt vom Vertrag ab. Melden Sie den Schaden früh, machen Sie Fotos, und lassen Sie den verstopften Ablauf danach von uns reinigen.",
+          "factIds": ["f43"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Bamberg Service: Telefon 0951 87-7200 ist die Nummer der Abteilung Entwässerung; eine eigene Störungsnummer außerhalb der Bürozeiten wurde nicht gefunden (Notdienst-FAQ verweist auf Nachfrage dort und 112).",
+    "Netzangaben stammen aus Presseinformationen von Güteschutz Kanalbau: 18.000 Grundstücke, Mischwasser-Netz, ca. 60 Sonderbauwerke (März 2011); Spül-/Saugfahrzeuge und Reinigungsintervalle (Oktober 2006). Teile der Stadt entwässern im Trennsystem – vor Veröffentlichung mit aktuellem Stand abgleichen.",
+    "Ob ein Schlauchliner als genehmigungspflichtige „Änderung“ (§ 11 EWS) oder nur als anzeigepflichtige Unterhaltungsarbeit (§ 13 Abs. 1) gilt, ist offen; die Seite verweist auf Bamberg Service.",
+    "Wasserschutzgebiet Gaustadt: Festsetzung Juli 1971 (Stadtwerke-Präsentation 24.04.2023); Grenzen und Auflagen der Verordnung (Neufestsetzung lief 2023) nicht geprüft.",
+    "Prüfpflicht § 14 EWS: Ob der Betrieb als „fachlich geeigneter Unternehmer“ anerkannt wird, muss der Inhaber klären; die Seiten versprechen keinen Nachweis.",
+    "Fettabscheider-Hinweise der Stadt sind vom 14.12.2017; aktuelle Fassung bei Bamberg Service erfragen.",
+    "Starkregen 26.07.2025 (Babenberger Viertel, Münchner Ring) stammt aus inFranken.de (Presse, 29.07.2025), nicht aus einer amtlichen Quelle.",
+    "Gartenstadt: Herkunft (Fernwasser) belegt, Härtewert für die Gartenstadt nicht eigens genannt.",
+    "Nicht recherchiert (Suchbudget erschöpft): Starkregengefahrenkarte Bamberg, Denkmal-Verfahren bei Leitungsarbeiten."
+  ]
+}

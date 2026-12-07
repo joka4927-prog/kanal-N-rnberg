@@ -1,6 +1,6 @@
 import { blogCategory, blogPost, author, caseStudy, page, redirect, service } from './documents/content'
 import { district } from './documents/district'
-import { city, cityLandingPage, region } from './documents/geography'
+import { city, cityLandingPage, cityServicePage, region } from './documents/geography'
 import { homePage, siteSettings } from './documents/settings'
 import { objectTypes } from './objects'
 import { review } from './documents/review'
@@ -16,6 +16,7 @@ export const schemaTypes = [
   city,
   district,
   cityLandingPage,
+  cityServicePage,
   blogPost,
   blogCategory,
   author,

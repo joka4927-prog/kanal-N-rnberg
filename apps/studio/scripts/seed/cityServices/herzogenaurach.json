@@ -1,0 +1,978 @@
+{
+  "citySlug": "herzogenaurach",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Wer eine bestehende Entwässerungsanlage ändert, beantragt eine Entwässerungsgenehmigung; der Antrag geht in dreifacher Ausfertigung an das Tiefbauamt.",
+      "quote": "sowie bei Änderungen an bestehenden Entwässerungsanlagen ist eine Entwässerungsgenehmigung zu beantragen. Der Antrag ist in 3-facher Ausfertigung beim Tiefbauamt der Stadt Herzogenaurach einzureichen.",
+      "url": "https://www.herzogenaurach.de/rathaus/aemter/stadtentwaesserung/",
+      "source": "Stadt Herzogenaurach: Stadtentwässerung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "Autowaschanlagen, Kfz-Werkstätten und Tankstellen brauchen einen Leichtflüssigkeitsabscheider nach DIN EN 858 und DIN 1999.",
+      "quote": "Bei Autowaschanlagen, Kfz-Werkstätten, Tankstellen und ähnlichen Gewerbebetrieben, bei denen Benzin und vergleichbare Leichtflüssigkeiten anfallen, müssen Leichtflüssigkeitsabscheider nach DIN EN 858 und DIN 1999 Bestandteil der Grundstücksentwässerungsanlage sein.",
+      "url": "https://www.herzogenaurach.de/rathaus/aemter/stadtentwaesserung/",
+      "source": "Stadt Herzogenaurach: Stadtentwässerung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Für Probleme mit der Kanalisation nennt die Stadt die Ruf-Bereitschaft der Stadtentwässerung unter 09132 796823 (Zeiten nicht angegeben).",
+      "quote": "Bei Problemen mit der Kanalisation melden Sie sich bei der Ruf-Bereitschaft der Stadtentwässerung: +49 (0) 9132 / 796823",
+      "url": "https://www.herzogenaurach.de/stadtraum/natur-umwelt/starkregen",
+      "source": "Stadt Herzogenaurach: Starkregen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Im Notfall verweist die Stadt auf die 112 für Feuerwehr und Rettungsdienst.",
+      "quote": "Im Notfall gilt die Rufnummer 112 ohne Vorwahl für Feuerwehr und Rettungsdienst!",
+      "url": "https://www.herzogenaurach.de/stadtraum/natur-umwelt/starkregen",
+      "source": "Stadt Herzogenaurach: Starkregen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Die private Grundstücksentwässerung endet an einem Revisionsschacht; bei Trennsystem führen mehrere Anschlusskanäle zur städtischen Kanalisation.",
+      "quote": "Die Grundstücksentwässerungsanlage endet mit einem Revisionsschacht, der über den Anschlusskanal bzw. die Anschlusskanäle (bei Trennsystem) an die städtische Kanalisation angeschlossen ist.",
+      "url": "https://www.herzogenaurach.de/stadtraum/natur-umwelt/buerger",
+      "source": "Stadt Herzogenaurach: Aufgaben der Grundstückseigentümer (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Private Leitungen müssen im Freispiegel entwässern können und frostsicher mindestens 0,8 Meter tief liegen.",
+      "quote": "Alle Leitungen müssen vom Gefälle her so verlegt werden, dass die Grundstücksentwässerungsanlage im Freispiegel entwässert werden kann. Außerdem müssen alle Leitungen frostsicher mindestens in 0,8 Meter Tiefe verlegt sein.",
+      "url": "https://www.herzogenaurach.de/stadtraum/natur-umwelt/buerger",
+      "source": "Stadt Herzogenaurach: Aufgaben der Grundstückseigentümer (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Die Stadt bittet, Hygieneartikel, Gebrauchsmaterialien und Essensreste nicht über die Toilette zu entsorgen, damit Verstopfungen und lahmgelegte Pumpwerke vermieden werden.",
+      "quote": "Verstopfungen in der städtischen Kanalisation und dadurch lahmgelegte Pumpwerke vermieden werden. […] Ein wichtiger Baustein ist hier die Entsorgung von Gebrauchsmaterialen, Hygieneartikeln oder Essensresten, die nicht über die Toilette entsorgt werden dürfen.",
+      "url": "https://www.herzogenaurach.de/stadtraum/natur-umwelt/buerger",
+      "source": "Stadt Herzogenaurach: Aufgaben der Grundstückseigentümer (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Eine optische Untersuchung (Befahrung) ohne Mängel reicht der Stadt als Dichtheitsnachweis.",
+      "quote": "Eine Optische Untersuchung (Befahrung) der Grundstücksentwässerungsanlage, die keine Mängel aufweist, ist als Dichtheitsnachweis ausreichend.",
+      "url": "https://www.herzogenaurach.de/stadtraum/natur-umwelt/buerger",
+      "source": "Stadt Herzogenaurach: Aufgaben der Grundstückseigentümer (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Fehlt der Kontrollschacht, endet der Grundstücksanschluss an der Grenze zum öffentlichen Straßengrund (§ 3 Nr. 7 EWS).",
+      "quote": "Ist entgegen § 9 Abs. 3 Satz 1 EWS kein Kontrollschacht vorhanden, endet der Grundstücksanschluss an der Grenze privater Grundstücke zum öffentlichen Straßengrund.",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Am Ende jeder Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten (§ 9 Abs. 3 EWS).",
+      "quote": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten.",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Fehlt ausreichendes Gefälle zum Kanal, kann die Stadt eine Hebeanlage verlangen (§ 9 Abs. 4 EWS).",
+      "quote": "Besteht zum Kanal kein ausreichendes Gefälle, kann die Stadt vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Eine erforderliche Hebeanlage gehört zur privaten Grundstücksentwässerungsanlage (§ 3 Nr. 8 EWS).",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Herstellen, Ändern und größere Unterhaltungsarbeiten sind spätestens drei Tage vorher schriftlich mit Benennung des Unternehmers anzuzeigen; bei Gefahr im Verzug binnen 24 Stunden (§ 11 Abs. 1 EWS).",
+      "quote": "Der Grundstückseigentümer hat der Stadt den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen. Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Neue Anlagen prüft vor dem Verdecken und vor der Inbetriebnahme ein nicht an der Bauausführung beteiligter, fachlich geeigneter Unternehmer; die Bestätigungen gehen unaufgefordert an die Stadt (§ 11 Abs. 3 und 4 EWS).",
+      "quote": "Der Grundstückseigentümer hat die Grundstücksentwässerungsanlage vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen und das Ergebnis durch diesen bestätigen zu lassen. […] Soweit die Stadt die Prüfungen nicht selbst vornimmt, hat der Grundstückseigentümer der Stadt die Bestätigungen nach Abs. 3 vor Verdeckung der Leitungen und vor Inbetriebnahme der Grundstücksentwässerungsanlage unaufgefordert vorzulegen.",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Prüfung alle 20 Jahre ab Inbetriebnahme, in Wasserschutzgebieten gilt die Schutzgebietsverordnung; Bestätigung binnen vier Wochen; bei erheblichen Mängeln Nachprüfung binnen zwei Monaten (§ 12 Abs. 1 EWS).",
+      "quote": "in Abständen von jeweils 20 Jahren ab Inbetriebnahme auf eigene Kosten durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen und das Ergebnis durch diesen bestätigen zu lassen; für Anlagen in Wasserschutzgebieten bleiben die Festlegungen in der jeweiligen Schutzgebietsverordnung unberührt. Der Grundstückseigentümer hat der Stadt die Bestätigung innerhalb von vier Wochen nach Abschluss der Prüfung unaufgefordert vorzulegen. […] Bei erheblichen Mängeln ist innerhalb von zwei Monaten nach Ausstellung der Bestätigung eine Nachprüfung durchzuführen",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerungsanlage sind unverzüglich der Stadt anzuzeigen (§ 12 Abs. 3 EWS).",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich der Stadt anzuzeigen.",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Schutt, Asche, Sand, Kies, Faserstoffe und Zement dürfen nicht in die Entwässerungsanlage (§ 15 Abs. 2 Nr. 7 EWS).",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement, Kunstharze, Teer, Pappe",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Küchenabfälle und flüssige Stoffe, die erhärten, dürfen nicht in die Entwässerungsanlage (§ 15 Abs. 2 Nr. 7 EWS).",
+      "quote": "Küchenabfälle, Schlachtabfälle, Treber, Hefe, flüssige Stoffe, die erhärten",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Gewerbliches Abwasser darf nicht wärmer als +35 °C sein und keine aufschwimmenden Öle und Fette enthalten (§ 15 Abs. 2 Nr. 11 EWS).",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als +35 °C ist, […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Abscheider sind regelmäßig zu warten; die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen (§ 16 EWS).",
+      "quote": "Die Abscheider sind nach den allgemein anerkannten Regeln der Technik zu errichten, zu betreiben und regelmäßig zu warten. Die Stadt kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Für Rückstauschäden aus Betriebsstörungen, die sich auch bei ordnungsgemäßem Kanalbetrieb nicht vermeiden lassen, haftet die Stadt nicht (§ 18 Abs. 1 EWS).",
+      "quote": "Die Stadt haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen, die sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung der Entwässerungseinrichtung nicht vermeiden lassen. Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Ein fachlich geeigneter Unternehmer braucht u. a. qualifizierte Leitung und Personal, passende Geräte, Kenntnis der Normen und eine interne Qualitätssicherung (§ 3 Nr. 14 EWS).",
+      "quote": "Voraussetzungen für die fachliche Eignung sind insbesondere – die ausreichende berufliche Qualifikation und Fachkunde der verantwortlichen technischen Leitung, – die Sachkunde des eingesetzten Personals und dessen nachweisliche Qualifikation für die jeweiligen Arbeiten an Grundstücksentwässerungsanlagen, – die Verfügbarkeit der benötigten Werkzeuge, Maschinen und Geräte",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf",
+      "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Das städtische Formblatt zur Dichtheitsprüfung nennt die optische Inspektion mit Kanalfernsehanlage nach DIN 1986-30 als Prüfverfahren.",
+      "quote": "Optische Inspektion (z.B. Kanalfernsehanlage) nach DIN 1986-30",
+      "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Bauamt/Stadtentwaesserung/08_Formblatt_Dichtheitspruefung.pdf",
+      "source": "Stadt Herzogenaurach, Tiefbauamt – SEH: Formblatt Dichtheitsprüfung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Herzogenaurach hat rund 25.000 sozialversicherungspflichtige Arbeitsplätze, fast 20.000 davon für Einpendler.",
+      "quote": "Gut 26.000 Einwohner leben aktuell in Herzogenaurach, fast genauso viele sozialversicherungspflichtige Arbeitsplätze gibt es (ca. 25.000) […] Fast 20.000 dieser Arbeitsplätze werden dabei von Einpendlern aus der Region angefahren.",
+      "url": "https://www.herzogenaurach.de/rathaus/zahlen-und-fakten",
+      "source": "Stadt Herzogenaurach: Zahlen und Fakten (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Die Stadt liegt auf 296 m über NN, der höchste Punkt (südwestlich von Zweifelsheim) auf 378 m.",
+      "quote": "Höhenlage über NN 296m […] Höchster Bodenpunkt (südwestl. von Zweifelsheim) 378 m",
+      "url": "https://www.herzogenaurach.de/rathaus/zahlen-und-fakten",
+      "source": "Stadt Herzogenaurach: Zahlen und Fakten (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Gewerbeflächen gibt es noch im Gewerbegebiet westlich der Bamberger Straße und in der Erweiterung des Gewerbegebiets westlich der Zeppelinstraße.",
+      "quote": "Die Stadt Herzogenaurach verfügt noch über unbebaute Gewerbeflächen im „Gewerbegebiet westlich der Bamberger Straße“ (Bebauungsplan Nr. 7c) sowie über Flächen in der Erweiterung des „Gewerbegebiets westlich der Zeppelinstraße“ (Bebauungsplan Nr. 8c)",
+      "url": "https://www.herzogenaurach.de/stadtraum/stadtentwicklung-stadtplanung/gewerbegebiete",
+      "source": "Stadt Herzogenaurach: Gewerbegebiete (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Die Stadt entwickelt derzeit das Wohngebiet in der Reuth (Bebauungsplan Nr. 66).",
+      "quote": "Die Stadt Herzogenaurach entwickelt gerade das das „Wohngebiet in der Reuth“",
+      "url": "https://www.herzogenaurach.de/stadtraum/stadtentwicklung-stadtplanung/neubaugebiete",
+      "source": "Stadt Herzogenaurach: Neubaugebiete (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Im Wohngebiet Herzo Base sind der erste und zweite Bauabschnitt nahezu bebaut, der dritte wird erschlossen (Stand der Stadtseite, Datum nicht angegeben).",
+      "quote": "Der 1. Bauabschnitt als auch der 2. Bauabschnitt ist nahezu vollständig bebaut. Aktuell erfolgt die Erschließung des 3. Abschnitts der Herzo Base.",
+      "url": "https://www.herzogenaurach.de/stadtraum/stadtentwicklung-stadtplanung/neubaugebiete/herzo-base-1",
+      "source": "Stadt Herzogenaurach: Wohngebiet Herzo Base (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Niederndorf ist Herzogenaurachs größter Stadtteil; seit der Eingemeindung 1978 entstanden dort große neue Wohngebiete.",
+      "quote": "Im Jahr 1818 zählte Herzogenaurachs größter Stadtteil 41 Gehöfte. […] Seit der Eingemeindung 1978 entstanden großzügige neue Wohngebiete.",
+      "url": "https://www.herzogenaurach.de/stadtraum/ortsteile",
+      "source": "Stadt Herzogenaurach: Ortsteile (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Es gibt drei Sanierungsgebiete: zwei in der Altstadt, eines im Ortskern von Niederndorf.",
+      "quote": "In Herzogenaurach gibt es derzeit drei Sanierungsgebiete, zwei davon liegen in der Altstadt von Herzogenaurach, ein weiteres umfasst den Ortskern von Niederndorf.",
+      "url": "https://www.herzogenaurach.de/stadtraum/stadtentwicklung-stadtplanung/sanierungsgebiete",
+      "source": "Stadt Herzogenaurach: Sanierungsgebiete (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Bauliche Vorhaben in den Sanierungsgebieten müssen von der Stadt nach § 144 BauGB genehmigt werden.",
+      "quote": "Bauliche Vorhaben innerhalb des Sanierungsgebietes sowie Verträge über Grundstücke, z.B. Verkauf, Bestellung einer Hypothek/Grundschuld, Grundstücksteilung müssen durch die Stadt Herzogenaurach genehmigt werden (§ 144 BauGB).",
+      "url": "https://www.herzogenaurach.de/stadtraum/stadtentwicklung-stadtplanung/sanierungsgebiete",
+      "source": "Stadt Herzogenaurach: Sanierungsgebiete (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Die Altstadt hat Fachwerk auf engstem Raum; das älteste Bürgerhaus ist dendrochronologisch auf 1447/48 datiert.",
+      "quote": "Willkommen in Herzogenaurachs Altstadt mit schmucken Fachwerk auf engstem Raum. […] Das älteste Bürgerhaus der Stadt wurde dendrochronologisch in die Baujahre 1447/48 datiert.",
+      "url": "https://www.herzogenaurach.de/entdecken/fraenkische-fachwerkstrasse/fachwerk-in-herzogenaurach",
+      "source": "Stadt Herzogenaurach: Fachwerk in Herzogenaurach (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Im Alten Rathaus am Marktplatz (Fachwerkbau von 1407) ist heute ein Restaurant; an der Hauptstraße liegt eine Gaststätte in einem Fachwerkgebäude.",
+      "quote": "Das Alte Rathaus befindet sich im Herzen der Stadt und schließt den Marktplatz zur Südseite hin ab. […] Der Fachwerkbau wurde 1407 errichtet […] Heute befindet sich in dem Gebäude das Restaurant […] Die Gaststätte der früheren Traditionsbrauereien Zimmerer, später Polster, an der Südseite der Hauptstraße, ist eines der attraktivsten Fachwerkgebäude Herzogenaurachs.",
+      "url": "https://www.herzogenaurach.de/entdecken/fraenkische-fachwerkstrasse/fachwerk-in-herzogenaurach",
+      "source": "Stadt Herzogenaurach: Fachwerk in Herzogenaurach (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Seit 1. August 2019 mischt eine zentrale Anlage eigenes Wasser mit Wasser der Eltersdorfer Gruppe; die Hochzone lag 2020 bei 19,4 °dH; Enthärtungsanlagen sollen neu eingestellt werden.",
+      "quote": "Hier wird das in Herzogenaurach geförderte Wasser mit dem zugekauften Wasser aus der Eltersdorfer Gruppe gemischt. […] Seit 1. August 2019 ist die zentrale Wasservermischungsanlage in Betrieb. Dadurch hat sich die Wasserqualität in der Hochzone verändert. […] der Härtegrad liegt in der Analyse von 2020 bei 19,4°dH. Bitte stellen Sie Ihre Enthärtungsanlagen auf den neuen Härtegrad ein.",
+      "url": "https://www.herzowerke.de/de/wir-fuer-herzogenaurach/dem-herzogenauracher-trinkwasser-auf-der-spur/",
+      "source": "Herzo Werke: Dem Herzogenauracher Trinkwasser auf der Spur (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Die Herzo Werke fördern Trinkwasser aus neun eigenen Brunnen im Wasserschutzgebiet Dohnwald.",
+      "quote": "Heute tragen zur Versorgung der Stadt Herzogenaurach neun eigene Brunnen im Wasserschutzgebiet Dohnwald",
+      "url": "https://www.herzowerke.de/de/leistungen/trinkwasser/wasserversorgung/",
+      "source": "Herzo Werke: Wasserversorgung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Alte Spülkästen brauchen bis zu zwölf Liter pro Spülung, moderne mit Spartaste 3 Liter.",
+      "quote": "Alte Spülkästen schlagen pro Vorgang mit bis zu zwölf Liter zu Buche. Moderne Kästen, die zusätzlich mit einer Spartaste ausgestattet sind, machen mit 3 Litern pro Spülgang ein deutlich besseres Bild.",
+      "url": "https://www.herzowerke.de/de/hilfe-service/energiesparen/wasserspartipps/",
+      "source": "Herzo Werke: Wasserspartipps (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Zur Hochzone gehören auch die Hanglagen nördlich und südlich des Stadtzentrums.",
+      "quote": "sowie die Hanglagen nördlich und südllich des Stadtzentrums und die Gemeinde Aurachtal.",
+      "url": "https://www.herzowerke.de/de/leistungen/trinkwasser/wasseranalyse/",
+      "source": "Herzo Werke: Trinkwasseranalyse 2026",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Bei Gewittern wird laut Stadt Schlamm von Äckern mitgeschwemmt; in Hanglagen werden Straßen und Wege zu Sturzbächen.",
+      "quote": "Straßen verwandeln sich in Sturzbäche, aus Ackerflächen wird Schlamm mitgeschwemmt und fruchtbarer Boden abgetragen. […] In Hanglagen verwandeln sich Straßen, Wege und Felder dann schnell in Sturzbäche.",
+      "url": "https://www.herzogenaurach.de/stadtraum/natur-umwelt/starkregen",
+      "source": "Stadt Herzogenaurach: Starkregen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Am 11.08.2020 wurden an drei Messstationen 50 bis 60 Liter pro Quadratmeter in sehr kurzer Zeit gemessen, ein 100-jährliches Starkregenereignis.",
+      "quote": "Am 11. August 2020 hat ein relativ kleinräumiges Starkregenereignis stattgefunden. […] In drei verschiedenen Messstation im Stadtgebiet Herzogenaurach wurden Regenmengen von 50 bis 60 Liter pro Quadratmeter in einem sehr kurzen Zeitraum gemessen. Dies entspricht einem 100-jährigen Starkregenereignis.",
+      "url": "https://www.infranken.de/lk/gem/trockene-zahlen-zum-wasser-art-5099767,PRINT",
+      "source": "inFranken / Fränkischer Tag: Trockene Zahlen zum Wasser (23.10.2020)",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Nach dem Starkregen 2020 betonte die Stadt: Gullys und Bodenrinnen außen müssen regelmäßig gereinigt werden und dürfen nicht verstopft sein.",
+      "quote": "Außenliegende Wasserabläufe, also kleine Gullys oder Regenrinnen im Boden, müssen regelmäßig gereinigt werden und dürfen nicht verstopft sein.",
+      "url": "https://www.infranken.de/lk/gem/trockene-zahlen-zum-wasser-art-5099767,PRINT",
+      "source": "inFranken / Fränkischer Tag: Trockene Zahlen zum Wasser (23.10.2020)",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Am 11.08.2020 hatte die Feuerwehr 134 Einsätze; am stärksten betroffen waren die Stadtmitte und der Bereich zum Wiwaweiher.",
+      "quote": "150 Feuerwehrleute haben 134 Einsätze, betroffen von der Wassermassen, die zur Erde fallen, sind vor allem die Stadtmitte und der Bereich zum Wiwaweiher hin.",
+      "url": "https://www.infranken.de/lk/gem/am-tag-als-der-regen-kam-art-5105585,PRINT",
+      "source": "inFranken / Fränkischer Tag: Am Tag, als der Regen kam (31.10.2020)",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Laut Tiefbauamt verkraftet der Kanal normalen Regen bis zum dreijährigen Ereignis problemlos.",
+      "quote": "Regen, bis hin zum so genannten dreijährigen Ereignis, könnten vom Kanal problemlos verkraftet werden",
+      "url": "https://www.infranken.de/lk/gem/am-tag-als-der-regen-kam-art-5105585,PRINT",
+      "source": "inFranken / Fränkischer Tag: Am Tag, als der Regen kam (31.10.2020)",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Nach der Kanal-TV-Untersuchung 2019 im alten Ortskern wählte die Stadt eine grabenlose Sanierung mit Inlinern, bei kleineren Schäden mit Kurzlinern.",
+      "quote": "über das Ergebnis der im Jahr 2019 erfolgten Kanal-TV-Untersuchung im alten Ortskern von Herzogenaurach […] Zum Einsatz kommt dafür eine grabenlose Rohrsanierung mit Inlinertechnik. […] Bei kleineren Schäden wird ein sogenannter Kurzliner verwendet",
+      "url": "https://www.infranken.de/lk/gem/rohre-werden-saniert-art-5073786,PRINT",
+      "source": "inFranken / Fränkischer Tag: Rohre werden saniert (18.03.2021)",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Die Schadstellen im alten Ortskern betrafen überwiegend die Hausanschlüsse, auch in der Steggasse.",
+      "quote": "Warum die Steggasse, die erst vor einigen Jahren einen neuen Abwasserkanal bekam, jetzt schon wieder saniert werden soll […] Auf der Karte sind die roten Punkte nur kleine Abschnitte und betreffen überwiegend die Hausanschlüsse",
+      "url": "https://www.infranken.de/lk/gem/rohre-werden-saniert-art-5073786,PRINT",
+      "source": "inFranken / Fränkischer Tag: Rohre werden saniert (18.03.2021)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "2021 plante die Stadt einen neuen Kanal in Kellergasse und Eichelmühlgasse (Bau 2022–2023), weil der alte kaum Gefälle hatte und teils unter Privatgrundstücken lag.",
+      "quote": "Konkret geht es um den Kanalbau in der Kellergasse und in der Eichelmühlgasse. […] Zum einen hat der bestehende alte Kanal kaum ein Gefälle. Zum anderen liegt er teilweise verschachtelt auch unter privaten Grundstücken, weshalb er umgeleitet werden muss. […] Die Maßnahme soll 2022 beginnen und bis Jahresende 2023 fertiggestellt sein.",
+      "url": "https://www.infranken.de/lk/gem/auf-ins-neue-jahr-art-5148722,PRINT",
+      "source": "inFranken / Fränkischer Tag: Auf ins neue Jahr (17.03.2021)",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "2020 baute die Stadt in Haundorf ein neues Regenüberlaufbecken mit Pumpstation; während des Baus wurde das Abwasser aus Haundorf und Beutelsdorf über den Hügel zur Kläranlage gepumpt.",
+      "quote": "Diese sind da, um das neue Regenüberlaufbecken und eine neue Pumpstation zu errichten. […] Zurzeit sogt eine Übergangslösung dafür, dass die Abwässer aus Haundorf und Beutelsdorf über den Hügel gepumpt werden, um der Herzogenauracher Kläranlage zugeführt zu werden.",
+      "url": "https://www.infranken.de/lk/gem/ab-in-bimbach-und-klaeranlage-art-4989031,PRINT",
+      "source": "inFranken / Fränkischer Tag: Ab in Bimbach und Kläranlage (01.04.2020)",
+      "reused": false
+    },
+    {
+      "id": "h8",
+      "claim": "Gesamthärte 2026: Tiefzone 16,5 °dH, Hochzone 20,9 °dH, beide hart.",
+      "quote": "Gesamthärte (°dH) 16,5 20,9 […] Härtebereich hart hart […] Werte aus 2026",
+      "url": "https://www.herzowerke.de/de/leistungen/trinkwasser/wasseranalyse/",
+      "source": "Herzo Werke, Trinkwasseranalyse 2026",
+      "reused": true
+    },
+    {
+      "id": "h9",
+      "claim": "Zuordnung der Zonen: Hochzone mit Hammerbach, Haundorf, Zweifelsheim und Hanglagen; Tiefzone mit Stadtgebiet, Niederndorf, Hauptendorf, Burgstall.",
+      "quote": "Zur Hochzone gehören: Beutelsdorf, Dondörflein, Hammerbach, Haundorf, Höfen, Steinbach, Welkenbach, Zweifelsheim sowie die Hanglagen […] Zur Tiefzone gehören: Das Stadtgebiet Herzogenaurach, Niederndorf, Hauptendorf und Burgstall.",
+      "url": "https://www.herzowerke.de/de/leistungen/trinkwasser/wasseranalyse/",
+      "source": "Herzo Werke, Trinkwasseranalyse 2026",
+      "reused": true
+    },
+    {
+      "id": "h10",
+      "claim": "Bereitschaftsdienst Trinkwasser der Herzo Werke: 09132 904-54, rund um die Uhr.",
+      "quote": "Trinkwasser 09132 904-54 […] Der Bereitschaftsdienst der Herzo Werke ist an 365 Tagen rund um die Uhr, 24 Stunden erreichbar.",
+      "url": "https://www.herzowerke.de/",
+      "source": "Herzo Werke, Notfallnummern",
+      "reused": true
+    },
+    {
+      "id": "h11",
+      "claim": "Gaststätten, Hotels, Metzgereien und Essensausgaben mit Rücklaufgeschirr brauchen einen vorgeschalteten Fettabscheider.",
+      "quote": "Für Gaststätten, Hotels, Metzgereien, Essensausgabestellen mit Rücklaufgeschirr, etc. darf das Abwasser nur über einen vorgeschalteten […] Fettabscheider nach DIN EN 1825",
+      "url": "https://www.herzogenaurach.de/rathaus/aemter/stadtentwaesserung/",
+      "source": "Stadt Herzogenaurach, Stadtentwässerung",
+      "reused": true
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Herzogenaurach",
+      "seoTitle": "Abflussreinigung Herzogenaurach – Kalk in Küche & Bad",
+      "metaDescription": "Abflussreinigung in Herzogenaurach: Waschbecken oder Spüle läuft schlecht ab? 24 h erreichbar. Mit Hinweisen zum harten Wasser der Hochzone.",
+      "intro": [
+        "Aus den Leitungen der Herzo Werke kommt hartes Wasser, in der Hochzone härter als in der Kernstadt. Am Waschtisch, in der Dusche und unter der Spüle setzt sich deshalb Kalk an, an dem Seife, Haare und Fett hängen bleiben.",
+        "Wenn ein Becken nur noch zögerlich leer läuft, reinigen unsere Monteure den Abfluss vom Geruchsverschluss bis zum Anschluss an die Fallleitung. Dafür arbeiten wir mechanisch, Chemie aus dem Handel brauchen wir nicht."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Abflüsse in Küche und Bad in der ganzen Stadt: in den Wohngebieten von Niederndorf, in den Häusern der Altstadt, in der Herzo Base und in Dörfern wie Hammerbach oder Welkenbach.",
+        "Sagen Sie uns beim Anruf, welcher Ablauf betroffen ist, ob im Haus eine Enthärtungsanlage läuft und ob schon ein Reiniger im Becken steht. Dann haben die Monteure das passende Werkzeug dabei."
+      ],
+      "sections": [
+        {
+          "heading": "Mischanlage seit 2019: Wie viel Kalk kommt in Herzogenauracher Abflüssen an?",
+          "blocks": [
+            {
+              "p": "Seit dem 1. August 2019 mischen die Herzo Werke Wasser aus eigenen Brunnen mit zugekauftem Wasser der Eltersdorfer Gruppe. Dadurch sank der Härtegrad in der Hochzone zunächst: Die Analyse von 2020 nannte 19,4 °dH."
+            },
+            {
+              "p": "Für 2026 geben die Herzo Werke 20,9 °dH in der Hochzone und 16,5 °dH in der Tiefzone an, beides im Bereich hart. Zur Hochzone zählen etwa Zweifelsheim, Höfen und Steinbach, zur Tiefzone die Kernstadt, Niederndorf, Hauptendorf und Burgstall."
+            },
+            {
+              "p": "Im Abfluss zeigt sich das als graue, raue Kruste. Sie wächst dort, wo Wasser steht oder langsam fließt: im Geruchsverschluss des Waschtischs, im Bogen hinter der Duschwanne und am Überlauf der Badewanne."
+            },
+            {
+              "p": "Ist der Belag dünn, genügt die Spirale. Sitzt er fest, tragen unsere Monteure ihn mit einem kleinen Fräskopf ab und spülen danach nach. Anschließend zeigen wir Ihnen, an welcher Stelle sich der Kalk gesammelt hatte."
+            }
+          ],
+          "factIds": ["f34", "h8", "h9"]
+        },
+        {
+          "heading": "Niederndorf, Herzo Base, Altstadt: Was Herzogenauracher Küchenabflüsse zusetzt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt verbietet, Küchenabfälle und flüssige Stoffe, die erhärten, in die Kanalisation zu geben. Dazu gehört Bratfett: Warm ist es flüssig, im kalten Rohr unter der Spüle wird es fest."
+            },
+            {
+              "p": "Dort verbindet es sich mit dem Kalk an der Rohrwand. Kaffeesatz, Reis und Nudelreste bleiben daran hängen, bis vom Querschnitt nur noch ein Spalt übrig ist."
+            },
+            {
+              "p": "Niederndorf ist der größte Stadtteil, und seit der Eingemeindung 1978 sind dort große neue Wohngebiete entstanden. Die ersten dieser Küchen sind inzwischen über 40 Jahre in Gebrauch. Was sich in ihnen und anderswo festsetzt, entfernen wir so:"
+            },
+            {
+              "ul": [
+                "**Spüle:** Fett und Speisereste lösen wir mit der Spirale und spülen bis zur Fallleitung nach.",
+                "**Dusche:** Haare und Seifenreste holen wir aus Ablauf und Geruchsverschluss.",
+                "**Waschtisch:** Kalkränder in Siphon und Anschlussrohr tragen wir ab."
+              ]
+            }
+          ],
+          "factIds": ["f18", "f29"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Ich wohne in Haundorf – setzt sich bei uns der Kalk schneller im Abfluss fest?",
+          "a": "Haundorf gehört zur Hochzone, dort lag die Gesamthärte 2026 bei 20,9 °dH, in der Tiefzone bei 16,5 °dH. Bei härterem Wasser wächst der Belag im Geruchsverschluss schneller. Schrauben Sie den Siphon gelegentlich ab und spülen Sie ihn aus. Sitzt der Kalk weiter hinten im Rohr, holen wir ihn mechanisch heraus.",
+          "factIds": ["h8", "h9"]
+        },
+        {
+          "q": "Die Herzo Werke haben 2019 auf Mischwasser umgestellt – muss ich meine Enthärtungsanlage anpassen?",
+          "a": "Die Herzo Werke haben nach dem Start der Mischanlage darum gebeten, Enthärtungsanlagen auf den neuen Härtegrad einzustellen. Das übernimmt der Installateur, der Ihre Anlage betreut. Wir kümmern uns um die Abwasserseite: Ist der Siphon schon verkalkt, reinigen wir ihn und das Rohr dahinter.",
+          "factIds": ["f34"]
+        },
+        {
+          "q": "Unser Haus in Niederndorf ist aus den Achtzigern – hilft bei der Spüle noch die Saugglocke?",
+          "a": "Bei einem einzelnen Becken oft ja. Decken Sie den Überlauf ab und arbeiten Sie mit kräftigen Stößen. Gluckern dabei andere Abläufe oder bleibt das Wasser stehen, sitzt der Pfropfen tiefer im gemeinsamen Rohr. In älteren Küchenleitungen sind es meist Fett und Kalk zusammen, die wir mit der Spirale lösen."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Herzogenaurach",
+      "seoTitle": "Kanalreinigung Herzogenaurach – Grundleitung & Schacht",
+      "metaDescription": "Kanalreinigung in Herzogenaurach: Wasser im Kontrollschacht oder Keller? 24 h erreichbar. Wo nach der Satzung der Anschluss der Stadt endet.",
+      "intro": [
+        "Steht im Kontrollschacht im Hof das Wasser, sitzt die Verstopfung meist in der Grundleitung zwischen Haus und Schacht oder im Anschluss dahinter. In Herzogenaurach entscheidet dieser Schacht auch darüber, wer die Reinigung beauftragt.",
+        "Unsere Monteure spülen Grundleitungen und Hausanschlüsse mit Hochdruck frei und holen Sand und Schlamm aus dem Schacht. Danach sehen Sie selbst, ob das Wasser wieder bis zum Straßenkanal läuft."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Grundleitungen in allen Ortsteilen, vom dicht bebauten Altstadtkern über Burgstall und Hauptendorf bis Beutelsdorf. Gearbeitet wird über den Kontrollschacht oder eine Reinigungsöffnung im Keller.",
+        "Sagen Sie uns beim Anruf, wo der Schacht liegt, ob sich der Deckel öffnen lässt und welche Abläufe im Keller betroffen sind. Hat Ihr Grundstück getrennte Leitungen, ist außerdem wichtig, ob Schmutz- oder Regenwasser steht."
+      ],
+      "sections": [
+        {
+          "heading": "Kein Kontrollschacht im Hof? Wo die Herzogenauracher Satzung Ihre Leitung enden lässt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung schreibt am Ende jeder privaten Anlage einen Kontrollschacht vor. Bis dorthin reicht der Teil des Eigentümers, vom Schacht zur Straße hin liegt der Grundstücksanschluss."
+            },
+            {
+              "p": "Fehlt der Schacht, endet der Grundstücksanschluss nach der Satzung an der Grenze zum öffentlichen Straßengrund. Die Leitung unter Hof und Vorgarten gehört dann vollständig zu Ihrer Anlage."
+            },
+            {
+              "p": "Bei Trennsystem führen getrennte Anschlusskanäle für Schmutz- und Regenwasser zur städtischen Kanalisation, so beschreibt es die Stadt. Auf dem Grundstück gibt es dann zwei Stränge, und jeder kann für sich verstopfen."
+            },
+            {
+              "p": "Für Sie heißt das: Sitzt der Pfropfen zwischen Haus und Schacht oder vor der Grundstücksgrenze, beauftragen Sie die Reinigung. Wir spülen vom Schacht oder von der Reinigungsöffnung aus und sagen Ihnen, ob das Hindernis noch auf Ihrer Seite lag."
+            }
+          ],
+          "factIds": ["f10", "f9", "f5"]
+        },
+        {
+          "heading": "Kellergasse und Eichelmühlgasse: Warum flache Leitungen in der Herzogenauracher Altstadt verschlammen",
+          "blocks": [
+            {
+              "p": "Für die Kellergasse und die Eichelmühlgasse plante die Stadt 2021 einen neuen Kanal, gebaut werden sollte 2022 und 2023. Der alte hatte kaum Gefälle und lag teils verschachtelt unter privaten Grundstücken."
+            },
+            {
+              "p": "Was dort für den öffentlichen Kanal galt, kennen viele Eigentümer von ihrer eigenen Grundleitung: Wo Wasser langsam fließt, setzen sich Sand, Papier und Fett ab. Jede Schicht macht den Querschnitt kleiner, bis das Wasser im Kellerablauf stehen bleibt."
+            },
+            {
+              "p": "Solche Leitungen reinigen wir mit der Hochdruckdüse. Sie arbeitet sich vom Schacht aus in das Rohr vor und spült den gelösten Schmutz zurück in den Schacht, wo wir ihn absaugen."
+            },
+            {
+              "p": "Wurzeln und harte Krusten trägt vorher ein Fräskopf ab. Kehrt die Verstopfung bald zurück, zeigt eine Kamerafahrt, ob ein Versatz oder ein abgesacktes Rohrstück der Grund ist."
+            }
+          ],
+          "factIds": ["f45"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bei uns in Burgstall gibt es keinen Schacht im Garten – wie kommen Sie an die Grundleitung?",
+          "a": "Dann reinigen wir über eine Reinigungsöffnung im Keller, häufig dort, wo die Fallleitung im Boden verschwindet. Ohne Kontrollschacht reicht Ihre Anlage nach der Satzung bis zur Grenze zum Straßengrund. Bis dorthin spülen wir die Leitung und sagen Ihnen, wo das Hindernis saß.",
+          "factIds": ["f9"]
+        },
+        {
+          "q": "Die Stadt spricht bei Trennsystem von mehreren Anschlusskanälen – welcher ist bei uns verstopft?",
+          "a": "Das zeigt sich daran, wann Wasser steht. Läuft nach Duschen, Spülen oder Waschen nichts ab, ist es der Schmutzwasserstrang. Staut es sich nur bei Regen im Hofablauf oder an den Fallrohren, betrifft es die Regenleitung. Am Telefon fragen wir das ab und reinigen gezielt den betroffenen Strang.",
+          "factIds": ["f5"]
+        },
+        {
+          "q": "Muss ich dem Tiefbauamt am Marktplatz melden, dass unser Anschluss beschädigt ist?",
+          "a": "Ja. Die Satzung verlangt, Störungen und Schäden an Grundstücksanschluss und eigener Anlage unverzüglich der Stadt anzuzeigen. Finden wir beim Reinigen einen Riss, eingewachsene Wurzeln oder ein eingebrochenes Stück, beschreiben wir Ihnen Lage und Art. So ist Ihre Meldung vollständig.",
+          "factIds": ["f16"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Herzogenaurach",
+      "seoTitle": "Hochdruckspülung Herzogenaurach – Sand, Schlamm & Fett",
+      "metaDescription": "Hochdruckspülung in Herzogenaurach: Sand oder Bauschlamm im Rohr? 24 h erreichbar. Für Hofabläufe in Hanglage und Neubauten.",
+      "intro": [
+        "Nach einem Gewitter liegt Sand im Hofablauf, im Neubau hat sich Zementschlamm im Rohr abgesetzt, in der Küche eine Fettschicht. In Herzogenaurach kommt dazu, dass ganze Wohngebiete nördlich und südlich des Zentrums am Hang liegen.",
+        "Die Hochdruckspülung holt solche Ablagerungen allein mit Wasser aus der Leitung. Unsere Monteure stellen Druck und Düse auf das Rohr ein und spülen den Schmutz bis zum Schacht."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Leitungen im Haus, Grundleitungen und Hofentwässerungen, in den Hanglagen ebenso wie in Niederndorf, Haundorf, Dondörflein oder der Herzo Base.",
+        "Beschreiben Sie uns beim Anruf, was Sie im Ablauf sehen: Sand, grauen Schlamm, Fett oder Wurzeln. Hilfreich ist auch, ob gerade gebaut wurde und wo der nächste Schacht oder die Reinigungsöffnung liegt."
+      ],
+      "sections": [
+        {
+          "heading": "Bauschlamm im neuen Rohr: Was Herzogenauracher Bauherren in der Herzo Base wissen sollten",
+          "blocks": [
+            {
+              "p": "Im Wohngebiet Herzo Base sind der erste und zweite Bauabschnitt nach Angaben der Stadt nahezu bebaut, der dritte wird erschlossen. Wo gebaut wird, landen leicht Zementwasser, Sand und Fliesenkleber in frischen Abläufen."
+            },
+            {
+              "p": "Die Entwässerungssatzung zählt Schutt, Sand, Kies und Zement ausdrücklich zu den Stoffen, die nicht in die Kanalisation dürfen. Im Rohr härtet Zementschlämme aus und verengt es Schicht für Schicht."
+            },
+            {
+              "p": "Frische Rückstände lassen sich mit der Hochdruckdüse noch gut lösen. Je länger sie liegen, desto fester werden sie; dann trägt vor dem Spülen ein Fräskopf ab, was angebacken ist."
+            },
+            {
+              "p": "Lassen Sie die Leitungen deshalb spülen, bevor Bad und Küche in Betrieb gehen. Bis zum Einzug ist dann nichts mehr hart geworden, und eine spätere Kamerafahrt zeigt das Rohr und nicht den Belag."
+            }
+          ],
+          "factIds": ["f28", "f17"]
+        },
+        {
+          "heading": "Gullys und Bodenrinnen am Hang: Was die Stadt Herzogenaurach nach dem Starkregen 2020 empfahl",
+          "blocks": [
+            {
+              "p": "Nach dem Starkregen im Sommer 2020 fasste die Stadt zusammen, was Eigentümer selbst tun können. Ein Punkt: Außen liegende Abläufe, also kleine Gullys und Rinnen im Boden, müssen regelmäßig gereinigt werden und dürfen nicht verstopft sein."
+            },
+            {
+              "p": "Zur Hochzone der Wasserversorgung gehören die Hanglagen nördlich und südlich des Zentrums. Die Stadt beschreibt, wie bei Gewittern Schlamm von Äckern mitgeschwemmt wird und Straßen in Hanglagen zu Sturzbächen werden."
+            },
+            {
+              "p": "Was dabei in Hofrinne und Sandfang landet, rutscht bei jedem weiteren Regen ein Stück tiefer in die Leitung. Dort bildet es feste Bänke, an denen sich Laub und Erde sammeln."
+            },
+            {
+              "p": "Mit der Hochdruckspülung holen wir Sand und Schlamm aus Rinne, Sandfang und Anschlussleitung. Am Ende läuft ein Eimer Wasser ohne Stau durch, und Sie sehen am Schacht, dass die Leitung wieder frei ist."
+            }
+          ],
+          "factIds": ["f40", "f37", "f38"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir bauen im dritten Abschnitt der Herzo Base – sollen wir die Leitungen vor dem Einzug spülen lassen?",
+          "a": "Das ist sinnvoll, wenn Handwerker Zementwasser, Fugenmasse oder Kleberreste in Abläufe gegeben haben. Frisch lassen sich diese Reste noch gut lösen, ausgehärtet nur noch mit der Fräse. Nach dem Spülen wissen Sie, dass alle Leitungen frei sind, bevor die Möbel kommen.",
+          "factIds": ["f28"]
+        },
+        {
+          "q": "Unser Grundstück bei Zweifelsheim liegt hoch am Hang – warum ist nach jedem Gewitter Sand im Hofablauf?",
+          "a": "Südwestlich von Zweifelsheim liegt mit 378 Metern der höchste Punkt der Stadt, das Zentrum liegt auf 296 Metern. Wo Regen über solche Höhenunterschiede abläuft, nimmt er Erde mit. Schauen Sie nach starkem Regen in den Sandfang. Liegt der Sand schon in der Leitung, spülen wir ihn heraus.",
+          "factIds": ["f25"]
+        },
+        {
+          "q": "Unser Haus steht in der Altstadt beim Türmersturm – verträgt die alte Leitung eine Hochdruckspülung?",
+          "a": "Das klären wir vorher. Nennen Sie uns das ungefähre Baujahr; bei Zweifeln fährt zuerst die Kamera durch. Danach stellen wir Druck, Wassermenge und Düse auf Material und Zustand des Rohrs ein. Ist es für eine Spülung zu stark beschädigt, sagen wir Ihnen das, bevor wir beginnen."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Herzogenaurach",
+      "seoTitle": "Kanalinspektion Herzogenaurach – Prüfung alle 20 Jahre",
+      "metaDescription": "Kanalinspektion in Herzogenaurach: Prüfung für die Stadt fällig? 24 h erreichbar. Kamerabefund nach DIN 1986-30 für Alt- und Neubau.",
+      "intro": [
+        "Ein Neubau im Wohngebiet in der Reuth, ein Hauskauf in Niederndorf oder die Prüfung nach 20 Jahren: In Herzogenaurach gibt es mehrere Anlässe, die Abwasserleitungen mit der Kamera anzusehen.",
+        "Unsere Monteure reinigen die Leitung, fahren sie mit der Kamera ab und halten jede Auffälligkeit mit Lage und Entfernung fest. Den Bericht bekommen Sie zum Aufbewahren oder Weitergeben."
+      ],
+      "localServiceInfo": [
+        "Kamerabefahrungen übernehmen wir in der ganzen Stadt, in den Neubaugebieten ebenso wie in Hauptendorf, Dondörflein oder Welkenbach.",
+        "Nennen Sie uns beim Anruf den Anlass, das Baujahr und ob es einen Entwässerungsplan gibt. Ob die Stadt für die Bestätigung auf ihrem Formblatt einen besonderen Eignungsnachweis verlangt, klären Sie bitte vorab mit der Stadtentwässerung."
+      ],
+      "sections": [
+        {
+          "heading": "Neubau im Wohngebiet in der Reuth: Welche Prüfung verlangt Herzogenaurach vor dem Zuschütten?",
+          "blocks": [
+            {
+              "p": "Mit dem Wohngebiet in der Reuth entwickelt die Stadt derzeit neues Bauland. Für jede neue Grundstücksentwässerung verlangt ihre Satzung zwei Prüfungen: vor dem Verdecken der Leitungen, ob sie satzungsgemäß verlegt sind, und vor der Inbetriebnahme, ob die Anlage mängelfrei ist."
+            },
+            {
+              "p": "Prüfen darf ein fachlich geeigneter Unternehmer, der nicht an der Bauausführung beteiligt war. Er bestätigt das Ergebnis, und der Bauherr legt die Bestätigungen der Stadt unaufgefordert vor."
+            },
+            {
+              "p": "Mit der Kamera sehen wir, ob Rohre versetzt, verformt oder beim Verfüllen beschädigt wurden. Solange die Leitungen offen liegen, lässt sich ein Fehler mit wenig Aufwand beheben; nach dem Pflastern der Einfahrt nicht mehr."
+            },
+            {
+              "p": "Für die Bauleitung ist die Kamerafahrt deshalb ein sinnvoller Zwischenschritt. Ob unser Befund als Bestätigung im Sinne der Satzung genügt, stimmen Sie bitte vorher mit dem Tiefbauamt ab."
+            }
+          ],
+          "factIds": ["f27", "f14"]
+        },
+        {
+          "heading": "Kamera statt Druckprobe: Was das Herzogenauracher Formblatt nach DIN 1986-30 vorsieht",
+          "blocks": [
+            {
+              "p": "Auf ihrem Formblatt zur Dichtheitsprüfung führt die Stadt die optische Inspektion mit einer Kanalfernsehanlage nach DIN 1986-30 als Prüfverfahren auf, neben Luft- und Wasserprüfung. Für die wiederkehrende Prüfung genügt ihr eine Befahrung ohne Mängel als Dichtheitsnachweis."
+            },
+            {
+              "p": "Zeigt die Kamera Schäden, sind sie nach der Satzung unverzüglich zu beheben. Bei erheblichen Mängeln ist innerhalb von zwei Monaten nach der Bestätigung eine Nachprüfung fällig."
+            },
+            {
+              "p": "Damit Sie die Lage beurteilen können, enthält unser Bericht:"
+            },
+            {
+              "ul": [
+                "**Haltungen:** welche Strecken vom Schacht oder der Reinigungsöffnung aus befahren wurden,",
+                "**Befunde:** Risse, Versätze, Wurzeln oder Ablagerungen mit Meterangabe und Foto,",
+                "**Rohrdaten:** Material und Durchmesser, soweit erkennbar,",
+                "**Aufzeichnung:** das Video auf Wunsch zum Weitergeben an Stadt oder Gutachter."
+              ]
+            }
+          ],
+          "factIds": ["f23", "f8", "f15"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir kaufen ein Haus in Niederndorf – lohnt sich vorher eine Kamerafahrt durch die Grundleitung?",
+          "a": "Ja, wenn Sie wissen wollen, ob bald eine Sanierung ansteht. Fragen Sie den Verkäufer außerdem nach der letzten Bestätigung für die Stadt. Die Satzung verlangt die Prüfung alle 20 Jahre ab Inbetriebnahme, und mit dem Haus übernehmen Sie diese Pflicht.",
+          "factIds": ["f15"]
+        },
+        {
+          "q": "Gilt die 20-Jahres-Frist auch, wenn mein Grundstück im Wasserschutzgebiet am Dohnwald liegt?",
+          "a": "Für Anlagen in Wasserschutzgebieten verweist die Satzung auf die jeweilige Schutzgebietsverordnung, dort können andere Abstände stehen. Im Dohnwald fördern die Herzo Werke Trinkwasser aus neun eigenen Brunnen. Ob Ihr Grundstück in der Schutzzone liegt, sagt Ihnen die Stadtentwässerung; die Kamerafahrt dafür übernehmen wir.",
+          "factIds": ["f15", "f35"]
+        },
+        {
+          "q": "Akzeptiert die Stadtentwässerung Herzogenaurach jede Firma für die Bestätigung nach der Prüfung?",
+          "a": "Die Satzung verlangt einen fachlich geeigneten Unternehmer. Sie nennt dafür unter anderem qualifizierte Leitung und Personal, die nötigen Geräte, Kenntnis der Normen und eine eigene Qualitätssicherung. Welchen Nachweis die Stadt im Einzelfall sehen will, erfragen Sie dort. Die Kamerafahrt mit Bericht bekommen Sie von uns.",
+          "factIds": ["f22"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Herzogenaurach",
+      "seoTitle": "Rohrsanierung Herzogenaurach – Inliner statt Graben",
+      "metaDescription": "Rohrsanierung in Herzogenaurach: Rohr undicht oder eingebrochen? 24 h erreichbar. Was die Stadt vor Arbeiten an der Entwässerung verlangt.",
+      "intro": [
+        "Geht ein Rohr trotz Reinigung immer wieder zu, wachsen Wurzeln an derselben Muffe oder sackt der Hof über der Leitung ab, reicht Spülen nicht mehr. Dann muss das Rohr selbst erneuert werden, in der engen Herzogenauracher Altstadt häufig ohne Graben.",
+        "Unsere Monteure reparieren einzelne Stellen, kleiden ganze Strecken von innen aus oder verlegen neue Leitungen, je nachdem, was die Kamera zeigt. Die Abstimmung mit der Stadt bereiten wir gemeinsam mit Ihnen vor."
+      ],
+      "localServiceInfo": [
+        "Wir erneuern Abwasserleitungen in Altstadthäusern ebenso wie in den Siedlungen von Niederndorf, Haundorf oder Höfen. Wo das Rohr es zulässt, arbeiten wir von innen, damit Hof und Kellerboden geschlossen bleiben.",
+        "Für ein Angebot brauchen wir Kameraaufnahmen oder einen Termin, um sie zu machen. Nennen Sie uns außerdem das Baujahr und ob Ihr Haus in einem der Sanierungsgebiete liegt."
+      ],
+      "sections": [
+        {
+          "heading": "Fachwerk auf engstem Raum: Wann in Herzogenaurach der Inliner den Graben ersetzt",
+          "blocks": [
+            {
+              "p": "Die Altstadt hat Fachwerk auf engstem Raum, das älteste Bürgerhaus ist auf die Jahre 1447/48 datiert. Zwischen solchen Häusern und unter ihren Höfen bleibt für einen Graben wenig Platz."
+            },
+            {
+              "p": "Die Stadt hat 2019 die Kanäle im alten Ortskern mit der Kamera untersucht. Die Schadstellen betrafen überwiegend die Hausanschlüsse, auch in der Steggasse, und saniert werden sollte grabenlos mit Inlinern und bei kleinen Schäden mit Kurzlinern."
+            },
+            {
+              "p": "Dasselbe Prinzip nutzen wir auf Ihrer Seite des Kontrollschachts. Ein harzgetränkter Schlauch wird in die alte Leitung eingezogen und härtet dort aus; eine einzelne Schadstelle dichtet ein Kurzliner ab."
+            },
+            {
+              "p": "Voraussetzung ist ein Rohr, das noch seine Form hat. Ist es eingebrochen oder stimmt das Gefälle nicht, verlegen wir ein neues Stück, im Haus häufig unter der Kellerdecke, wo es später leicht zugänglich bleibt."
+            }
+          ],
+          "factIds": ["f32", "f43", "f44"]
+        },
+        {
+          "heading": "Erst anzeigen, dann bauen: Was die Stadt Herzogenaurach vor Arbeiten an der Hausentwässerung verlangt",
+          "blocks": [
+            {
+              "p": "Wer eine bestehende Entwässerungsanlage ändert, beantragt bei der Stadt eine Entwässerungsgenehmigung. Der Antrag geht in dreifacher Ausfertigung an das Tiefbauamt."
+            },
+            {
+              "p": "Den Beginn der Arbeiten zeigen Sie nach der Satzung spätestens drei Tage vorher schriftlich an und nennen dabei das ausführende Unternehmen. Muss wegen Gefahr im Verzug sofort gearbeitet werden, genügt die schriftliche Anzeige innerhalb von 24 Stunden."
+            },
+            {
+              "p": "Neue Leitungen müssen so liegen, dass das Wasser im freien Gefälle abläuft, und frostsicher mindestens 0,8 Meter tief. In den zwei Sanierungsgebieten der Altstadt und im alten Ortskern von Niederndorf brauchen bauliche Vorhaben zusätzlich eine Genehmigung nach § 144 Baugesetzbuch; ob Ihre Arbeiten darunter fallen, klärt die Stadt."
+            },
+            {
+              "p": "Für die Anträge bekommen Sie von uns Kamerabericht, Leitungsverlauf und eine Beschreibung des geplanten Verfahrens."
+            }
+          ],
+          "factIds": ["f1", "f13", "f6", "f30", "f31"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Das Rohr im Hof ist bei uns in Haundorf eingebrochen – dürfen Sie sofort anfangen?",
+          "a": "Bei Gefahr im Verzug erlaubt die Satzung, sofort zu beginnen. Die schriftliche Anzeige an die Stadt muss dann innerhalb von 24 Stunden folgen. Bis das neue Stück liegt, sollten Sie im Haus möglichst wenig Wasser verwenden, damit nichts unter den Hof läuft.",
+          "factIds": ["f13"]
+        },
+        {
+          "q": "Muss die neue Leitung bei uns in Herzogenaurach wirklich 80 Zentimeter tief liegen?",
+          "a": "Ja. Die Stadt verlangt für Leitungen eine frostsichere Lage von mindestens 0,8 Metern und ein Gefälle, mit dem das Wasser im Freispiegel abläuft. Wo das außen nicht möglich ist, führen wir die Leitung im Haus, etwa unter der Kellerdecke, und stimmen das vorher mit dem Tiefbauamt ab.",
+          "factIds": ["f6"]
+        },
+        {
+          "q": "Vor unserem Haus im alten Ortskern hat die Stadt den Anschluss saniert – muss ich jetzt auch meine Leitung machen lassen?",
+          "a": "Nicht automatisch. Die Stadt kümmert sich um ihren Kanal und den Anschluss bis zum Kontrollschacht, dahinter beginnt Ihre Anlage. Wurde vor dem Haus ohnehin gearbeitet, ist es aber ein guter Zeitpunkt, die eigene Leitung mit der Kamera anzusehen, bevor sich ein Schaden bemerkbar macht.",
+          "factIds": ["f44", "f10"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Herzogenaurach",
+      "seoTitle": "WC-Verstopfung Herzogenaurach – Toilette & Hebeanlage",
+      "metaDescription": "WC-Verstopfung in Herzogenaurach: Wasser steigt in der Schüssel? 24 h erreichbar. Was Pumpwerke wie in Haundorf und Hebeanlagen stört.",
+      "intro": [
+        "Steigt das Wasser in der Schüssel, statt abzulaufen, sitzt das Hindernis im Siphon der Keramik, im WC-Anschluss oder schon in der Fallleitung. Die Stadt bittet ausdrücklich, Hygieneartikel und Essensreste nicht über die Toilette zu entsorgen, weil sie bis zu den Pumpwerken Ärger machen.",
+        "Unsere Monteure lösen die Verstopfung mit WC-Spirale oder Hochdruck und prüfen, ob die Leitung dahinter frei ist. Abgebaut wird die Toilette nur, wenn ein Gegenstand fest im Siphon steckt."
+      ],
+      "localServiceInfo": [
+        "Wir helfen bei verstopften Toiletten in Wohnungen, Häusern und Betrieben, in der Kernstadt wie in Beutelsdorf, Haundorf oder Steinbach. Entwässert die Kellertoilette über eine Hebeanlage, machen wir den Zulauf frei.",
+        "Sagen Sie uns am Telefon, ob nur die Toilette betroffen ist oder auch Dusche und Waschbecken gluckern, und in welchem Stockwerk. Bei Hebeanlagen ist wichtig, ob ein Alarm leuchtet."
+      ],
+      "sections": [
+        {
+          "heading": "Wie weit kommt ein Feuchttuch? Herzogenauracher Toiletten und die Pumpwerke der Stadt",
+          "blocks": [
+            {
+              "p": "Das Abwasser aus Haundorf und Beutelsdorf erreicht die Kläranlage nicht allein über Gefälle. Als die Stadt 2020 in Haundorf ein neues Regenüberlaufbecken mit Pumpstation baute, wurde es übergangsweise über den Hügel gepumpt."
+            },
+            {
+              "p": "Pumpen vertragen schlecht, was sich im Wasser nicht auflöst. Die Stadt nennt Hygieneartikel, Gebrauchsmaterialien und Essensreste als Dinge, die nicht über die Toilette entsorgt werden dürfen, und spricht von lahmgelegten Pumpwerken."
+            },
+            {
+              "p": "Feuchttücher sind ein typisches Beispiel: Sie bleiben reißfest, verdrehen sich mit Papier zu Zöpfen und hängen sich an Rohrverbindungen. Oft bleibt so ein Zopf schon im WC-Anschluss oder im ersten Bogen der Fallleitung stecken."
+            },
+            {
+              "p": "Dort holen wir ihn mit der WC-Spirale heraus, die die Keramik nicht zerkratzt. Sitzt er tiefer, reinigen wir von der Revisionsöffnung der Fallleitung aus."
+            }
+          ],
+          "factIds": ["f46", "f7"]
+        },
+        {
+          "heading": "Toilette unter Straßenniveau: Was die Herzogenauracher Satzung zur Hebeanlage sagt",
+          "blocks": [
+            {
+              "p": "Besteht zum Kanal nicht genug Gefälle, kann die Stadt nach ihrer Entwässerungssatzung eine Hebeanlage verlangen. Sie zählt dann zur privaten Grundstücksentwässerung und liegt in der Verantwortung des Eigentümers."
+            },
+            {
+              "p": "Eine Hebeanlage sammelt das Abwasser von Kellertoilette, Dusche oder Waschmaschine in einem Behälter und pumpt es nach oben in die Leitung zur Straße. Was im Behälter landet, muss die Pumpe bewältigen."
+            },
+            {
+              "p": "Hygieneartikel und Feuchttücher wickeln sich um das Laufrad, die Pumpe läuft schwer oder bleibt stehen. Dann staut sich das Wasser bis in die Schüssel der Kellertoilette zurück."
+            },
+            {
+              "p": "Wir machen den verstopften Zulauf von der Toilette zur Hebeanlage frei. Ist die Pumpe selbst defekt, ist der Fachbetrieb der Anlage gefragt; das sagen wir Ihnen dann offen."
+            }
+          ],
+          "factIds": ["f11", "f12"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die Herzo Werke raten zu Sparspülkästen – verstopft deshalb unser altes Rohr öfter?",
+          "a": "Laut Herzo Werke braucht ein alter Spülkasten bis zu zwölf Liter, ein moderner mit Spartaste 3 Liter. In einer langen, flachen Leitung trägt wenig Wasser das Papier nicht so weit. Nutzen Sie für große Geschäfte die volle Spülmenge. Setzt sich die Leitung trotzdem zu, sehen wir nach.",
+          "factIds": ["f36"]
+        },
+        {
+          "q": "Die Stadt Herzogenaurach schreibt, was nicht in die Toilette darf – gehört Katzenstreu auch dazu?",
+          "a": "Ja. Die Stadt nennt Hygieneartikel, Gebrauchsmaterialien und Essensreste ausdrücklich. Katzenstreu gehört genauso wenig hinein: Es quillt auf und setzt sich im ersten Bogen fest wie Mörtel. Für alles davon ist die Mülltonne der richtige Weg, auch wenn die Packung etwas anderes verspricht.",
+          "factIds": ["f7"]
+        },
+        {
+          "q": "Die Hebeanlage in unserem Keller in Hauptendorf piept und das WC läuft nicht ab – was tun?",
+          "a": "Spülen Sie nicht weiter und nutzen Sie im Keller kein Wasser mehr. Der Alarm meldet meist einen zu hohen Wasserstand im Behälter. Rufen Sie uns an, dann machen wir den verstopften Zulauf frei. Ist die Pumpe defekt, brauchen Sie den Fachbetrieb, der die Anlage wartet.",
+          "factIds": ["f12"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Herzogenaurach",
+      "seoTitle": "Rohrwartung Herzogenaurach – Gastronomie & Gewerbe",
+      "metaDescription": "Rohrwartung in Herzogenaurach: Küche oder Werkstatt mit Fett und Öl im Abfluss? 24 h erreichbar. Mit den Satzungsregeln für Abscheider.",
+      "intro": [
+        "Herzogenaurach hat fast so viele Arbeitsplätze wie Einwohner, rund 25.000, und knapp 20.000 davon werden von Einpendlern besetzt. Kantinen, Gaststätten und Waschräume müssen hier jeden Tag zuverlässig ablaufen.",
+        "Mit einer regelmäßigen Rohrreinigung legen Sie den Termin selbst fest, statt mitten im Betrieb auf eine verstopfte Leitung zu reagieren. Unsere Monteure kommen in vereinbarten Abständen und reinigen die Leitungen, bevor sie zugehen."
+      ],
+      "localServiceInfo": [
+        "Wir warten Leitungen für Gaststätten in der Altstadt, für Betriebe in den Gewerbegebieten westlich der Bamberger Straße und der Zeppelinstraße und für Hausverwaltungen mit Wohnanlagen, etwa in der Herzo Base oder in Niederndorf.",
+        "Für die Planung brauchen wir die Art des Betriebs oder die Zahl der Wohnungen, die betroffenen Stränge und die letzten Verstopfungen. Gibt es einen Abscheider, sagen Sie uns, wo er sitzt."
+      ],
+      "sections": [
+        {
+          "heading": "Fett, Öl, heißes Spülwasser: Was die Herzogenauracher Satzung Gaststätten und Werkstätten vorschreibt",
+          "blocks": [
+            {
+              "p": "Gaststätten, Hotels, Metzgereien und Küchen mit Rücklaufgeschirr dürfen ihr Abwasser nur über einen Fettabscheider nach DIN EN 1825 einleiten. Autowaschanlagen, Kfz-Werkstätten und Tankstellen brauchen einen Leichtflüssigkeitsabscheider."
+            },
+            {
+              "p": "Gewerbliches Abwasser darf außerdem nicht wärmer als 35 °C sein und keine aufschwimmenden Öle und Fette enthalten. Abscheider sind regelmäßig zu warten, und die Stadt kann Nachweise über Wartung und Entleerung verlangen."
+            },
+            {
+              "p": "Das Leeren des Abscheiders übernimmt ein Entsorgungsbetrieb. Wir kümmern uns um die Leitungen davor und dahinter: die Strecke von Spülstraße und Bodenabläufen bis zum Abscheider und den Abfluss danach bis zum Kontrollschacht."
+            },
+            {
+              "p": "Gerade die Zulaufleitung setzt sich zu, weil das Fett dort noch warm ankommt und an der kühleren Rohrwand fest wird. Wird sie in festen Abständen gespült, bleibt der Querschnitt offen."
+            }
+          ],
+          "factIds": ["h11", "f2", "f19", "f20"]
+        },
+        {
+          "heading": "Küche am Marktplatz oder Halle an der Zeppelinstraße: Wie oft Herzogenauracher Betriebe reinigen lassen",
+          "blocks": [
+            {
+              "p": "In der Altstadt wird in Häusern gekocht, die Jahrhunderte alt sind. Im Alten Rathaus am Marktplatz, einem Fachwerkbau von 1407, ist heute ein Restaurant, an der Südseite der Hauptstraße eine Gaststätte in einem Fachwerkgebäude."
+            },
+            {
+              "p": "Einen festen Abstand für alle gibt es nicht. Eine Restaurantküche mit warmem Fettwasser belastet ihre Leitung stärker als ein Betrieb im Gewerbegebiet westlich der Bamberger Straße mit zwei Waschräumen."
+            },
+            {
+              "p": "Wir beginnen mit einer gründlichen Reinigung, meist mit der Hochdruckspülung. Beim zweiten Termin sehen wir, wie viel sich seitdem angesammelt hat, und legen danach den Abstand fest. Ist die Leitung fast sauber, darf er länger werden."
+            },
+            {
+              "p": "Für Hausverwaltungen gilt dasselbe bei Küchensträngen und Grundleitungen von Wohnanlagen. Die Termine stimmen wir so ab, dass Küche, Werkstatt oder Mieter möglichst wenig davon merken."
+            }
+          ],
+          "factIds": ["f33", "f26"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben eine Gaststätte am Marktplatz – leeren Sie auch den Fettabscheider?",
+          "a": "Nein, Leeren und Entsorgen übernimmt ein Entsorgungsfachbetrieb. Wir reinigen die Zulaufleitung von Spüle und Bodenablauf bis zum Abscheider und die Leitung dahinter. Sagen Sie uns, wann der Abscheider zuletzt geleert wurde, dann legen wir die Rohrreinigung passend dazu.",
+          "factIds": ["h11"]
+        },
+        {
+          "q": "Unsere Kfz-Werkstatt an der Zeppelinstraße hat einen Ölabscheider – was davon machen Sie?",
+          "a": "Wir reinigen die Bodenabläufe und Leitungen, die zum Leichtflüssigkeitsabscheider führen, und die Leitung danach. Wartung und Entleerung des Abscheiders selbst, deren Nachweis die Stadt verlangen kann, gehören in die Hand eines Fachbetriebs für Abscheider. Die Termine lassen sich gut aufeinander abstimmen.",
+          "factIds": ["f2", "f20"]
+        },
+        {
+          "q": "Lohnt sich für unsere Hausverwaltung in der Herzo Base ein fester Wartungstermin?",
+          "a": "Wenn dieselben Küchenstränge mehrmals im Jahr Ärger machen, ja. Nach der ersten Reinigung sehen wir, wie schnell sich die Leitungen zusetzen, und schlagen einen Abstand vor. Gibt es keine wiederkehrenden Störungen, genügt oft ein einzelner Termin."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Herzogenaurach",
+      "seoTitle": "Rohrreinigung Notdienst Herzogenaurach – Keller & Kanal",
+      "metaDescription": "Rohrreinigung Notdienst in Herzogenaurach: Abwasser drückt im Keller hoch? 24 h erreichbar. Mit der Ruf-Bereitschaft der Stadtentwässerung.",
+      "intro": [
+        "Am 11. August 2020 fielen in Herzogenaurach in kurzer Zeit 50 bis 60 Liter Regen pro Quadratmeter, die Feuerwehr rückte 134-mal aus, meist zu vollgelaufenen Kellern. Wenn Abwasser aus Bodenablauf oder Kellertoilette drückt, brauchen Sie jemanden, der sofort ans Telefon geht.",
+        "Unser Notdienst ist rund um die Uhr erreichbar. Unsere Monteure machen verstopfte Leitungen frei und sagen Ihnen, ob die Ursache in Ihrem Haus oder im Straßenkanal liegt."
+      ],
+      "localServiceInfo": [
+        "Der Notdienst gilt für die ganze Stadt, von der Altstadt und dem Bereich am Wiwaweiher bis nach Zweifelsheim, Welkenbach oder Dondörflein. Am Telefon besprechen wir, was Sie bis zu unserem Eintreffen selbst tun können.",
+        "Nennen Sie uns die Adresse, wo das Wasser austritt, seit wann, und ob Strom oder Heizung im betroffenen Raum sind. In Mehrfamilienhäusern ist wichtig, wer den Keller aufschließen kann."
+      ],
+      "sections": [
+        {
+          "heading": "Ruf-Bereitschaft oder Notdienst: Wer in Herzogenaurach für welchen Kanal zuständig ist",
+          "blocks": [
+            {
+              "p": "Liegt das Problem im öffentlichen Kanal, ist die Stadt zuständig. Für Störungen der Kanalisation nennt sie die Ruf-Bereitschaft der Stadtentwässerung unter 09132 796823."
+            },
+            {
+              "p": "Sind Menschen in Gefahr oder läuft Wasser in Räume mit Stromanschlüssen, wählen Sie die 112. Tritt Trinkwasser aus einer Leitung vor dem Zähler aus, ist der Bereitschaftsdienst der Herzo Werke unter 09132 904-54 rund um die Uhr erreichbar."
+            },
+            {
+              "p": "Für alles hinter dem Kontrollschacht, also Grundleitung, Fallleitung, Toilette und Bodenablauf, sind Sie als Eigentümer zuständig. Hier helfen wir: Wir suchen die Stelle, an der sich das Abwasser staut, und machen sie frei."
+            },
+            {
+              "p": "Ob der Straßenkanal voll ist, merken Sie oft daran, dass auch Nachbarn betroffen sind und der Schacht im Hof bis oben steht. Dann bringt eine Reinigung im Haus wenig, und das sagen wir Ihnen schon am Telefon."
+            }
+          ],
+          "factIds": ["f3", "f4", "h10"]
+        },
+        {
+          "heading": "Was der Starkregen vom 11. August 2020 über Herzogenauracher Keller zeigt",
+          "blocks": [
+            {
+              "p": "An drei Messstationen im Stadtgebiet wurden 50 bis 60 Liter pro Quadratmeter in sehr kurzer Zeit gemessen, was einem hundertjährigen Ereignis entspricht. Besonders betroffen waren die Stadtmitte und der Bereich zum Wiwaweiher."
+            },
+            {
+              "p": "Normalen Regen bis zum sogenannten dreijährigen Ereignis verkraftet der Kanal nach Angaben des Tiefbauamts problemlos. Bei Mengen wie im August 2020 kommt jedes Kanalnetz an seine Grenze, und das Wasser sucht sich den Weg über die tiefsten Abläufe im Haus."
+            },
+            {
+              "p": "Sobald der Kanal wieder abläuft, bleibt in Bodenablauf und Grundleitung oft Schlamm zurück. Wir spülen ihn heraus, bevor er antrocknet, und prüfen, ob das Wasser im ganzen Haus wieder frei abfließt."
+            },
+            {
+              "p": "Fotografieren Sie den Schaden, bevor aufgeräumt wird, und informieren Sie früh Ihre Versicherung. Auf unserer Rechnung stehen die Arbeiten einzeln, das hilft bei der Abstimmung."
+            }
+          ],
+          "factIds": ["f39", "f41", "f42"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bei uns am Wiwaweiher drückt nach dem Gewitter Wasser aus dem Kellerablauf – erreiche ich Sie auch nachts?",
+          "a": "Ja, unser Telefon ist rund um die Uhr besetzt. Wann ein Monteur bei Ihnen sein kann, sagen wir Ihnen im Gespräch. Bis dahin: kein Wasser im Haus benutzen, Wertsachen aus dem Keller holen, den Strom im nassen Bereich abschalten. Ist der Straßenkanal voll, melden Sie das zusätzlich der Ruf-Bereitschaft der Stadtentwässerung.",
+          "factIds": ["f3"]
+        },
+        {
+          "q": "Am 11. August 2020 lief unser Keller in der Stadtmitte voll – hätte die Stadt dafür gehaftet?",
+          "a": "In der Regel nicht. Die Entwässerungssatzung schließt die Haftung der Stadt für Rückstauschäden aus, die sich auch bei ordnungsgemäß geplantem und unterhaltenem Kanal nicht vermeiden lassen. Ob Ihre Gebäudeversicherung mit Elementarschutz zahlt, hängt vom Vertrag ab. Halten Sie den Schaden mit Fotos fest.",
+          "factIds": ["f21", "f39"]
+        },
+        {
+          "q": "Nach dem Rückstau in unserem Haus in der Stadtmitte läuft wieder alles – sollen wir die Grundleitung trotzdem ansehen lassen?",
+          "a": "Wenn der Keller unter Wasser stand, ja. Rückstau schwemmt Sand und Schlamm in die Leitung, und ein vorhandener Schaden fällt danach eher auf. Wir spülen die Grundleitung und sehen mit der Kamera nach. Den Befund können Sie Ihrer Versicherung vorlegen."
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Ruf-Bereitschaft der Stadtentwässerung (09132 796823) steht nur auf der Starkregen-Seite der Stadt, ohne Zeiten. Vor Veröffentlichung bei der Stadt bestätigen lassen, dass die Nummer rund um die Uhr gilt; auf der Seite stehen deshalb keine Zeiten.",
+    "Wasserschutzgebiete: Die Stadtseite „Grundstückseigentümer“ nennt „alle 5 Jahre“, die EWS (§ 12 Abs. 1) verweist nur auf die Schutzgebietsverordnung. Wie auf der Ortsseite steht im Text deshalb nur der Verweis; Widerspruch mit der Stadt klären. Ob Wohngrundstücke im Wasserschutzgebiet Dohnwald liegen, ist nicht geprüft.",
+    "Herzo Base: Die Stadtseite meldet den 3. Bauabschnitt „aktuell“ in Erschließung, nennt aber kein Datum (Bewerbungsstichtag 2019). Vor Freigabe prüfen, ob dort noch gebaut wird.",
+    "Kanalbau Kellergasse/Eichelmühlgasse war laut Bericht vom 17.03.2021 für 2022–2023 geplant; ob er so ausgeführt wurde, ist nicht geprüft. Der Text sagt deshalb nur „plante“.",
+    "Pumpwerk Haundorf: Inbetriebnahme war laut Bericht vom 01.04.2020 für Ende 2020 geplant; Fertigstellung nicht geprüft.",
+    "Kanal-TV im alten Ortskern 2019 und Inliner-Sanierung: Bericht vom 18.03.2021 nennt die Sanierung „noch in diesem Jahr“; Abschluss nicht geprüft. Der Artikel nennt die ausführende Firma, sie wird auf der Seite bewusst nicht genannt.",
+    "Entwässerungsgenehmigung: Die Stadtseite nennt 3-fache Ausfertigung, § 10 Abs. 1 EWS (Fassung 2014) „doppelte Fertigung“. Im Text steht die aktuelle Angabe der Stadtseite; bei der Stadt bestätigen.",
+    "Fachliche Eignung nach § 3 Nr. 14 EWS für die Bestätigung auf dem städtischen Formblatt: ob der Betrieb sie nachweisen kann, ist offen. Die Seite Kanalinspektion verspricht deshalb nur Kamerafahrt und Bericht, nicht die Bestätigung.",
+    "Härtewerte der Herzo Werke ändern sich jährlich (Hochzone 2020: 19,4 °dH, 2026: 20,9 °dH). Einmal im Jahr prüfen.",
+    "Zahlen der Stadt (rund 25.000 Arbeitsplätze, fast 20.000 Einpendler; Höhen 296 m / 378 m) tragen auf der Stadtseite kein Datum; jährlich prüfen.",
+    "Gaststätten in der Altstadt: Quelle ist die Stadtseite „Fachwerk in Herzogenaurach“ (Restaurant im Alten Rathaus, Gaststätte an der Hauptstraße); Betriebe werden im Text nicht beim Namen genannt."
+  ]
+}

@@ -1,12 +1,14 @@
-import type { BlogPost, City, Review, CityLandingPage, Service, SiteContent, SiteEnvironment, StaticPage } from './model'
+import type { BlogPost, City, Review, CityLandingPage, CityServicePage, Service, SiteContent, SiteEnvironment, StaticPage } from './model'
 import { ProductionReadinessError, environmentAllowsIndexing, isStatusVisible } from './publication'
 import { isReviewPublishable } from './reviews'
 import {
   type QualityReport,
+  findCityServiceDuplicates,
   findNearDuplicates,
   validateBlogPost,
   validateBusinessIdentity,
   validateCityLandingPage,
+  validateCityServicePage,
   validateService,
   validateStaticPage,
 } from './quality'
@@ -38,6 +40,14 @@ export interface PublishedCityPage {
   indexable: boolean
 }
 
+export interface PublishedCityServicePage {
+  page: CityServicePage
+  city: City
+  service: Service
+  quality: QualityReport
+  indexable: boolean
+}
+
 export interface ExcludedEntity {
   entity: string
   reason: string
@@ -57,6 +67,8 @@ export interface SiteModel {
   services: Service[]
   emergencyService?: Service
   cityPages: PublishedCityPage[]
+  /** One service in one town (/kanalreinigung-fuerth/), by town name, then service order. */
+  cityServicePages: PublishedCityServicePage[]
   posts: BlogPost[]
   pages: StaticPage[]
   /** Real, consented reviews (verified + approved in production), newest first. */
@@ -71,6 +83,8 @@ export interface SiteModel {
   /** URL of a city: "/" for the primary city, its landing page, or undefined. */
   cityHref(cityId: string): string | undefined
   serviceHref(serviceId: string): string | undefined
+  /** The page of a service in a town, if it is generated in this build. */
+  cityServicePage(serviceId: string, cityId: string): PublishedCityServicePage | undefined
   postHref(postId: string): string | undefined
   pageHref(slug: string): string | undefined
   isIndexable(path: string): boolean
@@ -99,6 +113,15 @@ function closedPreview(site: Pick<SiteModel, 'env' | 'indexing'>): boolean {
  */
 export function sitemapEntries(site: Pick<SiteModel, 'env' | 'indexing' | 'registry'>): RouteEntry[] {
   return closedPreview(site) ? site.registry.all() : site.registry.indexable()
+}
+
+/** Why a service page of a town is not generated (besides status and quality), or undefined. */
+function cityServiceExclusion(city: City, service: Service, taken: boolean): string | undefined {
+  if (city.isPrimary) return 'Hauptort wird über die Leistungsseiten abgedeckt'
+  if (city.coverage === 'not_served') return 'Ort wird nicht bedient'
+  if (paths.cityService(service.slug, city.slug) === paths.city(city.slug)) return 'Entspricht der Ortsseite'
+  if (taken) return `Für ${service.shortTitle} in ${city.name} existiert bereits eine Seite`
+  return undefined
 }
 
 /** „© Jahr Name“: the named copyright holder, otherwise the operator, otherwise the brand. */
@@ -207,6 +230,47 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
   }
   cityPages.sort((a, b) => a.city.rolloutPhase - b.city.rolloutPhase || a.city.name.localeCompare(b.city.name, 'de'))
 
+  // --- Services in towns (owner, 2026-12-07) ---------------------------------
+  const candidateServicePages = content.cityServicePages.filter((p) => isStatusVisible(p.status, env))
+  for (const p of content.cityServicePages)
+    if (!isStatusVisible(p.status, env)) excluded.push({ entity: `cityServicePage:${p.id}`, reason: `Status „${p.status}“` })
+
+  const serviceDuplicates = findCityServiceDuplicates(candidateServicePages, candidatePages, {
+    cities: content.cities,
+    services: content.services,
+  })
+  const describeLocalPage = (pageId: string) => content.cityServicePages.find((p) => p.id === pageId)?.h1 ?? describePage(pageId)
+
+  const cityServicePages: PublishedCityServicePage[] = []
+  const cityServiceByKey = new Map<string, PublishedCityServicePage>()
+  const serviceKey = (serviceId: string, cityId: string) => `${serviceId}|${cityId}`
+  for (const page of candidateServicePages) {
+    const city = cityById.get(page.cityId)
+    const service = serviceById.get(page.serviceId)
+    const quality = validateCityServicePage(page, {
+      city,
+      service,
+      duplicates: serviceDuplicates.filter((d) => d.pageId === page.id || d.otherPageId === page.id),
+      describePage: describeLocalPage,
+    })
+    reports.push(quality)
+    if (!city || !service) {
+      excluded.push({ entity: quality.entity, reason: city ? 'Leistung ist nicht veröffentlicht' : 'Kein gültiger Ort verknüpft' })
+      continue
+    }
+    const taken = cityServiceByKey.has(serviceKey(service.id, city.id))
+    const reason =
+      cityServiceExclusion(city, service, taken) ?? (production && !quality.passes ? 'Qualitätsprüfung nicht bestanden' : undefined)
+    if (reason) {
+      excluded.push({ entity: quality.entity, reason })
+      continue
+    }
+    const entry: PublishedCityServicePage = { page, city, service, quality, indexable: indexing && quality.passes && page.indexingAllowed }
+    cityServicePages.push(entry)
+    cityServiceByKey.set(serviceKey(service.id, city.id), entry)
+  }
+  cityServicePages.sort((a, b) => a.city.name.localeCompare(b.city.name, 'de') || a.service.order - b.service.order)
+
   // --- Blog posts -----------------------------------------------------------
   const posts: BlogPost[] = []
   for (const post of content.posts) {
@@ -304,6 +368,17 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
       indexable,
       lastModified: page.updatedAt,
     })
+  for (const { page, city, service, indexable } of cityServicePages)
+    registry.register({
+      path: paths.cityService(service.slug, city.slug),
+      kind: 'cityService',
+      documentId: page.id,
+      title: page.h1,
+      label: service.shortTitle,
+      parentPath: cityPageByCityId.has(city.id) ? paths.city(city.slug) : undefined,
+      indexable,
+      lastModified: page.updatedAt,
+    })
   if (posts.length > 0)
     registry.register({
       path: paths.blog(),
@@ -347,6 +422,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
     services,
     emergencyService,
     cityPages,
+    cityServicePages,
     posts,
     pages,
     reviews,
@@ -368,6 +444,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
       if (!service) return undefined
       return service.isEmergency ? paths.emergency() : paths.service(service.slug)
     },
+    cityServicePage: (serviceId, cityId) => cityServiceByKey.get(serviceKey(serviceId, cityId)),
     postHref: (postId) => {
       const post = postById.get(postId)
       return post ? paths.post(post.slug) : undefined

@@ -13,6 +13,9 @@ All URLs are lowercase, use German transliteration (ä→ae, ö→oe, ü→ue, �
 /notdienst/                         Emergency service (only if published and, in production, confirmed)
 /einsatzgebiete/                    Location directory (Nürnberg first, then by population; filter, consent-aware map)
 /rohrreinigung-{city}/              City landing pages (rohrreinigung-fuerth, rohrreinigung-erlangen, …)
+/{service}-{city}/                  One service in one town (owner, 2026-12-07): kanalreinigung-fuerth, abflussreinigung-fuerth,
+                                    hochdruckspuelung-fuerth, kanalinspektion-fuerth, rohrsanierung-fuerth, wc-verstopfung-fuerth,
+                                    rohrwartung-fuerth, notdienst-fuerth (H1 „Rohrreinigung Notdienst Fürth“)
 /ratgeber/                          Blog listing (only generated when at least one post is published)
 /ratgeber/{slug}/                   Articles
 /{page}/                            ueber-uns, kontakt, impressum, datenschutz (CMS "Seite" documents)
@@ -22,6 +25,7 @@ All URLs are lowercase, use German transliteration (ä→ae, ö→oe, ü→ue, �
 
 - **Nürnberg has no separate landing page.** The homepage is the Nürnberg page. The Studio hides the primary city from the city-page picker, the build excludes such a page, and city links to Nürnberg point to `/` with the anchor "Rohrreinigung Nürnberg". This avoids two pages competing for the same intent.
 - **One domain, one page per town.** Town pages live at the root as `/rohrreinigung-{city}/` (search phrase + place in the URL). Separate domains per town – the pattern Google names first in its doorway policy – are deliberately not used. Breadcrumbs still show „Startseite › Einsatzgebiete › {Ort}“.
+- **Services in towns** (owner, 2026-12-07, „make sure the content is different“): one page per service and town with its own researched text (`cityServicePage`). Not for „Rohrreinigung“ (that is the town page) and not for Nürnberg (its services are `/leistungen/{service}/`). The URL word is the service slug, except `abwasserrohre-erneuern` → `rohrsanierung` (the searched word; `cityServicePathWord`). Breadcrumb „Startseite › Einsatzgebiete › {Ort} › {Leistung}“ (the town page is the parent). Indexable only when the quality check passes, including the similarity check against all other service pages and the town pages (`findCityServiceDuplicates`).
 - **Old URLs:** `/einsatzgebiete/{city}/` redirects permanently (301) to `/rohrreinigung-{city}/` (`LEGACY_REDIRECTS`, written to `_redirects`).
 - **Reserved root segments:** static pages cannot use `leistungen`, `einsatzgebiete`, `ratgeber`, `notdienst`, `api`, `admin`, `studio`, `sitemap*`, `robots*`, `404`, `_astro` or any slug starting with `rohrreinigung-`.
 - **Region pages do not exist.** Regions group places in the CMS; the directory is ordered by population. Thin region pages would add no user value.
@@ -66,7 +70,7 @@ Production cannot even be built while the business identity, homepage approval o
 | `WebSite` | Homepage | always |
 | `Organization` | Homepage (and referenced as `provider`/`publisher` by `@id`) | Only if the business identity passes validation. Includes `address` only if `addressVerified`. |
 | `BreadcrumbList` | Every non-home page | ≥ 2 crumbs |
-| `Service` | Service pages and city pages | `provider` only with verified identity; `areaServed` lists only cities with confirmed coverage |
+| `Service` | Service pages, city pages and services in towns (`name` = H1, `areaServed` = the town) | `provider` only with verified identity; `areaServed` lists only cities with confirmed coverage |
 | `BlogPosting` | Articles | Author as Organization ("Redaktion") unless a real person is set; image only with confirmed rights |
 
 Deliberately **not** used:

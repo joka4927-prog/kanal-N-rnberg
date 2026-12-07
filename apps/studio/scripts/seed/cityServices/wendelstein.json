@@ -1,0 +1,1016 @@
+{
+  "citySlug": "wendelstein",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f5",
+      "claim": "Gemeindliches Netz: 92 km Hauptkanäle und 28 km Anschlussleitungen auf öffentlichem Grund (2016).",
+      "quote": "gesamten gemeindlichen Kanalnetzes (92 km Hauptkanäle, 28 km Anschlussleitungen auf öffentlichem Grund)",
+      "url": "https://www.meier-magazin.de/article/buergerversammlungen-2016/535",
+      "source": "meier-magazin.de: Bürgerversammlungen 2016 Wendelstein",
+      "reused": true
+    },
+    {
+      "id": "f8",
+      "claim": "2021 entstanden Pumpwerk und Druckleitung für Sperberslohe.",
+      "quote": "Zum abwassertechnischen Anschluss von Sperberslohe an die Verbandskläranlage wird derzeit das Pumpwerk in Sperberslohe gebaut. Mit dem Bau der Druckleitung […] wurde ebenfalls begonnen.",
+      "url": "https://www.meier-magazin.de/article/buergermeister-werner-langhans-informiert-aus-dem-wendelsteiner-rathaus/8166",
+      "source": "meier-magazin.de: Bürgermeister informiert aus dem Rathaus, 17.05.2021",
+      "reused": true
+    },
+    {
+      "id": "f11",
+      "claim": "Am Anschlusskanal bis zur Grundstücksgrenze arbeiten nur vom Markt beauftragte Firmen.",
+      "quote": "Arbeiten (Herstellung, Unterhalt) am Grundstücksanschluss (Anschlusskanal vom Hauptkanal bis zur Grundstücksgrenze) führen ausschließlich vom Markt Wendelstein beauftragte Firmen aus",
+      "url": "https://wendelstein.de/fileadmin/Dateien/Cross7/Startseite/Burgerservice_%26_Politik/_Formulare/02_Entwaesserungsantrag_2025.pdf",
+      "source": "Markt Wendelstein: Entwässerungsantrag 2025",
+      "reused": true
+    },
+    {
+      "id": "f12",
+      "claim": "Wasserhärte 5,3 °dH (weich) in Wendelstein, Röthenbach, Raubersried und Sperberslohe, Stand 26.03.2025.",
+      "quote": "Die Gemeindewerke Wendelstein versorgen die Orte: Wendelstein, Röthenbach St.W., Raubersried, Sperberslohe mit Trinkwasser. […] Koloniezahl 22°C KBE/ml - 5,3 Koloniezahl 36°C KBE/ml Weich […] Stand: 26.03.2025",
+      "url": "https://www.gemeindewerke-wendelstein.de/fileadmin/Dateien/Cross7/Startseite/Wasser/Wasserqualitat/Wasseranalyse_Stand_26.03.2025.pdf",
+      "source": "Gemeindewerke Wendelstein: Wasseranalyse, Stand 26.03.2025",
+      "reused": true
+    },
+    {
+      "id": "f13",
+      "claim": "Wasserwerk Großschwarzenlohe: 8,3 °dH, weich (2026).",
+      "quote": "Ergebnisse der Trinkwasseruntersuchung 2026 […] Königshammer, Neuses, Sorg […] ° dH 8,3 Neuer Eigentümer",
+      "url": "https://www.schwarzachgruppe.de/downloads/wasseranalyse-wasserwerk-gsl_2026.pdf",
+      "source": "Zweckverband Schwarzachgruppe: Trinkwasseruntersuchung 2026, Wasserwerk Großschwarzenlohe",
+      "reused": true
+    },
+    {
+      "id": "f15",
+      "claim": "Der Markt warnt vor Essensresten im Kanal, weil sie Ratten anlocken.",
+      "quote": "Essensreste gehören nicht in die Toilette und nicht ins Spülbecken! Durch Essen im Kanal gibt es immer mehr Ratten.",
+      "url": "https://www.wendelstein.de/bauen-umwelt/entsorgung",
+      "source": "Markt Wendelstein: Entsorgung",
+      "reused": true
+    },
+    {
+      "id": "f16",
+      "claim": "Altes Fett gehört in die grüne Altfettdose, bei Ratten hilft ein Kammerjäger.",
+      "quote": "Altes Fett und Öl in die grüne Altfettdose geben. […] Falls Sie Ratten im Haus oder auf dem Grundstück haben, hilft ein Kammerjäger.",
+      "url": "https://www.wendelstein.de/bauen-umwelt/entsorgung",
+      "source": "Markt Wendelstein: Entsorgung",
+      "reused": true
+    },
+    {
+      "id": "f21",
+      "claim": "Rathaus Wendelstein, Telefon 09129 401-0.",
+      "quote": "90530 Wendelstein […] Tel 09129 / 401 0",
+      "url": "https://www.wendelstein.de/bauen-umwelt/entsorgung",
+      "source": "Markt Wendelstein: Kontakt",
+      "reused": true
+    },
+    {
+      "id": "f22",
+      "claim": "Prüfintervall laut geltender Satzung: 10 Jahre (§ 12 Abs. 2).",
+      "quote": "die von ihm zu unterhaltenden Grundstücksentwässerungsanlagen in Abständen von 10 Jahren durch einen fachlich geeigneten Unternehmer auf Bauzustand, insbes. Dichtigkeit",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Entwässerungssatzung des Marktes Wendelstein vom 04.06.2009, § 12 Abs. 2",
+      "reused": true
+    },
+    {
+      "id": "f30",
+      "claim": "Für die Ortskanalisation sind die Kommunen verantwortlich; ab den Verbandssammlern leitet der Zweckverband AZuS das Abwasser zur Kläranlage.",
+      "quote": "Dieses Abwasser wird in der Ortskanalisation gesammelt und abgeleitet, dafür sind die Kommunen verantwortlich. […] ab hier ist dann der AZuS für die Weiterleitung bis zur Kläranlage verantwortlich.",
+      "url": "https://klaeranlage-wendelstein.de/kanal-und-sonderbauwerke.html",
+      "source": "Zweckverband zur Abwasserbeseitigung im unteren Schwarzachtal (AZuS): Kanal und Sonderbauwerke (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f31",
+      "claim": "An die Verbandskläranlage sind Wendelstein, Schwanstetten und Kornburg (Stadt Nürnberg) angeschlossen; Mitte 2022 waren es 27.636 Einwohner.",
+      "quote": "Angeschlossen sind die Gemeinden: Markt Wendelstein, Markt Schwanstetten und Kornburg der Stadt Nürnberg. […] Mitte 2022 waren 27636 Einwohner angeschlossen.",
+      "url": "https://klaeranlage-wendelstein.de/",
+      "source": "Zweckverband zur Abwasserbeseitigung im unteren Schwarzachtal (AZuS): Startseite (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f32",
+      "claim": "Die Verbandskläranlage hält Feststoffe mit einem Harkenumlaufrechen mit 4 mm Stababstand zurück.",
+      "quote": "Harkenumlaufrechen mit 4 mm Stababstand",
+      "url": "https://klaeranlage-wendelstein.de/klaeranlagendaten.html",
+      "source": "Zweckverband zur Abwasserbeseitigung im unteren Schwarzachtal (AZuS): Daten der Kläranlage (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f33",
+      "claim": "Grundleitungen sind die im Erdreich oder unter der Grundplatte verlegten Leitungen, die das Abwasser zum Anschlusskanal führen (§ 3 EWS).",
+      "quote": "Grundleitungen sind die im Erdreich oder unter der Grundplatte unzugänglich verlegten Leitungen, die das Abwasser in der Regel dem Anschlusskanal zuführen.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 3"
+    },
+    {
+      "id": "f34",
+      "claim": "Alle Grundstücksentwässerungsleitungen müssen gas-, wasserdicht und wurzelfest sein (§ 11 Abs. 2 EWS).",
+      "quote": "Insbesondere müssen alle Grundstücksentwässerungsleitungen nach DIN 1986, 19543 und 19550 gas-, wasserdicht und wurzelfest sein.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 11 Abs. 2"
+    },
+    {
+      "id": "f35",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und Grundstücksentwässerungsanlagen sind dem Markt unverzüglich anzuzeigen (§ 12 Abs. 4 EWS).",
+      "quote": "Die Grundstückseigentümer haben Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und etwaigen Vorbehandlungsanlagen unverzüglich dem Markt Wendelstein anzuzeigen.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 12 Abs. 4"
+    },
+    {
+      "id": "f36",
+      "claim": "2021 war eine schwierige Kanalsanierung in der Schwander Straße in Großschwarzenlohe abgeschlossen.",
+      "quote": "Nachdem die nicht ganz einfache Kanalsanierung in der Schwander Straße in Großschwarzenlohe abgeschlossen ist",
+      "url": "https://www.meier-magazin.de/article/buergermeister-werner-langhans-informiert-aus-dem-wendelsteiner-rathaus/8166",
+      "source": "meier-magazin.de: Bürgermeister Werner Langhans informiert aus dem Wendelsteiner Rathaus (17.05.2021)"
+    },
+    {
+      "id": "f37",
+      "claim": "Feste Stoffe, die Ablagerungen oder Verstopfungen verursachen können, dürfen auch zerkleinert nicht eingeleitet werden; genannt sind Küchenabfälle (in der Online-Fassung „Kuchenabfälle“) (§ 15 Abs. 2 Nr. 7 EWS).",
+      "quote": "feste Stoffe - auch in zerkleinerter Form - die zu Ablagerungen oder Verstopfungen in Abwasserleitungen führen können oder schwer abbaubar sind […] Kuchenabfälle, Abfälle aus obst- und gemüseverarbeitenden Betrieben",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 15 Abs. 2 Nr. 7"
+    },
+    {
+      "id": "f38",
+      "claim": "Verboten sind auch flüssige Stoffe, die erhärten, sowie Farben und Lacke (§ 15 Abs. 2 Nr. 7 und 8 EWS).",
+      "quote": "Treber, Hefe, flüssige Stoffe, die erhärten. […] 8. Farben und Lacke,",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 15 Abs. 2 Nr. 7 und 8"
+    },
+    {
+      "id": "f39",
+      "claim": "Das Ensemble Ortskern Wendelstein besteht vor allem aus traufseitigen Häusern des 17. bis 19. Jahrhunderts, darunter Fachwerk-, Putz- und Hausteinbauten.",
+      "quote": "Ensemble Ortskern Wendelstein. […] Die bürgerlich geprägte Bebauung ist überwiegend geschlossen und besteht aus vornehmlich traufseitigen Häusern des 17. bis 19. Jahrhunderts mit Sattel-, Walm- und Mansarddächern unter denen sich Fachwerk-, Putz- und Hausteinbauten finden.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_576151.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Markt Wendelstein (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f40",
+      "claim": "Die Gemeindewerke versorgen Wendelstein, Röthenbach, Sperberslohe und Raubersried aus Brunnen im Sperbersloher Wald; das übrige Gemeindegebiet versorgt die Schwarzachgruppe.",
+      "quote": "Von den Gemeindewerken werden die Ortsteile Wendelstein, Röthenbach b. St. W., Sperberslohe und Raubersried mit Wasser direkt versorgt. Die Brunnen befinden sich im Sperbersloher Wald. Das restliche Gemeindegebiet gehört zum Versorgungsbereich des Zweckverbandes zur Wasserversorgung der Schwarzachgruppe.",
+      "url": "https://www.wendelstein.de/bauen-umwelt/versorgung",
+      "source": "Markt Wendelstein: Versorgung (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f41",
+      "claim": "Schutt, Sand, Kies, Zement und ähnliche feste Stoffe dürfen nicht in die öffentliche Entwässerungsanlage (§ 15 Abs. 2 Nr. 7 EWS).",
+      "quote": "Schutt, Asche, Müll, Sand, Kies, Schlacke, Faserstoffe, Zement",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 15 Abs. 2 Nr. 7"
+    },
+    {
+      "id": "f42",
+      "claim": "Vor der Inbetriebnahme sind alle Teile der Grundstücksentwässerungsanlage von Bau- und Fremdstoffen zu reinigen und die Leitung durchzuspülen (§ 11 Abs. 12 EWS).",
+      "quote": "Vor Inbetriebnahme der Grundstücksentwässerungsanlage sind alle Teile von […] zu reinigen und die Leitung durchzuspülen.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 11 Abs. 12"
+    },
+    {
+      "id": "f43",
+      "claim": "Im Mai 2021 war der Kanalbau im neuen Wohnbaugebiet Sorg abgeschlossen.",
+      "quote": "Der Kanalbau im neuen Wohnbaugebiet Sorg ist abgeschlossen.",
+      "url": "https://www.meier-magazin.de/article/buergermeister-werner-langhans-informiert-aus-dem-wendelsteiner-rathaus/8166",
+      "source": "meier-magazin.de: Bürgermeister Werner Langhans informiert aus dem Wendelsteiner Rathaus (17.05.2021)"
+    },
+    {
+      "id": "f45",
+      "claim": "Laut Merkblatt sollten prüfende Firmen Mitglied im Güteschutz Kanalbau (Gruppe I) sein, ein ATV-Ki-Zertifikat haben oder im VDRK mit den Gütesiegeln RR und I zertifiziert sein.",
+      "quote": "Mitglied im „Güteschutz Kanalbau“ sein und der Gruppe „I“ (Inspektion) angehören, […] ATV-Ki-Zertifikats […] dem „Verband deutscher Rohr- und Kanaltechnikunternehmen“ (VDRK) angehören und mit den Gütesiegeln „RR“ (Rohrreinigung) und „I“ (Inspektion) zertifiziert sein",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Info-Warum-muessen-Kanaele-ueberprueft-werden-1700696634.pdf",
+      "source": "Markt Wendelstein: Merkblatt „Information zur erstmaligen und wiederkehrenden Überprüfung der Grundstücksentwässerungsanlagen“"
+    },
+    {
+      "id": "f46",
+      "claim": "Laut Formblatt dürfen nur Firmen mit RAL-Gütezeichen GZ 968 oder GZ 961 die Grundstücksentwässerung prüfen; die Niederschrift nennt Anschlusskanal, Grundleitungen und Schächte und wird von Eigentümer und Firma unterschrieben.",
+      "quote": "Ergebnis: Anschlusskanal: Grundleitungen: […] Die Prüfung der Grundstücksentwässerungsanlage darf nur von Firmen durchgeführt werden, die entweder ein RAL- Gütezeichen RAL-GZ 968 oder RAL-GZ 961 nachweisen können. […] Unterschrift Grundstückseigentümer […] Unterschrift/Stempel Durchführende Firma",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Dichtheitspruefung-Grundstuecksentwaesserung-1700696633.pdf",
+      "source": "Markt Wendelstein: Formblatt „Niederschrift über die Dichtheitsprüfung der Grundstücksentwässerungsanlagen“"
+    },
+    {
+      "id": "f47",
+      "claim": "Das Formblatt empfiehlt, dass die Prüffirma selbst keine Sanierungen anbietet (Interessenkonflikt).",
+      "quote": "Im Interesse des Grundstückeigentümers sollte die Prüffirma selbst keine Sanierungen anbieten (Interessenkonflikt).",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Dichtheitspruefung-Grundstuecksentwaesserung-1700696633.pdf",
+      "source": "Markt Wendelstein: Formblatt „Niederschrift über die Dichtheitsprüfung der Grundstücksentwässerungsanlagen“"
+    },
+    {
+      "id": "f48",
+      "claim": "Eine Prüfung vom öffentlichen Kanal aus ist nur ausnahmsweise möglich; die Firma braucht dafür eine Sonderzulassung des Marktes.",
+      "quote": "In Ausnahmefällen ist eine Überprüfung auch vom öffentlichen Kanal aus möglich. Hierfür muss die ausführende Firma eine Sonderzulassung beim Markt Wendelstein beantragen.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Info-Warum-muessen-Kanaele-ueberprueft-werden-1700696634.pdf",
+      "source": "Markt Wendelstein: Merkblatt „Information zur erstmaligen und wiederkehrenden Überprüfung der Grundstücksentwässerungsanlagen“"
+    },
+    {
+      "id": "f49",
+      "claim": "Soll bei einem Neubau ein vorhandener Anschlusskanal weiter genutzt werden, ist er vor Einreichen der Pläne per Kanalfernauge und Dichtigkeitsprüfung zu untersuchen; der Termin ist mindestens 1 Tag vorher zu melden (§ 8 Abs. 7 EWS).",
+      "quote": "Soll bei einem Neubauvorhaben der bereits von einer früheren Bebauung vorhandene Anschlusskanal wieder verwendet werden, ist dieser vor Einreichung der Planunterlagen auf seinen baulichen Zustand zu überprüfen. Die Überprüfung hat durch Befahrung mit einem Kanalfernauge sowie durch eine Dichtigkeitsprüfung nach DIN 4033 zu erfolgen. Der Zeitpunkt der vorgesehenen Überprüfung ist dem Markt Wendelstein mindestens 1 Tag vorher zu melden.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 8 Abs. 7"
+    },
+    {
+      "id": "f50",
+      "claim": "Die Untersuchung des gemeindlichen Kanalnetzes ist nach der Kanaleigenüberwachungsverordnung Pflicht; Fahrbahnen sollten erst saniert werden, wenn die Kanäle darunter in Ordnung sind (Stand März 2016).",
+      "quote": "ist aufgrund der Kanaleigenüberwachungsverordnung Pflicht! […] Sukzessive werden in den nächsten Jahren weitere Straßensanierungen folgen, wenn klar ist, dass die darunter liegenden Abwasserkanäle und Wasserleitungen in Ordnung sind.",
+      "url": "https://www.meier-magazin.de/article/buergerversammlungen-2016/535",
+      "source": "meier-magazin.de: Bürgerversammlungen 2016 Wendelstein (25.03.2016)"
+    },
+    {
+      "id": "f51",
+      "claim": "Mängel sollten bei der Kamerabefahrung auf Video aufgezeichnet werden, damit die beauftragte Baufirma ein Sanierungskonzept ausarbeiten kann.",
+      "quote": "Die Mängel sollten während der Kamerabefahrung auf Video aufgezeichnet werden, so dass die vom Grundstückseigentümer beauftragte Baufirma ein Sanierungskonzept ausarbeiten kann.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Info-Warum-muessen-Kanaele-ueberprueft-werden-1700696634.pdf",
+      "source": "Markt Wendelstein: Merkblatt „Information zur erstmaligen und wiederkehrenden Überprüfung der Grundstücksentwässerungsanlagen“"
+    },
+    {
+      "id": "f52",
+      "claim": "Arbeiten an Grundstücksentwässerungsanlagen dürfen nur fachlich geeignete, dem Markt vorher benannte und von ihm befürwortete Unternehmen ausführen; Voraussetzung ist u. a. die Mitgliedschaft in einer Handwerkskammer oder IHK (§ 9 Abs. 6 EWS; Online-Fassung schreibt „brennende“ statt „benennende“).",
+      "quote": "Die Grundstücksentwässerungsanlagen sowie Arbeiten daran dürfen nur durch fachlich geeignete, dem Markt Wendelstein vorher zu brennende und von ihm zu befürwor […] Voraussetzung für eine Befürwortung ist die Mitgliedschaft in einer Handwerkskammer oder einer Industrie- und Handelskammer sowie die Beschäftigung von Personal, dessen Qualifikation für die Ausführung von privaten Entwässerungsanlagen nachgewiesen werden kann.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 9 Abs. 6"
+    },
+    {
+      "id": "f53",
+      "claim": "Herstellung und Änderung der Grundstücksentwässerung außerhalb von Gebäuden sind genehmigungspflichtig; begonnen werden darf erst nach schriftlicher Genehmigung (§ 10 Abs. 1 Nr. 1 und Abs. 4 EWS).",
+      "quote": "Nach dieser Satzung unterliegen folgende Vorhaben der Genehmigungspflicht: […] die Herstellung und Änderung der Grundstücksentwässerungsanlagen außerhalb von Gebäuden mit Anschluss an den öffentlichen oder privaten Kanal […] Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlagen darf erst nach schriftlicher Genehmigung des Marktes Wendelstein begonnen werden.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 10 Abs. 1 Nr. 1 und Abs. 4"
+    },
+    {
+      "id": "f54",
+      "claim": "Der Entwässerungsantrag ist zweifach einzureichen (mit Lageplan und Kellergeschossplan), der Arbeitsbeginn mindestens 3 Tage vorher schriftlich anzuzeigen; zur Dokumentation gehören Fotos der Leitungen vor dem Verfüllen.",
+      "quote": "Bitte reichen Sie dieses Formular in zweifacher Ausfertigung bei der Gemeinde Wendelstein, Referat V ein. […] 2x Lageplan (möglichst M 1:500 oder M 1:100) mit Darstellung der Anschlussleitung einschließlich Prüfschacht. 2x Kellergeschossplan […] Der Beginn mit den Entwässerungsarbeiten ist mindestens 3 Tage vorher beim Markt Wendelstein schriftlich anzuzeigen. […] eine Fotodokumentation über die Verlegung der Grundstücksentwässerungsanlage vor Verfüllung der Baugrube bzw. Gräben",
+      "url": "https://wendelstein.de/fileadmin/Dateien/Cross7/Startseite/Burgerservice_%26_Politik/_Formulare/02_Entwaesserungsantrag_2025.pdf",
+      "source": "Markt Wendelstein: Antrag für den Anschluss an die öffentliche Abwasseranlage (Entwässerungsantrag 2025)"
+    },
+    {
+      "id": "f55",
+      "claim": "Nach einer Sanierung ist erneut eine Dichtheitsprüfung nötig, bei neuen Kanälen und Inlinern nach DIN EN 1610; das Protokoll geht an den Markt.",
+      "quote": "Nach Beendigung der Sanierung hat erneut eine Dichtheitsprüfung zu erfolgen: […] bei neu errichteten Kanälen und bei der Sanierung mit Inlinern eine Prüfung gemäß DIN EN 1610 […] Das Ergebnis der Dichtheitsprüfung ist zu protokollieren und dem Markt Wendelstein vorzulegen.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Info-Warum-muessen-Kanaele-ueberprueft-werden-1700696634.pdf",
+      "source": "Markt Wendelstein: Merkblatt „Information zur erstmaligen und wiederkehrenden Überprüfung der Grundstücksentwässerungsanlagen“"
+    },
+    {
+      "id": "f56",
+      "claim": "Die untertägigen Teile der mittelalterlichen Kernstadt und frühneuzeitlichen Marktsiedlung Wendelstein sind als Bodendenkmal D-5-6632-0178 eingetragen.",
+      "quote": "D-5-6632-0178 […] Untertägige Teile der mittelalterlichen Kernstadt und der frühneuzeitlichen Marktsiedlung von Wendelstein.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_576151.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Markt Wendelstein (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f57",
+      "claim": "Erdarbeiten in Bodendenkmälern brauchen eine Erlaubnis; erlaubnisfrei ist das Verlegen und Erneuern von Abwasserleitungen und Hausanschlüssen vollständig in bestehenden Leitungsgräben (Art. 7 Abs. 1 und 3 BayDSchG).",
+      "quote": "Wer auf einem Grundstück nach Bodendenkmälern graben oder zu einem anderen Zweck Erdarbeiten auf einem Grundstück vornehmen will, obwohl er weiß oder vermutet oder den Umständen nach annehmen muß, daß sich dort Bodendenkmäler befinden, bedarf der Erlaubnis. […] Erlaubnisfrei sind […] das Verlegen, Erneuern und Entfernen folgender Leitungen: […] Medien-, Wasser-, Abwasser-, Strom-, Wasserstoff- und Gasversorgungsleitungen einschließlich Leerrohren und Hausanschlüssen vollständig in bestehenden Leitungsgräben",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG-7",
+      "source": "Bayerisches Denkmalschutzgesetz, Art. 7 (gesetze-bayern.de, abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f58",
+      "claim": "Grundwasser darf grundsätzlich nicht in den Kanal; vorübergehendes Ableiten zur Trockenhaltung einer Baugrube ist nur auf Antrag möglich (§ 14 Abs. 10 EWS).",
+      "quote": "Die Einleitung von Grundwasser in die öffentliche Entwässerungsanlage ist nach § 15 Abs. 2 Nr. 6 grundsätzlich verboten. Ausnahmen können auf Antrag nur in folgenden Fällen genehmigt werden: […] wenn bei Durchführung von Baumaßnahmen auf einem Grundstück zur Trockenhaltung der Baugruben vorübergehend Grundwasser abgeleitet werden soll.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 14 Abs. 10"
+    },
+    {
+      "id": "f59",
+      "claim": "Papierabfälle, Textilien sowie Verbands- und Hygienematerial dürfen nicht in die Kanalisation (§ 15 Abs. 2 Nr. 7 EWS).",
+      "quote": "Papierabfälle, Textilien, Verbands- und Hygienematerial",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 15 Abs. 2 Nr. 7"
+    },
+    {
+      "id": "f60",
+      "claim": "Fäkalienhaltiges Abwasser unter der Rückstauebene ist in der Regel per Hebeanlage zu heben; für Räume untergeordneter Bedeutung genügt bei natürlichem Gefälle ein automatischer Rückstauverschluss, wenn ein WC oberhalb der Rückstauebene vorhanden ist.",
+      "quote": "Fällt fäkalienhaltiges Abwasser aus Toilettenanlagen an, muss es in der Regel mittels einer Hebeanlage über die Rückstauebene gehoben werden. Bei Räumen untergeordneter Bedeutung, z. B. Einliegerwohnungen in Einfamilienhäusern, ist es bei Vorhandensein von natürlichem Gefälle gestattet, sofern im Bedarfsfall ein WC oberhalb der Rückstauebene zur Verfügung steht, auch einen automatischen Rückstauverschluss nach DIN 19578 einzubauen.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Merkblatt-Schutz-gegen-Rueckstau-aus-dem-Abwasserkanal-1700696634.pdf",
+      "source": "Markt Wendelstein: Merkblatt für den Grundstückseigentümer „Schutz gegen Rückstau aus dem Abwassernetz“"
+    },
+    {
+      "id": "f61",
+      "claim": "Rückstau kann auch ohne Regen auftreten, etwa durch Fremdkörper, Rohrbruch oder den Ausfall eines Pumpwerks.",
+      "quote": "Auch wenn es bisher noch niemals zu einem Rückstau kam, […] So kann z. B. durch größere Fremdkörper, Rohrbruch, Ausfall eines Pumpwerkes",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Merkblatt-Schutz-gegen-Rueckstau-aus-dem-Abwasserkanal-1700696634.pdf",
+      "source": "Markt Wendelstein: Merkblatt für den Grundstückseigentümer „Schutz gegen Rückstau aus dem Abwassernetz“"
+    },
+    {
+      "id": "f62",
+      "claim": "Fehlt das natürliche Gefälle zum Kanal, kann der Markt eine Hebeanlage verlangen (§ 9 Abs. 4 EWS).",
+      "quote": "Besteht zum Kanal kein natürliches Gefälle, so kann der Markt Wendelstein vom Grundstückseigentümer den Einbau und Betrieb einer Hebeanlage zur ordnungsgemäßen Entwässerung des Grundstücks verlangen",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 9 Abs. 4"
+    },
+    {
+      "id": "f63",
+      "claim": "Die Stadt Nürnberg, der Markt Feucht und der Markt Wendelstein betreiben gemeinsam den Gewerbepark Nürnberg-Feucht-Wendelstein.",
+      "quote": "Die Stadt Nürnberg, der Markt Feucht und der Markt Wendelstein betreiben gemeinsam den Gewerbepark Nürnberg - Feucht - Wendelstein",
+      "url": "https://www.wendelstein.de/gemeindeportrait/gewerbe/gewerbepark",
+      "source": "Markt Wendelstein: Gewerbepark (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f64",
+      "claim": "Der Markt beschreibt seine Wirtschaft als Mix aus Mittelstands- und Handwerksbetrieben, High-Tech-Sektoren und Traditionsbranchen.",
+      "quote": "Wendelsteins Wirtschaftsstruktur ist gekennzeichnet durch einen ausgewogenen Mix von Mittelstands- und Handwerksbetrieben, von High Tech-Sektoren und Traditionsbranchen.",
+      "url": "https://www.wendelstein.de/gemeindeportrait/gewerbe",
+      "source": "Markt Wendelstein: Gewerbe (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f65",
+      "claim": "Wo Öle oder Fette abgeschwemmt werden können, sind Abscheider vorgeschrieben; sie sind regelmäßig zu leeren, der Markt kann den Nachweis verlangen (§ 16 EWS).",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten, wie z. B. Benzin, Benzol, Öle oder Fette mit abgeschwemmt werden können, sind in die Grundstücksentwässerungsanlage Abscheider einzuschalten […] Die Abscheider müssen in regelmäßigen Zeitabständen und bei Bedarf entleert werden. Der Markt Wendelstein kann den Nachweis der ordnungsgemäßen Entleerung verlangen.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 16"
+    },
+    {
+      "id": "f66",
+      "claim": "Gewerbliches Abwasser mit aufschwimmenden Ölen und Fetten darf nicht eingeleitet werden (§ 15 Abs. 2 Nr. 15 d EWS).",
+      "quote": "Abwasser aus Gewerbe- und Industriebetrieben, […] das aufschwimmende Öle und Fette enthält,",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 15 Abs. 2 Nr. 15"
+    },
+    {
+      "id": "f67",
+      "claim": "Abwasser von Kirchweihen und Festen sowie Toilettenwagen am Kanal sind genehmigungspflichtig; bei fetthaltigem Spülwasser aus Geschirrspülmaschinen nur mit Fettabscheider (§ 10 Abs. 1 Nr. 5, § 14 Abs. 13 EWS).",
+      "quote": "die vorübergehende Einleitung von Abwasser bei Kirchweihen, Ortsteilfesten, Straßenfesten und ähnlichen Veranstaltungen sowie das Aufstellen von Toilettenwagen, die vorübergehend an das Kanalnetz angeschlossen werden sollen […] Bei Anfall von fetthaltigem Abwasser aus Geschirrspülmaschinen kann die Genehmigung nur erteilt werden, wenn entsprechende Fettabscheidervorrichtungen vorgeschaltet werden.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 10 Abs. 1 Nr. 5 und § 14 Abs. 13"
+    },
+    {
+      "id": "f68",
+      "claim": "Im Ensemble Ortskern Röthenbach bei Sankt Wolfgang stehen nördlich und östlich der Kirche große alte Gasthöfe, Steilgiebelbauten des 17./18. Jahrhunderts.",
+      "quote": "Ensemble Ortskern Röthenbach bei Sankt Wolfgang. […] Nördlich und östlich der Kirche erheben sich große alte Gasthöfe am Hang, die von Fachwerknebenbauten begleitet werden. […] Es handelt sich um Steilgiebelbauten des 17./18. Jahrhunderts, im Kern meist Fachwerkanlagen.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_576151.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Markt Wendelstein (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f70",
+      "claim": "Bei 420 cm am Pegel Wendelstein/Schwarzach beginnt die Ausuferung; die Zufahrtsstraße nach Sorg wird überflutet und die Erichmühle überschwemmt.",
+      "quote": "Hochwassermarken Wendelstein / Schwarzach […] 420 […] Überflutung der Zufahrtsstraße nach Sorg. Beginn der Ausuferung. […] Überschwemmung Erichmühle",
+      "url": "https://www.hnd.bayern.de/pegel/donau_bis_kelheim/wendelstein-24217400/marken",
+      "source": "Hochwassernachrichtendienst Bayern (LfU): Hochwassermarken Wendelstein / Schwarzach (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f71",
+      "claim": "Höchste Wasserstände am Pegel Wendelstein/Schwarzach (1971–2025): 555 cm am 21.12.1993 und 537 cm am 14.01.2011.",
+      "quote": "Extremwerte Hochwasser Wasserstand […] 555 cm […] 21.12.1993 […] 537 cm […] 14.01.2011",
+      "url": "https://www.hnd.bayern.de/pegel/donau_bis_kelheim/wendelstein-24217400/statistik",
+      "source": "Hochwassernachrichtendienst Bayern (LfU): Statistik Wendelstein / Schwarzach (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f72",
+      "claim": "Die Schwarzach ist im Landkreis Roth von östlich Röthenbach bis zur Grenze nach Schwabach bei Neuses ein Gewässer mit potenziell signifikantem Hochwasserrisiko (Risikokulisse 2024).",
+      "quote": "Gewässerabschnitte mit potenziell signifikantem Hochwasserrisiko […] Risikokulisse 2024 im Landkreis Roth […] Schwarzach […] Landkreisgrenze östlich von Röthenbach bei Sankt Wolfgang […] Grenze zur Stadt Schwabach westlich von Wendelstein, Ortsteil Neuses",
+      "url": "https://www.lfu.bayern.de/wasser/hw_risikomanagement_umsetzung/forschreibung_risikokulisse/risikokulisse/doc/rh_sc.pdf",
+      "source": "Bayerisches Landesamt für Umwelt: Risikokulisse 2024, Landkreis Roth (Berichtstand 22.12.2024)"
+    },
+    {
+      "id": "f73",
+      "claim": "Das Merkblatt empfiehlt, den von Hand zu betätigenden Notverschluss stets geschlossen zu halten, wenn kein Schmutzwasser abgelassen wird.",
+      "quote": "Der Notverschluss ist mit Hand zu betätigen. Es empfiehlt sich, sofern kein Schmutzwasser abgelassen wird, den Notverschluss stets verschlossen zu halten.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Merkblatt-Schutz-gegen-Rueckstau-aus-dem-Abwasserkanal-1700696634.pdf",
+      "source": "Markt Wendelstein: Merkblatt für den Grundstückseigentümer „Schutz gegen Rückstau aus dem Abwassernetz“"
+    },
+    {
+      "id": "f74",
+      "claim": "Der Markt haftet nicht für Schäden durch Rückstau infolge unabwendbarer Naturereignisse, insbesondere Hochwasser, soweit sie sich auch bei ordnungsgemäßer Planung nicht hätten vermeiden lassen (§ 18 Abs. 1 EWS).",
+      "quote": "Der Markt Wendelstein haftet unbeschadet der Bestimmung des Absatzes 2 nicht für Schäden, die durch Betriebsstörungen der öffentliche Entwässerungsanlage oder durch Rückstau infolge von unabwendbaren Naturereignissen, insbesondere Hochwasser, hervorgerufen werden, soweit diese sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung der Entwässerungseinrichtungen nicht hätten vermeiden lassen.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 18 Abs. 1"
+    },
+    {
+      "id": "f75",
+      "claim": "Das Formular „Schadensmitteilung“ (Kanaleinbruch) geht an das Technische Baureferat im Neuen Rathaus, Telefon 09129 401-150.",
+      "quote": "TECHNISCHES BAUREFERAT Dienstgebäude Neues Rathaus Schwabacher Straße 8 90530 Wendelstein […] 09129 401 150 […] Schadensmitteilung nach Unterschrift bitte zurück an den Markt Wendelstein!",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Kanaleinbruch-Schadensmitteilung-1700696634.pdf",
+      "source": "Markt Wendelstein: Formular „Schadensmitteilung“ (Kanaleinbruch)"
+    },
+    {
+      "id": "f76",
+      "claim": "Öffnungszeiten des Rathauses: Mo–Fr 8–12 Uhr, Mo, Mi, Do 14–16 Uhr, Di 14–18 Uhr (Stand Dezember 2026).",
+      "quote": "Montag - Freitag: […] 08:00 - 12:00 Uhr […] Montag, Mittwoch, Donnerstag: […] 14:00 - 16:00 Uhr […] Dienstag: […] 14:00 - 18:00 Uhr",
+      "url": "https://www.wendelstein.de/bauen-umwelt/entsorgung",
+      "source": "Markt Wendelstein: Kontakt und Öffnungszeiten (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f77",
+      "claim": "Öffentliche Kanalschachtdeckel öffnen und in öffentliche Kanäle einsteigen dürfen nur vom Markt ermächtigte Personen (§ 12 Abs. 9 EWS).",
+      "quote": "Das Öffnen eines öffentlichen Kanalschachtdeckels sowie das Einsteigen in einen öffentlichen Kanal dürfen nur durch die Personen erfolgen, die der Markt Wendelstein dazu ermächtigt hat.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 12 Abs. 9"
+    },
+    {
+      "id": "f78",
+      "claim": "Kein Kanalnetz kann jeden Starkregen sofort ableiten; tiefliegende Ablaufstellen müssen deshalb gegen Rückstau gesichert werden.",
+      "quote": "Das Kanalnetz einer Stadt oder einer Gemeinde kann nicht darauf ausgerichtet werden, dass es jeden Starkregen oder Wolkenbruch sofort ableiten kann. […] Die Hauseigentümer sind daher in eigener Verantwortung verpflichtet, alle tiefliegenden Ablaufstellen, vor allem im Keller, mit Rückstauvorrichtungen zu versehen.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Merkblatt-Schutz-gegen-Rueckstau-aus-dem-Abwasserkanal-1700696634.pdf",
+      "source": "Markt Wendelstein: Merkblatt für den Grundstückseigentümer „Schutz gegen Rückstau aus dem Abwassernetz“"
+    },
+    {
+      "id": "f79",
+      "claim": "Der Markt betreibt je eine Entwässerungsanlage für Wendelstein, Raubersried, Röthenbach, Großschwarzenlohe, Sorg und Kleinschwarzenlohe, für Neuses und für Sperberslohe (§ 1 EWS).",
+      "quote": "je eine leitungsgebundene Entwässerungsanlage als öffentliche Einrichtung für die Ortsteile […] Wendelstein, Raubersried, Röthenbach bei Sankt Wolfgang, Großschwarzenlohe, Sorg, Kleinschwarzenlohe […] b) Neuses […] c) Sperberslohe",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 1 Abs. 1"
+    },
+    {
+      "id": "f80",
+      "claim": "An den Verbandssammlern liegen Regenüberlaufbecken; ihre Ablagerungen werden bei der Entleerung mit Strahlrührgeräten aufgewirbelt und zur Kläranlage geleitet.",
+      "quote": "Im Verlauf der Verbandssammler sind zur Entlastung der Kanalisation Drosseleinrichtungen mit Regenüberlaufbecken eingebaut […] Die Ablagerungen die im Becken zurückgehalten wurden, werden bei der Entleerung durch Strahlrührgeräte mit dem abfließenden Abwasser vermischt und zur Kläranlage geleitet.",
+      "url": "https://klaeranlage-wendelstein.de/kanal-und-sonderbauwerke.html",
+      "source": "Zweckverband zur Abwasserbeseitigung im unteren Schwarzachtal (AZuS): Kanal und Sonderbauwerke (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f81",
+      "claim": "Der Markt schickt Untersuchungsunterlagen, Datenträger und Originalplan nach der Prüfung zurück.",
+      "quote": "Zu unserer Entlastung senden wir Ihnen Ihre Untersuchungsunterlagen incl. Datenträger und Original Plan wieder zurück.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Info-Warum-muessen-Kanaele-ueberprueft-werden-1700696634.pdf",
+      "source": "Markt Wendelstein: Merkblatt „Information zur erstmaligen und wiederkehrenden Überprüfung der Grundstücksentwässerungsanlagen“"
+    },
+    {
+      "id": "f82",
+      "claim": "Unter „Formulare“ stellt der Markt u. a. „Dichtheitsprüfung Grundstücksentwässerung“, „Kanaleinbruch Schadensmitteilung“ und das Merkblatt zur Kanalprüfung bereit; Ansprechpartner ist die Bautechnik.",
+      "quote": "Dichtheitsprüfung Grundstücksentwässerung.pdf […] Kanaleinbruch Schadensmitteilung.pdf […] Info Warum müssen Kanäle überprüft werden.pdf […] Ansprechpartner: Bautechnik",
+      "url": "https://www.wendelstein.de/buergerservice-politik/formulare",
+      "source": "Markt Wendelstein: Formulare (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f83",
+      "claim": "Leitungen dürfen nur mit vorheriger Zustimmung des Marktes verdeckt werden (§ 11 Abs. 6 EWS).",
+      "quote": "Alle Leitungen dürfen nur mit vorheriger Zustimmung des Marktes Wendelstein verdeckt werden.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 11 Abs. 6"
+    },
+    {
+      "id": "f84",
+      "claim": "Beginn von Herstellung, Änderung oder größeren Unterhaltungsarbeiten ist drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers (§ 11 Abs. 1 EWS).",
+      "quote": "Die Grundstückseigentümer haben dem Markt Wendelstein den Beginn der Herstellung, Änderung oder Ausführung größerer Unterhaltungsarbeiten oder der Beseitigung sowie der Wiederaufnahme von Entwässerungsarbeiten drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf",
+      "source": "Markt Wendelstein: Entwässerungssatzung vom 28.09.1993, zuletzt geändert 04.06.2009 (nichtamtliche Fassung), § 11 Abs. 1"
+    },
+    {
+      "id": "f85",
+      "claim": "Gelingt die Prüfung weder vom Schacht noch von Reinigungsöffnungen aus, ist eine Kontrollöffnung zu schaffen, im Regelfall ein Revisionsschacht; bei Platzmangel Reinigungsöffnungen im Gebäude.",
+      "quote": "Sollte keine dieser Möglichkeiten zum Erfolg führen, so ist eine Kontrollöffnung im privaten Kanalnetz zu schaffen. Im Regelfall muss hier ein Revisionsschacht im Grundstück errichtet werden. Bei Platzmangel ist jedoch auch der Einbau von Reinigungsöffnungen im Gebäude sinnvoll.",
+      "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Info-Warum-muessen-Kanaele-ueberprueft-werden-1700696634.pdf",
+      "source": "Markt Wendelstein: Merkblatt „Information zur erstmaligen und wiederkehrenden Überprüfung der Grundstücksentwässerungsanlagen“"
+    },
+    {
+      "id": "f86",
+      "claim": "Auf seiner Katastrophenschutz-Seite verweist der Markt bei Hochwasser auf den Pegelstand für Wendelstein.",
+      "quote": "Was tun bei Hochwasser, Unwetter oder Feuer? […] Pegelstand für Wendelstein",
+      "url": "https://www.wendelstein.de/gemeindeportrait/katastrophenschutz",
+      "source": "Markt Wendelstein: Katastrophenschutz (abgerufen 07.12.2026)"
+    },
+    {
+      "id": "f87",
+      "claim": "Der Pegel Wendelstein/Schwarzach wird vom Wasserwirtschaftsamt Nürnberg betrieben; Meldestufe 1 beginnt bei 370 cm.",
+      "quote": "Stammdaten Wendelstein / Schwarzach […] Wasserwirtschaftsamt Nürnberg […] Meldestufe 1: […] 370,00 cm",
+      "url": "https://www.hnd.bayern.de/pegel/donau_bis_kelheim/wendelstein-24217400/stammdaten",
+      "source": "Hochwassernachrichtendienst Bayern (LfU): Stammdaten Pegel Wendelstein / Schwarzach (abgerufen 07.12.2026)"
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Wendelstein",
+      "seoTitle": "Abflussreinigung Wendelstein – Küche, Bad & Altort",
+      "metaDescription": "Abflussreinigung in Wendelstein: Spüle oder Dusche läuft nicht ab? 24 h erreichbar. Auch für Fachwerk- und Bürgerhäuser im alten Ortskern.",
+      "intro": [
+        "Hinter den Fassaden des Wendelsteiner Ortskerns stehen Häuser aus dem 17. bis 19. Jahrhundert, Fachwerk-, Putz- und Hausteinbauten. Küche und Bad kamen dort erst nachträglich ins Haus, und ihre Abflussrohre laufen durch Wände und Decken, die niemand gern öffnet.",
+        "Ob dort oder in einem jüngeren Haus in Kleinschwarzenlohe: Läuft die Spüle zäh ab oder bleibt in der Dusche das Wasser stehen, reinigen wir den Abfluss mechanisch und ohne ätzende Mittel. Danach wissen Sie, was den Pfropfen gebildet hat."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Abflüsse in Küche, Bad und Waschküche im ganzen Markt, vom Ortskern über Röthenbach bei Sankt Wolfgang bis nach Kleinschwarzenlohe und Sperberslohe. Meist genügt die Spirale über Siphon oder Reinigungsöffnung; sitzt der Pfropfen weiter hinten, spülen wir nach.",
+        "Sagen Sie uns am Telefon, welche Becken betroffen sind, ob die Spülmaschine am selben Anschluss hängt und ob schon ein chemischer Reiniger im Rohr steht."
+      ],
+      "sections": [
+        {
+          "heading": "Küchenabfälle, Fett, Farbreste: was Wendelsteins Entwässerungssatzung für Spüle und Waschbecken regelt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Marktes verbietet feste Stoffe, die sich in Abwasserleitungen ablagern oder sie verstopfen können, und zwar ausdrücklich auch in zerkleinerter Form. Küchenabfälle stehen in dieser Liste. Ein Zerkleinerer unter der Spüle hilft also nicht weiter: Der Brei setzt sich im Siphon und in flachen Leitungsstücken ab."
+            },
+            {
+              "p": "Ebenso ausgeschlossen sind flüssige Stoffe, die erhärten, sowie Farben und Lacke. Wer nach dem Streichen die Rolle im Waschbecken ausspült, legt den Grundstein für den nächsten Pfropfen, denn die Reste härten an der Rohrwand aus."
+            },
+            {
+              "p": "Auf seiner Website bittet der Markt zudem, Essensreste weder in die Spüle noch in die Toilette zu geben, weil sie Ratten in den Kanal locken. So bleibt der Küchenabfluss länger frei:"
+            },
+            {
+              "ul": [
+                "**Sieb in den Ausguss:** Es hält Reste zurück, bevor sie in den Siphon rutschen.",
+                "**Fett sammeln:** abgekühlt in die grüne Altfettdose, wie es der Markt empfiehlt.",
+                "**Pinsel und Rollen:** im Eimer auswaschen, nicht unter dem Wasserhahn."
+              ]
+            }
+          ],
+          "factIds": ["f37", "f38", "f15", "f16"]
+        },
+        {
+          "heading": "Altbau im Ensemble Ortskern Wendelstein: wie wir Abflüsse in alten Häusern reinigen",
+          "blocks": [
+            {
+              "p": "Das Landesamt für Denkmalpflege beschreibt den Ortskern als überwiegend geschlossene Bebauung aus traufseitigen Häusern des 17. bis 19. Jahrhunderts. In solchen Häusern wurde die Haustechnik über Generationen ergänzt, und hinter einem Waschbecken können Rohre aus ganz verschiedenen Jahrzehnten aufeinandertreffen."
+            },
+            {
+              "p": "Wir arbeiten deshalb vom Siphon oder von einer Reinigungsöffnung aus, zuerst mit der Handspirale und mit wenig Kraft. Gibt die Leitung nicht nach, schieben wir eine kleine Kamera hinein, bevor wir fester ansetzen."
+            },
+            {
+              "p": "Dicker Kalk ist dabei selten der Grund. Die Gemeindewerke fördern ihr Wasser aus Brunnen im Sperbersloher Wald und geben 5,3 °dH an (Stand März 2025); für die übrigen Ortsteile meldet das Wasserwerk Großschwarzenlohe 8,3 °dH (2026). Beides gilt als weich. Hakt die Spirale in einem alten Rohr, steckt deshalb häufiger ein Versatz, eine alte Verbindung oder ein Fremdkörper dahinter."
+            }
+          ],
+          "factIds": ["f39", "f40", "f12", "f13"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Wendelstein einen Küchenabfallzerkleinerer unter die Spüle bauen?",
+          "a": "Die Entwässerungssatzung des Marktes verbietet, feste Stoffe in den Kanal zu geben, ausdrücklich auch in zerkleinerter Form, und nennt dabei Küchenabfälle. Genau das würde ein Zerkleinerer tun. Der Brei würde sich außerdem im Siphon und in der Leitung absetzen. Speisereste gehören deshalb in den Abfall, nicht in den Ausguss.",
+          "factIds": ["f37"]
+        },
+        {
+          "q": "Im Fachwerkhaus an der Hauptstraße läuft das Waschbecken schlecht ab – muss dafür die Wand auf?",
+          "a": "In aller Regel nicht. Wir reinigen über den Siphon oder eine vorhandene Reinigungsöffnung und tasten uns mit der Handspirale vor. Findet die Spirale einen Widerstand, der sich nicht lösen lässt, zeigt eine kleine Kamera die Stelle. Erst dann wird entschieden, ob und wo geöffnet werden muss."
+        },
+        {
+          "q": "Verbietet die Wendelsteiner Satzung wirklich, Pinsel im Waschbecken auszuwaschen?",
+          "a": "Sie verbietet, Farben und Lacke in den Kanal zu geben. Beim Auswaschen gelangen schnell Farbreste hinein, und sie härten im Siphon und an der Rohrwand aus. Waschen Sie Pinsel und Rollen besser im Eimer aus. Läuft das Becken schon langsamer, reinigen wir den Abfluss mechanisch und entfernen die Beläge.",
+          "factIds": ["f38"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Wendelstein",
+      "seoTitle": "Kanalreinigung Wendelstein – Grundleitung & Schacht",
+      "metaDescription": "Kanalreinigung in Wendelstein: Keller- oder Hofablauf staut sich? 24 h erreichbar. Wir reinigen Ihre Grundleitung bis zum Kontrollschacht.",
+      "intro": [
+        "In Wendelstein durchläuft das Abwasser drei Zuständigkeiten: Ihre Grundleitung bis zum Kontrollschacht, die Ortskanalisation des Marktes und die Verbandssammler des Zweckverbands zur Abwasserbeseitigung im unteren Schwarzachtal. Staut es im Keller oder steht das Wasser im Hofschacht, entscheidet die Lage des Hindernisses, wer handelt.",
+        "Ihren Abschnitt machen wir mit Hochdruck oder Fräse wieder frei und zeigen Ihnen danach, ob die Leitung Schaden genommen hat."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Grundleitungen, Hofabläufe und Kontrollschächte in allen Ortsteilen, etwa in Großschwarzenlohe, Raubersried oder Neuses. Gearbeitet wird vom Schacht oder von der Reinigungsöffnung im Keller aus; aufgraben müssen wir dafür nicht.",
+        "Am Telefon helfen uns drei Angaben: ob der Kontrollschacht leer ist oder voll steht, welche Abläufe im Haus betroffen sind und ob Bäume in der Nähe der Leitung wachsen."
+      ],
+      "sections": [
+        {
+          "heading": "Markt, Zweckverband, Eigentümer: wer in Wendelstein welchen Kanal betreut",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung nennt die Leitungen im Erdreich und unter der Bodenplatte Grundleitungen; sie bringen das Abwasser zum Anschlusskanal. Bis einschließlich Kontrollschacht gehört alles zu Ihrer Grundstücksentwässerungsanlage, und deren Reinigung liegt bei Ihnen."
+            },
+            {
+              "p": "Am Stück zwischen Grundstücksgrenze und Hauptkanal arbeiten nur Firmen, die der Markt beauftragt. Das Straßennetz selbst umfasst rund 92 Kilometer Hauptkanäle (Stand 2016) und gehört zur Ortskanalisation, für die der Markt verantwortlich ist. Erst in den großen Sammlern übernimmt der Zweckverband und leitet das Abwasser zur gemeinsamen Kläranlage."
+            },
+            {
+              "p": "Für Sie heißt das: Wir reinigen vom Haus bis zum Kontrollschacht. Zeigt sich dabei, dass das Hindernis jenseits der Grundstücksgrenze sitzt, melden Sie die Störung dem Markt. Die Satzung verlangt, Störungen und Schäden an Grundstücksanschlüssen unverzüglich anzuzeigen, und unsere Aufnahmen machen die Meldung leichter."
+            }
+          ],
+          "factIds": ["f33", "f11", "f5", "f30", "f35"]
+        },
+        {
+          "heading": "Wurzelfest und dicht: was Grundleitungen in Wendelstein erfüllen müssen",
+          "blocks": [
+            {
+              "p": "Nach der Entwässerungssatzung müssen alle Leitungen auf dem Grundstück gas- und wasserdicht und wurzelfest sein. Ältere Muffenrohre erfüllen das mit den Jahren oft nicht mehr: Feine Wurzeln finden die Fuge, wachsen hinein und halten Papier und Fett fest."
+            },
+            {
+              "p": "Den Wurzelzopf tragen wir mit dem Fräskopf ab und spülen die Leitung danach mit Hochdruck. Weil die Wurzel an derselben Muffe wieder einwächst, fahren wir anschließend mit der Kamera durch und zeigen Ihnen, ob die Verbindung abgedichtet werden sollte."
+            },
+            {
+              "p": "Der Markt kennt solche Arbeiten aus dem eigenen Netz. 2021 meldete das Rathaus den Abschluss einer „nicht ganz einfachen“ Kanalsanierung in der Schwander Straße in Großschwarzenlohe. Wird vor Ihrem Haus am Straßenkanal gearbeitet, ist das ein guter Anlass, auch den eigenen Abschnitt bis zum Kontrollschacht reinigen und ansehen zu lassen."
+            }
+          ],
+          "factIds": ["f34", "f36"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Wendelstein den Kanaldeckel auf der Straße selbst öffnen, um nachzusehen?",
+          "a": "Nein. Öffentliche Kanalschächte öffnen und betreten dürfen nach der Entwässerungssatzung nur Personen, die der Markt dazu ermächtigt hat. Ihr eigener Kontrollschacht im Hof oder Garten gehört dagegen zu Ihrer Anlage. Von dort aus reinigen auch wir die Grundleitung.",
+          "factIds": ["f77"]
+        },
+        {
+          "q": "Wir wohnen in Neuses – gelten für unseren Kanal andere Regeln als im Hauptort?",
+          "a": "Die Satzung führt Neuses und Sperberslohe als eigene öffentliche Entwässerungsanlagen neben dem Netz von Wendelstein, Röthenbach, Raubersried, Sorg und den beiden Schwarzenlohe. Ihre Regeln gelten aber für alle gleich: Bis zum Kontrollschacht ist die Anlage Ihre Sache, den Kanal in der Straße betreut der Markt.",
+          "factIds": ["f79"]
+        },
+        {
+          "q": "Unser Hofablauf in Raubersried hängt an der Grundleitung – reinigen Sie den gleich mit?",
+          "a": "Ja, wenn er dort angeschlossen ist, spülen wir vom Kontrollschacht aus bis zu den Einläufen. Führt eine eigene Regenleitung in einen Regenwasserkanal, ist das ein getrennter Strang, den wir auf Wunsch ebenfalls reinigen. Sagen Sie uns vorher, wo Hofabläufe und Fallrohre liegen."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Wendelstein",
+      "seoTitle": "Hochdruckspülung Wendelstein – Sand, Fett & Bauschutt",
+      "metaDescription": "Hochdruckspülung in Wendelstein: Sand oder Fett im Rohr? 24 h erreichbar. Mit der Spülpflicht des Marktes vor der ersten Einleitung im Neubau.",
+      "intro": [
+        "Seit 2021 liegen im neuen Wohnbaugebiet in Sorg die Kanäle, anderswo im Markt arbeiten Grundleitungen seit Jahrzehnten. Beide kennen dasselbe Problem: Was einmal im Rohr liegt, Sand, Mörtelreste oder Fett, trägt das Abwasser allein nicht mehr fort.",
+        "Die Hochdruckspülung löst diese Schichten mit Wasserdruck von der Rohrwand, ganz ohne Chemie, und spült sie zum Schacht. Geöffnet werden muss dafür in der Regel nichts."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Fall- und Grundleitungen, Hofabläufe und Kontrollschächte in Sorg, Neuses, Sperberslohe und allen übrigen Ortsteilen. Die Düse fährt über den Schacht oder eine Reinigungsöffnung in die Leitung, das gelöste Material holen wir am Schacht heraus.",
+        "Nennen Sie uns beim Anruf das ungefähre Baujahr der Leitung, ob zuletzt gebaut oder umgebaut wurde und wo der nächste Schacht liegt. Alte Rohre sehen wir uns zuerst mit der Kamera an."
+      ],
+      "sections": [
+        {
+          "heading": "Neubau in Wendelstein: Die Satzung verlangt eine durchgespülte Leitung vor der ersten Einleitung",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Marktes ist an dieser Stelle deutlich. Vor der Inbetriebnahme einer Grundstücksentwässerungsanlage sind Bau- und sonstige Fremdstoffe aus allen Teilen zu entfernen, und die Leitung ist durchzuspülen."
+            },
+            {
+              "p": "Gleichzeitig dürfen Schutt, Sand, Kies oder Zement nach der Satzung überhaupt nicht in die öffentliche Entwässerung gelangen. Auf einer Baustelle landet trotzdem schnell etwas im offenen Rohr: Schlamm vom Fliesenschneiden, Mörtel aus dem Eimer, Sand aus dem Leitungsgraben."
+            },
+            {
+              "p": "Wir spülen die neue Leitung von den Einläufen bis zum Kontrollschacht und holen das Material dort heraus, bevor es in den Straßenkanal wandert. Danach lässt sich das Rohr sauber mit der Kamera befahren, wenn Sie Bilder für die Bauakte möchten. Wer im Baugebiet in Sorg oder anderswo im Markt baut, plant die Spülung nach dem letzten staubigen Gewerk und vor dem Einzug ein."
+            }
+          ],
+          "factIds": ["f42", "f41", "f43"]
+        },
+        {
+          "heading": "Regenbecken des Zweckverbands, Hofablauf am Haus: Ablagerungen werden gespült",
+          "blocks": [
+            {
+              "p": "Der Zweckverband zur Abwasserbeseitigung im unteren Schwarzachtal hat an seinen Sammlern Regenüberlaufbecken eingebaut. Was sich darin absetzt, wirbeln Strahlrührgeräte bei der Entleerung auf und schicken es mit dem Abwasser zur Kläranlage, sodass die Becken nach dem Regen wieder sauber sind."
+            },
+            {
+              "p": "Im Kleinen gilt dasselbe für Ihre Leitungen. Eine Spirale bohrt nur einen Durchgang durch abgelagerte Schichten; die Düse löst sie über den ganzen Rohrumfang und schwemmt sie zum Schacht. Typische Fälle:"
+            },
+            {
+              "ul": [
+                "**Hof- und Kellerabläufe:** Sand und Splitt nach Regen, oft zusammen mit Laub.",
+                "**Küchenstrang:** Fettschichten, durch die eine Spirale nur hindurchsticht.",
+                "**Grundleitung nach dem Fräsen:** Wurzelreste, die sonst an der nächsten Muffe hängen bleiben."
+              ]
+            },
+            {
+              "p": "Ist ein Belag hart geworden, setzen wir zuerst die Fräse ein und spülen danach nach."
+            }
+          ],
+          "factIds": ["f80"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir bauen im neuen Baugebiet in Sorg – wann sollte die Leitung gespült werden?",
+          "a": "Nach dem letzten Gewerk, das Schmutz ins Rohr bringen kann, und vor dem Einzug. Die Wendelsteiner Satzung verlangt, die Anlage vor der Inbetriebnahme von Bau- und Fremdstoffen zu reinigen und durchzuspülen. Wir spülen bis zum Kontrollschacht und können die Leitung danach mit der Kamera befahren.",
+          "factIds": ["f42", "f43"]
+        },
+        {
+          "q": "Hält ein altes Tonrohr in Großschwarzenlohe den Wasserdruck aus?",
+          "a": "Ein intaktes Steinzeugrohr verträgt eine Spülung, deren Druck und Düse zum Rohr passen. Ist es gerissen oder an einer Muffe versetzt, kann der Strahl Scherben lösen. Deshalb fahren wir bei älteren Leitungen zuerst mit der Kamera hinein und wählen erst dann Düse und Druck."
+        },
+        {
+          "q": "Darf ich in Wendelstein mit dem eigenen Hochdruckreiniger spülen und den Sand in den Kanal laufen lassen?",
+          "a": "Den Sand nicht: Die Satzung des Marktes verbietet, Sand, Kies oder Zement in die öffentliche Entwässerung zu geben. Für ein kurzes Stück im Freien kann ein Reinigerschlauch genügen, wenn Sie den gelösten Schmutz am Schacht herausholen. Im Haus und in der Grundleitung übernehmen wir das und holen das Material am Schacht heraus.",
+          "factIds": ["f41"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Wendelstein",
+      "seoTitle": "Kanalinspektion Wendelstein – Kamera & Prüfpflicht",
+      "metaDescription": "Kanalinspektion in Wendelstein: Hauskauf, Umbau oder Prüfung fällig? 24 h erreichbar. Was der Markt alle 10 Jahre und beim Neubau verlangt.",
+      "intro": [
+        "Der Markt Wendelstein verlangt alle zehn Jahre eine Untersuchung der privaten Grundstücksentwässerung und stellt genaue Anforderungen an die prüfende Firma. Daneben gibt es viele Anlässe, ohne Formular in die Leitung zu sehen: ein Hauskauf, ein Neubau auf einem alten Grundstück oder eine Leitung, die immer wieder zugeht.",
+        "Wir fahren mit der Kamera durch Ihre Leitung, zeichnen auf und erklären Ihnen, was die Bilder zeigen."
+      ],
+      "localServiceInfo": [
+        "Wir befahren Grund- und Anschlussleitungen im Hauptort, in Röthenbach bei Sankt Wolfgang, Großschwarzenlohe und den übrigen Ortsteilen, über den Revisionsschacht oder eine Reinigungsöffnung im Keller. Liegt Schmutz im Rohr, spülen wir vorher, damit die Kamera Risse und Versätze erkennt.",
+        "Sagen Sie uns, wofür Sie die Aufnahmen brauchen, ob ein Entwässerungsplan vorliegt und wie alt die Leitung ungefähr ist."
+      ],
+      "sections": [
+        {
+          "heading": "Prüfpflicht in Wendelstein: welche Nachweise der Markt von der prüfenden Firma erwartet",
+          "blocks": [
+            {
+              "p": "Nach § 12 der Entwässerungssatzung lassen Eigentümer ihre Grundstücksentwässerungsanlage in Abständen von 10 Jahren durch einen fachlich geeigneten Unternehmer untersuchen. Was „fachlich geeignet“ heißt, beschreibt der Markt in zwei Unterlagen:"
+            },
+            {
+              "ul": [
+                "**Merkblatt zur Überprüfung:** Die Firma sollte dem Güteschutz Kanalbau in der Gruppe I (Inspektion) angehören, ein ATV-Kanalinspektions-Zertifikat vorlegen oder im VDRK mit den Gütesiegeln RR und I zertifiziert sein.",
+                "**Formblatt zur Dichtheitsprüfung:** Prüfen dürfen danach nur Firmen, die das RAL-Gütezeichen GZ 968 oder GZ 961 nachweisen."
+              ]
+            },
+            {
+              "p": "Ob eine Firma die Niederschrift für den Markt unterschreiben darf, hängt also an diesen Nachweisen; die prüfende Firma legt ihren Nachweis den Unterlagen bei. Unsere Kamerabefahrung können Sie unabhängig davon nutzen, etwa um die Leitung vor dem Termin zu reinigen und vorab zu wissen, ob Schäden zu erwarten sind."
+            }
+          ],
+          "factIds": ["f22", "f45", "f46"]
+        },
+        {
+          "heading": "Altes Grundstück, neuer Bau in Wendelstein: Anschlusskanal vor dem Bauantrag befahren",
+          "blocks": [
+            {
+              "p": "Wer ein altes Haus abreißt und neu baut, möchte oft den vorhandenen Anschlusskanal weiter nutzen. Die Satzung verlangt dann, ihn vor dem Einreichen der Planunterlagen mit einem Kanalfernauge zu befahren und auf Dichtigkeit zu prüfen. Den Termin melden Sie dem Markt mindestens einen Tag vorher, das Protokoll geben Sie mit den Plänen ab."
+            },
+            {
+              "p": "Kommt die Kamera weder vom Schacht noch von einer Reinigungsöffnung aus ans Ziel, ist eine Befahrung vom öffentlichen Kanal aus nur ausnahmsweise möglich. Die ausführende Firma braucht dafür eine Sonderzulassung des Marktes."
+            },
+            {
+              "p": "Auch das Straßennetz wurde gefilmt: Der Markt musste es nach der Kanaleigenüberwachungsverordnung untersuchen lassen und kündigte 2016 an, Fahrbahnen erst zu erneuern, wenn die Kanäle darunter in Ordnung sind. Wird Ihre Straße neu gemacht, ist das ein passender Moment, auch die eigene Leitung bis zum Kontrollschacht anzusehen."
+            }
+          ],
+          "factIds": ["f49", "f48", "f50"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir kaufen ein Haus in Röthenbach – sollten wir die Abwasserleitung vorher filmen lassen?",
+          "a": "Das ist sinnvoll, besonders wenn für das Haus noch keine Prüfung nach der Wendelsteiner Satzung vorliegt. Fragen Sie den Verkäufer zuerst nach der letzten Niederschrift samt Datenträger. Fehlt sie, befahren wir die Leitung mit Zustimmung des Eigentümers, und Sie sehen, ob eine Reparatur ansteht."
+        },
+        {
+          "q": "Bekomme ich Datenträger und Pläne zurück, wenn ich sie beim Markt Wendelstein einreiche?",
+          "a": "Ja. Laut Merkblatt schickt der Markt Untersuchungsunterlagen, Datenträger und Originalplan nach der Durchsicht zurück. Heben Sie alles gut auf: Bei der nächsten Prüfung, einem Verkauf oder einer Sanierung lassen sich neue Bilder dann mit den alten vergleichen.",
+          "factIds": ["f81"]
+        },
+        {
+          "q": "Wo finde ich in Wendelstein die Formulare für die Kanalprüfung?",
+          "a": "Auf der Website des Marktes unter „Formulare“, mit der Bautechnik als Ansprechpartner. Dort stehen das Merkblatt zur Überprüfung und das Formblatt „Dichtheitsprüfung Grundstücksentwässerung“. In diese Niederschrift trägt die Prüffirma das Ergebnis für Anschlusskanal, Grundleitungen und Schächte ein; unterschrieben wird sie von Eigentümer und Firma.",
+          "factIds": ["f82", "f46"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Wendelstein",
+      "seoTitle": "Rohrsanierung Wendelstein – Inliner, Graben & Altort",
+      "metaDescription": "Rohrsanierung in Wendelstein: Leitung gerissen oder verwurzelt? 24 h erreichbar. Mit Genehmigung des Marktes und Regeln für den Altort.",
+      "intro": [
+        "Wer in Wendelstein eine Grundleitung erneuert, braucht vorher die schriftliche Genehmigung des Marktes und zeigt den Beginn mindestens drei Tage vorher schriftlich an. Im Altort kommt eine zweite Frage hinzu: Unter dem Ortskern liegen Reste der mittelalterlichen Kernstadt, die das Denkmalrecht als Bodendenkmal schützt.",
+        "Wir sanieren private Abwasserleitungen von innen mit dem Schlauchliner, reparieren einzelne Stellen oder verlegen neue Rohre und planen jeden Schritt mit diesen Regeln."
+      ],
+      "localServiceInfo": [
+        "Wir erneuern und reparieren private Abwasserleitungen im Altort, in Nerreth, Raubersried und allen anderen Ortsteilen. Vorher reinigen wir die Leitung und befahren sie mit der Kamera; danach erhalten Sie ein schriftliches Angebot mit dem passenden Verfahren.",
+        "Hilfreich beim ersten Anruf: Lage und ungefähres Alter der Leitung, vorhandene Pläne oder Prüfberichte und ob über der Leitung Pflaster, Garage oder Garten liegt."
+      ],
+      "sections": [
+        {
+          "heading": "Genehmigung, Anzeige, Dichtheitsnachweis: der Weg über das Wendelsteiner Rathaus",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung macht die Herstellung und Änderung der Grundstücksentwässerung außerhalb von Gebäuden genehmigungspflichtig, und begonnen wird erst mit der schriftlichen Genehmigung. Ausführen dürfen die Arbeiten nur fachlich geeignete Unternehmen, die der Markt vorher kennt und befürwortet; Voraussetzung ist unter anderem die Mitgliedschaft in einer Handwerks- oder Industrie- und Handelskammer. So sieht der Ablauf aus:"
+            },
+            {
+              "ul": [
+                "**Antrag:** zweifach beim Markt, mit Lageplan und Kellergeschossplan.",
+                "**Anzeige:** Beginn mindestens drei Tage vorher schriftlich melden.",
+                "**Offener Graben:** Leitungen erst mit Zustimmung des Marktes zudecken; Fotos der verlegten Rohre vor dem Verfüllen gehören in die Dokumentation.",
+                "**Dichtheit:** nach einem Inliner oder einem neuen Rohr Prüfung nach DIN EN 1610, das Protokoll erhält der Markt."
+              ]
+            },
+            {
+              "p": "Welche Pläne Ihr Vorhaben braucht, besprechen wir vor Beginn mit Ihnen."
+            }
+          ],
+          "factIds": ["f53", "f52", "f54", "f83", "f55"]
+        },
+        {
+          "heading": "Altort und Schwarzachtal: was beim Aufgraben in Wendelstein zusätzlich gilt",
+          "blocks": [
+            {
+              "p": "Die Denkmalliste führt die untertägigen Teile der mittelalterlichen Kernstadt und der frühneuzeitlichen Marktsiedlung von Wendelstein als Bodendenkmal. Wer dort Erdarbeiten vornehmen will, braucht nach Art. 7 des Bayerischen Denkmalschutzgesetzes grundsätzlich eine Erlaubnis."
+            },
+            {
+              "p": "Das Gesetz nimmt aber das Verlegen und Erneuern von Abwasserleitungen und Hausanschlüssen aus, wenn die Arbeiten vollständig in bestehenden Leitungsgräben bleiben. Ein Schlauchliner kommt ohne Graben aus, ein Austausch im alten Graben ist denkmalrechtlich erlaubnisfrei. Erst eine neue Trasse außerhalb der vorhandenen Gräben braucht die Erlaubnis."
+            },
+            {
+              "p": "Im Talgrund kann beim Aufgraben Grundwasser in die Baugrube laufen. Ins Kanalnetz darf es nach der Satzung grundsätzlich nicht; eine vorübergehende Ableitung zur Trockenhaltung der Baugrube lässt der Markt nur auf Antrag zu. Auch deshalb ziehen wir die grabenlose Sanierung vor, wo das Rohr sie erlaubt."
+            }
+          ],
+          "factIds": ["f56", "f57", "f58"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die Prüffirma hat für den Markt Wendelstein Risse dokumentiert – können Sie mit deren Video die Sanierung planen?",
+          "a": "Ja. Das Merkblatt des Marktes empfiehlt, Schäden bei der Kamerabefahrung auf Video festzuhalten, damit die beauftragte Baufirma daraus ein Sanierungskonzept erstellen kann. Das Wendelsteiner Formblatt rät zudem, dass die Prüffirma nicht selbst saniert. Schicken Sie uns Bericht und Aufnahmen; fehlt etwas, befahren wir die Stelle noch einmal selbst.",
+          "factIds": ["f51", "f47"]
+        },
+        {
+          "q": "Muss ich in Wendelstein auch einen Inliner beim Markt anmelden?",
+          "a": "Klären Sie das vorher mit dem Bautechnischen Referat. Die Satzung verlangt, größere Unterhaltungsarbeiten drei Tage vorher schriftlich anzuzeigen und dabei das ausführende Unternehmen zu nennen. Nach dem Einbau verlangt das Merkblatt eine Dichtheitsprüfung nach DIN EN 1610; das Protokoll geht an den Markt.",
+          "factIds": ["f84", "f55"]
+        },
+        {
+          "q": "Unser Haus in Nerreth hat keinen Revisionsschacht – muss einer gebaut werden?",
+          "a": "Kommt die Kamera weder über einen Schacht noch über eine Reinigungsöffnung im Haus in die Leitung, verlangt das Merkblatt des Marktes eine Kontrollöffnung, im Regelfall einen Revisionsschacht auf dem Grundstück. Bei Platzmangel genügen Reinigungsöffnungen im Gebäude. Steht ohnehin eine Sanierung an, setzen wir den Schacht gleich mit.",
+          "factIds": ["f85"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Wendelstein",
+      "seoTitle": "WC-Verstopfung Wendelstein – Toilette & Hebeanlage",
+      "metaDescription": "WC-Verstopfung in Wendelstein: Toilette läuft über oder gluckert? 24 h erreichbar. Mit den Regeln des Marktes für WC und Hebeanlage im Keller.",
+      "intro": [
+        "Was in Wendelstein durch die Toilette geht, endet in der Kläranlage des Zweckverbands im unteren Schwarzachtal. Unterwegs muss es durch die Leitungen im Haus und den Kanal des Marktes, aus Sperberslohe zusätzlich durch Pumpwerk und Druckleitung.",
+        "Bleibt die Schüssel voll, hören Sie auf zu spülen und rufen Sie uns an. Wir lösen den Pfropfen über die Schüssel oder eine Reinigungsöffnung, ohne die Toilette abzubauen, wo immer das geht."
+      ],
+      "localServiceInfo": [
+        "Wir beseitigen WC-Verstopfungen im ganzen Markt, im Einfamilienhaus in Sperberslohe oder Dürrenhembach ebenso wie im Mehrfamilienhaus in Röthenbach bei Sankt Wolfgang. Hilft die Saugglocke nicht, arbeiten wir mit der WC-Spirale mit Schutzhülle oder reinigen die Fallleitung.",
+        "Sagen Sie uns, ob die Toilette im Keller steht oder über eine Hebeanlage entwässert und ob auch Waschbecken oder Dusche gluckern."
+      ],
+      "sections": [
+        {
+          "heading": "Hygieneartikel, Textilien, Essensreste: was Toiletten im Markt Wendelstein verstopft",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Marktes zählt Papierabfälle, Textilien sowie Verbands- und Hygienematerial zu den Stoffen, die nicht in die Kanalisation dürfen, weil sie Leitungen verstopfen. Feuchttücher verhalten sich wie Textil: Sie zerfallen im Wasser nicht und drehen sich in Bögen und Pumpen zu festen Strängen."
+            },
+            {
+              "p": "Der Markt bittet außerdem, keine Essensreste in die Toilette zu werfen, weil sie Ratten anlocken. Die Verbandskläranlage reinigt das Abwasser von 27.636 Einwohnern aus Wendelstein, Schwanstetten und Kornburg (Mitte 2022); was durchrutscht, fängt dort ein Rechen mit vier Millimetern Stababstand ab. Bis dorthin kann es aber im WC-Anschluss, in der Grundleitung oder in einem Pumpwerk hängen bleiben."
+            },
+            {
+              "ul": [
+                "**Eimer mit Deckel neben das WC** für Hygieneartikel und Feuchttücher.",
+                "**Nur Toilettenpapier spülen**, auch kein Küchenpapier.",
+                "**Bei langsamem Ablauf nicht nachspülen**, sondern warten und die Saugglocke ansetzen."
+              ]
+            }
+          ],
+          "factIds": ["f59", "f15", "f31", "f32"]
+        },
+        {
+          "heading": "Keller-WC, Hebeanlage, Pumpwerk: wenn in Wendelstein das Abwasser zurückkommt",
+          "blocks": [
+            {
+              "p": "Toiletten unter der Rückstauebene sind ein Sonderfall. Das Merkblatt des Marktes zum Schutz gegen Rückstau sieht vor, fäkalienhaltiges Abwasser von dort in der Regel mit einer Hebeanlage über die Rückstauebene zu heben. Nur für Räume untergeordneter Bedeutung, etwa eine Einliegerwohnung, ist bei natürlichem Gefälle auch ein automatischer Rückstauverschluss erlaubt, wenn ein WC oberhalb der Rückstauebene bereitsteht."
+            },
+            {
+              "p": "Fehlt das Gefälle zum Kanal ganz, kann der Markt nach seiner Satzung eine Hebeanlage verlangen. Und auch ohne Regen kann Wasser zurückdrücken: Das Merkblatt nennt größere Fremdkörper, einen Rohrbruch oder den Ausfall eines Pumpwerks."
+            },
+            {
+              "p": "Läuft das Keller-WC über, klären wir zuerst, ob die Leitung bis zum Kontrollschacht frei ist, und reinigen sie mit Spirale oder Hochdruck. Bis dahin bleibt jedes Wasser im Haus aus."
+            }
+          ],
+          "factIds": ["f60", "f62", "f61"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in Sperberslohe hängt am Pumpwerk – sind Feuchttücher dort ein Problem?",
+          "a": "Ja, wie überall im Markt. 2021 begann der Bau eines Pumpwerks und einer Druckleitung, die Sperberslohe an die Verbandskläranlage anschließen. Pumpen reagieren empfindlich auf Tücher und Textilien, die sich um das Laufrad wickeln. Werfen Sie Feuchttücher deshalb in den Restmüll, nicht ins WC.",
+          "factIds": ["f8", "f59"]
+        },
+        {
+          "q": "Im Reihenhaus in Röthenbach gluckert das Keller-WC, wenn oben geduscht wird – ist das gefährlich?",
+          "a": "Gluckern zeigt, dass Wasser und Luft nicht frei abfließen, oft wegen eines beginnenden Pfropfens in der gemeinsamen Leitung. Ein Notfall ist das noch nicht. Liegt das Keller-WC unter der Rückstauebene, braucht es nach dem Merkblatt des Marktes eine Hebeanlage oder einen geeigneten Verschluss. Wir reinigen die Leitung und sagen Ihnen, was wir sehen.",
+          "factIds": ["f60"]
+        },
+        {
+          "q": "Im Fachwerkhaus im Wendelsteiner Ortskern ist etwas Hartes ins WC gefallen – muss die Toilette raus?",
+          "a": "Meist nicht. Ein Spielzeug oder einen Deckel holen wir mit Greifer oder Spirale durch die Schüssel heraus. Ausbauen müssen wir die Toilette nur, wenn der Gegenstand im Keramikbogen festsitzt. Spülen Sie bis dahin nicht mehr, sonst rutscht er weiter in die Leitung."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Wendelstein",
+      "seoTitle": "Rohrwartung Wendelstein – Gastronomie & Gewerbepark",
+      "metaDescription": "Rohrwartung in Wendelstein: Küche oder Betrieb immer wieder verstopft? 24 h erreichbar. Für Gasthöfe, Feste, Gewerbe und Hausverwaltungen.",
+      "intro": [
+        "Am Hang bei der Röthenbacher Kirche stehen alte Gasthöfe, im Gewerbepark Nürnberg-Feucht-Wendelstein arbeiten Betriebe vieler Branchen, und in den Ortsteilen teilen sich Mietparteien ihre Fall- und Grundleitungen.",
+        "Überall dort setzen sich Leitungen nicht zufällig zu, sondern im Takt der Nutzung. Mit regelmäßiger Reinigung legen Sie den Termin selbst fest, bevor Küche, Werkstatt oder Mieter stillstehen."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen in festen Abständen für Gastronomie, Gewerbe und Hausverwaltungen im ganzen Markt, von den Gasthöfen in Röthenbach bei Sankt Wolfgang über Betriebe in Großschwarzenlohe bis zum Gewerbepark. Dazu gehören Küchenstränge, Fallleitungen und Grundleitungen bis zum Kontrollschacht.",
+        "Nennen Sie uns die Art des Betriebs oder die Zahl der Wohnungen, die Leitungen, die zuletzt Ärger gemacht haben, und ob ein Fettabscheider vorgeschaltet ist."
+      ],
+      "sections": [
+        {
+          "heading": "Fett aus Küche und Festbetrieb: was die Wendelsteiner Satzung Betrieben vorschreibt",
+          "blocks": [
+            {
+              "p": "Wo Fette mit dem Abwasser abgeschwemmt werden können, verlangt die Entwässerungssatzung des Marktes einen Abscheider. Er ist regelmäßig und bei Bedarf zu leeren, und der Markt kann sich die ordnungsgemäße Leerung nachweisen lassen."
+            },
+            {
+              "p": "Gewerbliches Abwasser mit aufschwimmenden Ölen und Fetten darf nicht in den Kanal. Selbst Kirchweihen, Ortsteil- und Straßenfeste brauchen für ihr Abwasser eine Genehmigung; fällt fetthaltiges Spülwasser aus Geschirrspülmaschinen an, erteilt der Markt sie nur mit vorgeschaltetem Fettabscheider."
+            },
+            {
+              "p": "Unser Teil ist die Leitung: von Spüle und Bodenablauf bis zum Abscheider und dahinter bis zum Kontrollschacht. Die Leerung des Abscheiders übernimmt ein Entsorgungsbetrieb. Werden die Leitungen in festen Abständen gespült, setzt sich zwischen zwei Leerungen weniger Fett im Rohr fest."
+            }
+          ],
+          "factIds": ["f65", "f66", "f67"]
+        },
+        {
+          "heading": "Gasthöfe in Röthenbach, Betriebe im Gewerbepark: so legen wir den Reinigungsrhythmus fest",
+          "blocks": [
+            {
+              "p": "Die Denkmalliste beschreibt die großen alten Gasthöfe am Hang nördlich und östlich der Röthenbacher Kirche als Steilgiebelbauten des 17. und 18. Jahrhunderts, im Kern meist Fachwerk. Dort trifft eine Gastronomieküche auf alte Bausubstanz, in der sich Leitungen nicht einfach neu führen lassen; umso wichtiger ist, dass die vorhandenen frei bleiben."
+            },
+            {
+              "p": "Den Gewerbepark Nürnberg-Feucht-Wendelstein betreibt der Markt gemeinsam mit der Stadt Nürnberg und dem Markt Feucht. Seine eigene Wirtschaft beschreibt der Markt als Mix aus Mittelstands- und Handwerksbetrieben, High-Tech-Sektoren und Traditionsbranchen. Jede Branche belastet ihre Leitungen anders, deshalb gibt es keinen festen Takt für alle:"
+            },
+            {
+              "ul": [
+                "**Erster Termin:** gründliche Hochdruckspülung, auf Wunsch mit Kamera.",
+                "**Zweiter Termin:** Wir sehen nach, wie viel sich seitdem abgesetzt hat.",
+                "**Danach:** Abstand nach Befund, abgestimmt auf Ruhetag, Betriebsferien oder die Information der Mieter."
+              ]
+            }
+          ],
+          "factIds": ["f68", "f63", "f64"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir richten in Wendelstein ein Straßenfest aus – brauchen wir für das Abwasser eine Genehmigung?",
+          "a": "Ja. Die Satzung des Marktes macht die vorübergehende Einleitung von Abwasser bei Kirchweihen, Ortsteil- und Straßenfesten genehmigungspflichtig, ebenso Toilettenwagen am Kanal. Mit fetthaltigem Spülwasser aus Geschirrspülmaschinen gibt es die Genehmigung nur mit Fettabscheider. Nach dem Fest spülen wir die Leitungen von Vereinsheim oder Festplatz.",
+          "factIds": ["f67"]
+        },
+        {
+          "q": "Zählt die jährliche Spülung in unserem Gasthaus als Kanalprüfung für den Markt Wendelstein?",
+          "a": "Nein. Die Untersuchung nach § 12 der Satzung ist eine eigene Pflicht im Abstand von 10 Jahren, mit Niederschrift für den Markt. Beides passt aber gut zusammen: Eine frisch gespülte Leitung zeigt bei der Kamerafahrt mehr, und die Wartung lässt sich kurz vor den Prüftermin legen.",
+          "factIds": ["f22"]
+        },
+        {
+          "q": "Muss unser Betrieb im Gewerbepark Nürnberg-Feucht-Wendelstein für die Rohrwartung schließen?",
+          "a": "Nein. Wir stimmen die Termine mit Ihnen ab, zum Beispiel auf einen Ruhetag. Während gespült wird, sollten die angeschlossenen Becken und Maschinen nicht laufen. Welche Stränge an der Reihe sind, besprechen wir vorher anhand Ihres Entwässerungsplans oder vor Ort.",
+          "factIds": ["f63"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Wendelstein",
+      "seoTitle": "Rohrreinigung Notdienst Wendelstein – Rückstau im Keller",
+      "metaDescription": "Rohrreinigung Notdienst in Wendelstein: Wasser im Keller? 24 h erreichbar. Mit Pegel der Schwarzach und Meldeweg beim Markt.",
+      "intro": [
+        "Wasser im Wendelsteiner Keller kann zwei sehr verschiedene Ursachen haben: eine Schwarzach über den Ufern oder einen Kanal, der das Abwasser nicht mehr abnimmt. Gegen Hochwasser hilft keine Reinigung der Leitung.",
+        "Kommt dagegen Abwasser aus dem Bodenablauf, läuft das WC über oder stehen mehrere Abläufe still, sind wir der richtige Anruf. Unser Telefon ist rund um die Uhr besetzt, und wir machen verstopfte Leitungen auf Ihrem Grundstück wieder frei."
+      ],
+      "localServiceInfo": [
+        "Wir nehmen Notrufe aus allen Ortsteilen an, aus Sorg und Neuses ebenso wie aus dem Hauptort oder Kleinschwarzenlohe, und beseitigen Verstopfungen in WC, Fall- und Grundleitung bis zum Kontrollschacht.",
+        "Nennen Sie am Telefon Ortsteil und Adresse, wo das Wasser austritt, ob es nach Regen kam oder bei trockenem Wetter und ob Strom im Keller betroffen ist."
+      ],
+      "sections": [
+        {
+          "heading": "Schwarzach, Starkregen oder Pfropfen: woher das Wasser im Wendelsteiner Keller kommt",
+          "blocks": [
+            {
+              "p": "Die Schwarzach gehört laut Landesamt für Umwelt zu den Gewässern mit potenziell signifikantem Hochwasserrisiko, vom Landkreisrand östlich von Röthenbach bis zur Grenze nach Schwabach bei Neuses (Risikokulisse 2024). Die höchsten Stände am Pegel Wendelstein seit 1971 lagen bei 555 Zentimetern am 21.12.1993 und 537 Zentimetern am 14.01.2011. Auf diesen Pegel, den das Wasserwirtschaftsamt Nürnberg betreibt, verweist der Markt auf seiner Seite zum Katastrophenschutz."
+            },
+            {
+              "p": "Kommt das Wasser bei einem Wolkenbruch aus Bodenablauf, Dusche oder Keller-WC, drückt meist der überlastete Kanal zurück. Das Merkblatt des Marktes erklärt, dass kein Kanalnetz jeden Starkregen sofort ableiten kann; tief liegende Abläufe müssen deshalb gesichert sein."
+            },
+            {
+              "p": "Steigt das Wasser bei trockenem Wetter, sitzt häufig ein Pfropfen in Ihrer eigenen Leitung. Das ist der Fall für uns: Wir machen die Leitung vom Haus oder vom Kontrollschacht aus frei und zeigen Ihnen, ob dahinter ein Schaden steckt."
+            }
+          ],
+          "factIds": ["f72", "f71", "f87", "f86", "f78"]
+        },
+        {
+          "heading": "Notverschluss, Schadensmitteilung, Rathaus: die ersten Schritte in Wendelstein",
+          "blocks": [
+            {
+              "ul": [
+                "**Kein Wasser mehr nutzen:** nicht spülen, nicht duschen, Wasch- und Spülmaschine aus.",
+                "**Notverschluss schließen:** Das Merkblatt des Marktes empfiehlt, den Notverschluss einer Rückstausicherung von Hand zu betätigen und geschlossen zu halten, solange kein Schmutzwasser abgelassen wird.",
+                "**Strom meiden:** Steht Wasser in der Nähe von Steckdosen, schalten Sie die Sicherung aus.",
+                "**Straßenkanal melden:** Schäden am öffentlichen Kanal nimmt das Technische Baureferat entgegen, Telefon 09129 401-150; der Markt hat dafür das Formular „Kanaleinbruch Schadensmitteilung“."
+              ]
+            },
+            {
+              "p": "Die Zentrale im Rathaus erreichen Sie unter 09129 401-0, montags bis freitags von 8 bis 12 Uhr, montags, mittwochs und donnerstags auch von 14 bis 16 Uhr, dienstags von 14 bis 18 Uhr. Für alles auf Ihrem Grundstück erreichen Sie uns zu jeder Stunde; wir klären am Telefon, ob die Ursache bei Ihnen liegt."
+            }
+          ],
+          "factIds": ["f73", "f75", "f82", "f21", "f76"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Nach dem Gewitter stand Wasser in unserem Keller in Großschwarzenlohe – haftet da der Markt?",
+          "a": "Für Schäden durch Rückstau infolge unabwendbarer Naturereignisse, insbesondere Hochwasser, haftet der Markt nach seiner Entwässerungssatzung nicht, wenn sie sich auch bei ordnungsgemäß geplanten Kanälen nicht hätten vermeiden lassen. Halten Sie den Schaden mit Fotos fest und melden Sie ihn Ihrer Versicherung. Ist der Keller leer, prüfen wir, ob Ihre Leitung frei ist.",
+          "factIds": ["f74"]
+        },
+        {
+          "q": "Bei welchem Pegelstand tritt die Schwarzach in Wendelstein über die Ufer?",
+          "a": "Für den Pegel Wendelstein verzeichnet der Hochwassernachrichtendienst bei 420 Zentimetern den Beginn der Ausuferung, die überflutete Zufahrtsstraße nach Sorg und Überschwemmung an der Erichmühle. Meldestufe 1 gilt dort von 370 Zentimetern an. Den aktuellen Stand zeigt die Pegelseite des Landesamts für Umwelt.",
+          "factIds": ["f70", "f87"]
+        },
+        {
+          "q": "In Neuses kommt Wasser aus dem Hofablauf, obwohl es gar nicht geregnet hat – woran liegt das?",
+          "a": "Das Merkblatt des Marktes zum Rückstau nennt dafür größere Fremdkörper, einen Rohrbruch oder den Ausfall eines Pumpwerks. Häufig ist es aber ein Pfropfen in der eigenen Grundleitung. Benutzen Sie kein Wasser mehr und rufen Sie uns an; wir machen die Leitung frei und sehen nach, was sie blockiert hat.",
+          "factIds": ["f61"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Prüfintervall 10 oder 20 Jahre: Alle Wendelsteiner Quellen nennen 10 Jahre (Entwässerungssatzung § 12 Abs. 2, Merkblatt zur Überprüfung, Fakt f22). Eine Wendelsteiner Quelle mit 20 Jahren gibt es nicht; die Seiten verwenden nur 10 Jahre.",
+    "Die online veröffentlichte Entwässerungssatzung (28.09.1993, zuletzt geändert 04.06.2009) ist als „NICHTAMTLICHE FASSUNG“ gekennzeichnet, und die Satzungsseite des Marktes nennt die Online-Fassungen nicht rechtsverbindlich. Alle Paragrafen auf den Seiten (§§ 1, 3, 8 Abs. 7, 9 Abs. 4 und 6, 10, 11, 12, 14, 15, 16, 18) vor Freigabe beim Markt bestätigen lassen.",
+    "Die Online-Fassung der Satzung hat zwei Tippfehler, die Zitate geben sie wörtlich wieder: „Kuchenabfälle“ (gemeint Küchenabfälle, f37) und „vorher zu brennende“ (gemeint benennende, f52).",
+    "Qualifikation für die amtliche Prüfung: Das Merkblatt nennt Güteschutz Kanalbau Gruppe I, ATV-Ki-Zertifikat oder VDRK mit RR und I; das Formblatt „Niederschrift über die Dichtheitsprüfung“ lässt nur Firmen mit RAL-GZ 968 oder 961 zu. Der Betrieb muss sagen, ob er das hat. Die Seiten erklären die Regel und bieten die Kamerabefahrung an, sie versprechen den Nachweis nicht.",
+    "Rohrsanierung: Nach § 9 Abs. 6 EWS muss der Markt die ausführende Firma vorher kennen und befürworten (Handwerks- oder Industrie- und Handelskammer plus nachweislich qualifiziertes Personal; Güteschutz-Mitgliedschaft gilt als Zulassung). Das Merkblatt empfiehlt für Sanierer zusätzlich Güteschutz Kanalbau AK1, AK2, AK3 oder S. Klären, ob der Betrieb beim Markt Wendelstein befürwortet ist; die Seite behauptet es nicht.",
+    "Das Formblatt rät, dass die Prüffirma nicht selbst saniert (Interessenkonflikt). Die Seite Rohrsanierung erwähnt das und bietet an, nach dem Bericht einer Prüffirma zu planen.",
+    "Eine Bereitschaftsnummer für den Straßenkanal außerhalb der Rathauszeiten nennt der Markt nicht. Genannt sind die Rathaus-Zentrale 09129 401-0 (Öffnungszeiten Stand Dezember 2026) und das Technische Baureferat 09129 401-150 (Formular Kanaleinbruch).",
+    "Bodendenkmal und Art. 7 BayDSchG: Die Erlaubnisfreiheit für Leitungen „vollständig in bestehenden Leitungsgräben“ steht in der Fassung von gesetze-bayern.de (abgerufen 07.12.2026). Ob Start- und Zielgruben eines Inliners im Altort eine Erlaubnis brauchen, im Einzelfall mit Landratsamt Roth oder Landesamt für Denkmalpflege klären.",
+    "Gewerbepark Nürnberg-Feucht-Wendelstein: Welche Entwässerungssatzung dort gilt (Zweckverband Gewerbepark oder Markt), wurde nicht geprüft; die Seite nennt nur den gemeinsamen Betrieb des Parks.",
+    "Jährlich prüfen: Pegelwerte und Meldestufen (HND), Einwohnerzahl der Verbandskläranlage (27.636, Mitte 2022), Wasserhärte (5,3 °dH Stand 26.03.2025; 8,3 °dH 2026), Rathaus-Öffnungszeiten.",
+    "Der Name des 2021 erschlossenen Wohnbaugebiets in Sorg ist in der Quelle nicht genannt; die Seiten sprechen nur vom neuen Wohnbaugebiet in Sorg."
+  ]
+}

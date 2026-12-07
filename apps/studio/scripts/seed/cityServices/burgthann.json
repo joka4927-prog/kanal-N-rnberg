@@ -1,0 +1,1120 @@
+{
+  "citySlug": "burgthann",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Die Entwässerungssatzung der Schwarzachgruppe verbietet feste Stoffe, auch zerkleinert, darunter Küchenabfälle, Hefe und Treber, sowie flüssige Stoffe, die erhärten.",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie […] Küchenabfälle, Schlachtabfälle, Treber, Hefe, flüssige Stoffe, die erhärten",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "In Ezelsdorf entstand 1961 die Siedlung Brunn-Espan mit 165 Wohngebäuden, zum Teil in Selbsthilfe errichtet.",
+      "quote": "1961 entstand die Siedlung Brunn-Espan mit 165 zum Teil in Selbsthilfe errichteten Wohngebäuden.",
+      "url": "https://burgthann.de/gemeinde/geschichte/ortsteile/",
+      "source": "Gemeinde Burgthann: Ortsteile (Geschichte)",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Die Ausweisung von Wohnbauland 1963 und 1970 führte in Schwarzenbach zu reger Bautätigkeit.",
+      "quote": "Die Ausweisung von Wohnbaugelände in den Jahren 1963 und 1970 führen in Schwarzenbach zu einer regen Bautätigkeit.",
+      "url": "https://burgthann.de/gemeinde/geschichte/ortsteile/",
+      "source": "Gemeinde Burgthann: Ortsteile (Geschichte)",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Der Härtebereich mittel reicht von 8,4 bis 14 °dH (Wasserwerte der Gemeinde, Stand 13.02.2026).",
+      "quote": "Härtebereich mittel 1,5 bis 2,5 Millimol Calciumcarbonat je Liter (entspricht 8,4 bis 14 °dH)",
+      "url": "https://burgthann.de/download/ahpjdokbdbg52462uiedpqh13hn/2026_02_13%20Wasserwerte%20Internet.pdf",
+      "source": "Gemeinde Burgthann: Wasserwerte, 13.02.2026",
+      "reused": false
+    },
+    {
+      "id": "b11",
+      "claim": "Das Burgthanner Trinkwasser hat 8,8 °dH (Härtebereich mittel), Stand Februar 2026.",
+      "quote": "und entspricht damit einer Gesamthärte von 8,8 °dH (Härtebereich mittel)",
+      "url": "https://burgthann.de/download/ahpjdokbdbg52462uiedpqh13hn/2026_02_13%20Wasserwerte%20Internet.pdf",
+      "source": "Gemeinde Burgthann: Wasserwerte, 13.02.2026",
+      "reused": true
+    },
+    {
+      "id": "f5",
+      "claim": "Im Verbandsgebiet der Schwarzachgruppe bestehen rund 7.500 Grundstücksanschlüsse (Haushaltsplan 2026).",
+      "quote": "Es bestehen ca. 7.500 Grundstücksanschlüsse",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/2026_Haushalt%20.pdf",
+      "source": "KZV Schwarzachgruppe: Haushaltsplan 2026, Vorbericht (Haushaltssatzung vom 29.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Die nördlichen Ortsteile mit Burgthann und seit 2021 Grub und Großvoggenhof entwässern über den Sammler im Schwarzachtal, der Süden mit Ezelsdorf, Ober- und Unterferrieden und Mimberg über den Mühlbachtalsammler.",
+      "quote": "Über den Sammler im Schwarzachtal werden die nördlichen Ortsteile […] Burgthann, […] sowie seit 2021 auch der Ortsteil Grub und Großvoggenhof über Schwarzenbach […] Das südliche Gebiet mit den Ortsteilen Ezelsdorf, Oberferrieden, Unterferrieden, […] Mimberg […] entwässert über den Mühlbachtalsammler.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/119722_Schwarzachgruppe_210x297_20p_WEB_S.17_schwarz.pdf",
+      "source": "KZV Schwarzachgruppe: Broschüre „Über 60 Jahre“ (undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f62",
+      "claim": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten (EWS § 9 Abs. 3).",
+      "quote": "(3) Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Der KZV rät, Reinigungsöffnungen, Kontrollrohre und andere Zugänge auf dem Grundstück oder im Keller zu suchen; gibt es keine andere Möglichkeit, muss ein Kontrollschacht gesetzt werden.",
+      "quote": "Eventuelle Reinigungsöffnungen, Kontrollrohre oder sonstige Zugänge sind auf dem Grundstück oder im Keller zu suchen. […] Wenn keine andere Möglichkeit gegeben ist, muss ein Kontrollschacht auf dem Grundstück gesetzt werden.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Haeufig%20gestellte%20Fragen.pdf",
+      "source": "KZV Schwarzachgruppe: Häufig gestellte Fragen zur Dichtheitsprüfung (Januar 2018)",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Der KZV empfiehlt, frühzeitig die Planunterlagen zusammenzustellen und selbst nach Lage, Zugängen und Revisionsöffnungen zu suchen.",
+      "quote": "Stellen Sie frühzeitig die notwendigen Planunterlagen zusammen und suchen Sie selbst nach Lage und möglichen Zugängen und Revisionsöffnungen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Haeufig%20gestellte%20Fragen.pdf",
+      "source": "KZV Schwarzachgruppe: Häufig gestellte Fragen zur Dichtheitsprüfung (Januar 2018)",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Der Zweckverband kann jederzeit verlangen, dass private Anlagen so instand gesetzt werden, dass sie andere Einleiter, die Entwässerungseinrichtung und Gewässer nicht beeinträchtigen.",
+      "quote": "Der Zweckverband kann jederzeit verlangen, dass die vom Grundstückseigentümer zu unterhaltenden Anlagen in einen Zustand gebracht werden, der Störungen anderer Einleiter, Beeinträchtigungen der Entwässerungseinrichtung und Gewässerverunreinigungen ausschließt.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "An Schadstellen können Wurzeln einwachsen oder Erde eindringen, was nicht selten zu Verstopfungen und Rückstau führt.",
+      "quote": "Außerdem besteht an Schadstellen ein erhöhtes Risiko, dass z. B. Wurzeln in die Abwasserleitung einwachsen oder Erde eindringt. Das führt nicht selten zu Verstopfungen und Rückstau.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Dichtheitspruefung%20Grundstuecksentwaesserungsanlagen.pdf",
+      "source": "KZV Schwarzachgruppe: Dichtheitsprüfung von Grundstücksentwässerungsanlagen (Merkblatt)",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Eigentümer müssen Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerungsanlage unverzüglich dem Zweckverband anzeigen.",
+      "quote": "(3) Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich dem Zweckverband anzuzeigen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "b5",
+      "claim": "Höchster Punkt ist Grub mit 534 m; bis zur Kläranlage fällt das Gelände um fast 200 Meter.",
+      "quote": "det sich mit 534 müNN im OT Grub. Bis zur Kläranlage fällt das Gelände […] um fast 200 Höhenmeter ab.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/119722_Schwarzachgruppe_210x297_20p_WEB_S.17_schwarz.pdf",
+      "source": "KZV Schwarzachgruppe: Broschüre „Über 60 Jahre“",
+      "reused": true
+    },
+    {
+      "id": "f13",
+      "claim": "Das Eigeneinzugsgebiet der Schwarzachgruppe (Burgthann, Schwarzenbruck, Altdorf) umfasst 716 ha, davon rund 261 ha befestigt und abflusswirksam (Haushaltsplan 2026).",
+      "quote": "Die Gesamtfläche des Eigeneinzugsgebietes beträgt 716 ha. Davon sind ca. 261 ha befestigt und abflusswirksam.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/2026_Haushalt%20.pdf",
+      "source": "KZV Schwarzachgruppe: Haushaltsplan 2026, Vorbericht (Haushaltssatzung vom 29.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "In der Kläranlage scheidet ein Sandfang Sand, Splitt und andere Schwerstoffe ab, um Ablagerungen und Verschleiß zu vermeiden.",
+      "quote": "werden Sand, Splitt und andere Schwerstoffe aus dem Abwasser abgeschieden, um Ablagerungen und erhöhten Verschleiß in den nachfolgenden Behandlungsstufen zu vermeiden.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/119722_Schwarzachgruppe_210x297_20p_WEB_S.17_schwarz.pdf",
+      "source": "KZV Schwarzachgruppe: Broschüre „Über 60 Jahre“ (undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Die Satzung verbietet feste Stoffe wie Schutt, Asche, Sand und Kies, auch in zerkleinerter Form.",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Gelangen verbotene Stoffe in die Grundstücksentwässerungsanlage oder den Kanal, ist dies dem Zweckverband sofort anzuzeigen.",
+      "quote": "(9) Wenn Stoffe im Sinn des Abs. 1 in eine Grundstücksentwässerungsanlage oder in die Entwässerungseinrichtung gelangen, ist dies dem Zweckverband sofort anzuzeigen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f63",
+      "claim": "Eigentümer müssen ihre Anlage alle 20 Jahre ab Inbetriebnahme durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen lassen.",
+      "quote": "in Abständen von jeweils 20 Jahren ab Inbetriebnahme auf eigene Kosten durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit zu prüfen",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Die Prüfbestätigung ist binnen vier Wochen vorzulegen, Mängel sind unverzüglich zu beseitigen, bei erheblichen Mängeln folgt binnen sechs Monaten nach Ausstellung der Bestätigung eine Nachprüfung; die Frist kann auf Antrag verlängert werden.",
+      "quote": "die Bestätigung innerhalb von vier Wochen […] unaufgefordert vorzulegen. Festgestellte Mängel hat der Grundstückseigentümer unverzüglich beseitigen zu lassen. Bei erheblichen Mängeln ist innerhalb von sechs Monaten nach Ausstellung der Bestätigung eine Nachprüfung durchzuführen […] auf Antrag verlängert werden.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Die Satzung gilt seit 01.01.2018; Anlagen ohne Prüfnachweis aus den 15 Jahren davor waren spätestens fünf Jahre danach zu prüfen.",
+      "quote": "(1) Diese Satzung tritt am 01.01.2018 in Kraft. […] bei denen nicht nachgewiesen wird, dass sie in den letzten 15 Jahren vor Inkrafttreten der Satzung nach den zur Zeit der Prüfung geltenden Rechtsvorschriften geprüft wurden, sind spätestens fünf Jahre nach Inkrafttreten der Satzung zu prüfen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "In Wasserschutzgebieten gelten kürzere Prüfabstände; ohne Regelung in der Schutzgebietsverordnung alle fünf Jahre Sichtprüfung und alle zehn Jahre Druckprobe oder gleichwertiges Verfahren.",
+      "quote": "für Anlagen in Wasserschutzgebieten gelten kürzere Abstände entsprechend den Festlegungen in der jeweiligen Schutzgebietsverordnung; ist dort nichts geregelt, ist die Dichtigkeit wiederkehrend alle fünf Jahre durch Sichtprüfung und alle 10 Jahre durch Druckprobe oder ein anderes gleichwertiges Verfahren nachzuweisen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Für bestehende Leitungen lässt die DIN 1986-30 die Kamerauntersuchung als Dichtheitsnachweis zu; bei Neuanschlüssen wird eine Druckprüfung mit Wasser oder Luft (DIN EN 1610) gefordert.",
+      "quote": "Die DIN 1986-30 für bestehende Abwasserleitungen lässt die Kamerauntersuchung als Dichtheitsnachweis zu; bei Neuanschlüssen wird eine Druckprüfung mit Wasser oder Luft (DIN EN 1610) gefordert.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Haeufig%20gestellte%20Fragen.pdf",
+      "source": "KZV Schwarzachgruppe: Häufig gestellte Fragen zur Dichtheitsprüfung (Januar 2018)",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Seit Frühjahr 2020 erschließt die Gemeinde in Ezelsdorf ein rund 7,5 ha großes Baugebiet an der Bayernstraße; der KZV verlegte dort rund 2,2 km Kanäle und baute ein Regenrückhaltebecken.",
+      "quote": "Die Gemeinde Burgthann erschließt seit Frühjahr 2020 im OT Ezelsdorf ein ca. 7,5 ha großes Baugebiet an der Bayernstraße. Der KZV ist hier für die Abwasserentsorgung zuständig. Hier wurden ca. 2,2 km Kanäle verlegt und ein Regenrückhaltebecken gebaut.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/2022_Haushaltsplan%20f%C3%BCr%20Ver%C3%B6ffentlichung.pdf",
+      "source": "KZV Schwarzachgruppe: Haushaltsplan 2022, Vorbericht",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Laut Haushaltsplan 2026 sind die Baugebiete an der Bayernstraße und „Am Mühlbach“ größtenteils bebaut; Am Mühlbach hat ein Investor zahlreiche Mietwohnungen gebaut.",
+      "quote": "Das Baugebiet an der Bayernstraße ist größtenteils bereits bebaut. Ebenso das Baugebiet „Am Mühlbach“. Hier wurden durch einen Investor zahlreiche Wohnungen bereitgestellt und zur Vermietung auf dem Markt angeboten.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/2026_Haushalt%20.pdf",
+      "source": "KZV Schwarzachgruppe: Haushaltsplan 2026, Vorbericht (Haushaltssatzung vom 29.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Bei Änderungen während des Baus ist eine Tekturplanung einzureichen; die Bauabnahme macht ein fachlich geeigneter, nicht am Bau beteiligter Unternehmer.",
+      "quote": "Sollten während der Bauarbeiten Änderungen vorgenommen worden sein, ist eine Tekturplanung einzureichen. Für die Bauabnahme der Grundstücksentwässerungsanlage ist ein fachlich geeigneter - nicht am Bau beteiligter - Unternehmer zu beauftragen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Dichtheitspruefung%20Grundstuecksentwaesserungsanlagen.pdf",
+      "source": "KZV Schwarzachgruppe: Dichtheitsprüfung von Grundstücksentwässerungsanlagen (Merkblatt)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Zu prüfen sind alle erdverlegten Leitungen einschließlich Grundleitungen unter der Bodenplatte; Leitungen im Haus sind ausgenommen, bei Schächten genügt eine optische Inspektion mit Dokumentation.",
+      "quote": "Alle erdverlegten Leitungen (Hausanschluss- und Grundleitungen auch unter der Bodenplatte) […] Die Leitungen im Haus sind ausgenommen. Bei Schächten etc. reicht eine optische Inspektion mit Dokumentation aus.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Haeufig%20gestellte%20Fragen.pdf",
+      "source": "KZV Schwarzachgruppe: Häufig gestellte Fragen zur Dichtheitsprüfung (Januar 2018)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Der KZV ließ die Kanäle in Ezelsdorf (Haushaltsjahr 2024) und Unterferrieden (Haushaltsjahr 2025) per TV-Inspektion befahren.",
+      "quote": "Die Kosten der Filmung im OT Ezelsdorf konnten nicht vollständig im Haushaltsjahr 2024 abgeschlossen werden […] Die Kosten der TV Inspektion im OT Unterferrieden konnten nicht vollständig im Haushaltsjahr 2025 abgeschlossen werden",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/2026_Haushalt%20.pdf",
+      "source": "KZV Schwarzachgruppe: Haushaltsplan 2026, Vorbericht (Haushaltssatzung vom 29.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Für das Haushaltsjahr 2028 plant der KZV eine Kanalerneuerung im Leitenweg bzw. Mittelweg in Unterferrieden.",
+      "quote": "4.2. Haushaltsjahr 2028 […] Kanalerneuerung im Leitenweg bzw. Mittelweg in Unterferrieden.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/2026_Haushalt%20.pdf",
+      "source": "KZV Schwarzachgruppe: Haushaltsplan 2026, Finanzplanung (Haushaltssatzung vom 29.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Die Bahnhofstraße wird in drei Bauabschnitten von der Bahnunterführung bis zur Mimberger Straße ausgebaut, der letzte über den Jahreswechsel 2026/27.",
+      "quote": "Beginnend bei der Bahnunterführung wird der erste Bauabschnitt bis zur Rübleinshofstraße / Hirschberger Straße verlaufen, von dort bis zur Kindsbühlstraße im zweiten Bauabschnitt und dann über den Jahreswechsel 2026 / 27 bis zur Mimberger Straße als letzten Bauabschnitt.",
+      "url": "https://burgthann.de/aktuelles/alles-auf-einen-blick/ausbau-bahnhofstrasse/",
+      "source": "Gemeinde Burgthann: Ausbau Bahnhofstraße",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "In der Bahnhofstraße werden rund 500 m Kanalhaltungen bis 700 mm und rund 22 Schächte saniert, jeweils mit neuen Hausanschlussleitungen bis zur Grundstücksgrenze.",
+      "quote": "Insgesamt werden ca. 500 m Kanalhaltungen in einer Dimension von bis zu 700 mm, ca. 22 Schächte, fast 1100 m neue Wasserleitung […] saniert. Jeweils mit der Erneuerung der Hausanschlussleitungen bis Grundstücksgrenze.",
+      "url": "https://burgthann.de/aktuelles/alles-auf-einen-blick/ausbau-bahnhofstrasse/",
+      "source": "Gemeinde Burgthann: Ausbau Bahnhofstraße",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Der KZV erhielt am 18.12.2023 einen Zuwendungsbescheid nach RZWas 2021 für die bauliche Sanierung von 7,3 km bestehender Kanäle.",
+      "quote": "Der KZV hat im Jahr 2023 (18.12.2023) über einen Zuwendungsbescheid für Vorhaben nach Nr. 2.2.1 RZWas 2021 zur baulichen Sanierung von 7,3 km bestehender Abwasserkanäle",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/2026_Haushalt%20.pdf",
+      "source": "KZV Schwarzachgruppe: Haushaltsplan 2026, Vorbericht (Haushaltssatzung vom 29.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Für 2027 plant der KZV Kanalsanierung im Schlauchlining-Verfahren und die Fertigstellung der 2025 begonnenen Kanalerneuerung in der Bahnhofstraße.",
+      "quote": "Im Jahr 2027 sind neben Kanalsanierungsarbeiten (Schlauchlining, KS Teil 12) […] Ebenso soll im Jahr 2027 eine Weiterführung der im Jahr 2025 begonnenen Kanalerneuerung in der Bahnhofstraße (Burgthann) fortgesetzt (RZWas 2021) und ebenfalls fertig gestellt werden.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/2026_Haushalt%20.pdf",
+      "source": "KZV Schwarzachgruppe: Haushaltsplan 2026, Finanzplanung (Haushaltssatzung vom 29.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Vor Herstellung oder Änderung der Grundstücksentwässerungsanlage sind dem KZV Unterlagen einzureichen; begonnen werden darf erst nach seiner Zustimmung.",
+      "quote": "(1) Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird, sind dem Zweckverband folgende Unterlagen in doppelter Fertigung einzureichen: […] (3) Mit der Herstellung oder Änderung der Grundstücksentwässerungsanlage darf erst begonnen werden, wenn die Zustimmung nach Abs. 2 erteilt worden ist.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Die einzureichenden Pläne müssen Querschnitte und Gefälle der Kanäle, Schächte und die höchste Grundwasseroberfläche zeigen.",
+      "quote": "Querschnitte und Gefälle der Kanäle, Schächte, höchste Grundwasseroberfläche zu ersehen sind",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Beginn von Herstellung, Änderung oder größeren Unterhaltungsarbeiten ist spätestens drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers.",
+      "quote": "Der Grundstückseigentümer hat dem Zweckverband den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Vor dem Verdecken und vor Inbetriebnahme prüft ein nicht an der Bauausführung beteiligter, fachlich geeigneter Unternehmer die Leitungen.",
+      "quote": "vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Auch bei Änderungen an erdverlegten Leitungen muss der Dichtheitsnachweis erbracht werden.",
+      "quote": "Auch bei Änderungen an Leitungen, die im Erdreich verlegt sind, muss der Dichtheitsnachweis erbracht werden.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Dichtheitspruefung%20Grundstuecksentwaesserungsanlagen.pdf",
+      "source": "KZV Schwarzachgruppe: Dichtheitsprüfung von Grundstücksentwässerungsanlagen (Merkblatt)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "In Oberferrieden begann 1947 der Wiederaufbau; in den Jahren danach folgte unter anderem der Beitritt zum Kanalisationszweckverband.",
+      "quote": "1947 begann der Wiederaufbau. Der Anschluss an die Ferngasleitung, der Bau einer Zentralen Wasserversorgung und der Beitritt zum Kanalisationszweckverband beschäftigten die Gemeinde in den folgenden Jahren.",
+      "url": "https://burgthann.de/gemeinde/geschichte/ortsteile/",
+      "source": "Gemeinde Burgthann: Ortsteile (Geschichte), Abschnitt Oberferrieden",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Wird Erde mit Grundwasser in undichte Leitungen gespült, können Hohlräume und im schlimmsten Fall Geländeeinbrüche entstehen.",
+      "quote": "Wenn Erde zusammen mit Grundwasser in undichte Leitungen gespült wird, können im Untergrund große Hohlräume entstehen, die im schlimmsten Fall zu Geländeeinbrüchen auf dem Grundstück führen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Dichtheitspruefung%20Grundstuecksentwaesserungsanlagen.pdf",
+      "source": "KZV Schwarzachgruppe: Dichtheitsprüfung von Grundstücksentwässerungsanlagen (Merkblatt)",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Liegen defekte Rohre unter dem Grundwasserspiegel, fließt sauberes Grundwasser in die Abwasserleitung.",
+      "quote": "Liegen die defekten Rohre unterhalb des Grundwasserspiegels, fließt sauberes Grundwasser in die Abwasserleitungen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Dichtheitspruefung%20Grundstuecksentwaesserungsanlagen.pdf",
+      "source": "KZV Schwarzachgruppe: Dichtheitsprüfung von Grundstücksentwässerungsanlagen (Merkblatt)",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Grub und Großvoggenhof hatten bis 2020 eine eigene Kläranlage; seit Anfang 2021 sind sie über ein Pumpwerk in Grub an das Ortsnetz in Peunting angeschlossen.",
+      "quote": "Der Ortsteil Grub und der Ortsteil Großvoggenhof der Großgemeinde Burgthann hatte bis zum Jahr 2020 eine eigene […] Kläranlage in Betrieb. Anfang 2021 konnte ein neues Pumpwerk in Grub in Betrieb genommen werden. Beide Ortsteile sind seitdem über eine Zuführanlage an das Ortsnetz in Peunting angeschlossen",
+      "url": "https://kzv-schwarzachgruppe.de/wir-ueber-uns.html",
+      "source": "KZV Schwarzachgruppe: Wir über uns",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Beide Sammler treffen in Schwarzenbruck zusammen und führen zum Pumpwerk im Moor, über das der größte Teil des Abwassers zur Kläranlage kommt.",
+      "quote": "Beide Sammler treffen in Schwarzenbruck zusammen und führen im Wiesengrund bis zum Pumpwerk im Moor. […] Der größte Anteil kommt mit 95 % vom zentralen Pumpwerk im Moor.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/119722_Schwarzachgruppe_210x297_20p_WEB_S.17_schwarz.pdf",
+      "source": "KZV Schwarzachgruppe: Broschüre „Über 60 Jahre“ (undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Zwei Feinsiebrechen sieben das Abwasser zu Beginn der Reinigung, damit der Betrieb nicht verstopft oder verzopft.",
+      "quote": "Im Rechengebäude fließt das Abwasser durch zwei parallele Feinsiebrechen. […] Die Siebung zu Beginn des Abwasserreinigungsprozesses gewährleistet […] einen verstopfungs- und verzopfungssicheren Betrieb.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/119722_Schwarzachgruppe_210x297_20p_WEB_S.17_schwarz.pdf",
+      "source": "KZV Schwarzachgruppe: Broschüre „Über 60 Jahre“ (undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Die Satzung zählt Faserstoffe zu den festen Stoffen, die auch zerkleinert nicht eingeleitet werden dürfen.",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie […] Faserstoffe",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Fehlt das Gefälle zum Kanal, kann der Zweckverband Einbau und Betrieb einer Hebeanlage verlangen.",
+      "quote": "Besteht zum Kanal kein ausreichendes Gefälle, kann der Zweckverband vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage zur Entwässerung des Grundstücks verlangen",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Eine nötige Hebeanlage zählt zur Grundstücksentwässerungsanlage.",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks (§ 9 Abs. 4).",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Eigentümer und Benutzer haben für die ordnungsgemäße Benutzung der Entwässerungseinrichtung zu sorgen.",
+      "quote": "(3) Der Grundstückseigentümer und der Benutzer haben für die ordnungsgemäße Benutzung der Entwässerungseinrichtung einschließlich des Grundstücksanschlusses zu sorgen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Die Nutzung von Zisternenwasser für Toilettenspülung oder Waschmaschine ist vorher beim KZV anzuzeigen, weil sie in die Gebührenberechnung eingeht.",
+      "quote": "Die Verwendung von Regenwasser aus Zisternen für die Toilettenspülung oder Waschmaschine etc. als Brauchwasser, bzw. zur Gartenbewässerung ist vor Nutzung beim KZV anzuzeigen, da dies bei der Berechnung von Schmutzwasser sowie beim Niederschlagswasser berücksichtigt werden muss.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Wir%20ueber%20uns_final.pdf",
+      "source": "KZV Schwarzachgruppe: Wir über uns (PDF, undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Kann Fett oder Öl mit dem Abwasser abgeschwemmt werden, ist ein Leichtflüssigkeits- bzw. Fettabscheider nötig; der KZV kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten (z. B. Benzin, Öle oder Fette) mitabgeschwemmt werden können, ist das Abwasser über […] Leichtflüssigkeits- bzw. Fettabscheider abzuleiten. […] Der Zweckverband kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Nicht eingeleitet werden darf unter anderem Abwasser aus Gewerbebetrieben, das wärmer als 35 °C ist oder aufschwimmende Öle und Fette enthält.",
+      "quote": "Abwasser aus Industrie-und Gewerbebetrieben, […] das wärmer als +35 °C ist, […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Burgthann hat die Gewerbegebiete „Am Espen“, „Am Breitenstock“ und „Espenpark“ an der B 8 mit rund 45 Firmen; im Espenpark liegt der Schwerpunkt auf dem Einzelhandel.",
+      "quote": "In Burgthann gibt es die drei Gewerbegebiete „Am Espen“, „Am Breitenstock“ und „Espenpark“ […] direkt an der Bundesstraße B 8. […] Jahren rund 45 Firmen […] niedergelassen. Vor allem im Gewerbegebiet „Am Espenpark“ verlagerte sich der Schwerpunkt aufgrund der […] Lage auf den Einzelhandel.",
+      "url": "https://burgthann.de/wirtschaft/gewerbe/gewerbeflaechen/",
+      "source": "Gemeinde Burgthann: Gewerbeflächen",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Das Gewerbegebiet „Am Espenpark“ im Ortsteil Ezelsdorf ist fertig erschlossen und zum Teil bebaut (Haushaltsplan 2026).",
+      "quote": "Das im OT Ezelsdorf erschlossene Gewerbegebiet „Am Espenpark“ ist ebenfalls vollständig fertig gestellt und z. T. bereits bebaut.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/2026_Haushalt%20.pdf",
+      "source": "KZV Schwarzachgruppe: Haushaltsplan 2026, Vorbericht (Haushaltssatzung vom 29.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Die Gemeinde wirbt mit fränkischer Küche in zahlreichen Lokalen der Großgemeinde.",
+      "quote": "Beste fränkische Küche in zahlreichen Lokalen in der Großgemeinde",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/119722_Schwarzachgruppe_210x297_20p_WEB_S.17_schwarz.pdf",
+      "source": "KZV Schwarzachgruppe: Broschüre „Über 60 Jahre“, Anzeige der Gemeinde Burgthann (undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Die Gemeinde erschließt im Ortsteil Mimberg das Baugebiet „Am Mühlbach“ mit rund 4 ha über einen Investor (Haushaltsplan 2022).",
+      "quote": "Zudem erschließt die Gemeinde Burgthann im OT Mimberg „Am Mühlbach“ ein weiteres Baugebiet mit ca. 4 ha über einen Investor.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/2022_Haushaltsplan%20f%C3%BCr%20Ver%C3%B6ffentlichung.pdf",
+      "source": "KZV Schwarzachgruppe: Haushaltsplan 2022, Vorbericht",
+      "reused": false
+    },
+    {
+      "id": "b12",
+      "claim": "Notfall-Telefon 0170 7849301 (Kläranlage), Verwaltung 09128 92385-0.",
+      "quote": "(0 91 28) 92385-0 […] Notfall-Telefon: 0170 /7849301",
+      "url": "https://www.kzv-schwarzachgruppe.de/dienstzeiten-telefon.html",
+      "source": "KZV Schwarzachgruppe: Dienstzeiten & Telefon",
+      "reused": true
+    },
+    {
+      "id": "f53",
+      "claim": "Die Verwaltung des KZV ist Montag bis Donnerstag 7:30 bis 16:30 Uhr und Freitag 7:30 bis 11:30 Uhr besetzt; daneben gibt es ein Notfall-Telefon.",
+      "quote": "Verwaltung […] Montag -Donnerstag […] 7:30 - 16:30 […] Freitag […] 7:30 - 11:30 […] Notfall-Telefon:",
+      "url": "https://www.kzv-schwarzachgruppe.de/dienstzeiten-telefon.html",
+      "source": "KZV Schwarzachgruppe: Dienstzeiten & Telefon",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Das Wasserwerk der Gemeinde ist nach Dienstschluss unter 0171 8046971 erreichbar.",
+      "quote": "Nach Dienstschluss erreichbar […] 0171 8046971",
+      "url": "https://burgthann.de/gemeinde/buergerservice/bauhof-und-wasserwerk/",
+      "source": "Gemeinde Burgthann: Bauhof und Wasserwerk",
+      "reused": false
+    },
+    {
+      "id": "f55",
+      "claim": "Das LfU führt die Schwarzach von der Mündung des Raschbachs in Rasch bis zur Landkreisgrenze westlich von Schwarzenbruck in der Risikokulisse 2024 als Gewässerabschnitt mit potenziell signifikantem Hochwasserrisiko.",
+      "quote": "Gewässerabschnitte mit potenziell signifikantem Hochwasserrisiko gemäß § 73 WHG i.V.m. Art. 5 der Richtlinie 2007/60/EG, Risikokulisse 2024 im Landkreis Nürnberger Land […] Schwarzach […] ab der Mündung des Raschbachs in Rasch […] Landkreisgrenze westlich von Schwarzenbruck",
+      "url": "https://www.lfu.bayern.de/wasser/hw_risikomanagement_umsetzung/forschreibung_risikokulisse/risikokulisse/doc/n.pdf",
+      "source": "Bayerisches Landesamt für Umwelt: Risikokulisse 2024, Landkreis Nürnberger Land (Berichtsstand 22.12.2024)",
+      "reused": false
+    },
+    {
+      "id": "f56",
+      "claim": "Die gemächlich fließende Schwarzach durchzieht mit ihren Talauen das Gemeindegebiet.",
+      "quote": "von der gemächlich fließenden Schwarzach durchzogenen Talauen machen das Gemeindegebiet zu einer sehr reizvollen Landschaft",
+      "url": "https://burgthann.de/leben/sehenswertes/schwarzachtal/",
+      "source": "Gemeinde Burgthann: Schwarzachtal",
+      "reused": false
+    },
+    {
+      "id": "f57",
+      "claim": "An den Regenüberlaufbecken im Netz wird der Zulauf über die Pumpen gedrosselt, damit die Kläranlage nicht hydraulisch überlastet wird.",
+      "quote": "Der Zulauf wird an den im Kanalnetz liegenden Regenüberlaufbecken über die Pumpen gedrosselt, um die Kläranlage nicht hydraulisch zu überlasten.",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/119722_Schwarzachgruppe_210x297_20p_WEB_S.17_schwarz.pdf",
+      "source": "KZV Schwarzachgruppe: Broschüre „Über 60 Jahre“ (undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f58",
+      "claim": "Bei Starkregen wird Niederschlagswasser über Regenbecken, Stauraumkanäle und Entlastungsbauwerke geführt, die bis zu 7.000 m³ speichern können.",
+      "quote": "Bei Regenwetter bzw. Starkniederschlägen wird das Niederschlagswasser über Regenbecken, Stauraumkanäle und Entlastungsbauwerke geführt. Bis zu 7000 m3 Abwasser können hier gespeichert",
+      "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Wir%20ueber%20uns_final.pdf",
+      "source": "KZV Schwarzachgruppe: Wir über uns (PDF, undatiert)",
+      "reused": false
+    },
+    {
+      "id": "f59",
+      "claim": "Gegen Rückstau aus der Entwässerungseinrichtung muss sich jeder Anschlussnehmer selbst schützen.",
+      "quote": "(5) Gegen den Rückstau des Abwassers aus der Entwässerungseinrichtung hat sich jeder Anschlussnehmer selbst zu schützen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f60",
+      "claim": "Für Schäden aus Betriebsstörungen, die sich auch bei ordnungsgemäßem Kanal nicht vermeiden lassen, haftet der Zweckverband nicht, ausdrücklich auch bei Rückstau.",
+      "quote": "Der Zweckverband haftet unbeschadet Abs. 2 nicht für Schäden, die auf solchen Betriebsstörungen beruhen, die sich auch bei ordnungsgemäßer Planung, Ausführung und Unterhaltung der Entwässerungseinrichtung nicht vermeiden lassen. Satz 1 gilt insbesondere auch für Schäden, die durch Rückstau hervorgerufen werden.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    },
+    {
+      "id": "f61",
+      "claim": "Muss wegen Gefahr im Verzug sofort begonnen werden, ist der Arbeitsbeginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "quote": "Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html",
+      "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Burgthann",
+      "seoTitle": "Abflussreinigung Burgthann – Spüle, Dusche & Wanne",
+      "metaDescription": "Abflussreinigung in Burgthann: Spüle oder Dusche läuft langsam ab? 24 h erreichbar. Für Häuser der 60er in Brunn-Espan und Schwarzenbach.",
+      "intro": [
+        "In Brunn-Espan und in den Siedlungen von Schwarzenbach stehen viele Häuser aus den 1960er-Jahren, deren Küchen- und Badabflüsse seit Jahrzehnten Fett, Seifenreste und Kalk aufnehmen. Irgendwann gluckert die Spüle, in der Dusche steht das Wasser knöchelhoch, und der Pümpel bringt nur kurz Luft.",
+        "Unsere Monteure öffnen den Abfluss mit Spirale oder Spülgerät und entfernen die Beläge bis zum Fallrohr. Ziel ist, dass das Wasser wieder frei abläuft und Sie wissen, wo der Engpass saß."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Spülen, Waschbecken, Duschen und Badewannen in der ganzen Gemeinde, vom Ortskern Burgthann über Ezelsdorf und Schwarzenbach bis nach Oberferrieden. Die Arbeit erledigen unsere eigenen Monteure.",
+        "Sagen Sie uns beim Anruf, welcher Abfluss betroffen ist, ob mehrere Becken gleichzeitig langsam laufen und ungefähr, wann das Haus gebaut wurde. Das hilft uns einzuschätzen, ob der Stopfen im Siphon sitzt oder weiter hinten in der Leitung."
+      ],
+      "sections": [
+        {
+          "heading": "Warum wachsen Küchenabflüsse in Brunn-Espan und Schwarzenbach zu?",
+          "blocks": [
+            {
+              "p": "Ezelsdorf bekam 1961 mit Brunn-Espan eine ganze Siedlung: 165 Wohngebäude, ein Teil davon in Selbsthilfe gebaut. In Schwarzenbach folgten nach der Ausweisung von Bauland in den Jahren 1963 und 1970 zahlreiche weitere Häuser."
+            },
+            {
+              "p": "Wo in solchen Häusern noch die ersten Abflussleitungen liegen, ist ihre Innenwand nach Jahrzehnten oft rau. Genau dort bleibt Fett aus dem Spülwasser hängen, kühlt ab, wird fest und bindet Kaffeesatz, Reis und Seifenreste."
+            },
+            {
+              "p": "Typische Anzeichen in diesen Siedlungen:"
+            },
+            {
+              "ul": [
+                "**Gluckern** in der Spüle, wenn die Spülmaschine abpumpt.",
+                "**Geruch** aus dem Abfluss, obwohl der Siphon sauber ist.",
+                "**Rückstau** im Waschbecken nebenan, sobald die Küche abläuft."
+              ]
+            },
+            {
+              "p": "Wo keine Pläne der Hausleitungen vorliegen, sucht unser Monteur zuerst den Verlauf: Welche Becken hängen an welchem Strang? Danach reinigt er den Strang mit der Spirale und spült nach, bis die Beläge draußen sind."
+            }
+          ],
+          "factIds": ["f2", "f3"]
+        },
+        {
+          "heading": "Küchenabfälle, Fett, Kalk: was Burgthanner Abflüsse belastet und was die Satzung dazu sagt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung des Zweckverbands Schwarzachgruppe nennt ausdrücklich Stoffe, die nicht in den Kanal gehören, auch nicht zerkleinert. Dazu zählen Küchenabfälle, Hefe und Treber sowie flüssige Stoffe, die später erhärten."
+            },
+            {
+              "p": "Für die Küche heißt das: Bratfett, Essensreste und Reste aus dem Mixer gehören in den Abfall, nicht in die Spüle. Was trotzdem hineingelangt, lagert sich zuerst im eigenen Abfluss ab, lange bevor es den öffentlichen Kanal erreicht."
+            },
+            {
+              "p": "Im Bad kommt in Burgthann der Kalk hinzu. Die Gemeinde gibt für ihr Trinkwasser 8,8 °dH an (Stand 13.02.2026); das liegt im Härtebereich mittel, der von 8,4 bis 14 °dH reicht. Kalk allein verstopft selten, aber er macht die Rohrwand rau, und Haare und Seife haften daran besser."
+            },
+            {
+              "p": "Werden Dusche oder Waschbecken trotz Sieb immer langsamer, entfernt unser Monteur Haarknäuel und Kalkbelag mechanisch. Chemische Abflussreiniger brauchen Sie dafür nicht."
+            }
+          ],
+          "factIds": ["f1", "b11", "f4"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in Brunn-Espan ist von 1961. Sind die Abflussrohre da nicht einfach zu alt?",
+          "a": "Ein Alter von über sechzig Jahren heißt nicht automatisch, dass ein Rohr ersetzt werden muss. Rohre aus dieser Zeit können noch dicht sein, sind innen aber oft rau und setzen schneller zu. Wir reinigen den betroffenen Strang und achten dabei auf seinen Zustand. Zeigt sich ein Schaden, besprechen wir mit Ihnen, ob eine Kamerauntersuchung sinnvoll ist.",
+          "factIds": ["f2"]
+        },
+        {
+          "q": "In Schwarzenbach läuft bei uns die Dusche im Obergeschoss immer langsamer ab. Liegt das am Kalk?",
+          "a": "Meist ist es eine Mischung: Haare und Seifenreste setzen sich an Kalkbelägen fest, die das mittelharte Wasser in Burgthann hinterlässt. Unser Monteur zieht den Pfropfen mit der Spirale heraus und reinigt den Ablauf bis zum Fallrohr. Danach zeigt sich, ob ein Sieb im Duschablauf als Schutz genügt.",
+          "factIds": ["b11"]
+        },
+        {
+          "q": "Dürfen bei uns in Burgthann Essensreste in die Spüle, wenn sie klein genug sind?",
+          "a": "Nein. Die Satzung der Schwarzachgruppe schließt feste Stoffe ausdrücklich auch in zerkleinerter Form aus, Küchenabfälle eingeschlossen. Sie gehören in den Abfall. Hat sich die Spüle schon zugesetzt, holen unsere Monteure die Reste mit Spirale und Spülgerät aus dem Rohr, bevor sie weiter in die Grundleitung wandern.",
+          "factIds": ["f1"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Burgthann",
+      "seoTitle": "Kanalreinigung Burgthann – Grundleitung & Hausanschluss",
+      "metaDescription": "Kanalreinigung in Burgthann: Abwasser staut sich im Keller? 24 h erreichbar. Mit Sammler Ihres Ortsteils und Kontrollschacht-Regel.",
+      "intro": [
+        "Unter fast jedem bebauten Grundstück in Burgthann liegt eine Grundleitung, die das Abwasser aus Bad, Küche und Waschkeller zum Kanal des Zweckverbands bringt. Staut sich das Wasser im Kellerablauf oder riecht es aus dem Bodeneinlauf, sitzt die Engstelle oft dort und nicht in einem einzelnen Becken.",
+        "Wir reinigen diese Leitung vom Haus bis zum Kontrollschacht mit Hochdruck oder Fräse und zeigen Ihnen danach, ob der Abfluss wieder frei ist."
+      ],
+      "localServiceInfo": [
+        "Unsere Monteure reinigen Grund- und Anschlussleitungen in allen Ortsteilen, etwa in Pattenhofen und Dörlbach ebenso wie in Unterferrieden und Mimberg.",
+        "Hilfreich ist, wenn Sie beim Anruf sagen, wo das Wasser austritt, ob Toiletten im Erdgeschoss noch ablaufen und wo auf dem Grundstück ein Schachtdeckel oder eine Reinigungsöffnung liegt. Wenn Sie es nicht wissen, suchen wir den Zugang vor Ort gemeinsam mit Ihnen."
+      ],
+      "sections": [
+        {
+          "heading": "Schwarzachtal oder Mühlbachtal: wohin das Abwasser aus Ihrem Burgthanner Ortsteil fließt",
+          "blocks": [
+            {
+              "p": "Die Gemeinde entwässert über zwei große Sammler des Zweckverbands Schwarzachgruppe. Der Sammler im Schwarzachtal nimmt die nördlichen Ortsteile auf, darunter Burgthann selbst; seit 2021 hängen über Schwarzenbach auch Grub und Großvoggenhof daran."
+            },
+            {
+              "p": "Der Süden mit Ezelsdorf, Oberferrieden, Unterferrieden und Mimberg ist an den Mühlbachtalsammler angeschlossen."
+            },
+            {
+              "p": "Laut Haushaltsplan 2026 bestehen im Verbandsgebiet rund 7.500 Grundstücksanschlüsse. Jeder davon beginnt bei einer privaten Leitung, die der Eigentümer selbst unterhält und reinigen lässt."
+            },
+            {
+              "p": "Für Sie bedeutet das: Läuft das Wasser bei trockenem Wetter nicht ab, liegt die Ursache häufig auf dem eigenen Grundstück. Wurzeln, abgesackte Muffen oder Ablagerungen in der Grundleitung bremsen das Abwasser, lange bevor es einen der beiden Sammler erreicht. Wir spülen die Leitung vom tiefsten Punkt im Haus bis zum Anschluss frei und sehen uns bei Bedarf mit der Kamera an, was das Wasser aufgehalten hat."
+            }
+          ],
+          "factIds": ["f6", "f5"]
+        },
+        {
+          "heading": "Kein Kontrollschacht im Garten? Was die Schwarzachgruppe in Burgthann dann verlangt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Schwarzachgruppe schreibt am Ende jeder Grundstücksentwässerungsanlage einen Kontrollschacht vor. Nicht bei jedem älteren Haus ist er auffindbar; manchmal liegt er unter Pflaster oder Rasen."
+            },
+            {
+              "p": "Der Verband rät, nach Reinigungsöffnungen, Kontrollrohren und anderen Zugängen auf dem Grundstück und im Keller zu suchen und die Planunterlagen frühzeitig zusammenzustellen. Gibt es keinen anderen Weg in die Leitung, muss ein Kontrollschacht gesetzt werden."
+            },
+            {
+              "p": "Außerdem kann der Zweckverband jederzeit verlangen, dass private Leitungen in einem Zustand sind, der andere Einleiter und die öffentliche Anlage nicht stört."
+            },
+            {
+              "p": "Hier setzen wir an:"
+            },
+            {
+              "ul": [
+                "**Zugang suchen:** Wir öffnen vorhandene Revisionsdeckel und Reinigungsöffnungen im Keller.",
+                "**Reinigen:** Von dort spülen wir die Grundleitung, harte Ablagerungen trägt die Fräse ab.",
+                "**Festhalten:** Auf Wunsch fahren wir mit der Kamera nach und dokumentieren den Zustand für Ihre Unterlagen."
+              ]
+            }
+          ],
+          "factIds": ["f62", "f7", "f8", "f9"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bei uns in Mimberg stehen alte Bäume direkt am Haus. Können die Wurzeln in die Abwasserleitung wachsen?",
+          "a": "Das ist möglich, vor allem an undichten Stellen. Der Zweckverband Schwarzachgruppe weist selbst darauf hin, dass an Schadstellen Wurzeln einwachsen oder Erde eindringen kann und es dann zu Verstopfung und Rückstau kommt. Wir fräsen die Wurzeln aus der Leitung und zeigen Ihnen mit der Kamera, wo sie eindringen.",
+          "factIds": ["f10"]
+        },
+        {
+          "q": "Muss ich dem Zweckverband melden, wenn unsere Grundleitung in Unterferrieden verstopft ist?",
+          "a": "Die Satzung verlangt, dass Eigentümer Störungen und Schäden an Grundstücksanschluss und Grundstücksentwässerungsanlage unverzüglich beim Zweckverband anzeigen. Ob eine Verstopfung, die wir gleich beheben, darunter fällt, klären Sie am besten kurz mit der Verwaltung des Verbands. Finden wir einen Schaden, bekommen Sie von uns Fotos und eine Beschreibung für die Meldung.",
+          "factIds": ["f11"]
+        },
+        {
+          "q": "Unser Grundstück in Grub liegt hoch am Hang. Warum staut sich das Abwasser trotzdem?",
+          "a": "Grub liegt mit 534 Metern am höchsten im Netz der Schwarzachgruppe, das Gefälle Richtung Tal ist also groß. Gestaut wird das Wasser dann meist nicht vom Kanal, sondern von einem Hindernis in der eigenen Leitung, etwa Wurzeln, Ablagerungen oder einem abgesackten Rohrstück. Genau diese Stelle suchen und beseitigen wir.",
+          "factIds": ["b5"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Burgthann",
+      "seoTitle": "Hochdruckspülung Burgthann – Sand & Schlamm im Rohr",
+      "metaDescription": "Hochdruckspülung in Burgthann: Sand oder Schlamm im Hofablauf? 24 h erreichbar. Mit den Regeln der Schwarzachgruppe für Sand und Kies.",
+      "intro": [
+        "Wo in Burgthann Dachflächen, Höfe und Einfahrten an den Kanal angeschlossen sind, spült jeder kräftige Regen Sand, Splitt und Laub in die Hof- und Grundleitungen. Dort setzt sich das schwere Material ab, bis der Hofablauf nur noch langsam schluckt.",
+        "Mit der Hochdruckspülung lösen unsere Monteure diese Ablagerungen von der Rohrwand und tragen sie Meter für Meter aus der Leitung heraus."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Grundleitungen, Hofabläufe und Regenfallrohre in Ezelsdorf, Oberferrieden, Schwarzenbach und den übrigen Ortsteilen. Auch längere Leitungen zu Nebengebäuden und Scheunen erreichen wir meist von einem Schacht aus.",
+        "Nennen Sie uns beim Anruf, welche Flächen an die Leitung angeschlossen sind, ob nach Regen Wasser im Hof stehen bleibt und wo der nächste Schacht liegt. Mit diesen Angaben bringt der Monteur gleich die passende Düse mit."
+      ],
+      "sections": [
+        {
+          "heading": "Dachflächen, Höfe, Einfahrten: wie Sand und Splitt in Burgthanner Grundleitungen gelangen",
+          "blocks": [
+            {
+              "p": "Im Gebiet der Schwarzachgruppe, zu dem neben Burgthann auch Schwarzenbruck und Teile von Altdorf gehören, sind laut Haushaltsplan 2026 rund 261 der 716 Hektar befestigt und abflusswirksam. Auf diesen Flächen versickert Regen nicht, sondern läuft über Rinnen und Abläufe in die Leitungen."
+            },
+            {
+              "p": "Mit dem Wasser kommt, was auf den Flächen liegt: Streusand aus dem Winter, Splitt aus Pflasterfugen, Erde aus Beeten am Hofrand. Wie viel davon im Abwasser ankommt, zeigt die Kläranlage. Dort scheidet ein eigener Sandfang Sand, Splitt und andere Schwerstoffe ab, damit sie die Anlage nicht verschleißen."
+            },
+            {
+              "p": "Was bis zur Kläranlage gelangt, ist nur ein Teil. Der Rest bleibt in flachen Abschnitten der Hofleitungen liegen, in Bögen und vor Absätzen."
+            },
+            {
+              "p": "Mit der Hochdruckdüse lösen wir diese Schicht. Beim Zurückziehen spült die Düse das Material zum Schacht, wo wir es herausholen, statt es in den öffentlichen Kanal weiterzuschieben."
+            }
+          ],
+          "factIds": ["f13", "f14"]
+        },
+        {
+          "heading": "Schutt, Asche, Sand und Kies: was die Schwarzachgruppe im Burgthanner Kanal nicht haben will",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Schwarzachgruppe zählt Schutt, Asche, Sand und Kies zu den festen Stoffen, die nicht in die Entwässerung gelangen dürfen, auch nicht zerkleinert. Kommen solche Stoffe dennoch hinein, verlangt die Satzung, dies dem Zweckverband sofort anzuzeigen."
+            },
+            {
+              "p": "Im Alltag betrifft das vor allem diese Situationen:"
+            },
+            {
+              "ul": [
+                "**Bauarbeiten am Haus:** Mörtelreste, Fliesenkleber oder Putz werden im Hofablauf ausgewaschen.",
+                "**Gepflasterte Flächen:** Fugensand und Splitt rutschen bei Starkregen in den Einlauf, besonders wenn der Schlammeimer voll ist.",
+                "**Kaminofen und Grill:** Asche landet im Gully statt in der Tonne."
+              ]
+            },
+            {
+              "p": "Merken Sie, dass Bauschutt oder größere Mengen Sand in der Leitung gelandet sind, holen wir sie mit der Hochdruckspülung zum Schacht und von dort heraus. Für Ihre Meldung an den Zweckverband beschreiben wir Ihnen, was wir in der Leitung gefunden haben und wo."
+            }
+          ],
+          "factIds": ["f15", "f16"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Der Hofablauf vor unserer Garage in Schwarzenbach ist voller Sand. Reicht es, den Schlammeimer auszuleeren?",
+          "a": "Wenn nur der Eimer voll ist, ja. Steht das Wasser danach weiter im Hof, hat sich der Sand schon in der Leitung dahinter abgesetzt. Dann spülen wir sie mit Hochdruck bis zum nächsten Schacht und holen das Material dort heraus, damit es nicht in den Kanal der Schwarzachgruppe gelangt.",
+          "factIds": ["f15"]
+        },
+        {
+          "q": "Unser Haus in Mimberg ist schon älter, die Leitung vermutlich aus Steinzeug. Hält sie eine Hochdruckspülung aus?",
+          "a": "Den Druck stellen wir auf Material und Zustand der Leitung ein. Bei sehr alten oder vermutlich beschädigten Rohren sehen wir zuerst mit der Kamera hinein und entscheiden dann, ob gespült, gefräst oder mit wenig Druck gearbeitet wird. So erfahren Sie vorher, in welchem Zustand Ihre Leitung ist.",
+          "factIds": []
+        },
+        {
+          "q": "Wo bleibt eigentlich der Sand, der aus Burgthann bis zur Kläranlage gespült wird?",
+          "a": "In der Kläranlage der Schwarzachgruppe trennt ein belüfteter Sandfang Sand, Splitt und andere schwere Stoffe vom Abwasser, damit Pumpen und Becken nicht verschleißen. Je weniger davon aus den Grundstücken kommt, desto besser. Darum holen wir den Sand bei der Spülung am Schacht heraus, statt ihn weiterzuschieben.",
+          "factIds": ["f14"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Burgthann",
+      "seoTitle": "Kanalinspektion Burgthann – Prüfpflicht & Kamera-Befund",
+      "metaDescription": "Kanalinspektion in Burgthann: Dichtheitsprüfung fällig? 24 h erreichbar. Fristen der Schwarzachgruppe und Abnahme vor dem Zuschütten.",
+      "intro": [
+        "Wer in Burgthann ein Haus besitzt, muss die Grundstücksentwässerung nach der Satzung der Schwarzachgruppe in festen Abständen auf Mängel prüfen lassen. Anlass für eine Untersuchung ist oft ein Schreiben des Zweckverbands, ein Hauskauf oder ein Rückstau ohne erkennbare Ursache.",
+        "Mit der Kamera fahren unsere Monteure durch Grund- und Anschlussleitungen, halten Risse, Wurzeln und versetzte Muffen in Bild und Protokoll fest und erklären Ihnen den Befund."
+      ],
+      "localServiceInfo": [
+        "Wir untersuchen Leitungen in Ezelsdorf, Unterferrieden, Pattenhofen und allen anderen Ortsteilen, bei Bestandsbauten ebenso wie bei neuen Häusern.",
+        "Wichtig für uns ist, ob es um einen Verdacht auf einen Schaden geht oder um einen Nachweis für den Zweckverband, ob Pläne der Entwässerung vorliegen und wo die Revisionsöffnungen sind. Ob unser Protokoll als Bestätigung für die Schwarzachgruppe genügt, klären wir vor dem Termin mit Ihnen."
+      ],
+      "sections": [
+        {
+          "heading": "20 Jahre, vier Wochen, sechs Monate: die Prüffristen der Schwarzachgruppe für Burgthann",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Schwarzachgruppe gilt seit dem 01.01.2018. Sie verlangt, dass Eigentümer ihre Anlage alle 20 Jahre ab Inbetriebnahme durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen lassen."
+            },
+            {
+              "p": "Nach der Prüfung setzt die Satzung klare Fristen:"
+            },
+            {
+              "ul": [
+                "**Vier Wochen:** So lange haben Sie Zeit, die Bestätigung über die Prüfung unaufgefordert beim Zweckverband vorzulegen.",
+                "**Unverzüglich:** Festgestellte Mängel müssen ohne Aufschub beseitigt werden.",
+                "**Sechs Monate:** Bei erheblichen Mängeln ist innerhalb dieser Zeit nach Ausstellung der Bestätigung eine Nachprüfung fällig; auf Antrag kann die Frist verlängert werden.",
+                "**Übergang:** Anlagen ohne Nachweis einer Prüfung aus den 15 Jahren vor 2018 waren spätestens fünf Jahre nach Inkrafttreten zu prüfen."
+              ]
+            },
+            {
+              "p": "Bei bestehenden Leitungen lässt die DIN 1986-30 nach Auskunft des Zweckverbands die Kamerauntersuchung als Dichtheitsnachweis zu. Wir führen die Kamerauntersuchung durch und übergeben Ihnen Bilder und Protokoll. Welche Form der Bestätigung der Zweckverband in Ihrem Fall erwartet und wer sie ausstellen darf, klären wir vor dem Termin."
+            }
+          ],
+          "factIds": ["f63", "f17", "f18", "f20"]
+        },
+        {
+          "heading": "Neubau an der Bayernstraße in Ezelsdorf: Abnahme der Leitung, bevor sie zugeschüttet wird",
+          "blocks": [
+            {
+              "p": "Seit dem Frühjahr 2020 erschließt die Gemeinde in Ezelsdorf ein Baugebiet von rund 7,5 Hektar an der Bayernstraße; der Zweckverband hat dort rund 2,2 Kilometer Kanal und ein Regenrückhaltebecken gebaut. Laut Haushaltsplan 2026 ist das Gebiet inzwischen größtenteils bebaut."
+            },
+            {
+              "p": "Für jeden Neubau gilt: Die Grundstücksentwässerung nimmt ein fachlich geeigneter Unternehmer ab, der nicht am Bau beteiligt war. Wurde während der Bauarbeiten etwas geändert, verlangt der Zweckverband eine Tekturplanung. Neue Anschlüsse prüft man nach DIN EN 1610 mit Wasser oder Luft auf Dichtheit."
+            },
+            {
+              "p": "Am einfachsten ist die Dokumentation, solange der Graben offen ist. Mit der Kamera halten wir den Verlauf der Leitung, die Lage von Schächten und Abzweigen und den Zustand der Rohre fest. Haben unsere Monteure die Leitung selbst verlegt, übernimmt die Abnahme ein anderer Betrieb, so wie es der Zweckverband vorsieht."
+            }
+          ],
+          "factIds": ["f21", "f22", "f23", "f20"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Gehören bei der Prüfpflicht in Burgthann auch die Rohre im Keller dazu?",
+          "a": "Nach den Hinweisen des Zweckverbands betrifft die Prüfung alle erdverlegten Leitungen, also Hausanschluss- und Grundleitungen, auch unter der Bodenplatte. Leitungen im Haus sind ausgenommen. Bei Schächten reicht eine Sichtprüfung mit Dokumentation. Wir fahren die Grundleitung meist von einer Reinigungsöffnung im Keller aus ab.",
+          "factIds": ["f24"]
+        },
+        {
+          "q": "Der Zweckverband hat die Kanäle in Ezelsdorf und Unterferrieden gefilmt. Sollten wir unsere Hausleitung jetzt auch anschauen lassen?",
+          "a": "Laut Haushaltsplan 2026 ließ die Schwarzachgruppe die Kanäle in beiden Ortsteilen mit der Kamera befahren; für 2028 plant sie eine Kanalerneuerung im Leitenweg bzw. Mittelweg in Unterferrieden. Die öffentliche Untersuchung endet aber an Ihrem Anschluss. Ist Ihre eigene Prüfung ohnehin fällig, kennen Sie mit unserem Befund den Zustand Ihrer Leitung, bevor in Ihrer Straße gebaut wird.",
+          "factIds": ["f25", "f26"]
+        },
+        {
+          "q": "Unser Grundstück in Burgthann liegt vielleicht in einem Wasserschutzgebiet. Gelten dann andere Fristen?",
+          "a": "Ja. Für Anlagen in Wasserschutzgebieten gelten nach der Satzung kürzere Abstände, wie sie die jeweilige Schutzgebietsverordnung festlegt. Regelt die Verordnung nichts, ist alle fünf Jahre eine Sichtprüfung und alle zehn Jahre eine Druckprobe oder ein gleichwertiges Verfahren nötig. Ob Ihr Grundstück betroffen ist, sagt Ihnen der Zweckverband.",
+          "factIds": ["f19"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Burgthann",
+      "seoTitle": "Rohrsanierung Burgthann – Liner oder neues Rohr",
+      "metaDescription": "Rohrsanierung in Burgthann: Rohr undicht oder gebrochen? 24 h erreichbar. Mit dem Weg über Zustimmung und Abnahme beim Zweckverband.",
+      "intro": [
+        "In der Bahnhofstraße erneuern Gemeinde und Zweckverband seit 2025 Kanäle und Hausanschlüsse bis zur Grundstücksgrenze; dahinter beginnt die Leitung, für die jeder Eigentümer in Burgthann selbst zuständig ist. Ist sie gerissen, eingewachsen oder abgesackt, reicht Reinigen allein nicht mehr.",
+        "Unsere Monteure sanieren solche Abwasserrohre mit einem Inliner von innen oder ersetzen das kaputte Stück durch ein neues Rohr."
+      ],
+      "localServiceInfo": [
+        "Wir sanieren und verlegen Abwasserleitungen in Burgthann, Oberferrieden, Ezelsdorf und Dörlbach ebenso wie in den kleineren Ortsteilen. Vorher zeigt eine Kamerauntersuchung, wo genau der Schaden liegt.",
+        "Erzählen Sie uns beim Anruf, ob es schon einen Kamerabefund gibt, ob die Leitung unter Pflaster, Rasen oder der Bodenplatte liegt und ob der Zweckverband eine Frist gesetzt hat. Danach richten wir Angebot und Ablauf aus."
+      ],
+      "sections": [
+        {
+          "heading": "Neue Kanäle in der Burgthanner Bahnhofstraße: was die Baustelle erneuert und was auf Ihrem Grundstück bleibt",
+          "blocks": [
+            {
+              "p": "Die Gemeinde baut die Bahnhofstraße abschnittsweise aus: von der Bahnunterführung bis zur Rübleinshofstraße und Hirschberger Straße, weiter bis zur Kindsbühlstraße und über den Jahreswechsel 2026/27 bis zur Mimberger Straße. Dabei werden rund 500 Meter Kanal mit bis zu 700 Millimetern Durchmesser und etwa 22 Schächte saniert, jeweils mit neuen Hausanschlussleitungen bis zur Grundstücksgrenze."
+            },
+            {
+              "p": "Nach seinem Haushaltsplan 2026 will der Zweckverband die 2025 begonnene Kanalerneuerung in der Bahnhofstraße im Jahr 2027 fortsetzen und abschließen. Gefördert wird sein Programm über einen Bescheid vom 18.12.2023 zur Sanierung von 7,3 Kilometern bestehender Kanäle; für 2027 sind zusätzlich Arbeiten im Schlauchlining-Verfahren vorgesehen."
+            },
+            {
+              "p": "Für Anlieger heißt das: Bis zur Grenze liegt bald neues Rohr, die Leitung vom Haus bis dorthin bleibt Ihre Sache. Kennen Sie ihren Zustand, lässt sich eine nötige Sanierung zeitlich mit der Straßenbaustelle abstimmen."
+            }
+          ],
+          "factIds": ["f27", "f28", "f29", "f30"]
+        },
+        {
+          "heading": "Zustimmung, Anzeige, Abnahme: wie eine neue Abwasserleitung in Burgthann genehmigt wird",
+          "blocks": [
+            {
+              "p": "Bevor eine Grundstücksentwässerungsanlage hergestellt oder geändert wird, will die Schwarzachgruppe Unterlagen sehen, darunter Pläne mit Querschnitten, Gefälle, Schächten und der höchsten Grundwasseroberfläche. Begonnen werden darf erst nach ihrer Zustimmung."
+            },
+            {
+              "p": "Der Ablauf mit unseren Monteuren:"
+            },
+            {
+              "ul": [
+                "**Unterlagen:** Wir liefern Kamerabefund, Leitungsverlauf und die technischen Angaben zur Sanierung für Ihren Antrag beim Zweckverband.",
+                "**Anzeige:** Spätestens drei Tage vor Beginn zeigen Sie den Arbeitsbeginn schriftlich an und nennen dabei unseren Betrieb als ausführenden Unternehmer.",
+                "**Bau:** Wir sanieren mit Inliner oder verlegen neues Rohr, je nach Schaden und Lage.",
+                "**Abnahme:** Vor dem Verdecken und vor der Inbetriebnahme prüft ein fachlich geeigneter Unternehmer, der nicht am Bau beteiligt war, die Leitung."
+              ]
+            },
+            {
+              "p": "Auch wenn nur ein Teil der Leitung im Erdreich geändert wird, verlangt der Zweckverband einen Dichtheitsnachweis. Planen Sie diesen Schritt deshalb von Anfang an mit ein."
+            }
+          ],
+          "factIds": ["f31", "f32", "f33", "f34", "f35"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in Oberferrieden stammt aus der Zeit des Wiederaufbaus nach 1947. Muss die alte Abwasserleitung komplett raus?",
+          "a": "Nicht zwingend. Oberferrieden trat in den Jahren nach dem Wiederaufbau dem Kanalisationszweckverband bei, viele Anschlüsse sind also Jahrzehnte alt. Ob ein Inliner genügt oder ein Stück neu verlegt werden muss, entscheidet der Kamerabefund. Ein Inliner kommt ohne großflächiges Aufgraben des Gartens aus.",
+          "factIds": ["f36"]
+        },
+        {
+          "q": "In Ezelsdorf ist bei uns das Pflaster im Hof abgesackt, genau über der Abwasserleitung. Kann das von einem kaputten Rohr kommen?",
+          "a": "Das ist möglich. Der Zweckverband Schwarzachgruppe beschreibt, dass Erde zusammen mit Grundwasser in undichte Leitungen gespült werden kann und im Untergrund Hohlräume entstehen, bis das Gelände einbricht. Wir fahren die Leitung mit der Kamera ab, suchen die Schadstelle und sanieren sie, bevor sich der Hohlraum vergrößert.",
+          "factIds": ["f37"]
+        },
+        {
+          "q": "Warum will der Zweckverband in Burgthann bei unserem Antrag wissen, wie hoch das Grundwasser steht?",
+          "a": "Liegt ein undichtes Rohr unter dem Grundwasserspiegel, fließt sauberes Grundwasser in die Abwasserleitung und wird unnötig mit dem Abwasser abgeleitet. Deshalb verlangt die Satzung in den Plänen auch die höchste Grundwasseroberfläche. Wir sagen Ihnen, welche Angaben wir aus unserer Untersuchung beisteuern können.",
+          "factIds": ["f38", "f32"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Burgthann",
+      "seoTitle": "WC-Verstopfung Burgthann – Toilette & Hebeanlage",
+      "metaDescription": "WC-Verstopfung in Burgthann: Toilette läuft über oder spült nicht ab? 24 h erreichbar. Auch für Keller-WCs mit Hebeanlage.",
+      "intro": [
+        "Feuchttücher, Küchenpapier und Hygieneartikel landen auch in Burgthann immer wieder in der Toilette und bleiben im Bogen hinter dem WC oder im Fallrohr hängen. Dann steigt das Wasser beim Spülen bis zum Rand und sinkt nur langsam.",
+        "Unsere Monteure lösen den Pfropfen mit der WC-Spirale oder spülen das Fallrohr frei, auch bei Toiletten im Keller, die über eine Hebeanlage entwässern."
+      ],
+      "localServiceInfo": [
+        "Wir beheben verstopfte Toiletten in Grub, Mimberg, Schwarzenbach und allen weiteren Ortsteilen, in Einfamilienhäusern ebenso wie in Häusern mit mehreren Wohnungen.",
+        "Nennen Sie uns beim Anruf, ob nur eine Toilette betroffen ist oder auch Dusche und Waschbecken, ob das WC im Keller liegt und eine Pumpe hat und was zuletzt hinuntergespült wurde. Bitte spülen Sie bis zu unserem Eintreffen nicht mehr nach."
+      ],
+      "sections": [
+        {
+          "heading": "Von der Toilette in Grub bis zum Pumpwerk im Moor: warum Feuchttücher im Burgthanner Netz stören",
+          "blocks": [
+            {
+              "p": "Grub und Großvoggenhof hatten bis 2020 eine eigene kleine Kläranlage. Seit Anfang 2021 fördert ein neues Pumpwerk in Grub das Abwasser beider Ortsteile über eine Zuführleitung ins Ortsnetz von Peunting."
+            },
+            {
+              "p": "Von dort fließt es mit dem übrigen Abwasser zu den Sammlern, die in Schwarzenbruck zusammentreffen und bis zum Pumpwerk im Moor führen. Über dieses zentrale Pumpwerk erreicht der größte Teil des Abwassers die Kläranlage."
+            },
+            {
+              "p": "Pumpen vertragen Feuchttücher schlecht: Die Fasern zerfallen nicht wie Toilettenpapier, sondern verdrehen sich zu Zöpfen. Die Satzung der Schwarzachgruppe zählt Faserstoffe zu den festen Stoffen, die nicht eingeleitet werden dürfen. In der Kläranlage halten zwei Feinsiebrechen solche Stoffe zurück, damit der Betrieb nicht verstopft oder verzopft."
+            },
+            {
+              "p": "In Ihrem Haus sammeln sich die Tücher aber schon viel früher, im WC-Bogen oder im ersten Stück des Fallrohrs. Genau dort setzen wir mit der Spirale an."
+            }
+          ],
+          "factIds": ["f39", "f40", "f41", "f42"]
+        },
+        {
+          "heading": "Toilette im Keller: wann die Schwarzachgruppe in Burgthann eine Hebeanlage verlangt",
+          "blocks": [
+            {
+              "p": "Liegt eine Toilette unterhalb des Kanals oder fehlt das Gefälle, kann der Zweckverband nach § 9 seiner Entwässerungssatzung den Einbau und Betrieb einer Hebeanlage verlangen. Die Hebeanlage gehört dann zur Grundstücksentwässerungsanlage, also zu dem Teil, um den sich der Eigentümer kümmert."
+            },
+            {
+              "p": "Die Satzung verlangt außerdem, dass Eigentümer und Nutzer für eine ordnungsgemäße Benutzung der Entwässerung sorgen. Für ein Keller-WC heißt das ganz praktisch: nur Toilettenpapier hinein, keine Tücher, keine Tampons, keine Katzenstreu."
+            },
+            {
+              "h3": "Wenn das Keller-WC trotzdem verstopft"
+            },
+            {
+              "p": "Sitzt der Pfropfen im WC oder im Zulauf zur Hebeanlage, reinigen wir diesen Abschnitt. Liegt das Hindernis in der Druckleitung hinter der Pumpe, spülen wir diese Leitung bis zum Anschluss an die Grundleitung. Sagen Sie uns, ob die Anlage einen Alarm gemeldet hat, das hilft bei der Suche."
+            }
+          ],
+          "factIds": ["f43", "f44", "f45"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "In Mimberg kommt bei uns das Wasser in der Dusche hoch, wenn jemand die Toilette spült. Was ist da los?",
+          "a": "Dann sitzt die Verstopfung meist nicht im WC, sondern weiter unten im gemeinsamen Fallrohr oder in der Grundleitung. Das Spülwasser findet keinen Weg und drückt in den nächsten tiefer gelegenen Ablauf. Unser Monteur reinigt den Strang ab dem Punkt, an dem Dusche und Toilette zusammenkommen.",
+          "factIds": []
+        },
+        {
+          "q": "Wir wohnen in Grub, wo früher eine eigene Kläranlage stand. Wohin geht heute das Abwasser aus unserer Toilette?",
+          "a": "Die Kläranlage für Grub und Großvoggenhof war bis 2020 in Betrieb. Heute pumpt eine Station im Ort das Abwasser nach Peunting, von wo es mit dem übrigen Abwasser der Gemeinde weiterfließt. Tücher und Hygieneartikel belasten diese Pumpen; verstopft Ihr WC, holen wir sie schon im Haus aus der Leitung.",
+          "factIds": ["f39"]
+        },
+        {
+          "q": "Wir wollen in Schwarzenbach die Toilette mit Regenwasser aus der Zisterne spülen. Müssen wir das melden?",
+          "a": "Ja. Der Zweckverband Schwarzachgruppe verlangt, dass die Nutzung von Zisternenwasser für Toilettenspülung oder Waschmaschine vor Beginn angezeigt wird, weil sie in die Berechnung von Schmutz- und Niederschlagswasser eingeht. Für die Reinigung einer verstopften Toilette macht das Spülwasser aus der Zisterne keinen Unterschied.",
+          "factIds": ["f46"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Burgthann",
+      "seoTitle": "Rohrwartung Burgthann – Gasthaus, Gewerbe, Mietshaus",
+      "metaDescription": "Rohrwartung in Burgthann: Küche oder Mietshaus immer wieder verstopft? 24 h erreichbar. Für Betriebe am Espenpark und Am Mühlbach.",
+      "intro": [
+        "Gasthäuser, Läden und Werkstätten in Burgthann leiten jeden Tag Abwasser mit Fett, Spülmittel und Schmutz ab, in Mietshäusern kommen die Gewohnheiten vieler Parteien zusammen. Solche Leitungen setzen sich Schritt für Schritt zu, bis an einem vollen Tag nichts mehr abläuft.",
+        "Mit der Rohrwartung reinigen unsere Monteure die Leitungen in festen Abständen, bevor es so weit kommt, und notieren bei jedem Termin den Zustand."
+      ],
+      "localServiceInfo": [
+        "Wir warten Leitungen für Betriebe in den Gewerbegebieten Am Espen, Am Breitenstock und Espenpark in Ezelsdorf, für Gaststätten in den Ortsteilen und für Hausverwaltungen mit Wohnungen in Mimberg.",
+        "Für ein erstes Gespräch hilft uns: Art des Betriebs, Zahl der Küchen oder Wohnungen, ob ein Fettabscheider eingebaut ist und wie oft es bisher Verstopfungen gab. Daraus schlagen wir Abstände für die Reinigung vor."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider-Pflicht bei der Schwarzachgruppe: was in Burgthanner Küchen vor und hinter dem Abscheider zu tun bleibt",
+          "blocks": [
+            {
+              "p": "Kann mit dem Abwasser Fett oder Öl abgeschwemmt werden, verlangt die Entwässerungssatzung der Schwarzachgruppe einen Leichtflüssigkeits- oder Fettabscheider. Der Zweckverband kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen."
+            },
+            {
+              "p": "Außerdem zählt die Satzung Abwasser aus Gewerbebetrieben, das wärmer als 35 °C ist oder aufschwimmende Öle und Fette enthält, zu dem, was nicht eingeleitet werden darf."
+            },
+            {
+              "p": "Das Entleeren des Abscheiders übernimmt ein Entsorgungsbetrieb, nicht wir. Unser Teil ist die Leitung: Wir reinigen die Zuleitungen von Spülbecken, Kombidämpfer und Bodenabläufen, in denen sich Fett absetzt, bevor es den Abscheider erreicht, und auf Wunsch die Ableitung dahinter."
+            },
+            {
+              "p": "Stimmen Sie die Reinigungstermine mit den Entleerungsterminen ab, ist die ganze Strecke vom Spülbecken bis zum Kanal regelmäßig frei, und in Ihren Unterlagen für den Zweckverband steht beides nebeneinander."
+            }
+          ],
+          "factIds": ["f47", "f48"]
+        },
+        {
+          "heading": "Espenpark, Am Breitenstock, Am Mühlbach: Rohrwartung für Burgthanner Betriebe und Mietshäuser",
+          "blocks": [
+            {
+              "h3": "Gewerbegebiete an der B 8"
+            },
+            {
+              "p": "In den drei Gewerbegebieten Am Espen, Am Breitenstock und Espenpark an der B 8 haben sich laut Gemeinde rund 45 Firmen angesiedelt; im Espenpark überwiegt der Einzelhandel. Das Gebiet in Ezelsdorf ist nach dem Haushaltsplan 2026 des Zweckverbands fertig erschlossen und zum Teil bebaut. Kundentoiletten, Personalküchen und Waschplätze sind hier typische Engstellen."
+            },
+            {
+              "h3": "Gastronomie"
+            },
+            {
+              "p": "Die Gemeinde wirbt mit fränkischer Küche in zahlreichen Lokalen. Für Küchen richten wir die Abstände nach Menge und Art der Speisen und legen Termine so, dass die Leitung vor Festen und Feiertagen frei ist."
+            },
+            {
+              "h3": "Mietwohnungen"
+            },
+            {
+              "p": "Am Mühlbach in Mimberg hat ein Investor zahlreiche Mietwohnungen gebaut, und auch an der Bayernstraße in Ezelsdorf ist das Neubaugebiet weitgehend bewohnt. In Häusern mit vielen Parteien zeigt eine regelmäßige Reinigung der Fallstränge früh, ob sich irgendwo etwas ansammelt."
+            }
+          ],
+          "factIds": ["f49", "f50", "f51", "f22"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir haben einen Laden im Espenpark mit Kundentoiletten. Wie oft sollten die Leitungen gereinigt werden?",
+          "a": "Das hängt davon ab, wie stark die Toiletten genutzt werden und was sonst in die Leitung gelangt. Beim ersten Termin reinigen wir alle Stränge, sehen uns den Zustand an und schlagen danach einen Abstand vor. Nach ein, zwei Durchgängen zeigt sich, ob er passt.",
+          "factIds": ["f49"]
+        },
+        {
+          "q": "Als Hausverwaltung betreuen wir Wohnungen Am Mühlbach in Mimberg. Können Sie die Fallleitungen regelmäßig reinigen und kontrollieren?",
+          "a": "Ja. Wir reinigen Fall- und Grundleitungen in festen Abständen und halten bei jedem Termin fest, was wir vorgefunden haben. So haben Sie für das ganze Haus einen Verlauf und erkennen, ob einzelne Stränge öfter Probleme machen. Die Termine stimmen wir mit Ihnen und den Mietern ab.",
+          "factIds": ["f52"]
+        },
+        {
+          "q": "Unser Betrieb Am Breitenstock leitet warmes Spülwasser ab. Was sagt die Satzung der Schwarzachgruppe dazu?",
+          "a": "Die Satzung schließt Abwasser aus Gewerbebetrieben aus, das wärmer als 35 °C ist oder aufschwimmende Öle und Fette enthält. Warmes, fetthaltiges Wasser kühlt in der Leitung ab, und das Fett lagert sich an. Wir reinigen die Leitung regelmäßig, damit keine dicke Schicht entsteht; welche Vorkehrungen Ihr Betrieb braucht, klärt der Zweckverband.",
+          "factIds": ["f48"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Burgthann",
+      "seoTitle": "Rohrreinigung Notdienst Burgthann – Rückstau im Keller",
+      "metaDescription": "Rohrreinigung Notdienst in Burgthann: Abwasser drückt in den Keller? 24 h erreichbar. Mit Notfall-Telefon des Zweckverbands und Wasserwerk.",
+      "intro": [
+        "Wenn in Burgthann abends das Abwasser aus dem Bodenablauf im Keller drückt oder die einzige Toilette im Haus überläuft, ist das Rathaus längst zu und die Verwaltung des Zweckverbands ebenfalls. Dann hilft es, zu wissen, wen man anruft.",
+        "Unsere Telefonleitung ist rund um die Uhr besetzt. Wir besprechen mit Ihnen, was sofort zu tun ist, und schicken einen unserer Monteure."
+      ],
+      "localServiceInfo": [
+        "Im Notfall fahren unsere Monteure in alle Ortsteile der Gemeinde, nach Pattenhofen und Dörlbach ebenso wie nach Ezelsdorf oder Oberferrieden.",
+        "Sagen Sie uns am Telefon, wo das Wasser austritt, ob es aus einer Leitung im Haus kommt oder auch die Straße betroffen ist und ob gerade Starkregen fällt. Schalten Sie den Strom in überfluteten Kellerräumen ab, wenn Sie das gefahrlos können."
+      ],
+      "sections": [
+        {
+          "heading": "Kanal in der Straße oder Leitung im Haus: welche Burgthanner Nummer im Notfall die richtige ist",
+          "blocks": [
+            {
+              "p": "Läuft Abwasser aus einem Schacht in der Straße oder staut sich der öffentliche Kanal, ist der Zweckverband Schwarzachgruppe zuständig. Seine Verwaltung erreichen Sie montags bis donnerstags von 7:30 bis 16:30 Uhr und freitags bis 11:30 Uhr unter 09128 92385-0."
+            },
+            {
+              "p": "Außerhalb dieser Zeiten nennt der Verband ein Notfall-Telefon: 0170 7849301. Auf seiner Website steht es bei der Kläranlage."
+            },
+            {
+              "p": "Liegt die Ursache auf Ihrem Grundstück, also im Haus, in der Grundleitung oder im Hofablauf, sind Sie als Eigentümer zuständig, und dafür ist unsere Leitung rund um die Uhr erreichbar. Kommt das Wasser aus einem Ablauf im Keller, während die Straßenschächte frei sind, spricht viel für eine Ursache im eigenen Netz."
+            },
+            {
+              "p": "Unser Monteur reinigt die Leitung und sagt Ihnen, ob ein Schaden dahintersteckt, den Sie dem Zweckverband melden sollten."
+            }
+          ],
+          "factIds": ["b12", "f53"]
+        },
+        {
+          "heading": "Gewitter über dem Schwarzachtal: was die Satzung der Schwarzachgruppe zum Rückstau in Burgthann sagt",
+          "blocks": [
+            {
+              "p": "Die Schwarzach fließt gemächlich durch das Gemeindegebiet. Das Landesamt für Umwelt führt sie dennoch in der Risikokulisse 2024 als Gewässer mit potenziell signifikantem Hochwasserrisiko, von der Mündung des Raschbachs in Rasch bis zur Landkreisgrenze westlich von Schwarzenbruck."
+            },
+            {
+              "p": "Bei Starkregen leitet der Zweckverband das Wasser in Regenbecken, Stauraumkanäle und Entlastungsbauwerke, die bis zu 7.000 Kubikmeter speichern können, und drosselt den Zulauf zur Kläranlage. Steigt das Wasser im Kanal trotzdem, kann es über tief liegende Abläufe in Keller zurückdrücken."
+            },
+            {
+              "p": "Die Satzung ist hier deutlich: Gegen Rückstau aus dem Kanal muss sich jeder Anschlussnehmer selbst schützen. Für Rückstauschäden, die sich auch bei ordnungsgemäß geplantem und unterhaltenem Kanal nicht vermeiden lassen, haftet der Zweckverband nicht."
+            },
+            {
+              "p": "Nach einem Rückstau reinigen wir Bodenabläufe und Grundleitung und prüfen mit der Kamera, ob Schlamm zurückgeblieben ist. Die Wartung von Rückstauklappen gehört nicht zu unseren Leistungen; dafür ist ein Sanitärbetrieb der richtige Ansprechpartner."
+            }
+          ],
+          "factIds": ["f55", "f56", "f57", "f58", "f59", "f60"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "In Ezelsdorf ist nachts ein Abwasserrohr im Garten gebrochen. Müssen wir den Zweckverband informieren, bevor repariert wird?",
+          "a": "Normalerweise zeigen Sie Arbeiten an der Grundstücksentwässerung spätestens drei Tage vorher schriftlich an. Muss wegen Gefahr im Verzug sofort begonnen werden, erlaubt die Satzung der Schwarzachgruppe die Anzeige innerhalb von 24 Stunden. Wir sichern die Stelle, reinigen die Leitung und geben Ihnen Fotos für diese Meldung.",
+          "factIds": ["f61", "f33"]
+        },
+        {
+          "q": "Bei uns in Burgthann ist nachts die Wasserleitung geplatzt. Kommen Sie dafür?",
+          "a": "An Trinkwasserleitungen arbeiten wir nicht. Bei einem Rohrbruch im Haus drehen Sie zuerst den Haupthahn zu und rufen einen Installateur. Für Störungen der Wasserversorgung ist das Wasserwerk der Gemeinde nach Dienstschluss unter 0171 8046971 erreichbar. Sind danach Abläufe verstopft, reinigen wir sie.",
+          "factIds": ["f54"]
+        },
+        {
+          "q": "Unser Haus steht oben in Grub. Brauchen wir da überhaupt einen Rückstauschutz?",
+          "a": "Die Satzung der Schwarzachgruppe macht keinen Unterschied nach der Höhenlage: Jeder Anschlussnehmer muss sich selbst gegen Rückstau schützen. Auch auf der Höhe von Grub kann der Kanal bei Starkregen volllaufen, wenn das Netz das Wasser nicht schnell genug abführt. Ob Ihr Keller gefährdet ist, zeigt der Blick auf die tiefsten Abläufe im Haus.",
+          "factIds": ["b5", "f59"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Notfall-Telefon 0170 7849301 steht auf der KZV-Seite „Dienstzeiten & Telefon“ im Block der Kläranlage; bitte beim KZV bestätigen lassen, dass es auch für Kanalstörungen in Burgthann gilt (Notdienst-Seite).",
+    "Kanallänge: der Haushaltsplan 2026 nennt 180 km, die Stadtseite (b8) rund 200 km; auf den Leistungsseiten wird keine Zahl genannt, auf der Stadtseite prüfen.",
+    "Ob Grundstücke in Burgthann in einem Wasserschutzgebiet liegen, wurde nicht gefunden; die Kanalinspektion-Seite verweist dafür an den Zweckverband.",
+    "Ob der Betrieb als „fachlich geeigneter Unternehmer“ für Bestätigung oder Bauabnahme nach der KZV-Satzung gilt, muss der Inhaber klären; die Seiten bieten nur die Kamerauntersuchung mit Protokoll an.",
+    "Broschüre „Über 60 Jahre“ (f6, f14, f40, f41, f51, f57) und PDF „Wir über uns“ (f46, f58) sind undatiert (vermutlich 2022/23).",
+    "f62 und f63 (Kontrollschacht, 20-Jahres-Prüfung) sind Satzungsfakten, die auch die Stadtseite nutzt; auf den Leistungsseiten anders formuliert.",
+    "Bahnhofstraße (f27, f28) nach Angaben der Gemeinde; Bauzeitplan 2027 erneut prüfen.",
+    "Leitenweg/Mittelweg 2028 (f26) und Schlauchlining 2027 (f30) sind Planungen aus der Finanzplanung des KZV, keine beschlossenen Termine.",
+    "f51 stammt aus einer Anzeige der Gemeinde in der KZV-Broschüre („Beste fränkische Küche …“); im Text ohne Superlativ wiedergegeben.",
+    "Die Rohrwartung-Seite sagt, dass das Entleeren von Fettabscheidern ein Entsorgungsbetrieb übernimmt; die Notdienst-Seite, dass Rückstauklappen nicht gewartet und Trinkwasserleitungen nicht bearbeitet werden (laut Vorgabe nicht angeboten)."
+  ]
+}

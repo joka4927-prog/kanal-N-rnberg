@@ -1,0 +1,210 @@
+---
+import {
+  breadcrumbJsonLd,
+  breadcrumbs,
+  buildMetaDescription,
+  canonicalUrl,
+  nearbyCityServiceLinks,
+  organizationId,
+  paths,
+  relatedPosts,
+  richTextToPlain,
+  serviceDetailLabel,
+  townServiceLinks,
+  type PublishedCityServicePage,
+  type SiteModel,
+} from '@nsp/domain'
+import RichText from '../../components/content/RichText.astro'
+import ContactCard from '../../components/sections/ContactCard.astro'
+import FAQAccordion from '../../components/ui/FAQAccordion.astro'
+import Icon from '../../components/ui/Icon.astro'
+import InPageNav from '../../components/ui/InPageNav.astro'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import RelatedArticles from '../blog/RelatedArticles.astro'
+import CityHero from '../geography/CityHero.astro'
+import NearbyCities from '../geography/NearbyCities.astro'
+import ContactForm from '../leads/ContactForm.astro'
+
+/**
+ * One service in one town (/kanalreinigung-fuerth/, owner 2026-12-07). The local text, sections and
+ * questions are the page's own (quality check: no copies); shared parts stay short and link to the
+ * general service page, the town page and the same service in nearby places.
+ */
+interface Props {
+  site: SiteModel
+  entry: PublishedCityServicePage
+}
+const { site, entry } = Astro.props
+const { page, city, service } = entry
+const path = paths.cityService(service.slug, city.slug)
+const crumbs = breadcrumbs(site, path)
+const nearby = nearbyCityServiceLinks(site, entry, 6)
+const town = townServiceLinks(site, city, service.id)
+const serviceHref = site.serviceHref(service.id)
+const posts = relatedPosts(site, { serviceIds: [service.id], cityIds: [city.id], limit: 3 })
+const costArticle = site.posts.find((p) => p.slug.startsWith('was-kostet'))
+const name = service.shortTitle
+
+const pageNav = [
+  { id: 'vor-ort', label: `${name} in ${city.name}` },
+  ...(page.sections[0] ? [{ id: `section-${page.sections[0].key}`, label: `${city.name} vor Ort` }] : []),
+  { id: 'kosten', label: 'Kosten' },
+  ...(page.faqs.length > 0 ? [{ id: 'fragen', label: 'Häufige Fragen' }] : []),
+  { id: 'kontakt', label: 'Rückruf' },
+]
+
+const jsonLd = [
+  breadcrumbJsonLd(crumbs, site.siteUrl, path),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: page.h1,
+    serviceType: service.title,
+    description: service.summary,
+    url: canonicalUrl(site.siteUrl, path),
+    ...(site.identity.passes ? { provider: { '@id': organizationId(site.siteUrl) } } : {}),
+    ...(city.coverage === 'confirmed' ? { areaServed: { '@type': 'City', name: city.name } } : {}),
+  },
+]
+---
+
+<BaseLayout
+  site={site}
+  path={path}
+  title={page.seoTitle || page.h1}
+  description={buildMetaDescription(page.metaDescription, richTextToPlain(page.intro))}
+  jsonLd={jsonLd}
+>
+  <CityHero
+    site={site}
+    page={page}
+    city={city}
+    crumbs={crumbs}
+    eyebrow={`${name} · ${city.name}`}
+    scene={service.icon}
+    showEmergency={!service.isEmergency}
+  />
+  <InPageNav items={pageNav} />
+
+  <div class="container-page py-14 sm:py-20">
+    <section id="vor-ort" data-reveal aria-labelledby="local-heading" class="grid items-start gap-10 lg:grid-cols-[1.45fr_1fr] lg:gap-14">
+      <div>
+        <h2 id="local-heading" class="text-2xl sm:text-[1.9rem]">
+          {name} in {city.name}: so gehen wir vor
+        </h2>
+        <RichText value={page.localServiceInfo} class="prose-content mt-4" />
+        {service.symptoms.length > 0 && (
+          <div class="card mt-8 p-6">
+            <h3 class="text-lg">Typische Anzeichen</h3>
+            <ul class="mt-3 grid gap-2 text-[0.98rem] sm:grid-cols-2">
+              {service.symptoms.map((symptom) => (
+                <li class="flex gap-2.5">
+                  <Icon name="check" class="mt-1 size-4 shrink-0 text-teal-700" />
+                  <span>{symptom}</span>
+                </li>
+              ))}
+            </ul>
+            {serviceHref && (
+              <p class="mt-5 text-sm">
+                <a href={serviceHref} class="inline-flex items-center gap-1.5 font-semibold">
+                  {serviceDetailLabel(service)} <Icon name="arrow-right" class="size-4" />
+                </a>
+              </p>
+            )}
+          </div>
+        )}
+      </div>
+      <ContactCard site={site} city={city} />
+    </section>
+  </div>
+
+  <div class="container-page grid gap-14 pb-14 sm:pb-20 lg:grid-cols-[1.6fr_1fr] lg:gap-16">
+    <div class="space-y-14">
+      {page.sections.map((section) => (
+        <section id={`section-${section.key}`} aria-labelledby={`section-${section.key}-heading`} data-reveal>
+          <h2 id={`section-${section.key}-heading`} class="text-2xl sm:text-[1.75rem]">
+            {section.heading}
+          </h2>
+          <RichText value={section.body} class="prose-content mt-4" />
+        </section>
+      ))}
+
+      <section id="kosten" aria-labelledby="cost-heading" class="rounded-2xl border border-line bg-surface p-6 sm:p-8" data-reveal>
+        <h2 id="cost-heading" class="text-xl sm:text-2xl">
+          Was kostet der Einsatz in {city.name}?
+        </h2>
+        <p class="mt-3 text-muted">
+          Der Preis richtet sich nach dem Aufwand: welche Leitung betroffen ist, wie gut sie zugänglich ist, welches Verfahren nötig ist und
+          wann der Einsatz stattfindet. Rufen Sie uns an oder fordern Sie einen Rückruf an. Wir informieren Sie über Preis und Ablauf.
+        </p>
+        {costArticle && (
+          <p class="mt-4 text-sm">
+            <a href={paths.post(costArticle.slug)} class="inline-flex items-center gap-1.5 font-semibold">
+              Mehr dazu im Ratgeber: {costArticle.title} <Icon name="arrow-right" class="size-4" />
+            </a>
+          </p>
+        )}
+      </section>
+
+      {page.faqs.length > 0 && (
+        <section id="fragen" aria-labelledby="faq-heading">
+          <h2 id="faq-heading" class="text-2xl sm:text-[1.75rem]">
+            Häufige Fragen: {name} in {city.name}
+          </h2>
+          <div class="mt-6">
+            <FAQAccordion items={page.faqs} />
+          </div>
+        </section>
+      )}
+    </div>
+
+    <aside class="space-y-10 lg:sticky lg:top-28 lg:self-start">
+      <NearbyCities links={nearby} heading={`${name} in der Nähe von ${city.name}`} />
+      {town.length > 0 && (
+        <section aria-labelledby="town-services-heading">
+          <h2 id="town-services-heading" class="text-2xl sm:text-[1.75rem]">
+            Weitere Leistungen in {city.name}
+          </h2>
+          <ul class="mt-5 grid gap-2">
+            {town.map((link) => (
+              <li>
+                <a href={link.href} class="inline-flex items-center gap-1.5 font-semibold">
+                  {link.label} <Icon name="arrow-right" class="size-4" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <p class="text-sm">
+        <a href={paths.areas()} class="inline-flex items-center gap-1.5 font-semibold">
+          Alle Einsatzgebiete rund um Nürnberg <Icon name="arrow-right" class="size-4" />
+        </a>
+      </p>
+    </aside>
+  </div>
+
+  <section id="kontakt" class="bg-surface py-14 sm:py-20" aria-label={`Rückruf für ${city.name}`}>
+    <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
+      <div>
+        <p class="eyebrow">Kontakt</p>
+        <h2 class="mt-3 text-[1.9rem] sm:text-[2.2rem]">
+          {name} in {city.name}: Rückruf anfordern
+        </h2>
+        <p class="mt-4 text-lg text-muted">
+          Beschreiben Sie kurz, was los ist, und nennen Sie den Einsatzort in {city.name}. Wir rufen zurück und klären Vorgehen und Kosten,
+          bevor die Arbeit beginnt.
+        </p>
+      </div>
+      <ContactForm site={site} defaultLocation={city.name} />
+    </div>
+  </section>
+
+  {posts.length > 0 && (
+    <section class="py-14 sm:py-20">
+      <div class="container-page">
+        <RelatedArticles site={site} posts={posts} heading={`Ratgeber zum Thema ${name}`} />
+      </div>
+    </section>
+  )}
+</BaseLayout>

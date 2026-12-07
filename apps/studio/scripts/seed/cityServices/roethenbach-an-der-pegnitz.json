@@ -1,0 +1,877 @@
+{
+  "citySlug": "roethenbach-an-der-pegnitz",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f8",
+      "claim": "Wasserhärte: Stadtgebiet und Himmelgarten 9,8 °dH, Ortsteil Moritzberg ca. 13 °dH, beides Härtebereich mittel.",
+      "quote": "Stadtgebiet Röthenbach 1,8 mmol Calciumcarbonat je Liter (9,8 °dH) = Härtebereich mittel […] Ortsteil Moritzberg 2,2 mmol Calciumcarbonat je Liter (ca. 13 °dH) = Härtebereich mittel",
+      "url": "https://www.stadtwerke-roethenbach.de/wasser-wasserhaerte.html",
+      "source": "Stadtwerke Röthenbach: Wasserhärte",
+      "reused": true
+    },
+    {
+      "id": "f9",
+      "claim": "Kanalauskunft im Rathaus: 0911 9575 157.",
+      "quote": "Bäderverwaltung/Kanalauskunft SB 31.3 […] Telefon: 0911 9575 157",
+      "url": "https://www.roethenbach.de/rathaus-einrichtungen;baederverwaltung-kanalauskunft-sb-31-3;786;14;1.html",
+      "source": "Stadt Röthenbach a.d. Pegnitz: Kanalauskunft",
+      "reused": true
+    },
+    {
+      "id": "f11",
+      "claim": "Technik Tiefbau (Kanal, Kläranlage): 0911 9575-156.",
+      "quote": "Straßenbau, Kanal, Kläranlage, Brücken, Stege, Treppen […] 0911/9575-156",
+      "url": "https://www.roethenbach.de/rathaus-einrichtungen;technik-tiefbau-sb-31-3;284;14;1.html",
+      "source": "Stadt Röthenbach a.d. Pegnitz: Technik Tiefbau",
+      "reused": true
+    },
+    {
+      "id": "f13",
+      "claim": "In Röthenbach gilt seit dem 1. Januar 2024 eine neue Entwässerungssatzung (EWS).",
+      "quote": "Download Entwässerungssatzung der Stadt Röthenbach a.d.Pegnitz (EWS ab 1.1.2024)",
+      "url": "https://www.roethenbach.de/rathaus-ortsrecht;entwaesserungssatzung-ews-ab-1-1-2024;3534;19;1.html",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Ortsrecht, Entwässerungssatzung (EWS ab 1.1.2024) (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Grundstücksanschlüsse und Grundstücksentwässerungsanlagen am Misch- oder Schmutzwasserkanal sind alle 20 Jahre ab Inbetriebnahme von einem fachlich geeigneten Unternehmer auf Mängelfreiheit zu prüfen; in Wasserschutzgebieten gelten kürzere Abstände (§ 12 Abs. 1 EWS).",
+      "quote": "Grundstücksentwässerungsanlagen, die an Misch- oder Schmutzwasserkanäle angeschlossen sind in Abständen von jeweils 20 Jahren ab Inbetriebnahme […] durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen […] Für Anlagen in Wasserschutzgebieten gelten kürzere Abstände",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 12 Abs. 1 (gescanntes PDF, S. 6)",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Die EWS gilt ab 1. Januar 2024; bestehende Anlagen ohne Prüfnachweis aus den 15 Jahren davor sind spätestens fünf Jahre nach Inkrafttreten zu prüfen (§ 23 EWS).",
+      "quote": "Diese Satzung tritt am 01. Januar 2024 in Kraft. […] bei denen nicht nachgewiesen wird, dass sie in den letzten 15 Jahren vor Inkrafttreten der Satzung nach den zur Zeit der Prüfung geltenden Rechtsvorschriften geprüft wurden, sind spätestens fünf Jahre nach Inkrafttreten der Satzung zu prüfen.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 23 (gescanntes PDF, S. 11)",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Neue oder geänderte Grundstücksentwässerungsanlagen sind vor dem Verdecken der Leitungen und vor der Inbetriebnahme von einem nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer zu prüfen (§ 11 Abs. 3 EWS).",
+      "quote": "vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen und das Ergebnis durch diesen bestätigen zu lassen",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 11 Abs. 3 (gescanntes PDF, S. 6)",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Technik Tiefbau übernimmt Oberbauleitung und Abnahme der Kanalbauarbeiten von Bauträgern und überwacht Kanalnetz, Pumpstationen, Regenüberläufe und Regenrückhaltebecken nach der Eigenkontrollverordnung.",
+      "quote": "Oberbauleitung und Abnahme von Straßen- und Kanalbauarbeiten der Bauträgergesellschaften […] Techn. und bauliche Überwachung des Kanalnetzes, der Pumpstationen, Regenüberläufe und Regenrückhaltebecken gem. Eigenkontroll-VO",
+      "url": "https://www.roethenbach.de/rathaus-einrichtungen;technik-tiefbau-sb-31-3;284;14;1.html",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Technik Tiefbau, SB 31.3 (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Vor Herstellung oder Änderung der Grundstücksentwässerung sind Unterlagen in doppelter Fertigung einzureichen, unter anderem mit der höchsten Grundwasseroberfläche; die Zustimmung gilt als erteilt, wenn die Stadt sie nicht binnen drei Monaten schriftlich verweigert (§ 10 EWS).",
+      "quote": "Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird, sind der Gemeinde folgende Unterlagen in doppelter Fertigung einzureichen: […] höchste Grundwasseroberfläche zu ersehen sind, […] Die Zustimmung gilt als erteilt, wenn die Stadt nicht innerhalb von drei Monaten nach Zugang der vollständigen Planunterlagen ihre Zustimmung schriftlich verweigert.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 10 Abs. 1 und 2 (gescanntes PDF, S. 5)",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Der Beginn von Herstellen, Ändern, größeren Unterhaltungsarbeiten oder Beseitigen ist spätestens drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers (§ 11 Abs. 1 Satz 1 EWS).",
+      "quote": "Der Grundstückseigentümer hat der Stadt den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 11 Abs. 1 (gescanntes PDF, S. 6)",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Arbeiten an der Grundstücksentwässerungsanlage dürfen nur fachlich geeignete Unternehmer ausführen; die Stadt kann den Nachweis verlangen (§ 9 Abs. 7 EWS).",
+      "quote": "Die Grundstücksentwässerungsanlage sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden. Die Stadt kann den Nachweis der fachlichen Eignung verlangen.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 9 Abs. 7 (gescanntes PDF, S. 5)",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Sanierungsgebiete: Conradty-Siedlung (1986), Rückersdorfer Straße (2010), Am Bahndamm/Grabenstraße/Friedenstraße (2022); die Stadt hat kommunale Förderprogramme, die Sanierungsberatung bietet auch Termine vor Ort.",
+      "quote": "ersten Sanierungsgebiets im Jahr 1986, der Conradty Siedlung, […] Sanierungsgebiets 2 (Rückersdorfer Straße) im Jahr 2010 und des Sanierungsgebiets 3 (Am Bahndamm, Grabenstraße, Friedenstraße) im Jahr 2022 […] kommunale Förderprogramme erarbeitet […] auch ein Vor-Ort-Termin",
+      "url": "https://www.roethenbach.de/sanierungsberatung.htm",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Sanierungsberatung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Für die Conradty-Siedlung erarbeitet die Stadt Gestaltungshandbuch, Gestaltungssatzung und kommunales Förderprogramm; dazu gab es im September 2026 eine Bürgerwerkstatt.",
+      "quote": "ihren baulichen und räumlichen Zusammenhang zu erhalten und zugleich Anpassungen an veränderte Wohnbedürfnisse zu ermöglichen. Hierzu werden ein Gestaltungshandbuch, eine Gestaltungssatzung und ein kommunales Förderprogramm erarbeitet. […] Dokumentation Bürgerwerkstatt 09-2026",
+      "url": "https://www.roethenbach.de/gestaltungssatzung-conradty-siedlung.htm",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Gestaltungssatzung Conradty-Siedlung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Die EWS verbietet das Einleiten fester Stoffe, auch zerkleinert, ausdrücklich auch von Küchenabfällen (§ 15 Abs. 2 Nr. 7).",
+      "quote": "Dieses Verbot gilt insbesondere für […] feste Stoffe, auch in zerkleinerter Form, wie […] Küchenabfälle, Schlachtabfälle",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 15 Abs. 2 Nr. 7 (gescanntes PDF, S. 8)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "In der Kläranlage Röthenbach werden die gelösten Stoffe mit Bakterien (biologische Reinigung) oder chemisch entfernt.",
+      "quote": "Die gelösten Stoffe müssen dagegen mittels Bakterien (biologische Reinigung) oder durch chemische Verfahren beseitigt werden.",
+      "url": "https://www.roethenbach.de/rathaus-einrichtungen;klaeranlage;329;14;1.html",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Kläranlage (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Himmelgarten entwässert im Mischsystem; im Süden Mischwasserkanäle DN 250, der ältere parallele Regenwasserkanal (DN 300) ist an den Mischkanal angeschlossen (Planentwurf vom 17.11.2026).",
+      "quote": "Das bestehende Entwässerungssystem von Himmelgarten entwässert im Mischsystem […] sind die Mischwasserkanäle durchgehend als DN 250 ausgebildet, der parallel geführte ältere Regenwasserkanal als DN 300. Heute ist dieser Regenwasserkanal unmittelbar nach Querung der LAU 19 an den weiterführenden Mischwasserkanal angeschlossen",
+      "url": "https://www.roethenbach.de/media/uploads/aktuelles/begruendung-vom-17-11-2026.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: 1. Änderung Bebauungsplan Nr. 15 „Stadtteil Himmelgarten“, Begründung, Entwurf vom 17.11.2026",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Wegen Bauarbeiten am Regenwasserkanal war der Schumacherring auf Höhe der Andreas-Maußner-Straße 2024 voll gesperrt.",
+      "quote": "Infolge von Bauarbeiten am Regenwasserkanal bleibt ein Teilabschnitt im Schumacherring in Höhe Andreas-Maußner-Straße bis voraussichtlich 31.12.2024 voll gesperrt.",
+      "url": "https://www.roethenbach.de/media/uploads/aktuelles/monatsblatt-2024-08.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Röthenbacher Monatsblatt, August 2024",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser, in Mischwasserkanäle beides eingeleitet werden (§ 14 Abs. 1 EWS).",
+      "quote": "In Schmutzwasserkanäle darf nur Schmutzwasser, in Regenwasserkanäle nur Niederschlagswasser eingeleitet werden. In Mischwasserkanäle darf sowohl Schmutz- als auch Niederschlagswasser eingeleitet werden.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 14 Abs. 1 (gescanntes PDF, S. 7)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Bei Freispiegelkanälen reicht der Grundstücksanschluss vom Kanal bis zum Kontrollschacht; der Kontrollschacht ist ein Übergabeschacht zur Kontrolle und Wartung (§ 3 Nr. 7 und 9 EWS).",
+      "quote": "bei Freispiegelkanälen: die Leitungen vom Kanal bis zum Kontrollschacht. […] ist ein Übergabeschacht, der zur Kontrolle und Wartung der Anlage dient.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 3 Nr. 7 und 9 (gescanntes PDF, S. 2)",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "1967 hatte die Hollmann-Siedlung (Gemeinde Wetzendorf) Wasseranschluss, aber keinen Kanal; mit Wirkung vom 1. August 1968 wurde sie zu Röthenbach umgegliedert.",
+      "quote": "Eingemeindung der Hollmann Siedlung der Gemeinde Wetzendorf unterbreitet. […] Die Einwohner der Siedlung hatten zwar einen Wasseranschluss, jedoch noch keinen Kanal. […] Mit Wirkung vom 1. August 1968 entschloss die Regierung von Mittelfranken die Umgliederung des Gemeindeteils.",
+      "url": "https://www.roethenbach.de/media/uploads/aktuelles/monatsblatt-2026-04.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Röthenbacher Monatsblatt, April 2026 (Ortsgeschichte nach „Fundgrube“ der Pegnitz-Zeitung, 2001)",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Anlieger müssen die Wasserabflussrinnen kehren und Schlamm entfernen; nach einem Unwetter und bei Tauwetter sind Abflussrinnen und Kanaleinläufe freizumachen (Reinigungs- und Sicherungsverordnung vom 25.01.2018).",
+      "quote": "mindestens einmal im Monat zu kehren und den Kehricht, Schlamm und sonstigen Unrat zu entfernen […] c) bei Bedarf, insbesondere nach einem Unwetter sowie bei Tauwetter, sind die Abflussrinnen und Kanaleinläufe freizumachen.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/reinigungs-und-sicherungsverordnung_5.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Reinigungs- und Sicherungsverordnung vom 25. Januar 2018, § 5",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Bei Glätte ist mit Sand oder Splitt zu streuen; Tausalz nur bei besonderer Glättegefahr, etwa an Treppen (Reinigungs- und Sicherungsverordnung vom 25.01.2018).",
+      "quote": "mit geeigneten abstumpfenden Stoffen (z.B. Sand, Splitt), nicht jedoch mit Tausalz oder ätzenden Mitteln zu bestreuen […] Bei besonderer Glättegefahr (z.B. an Treppen oder starken Steigungen) ist das Streuen von Tausalz zulässig.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/reinigungs-und-sicherungsverordnung_5.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Reinigungs- und Sicherungsverordnung vom 25. Januar 2018, § 10",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "In Himmelgarten wären die Kanäle bei voller Ausnutzung der Grundflächenzahl stark ausgelastet; Stellplätze und Zufahrten sind mit versickerungsfähigen Belägen zu befestigen (Planentwurf vom 17.11.2026).",
+      "quote": "die Kanäle sind bei Vollausnutzung der GRZ I von 0,4 aber stark ausgelastet. Größere Anteile sollten in den Grundstücken daher nicht überbaut oder versiegelt werden. […] Stellplätze und Zufahrten mit versickerungsfähigen Belägen etwa Rasenfugen oder Drainpflaster zu befestigen",
+      "url": "https://www.roethenbach.de/media/uploads/aktuelles/begruendung-vom-17-11-2026.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: 1. Änderung Bebauungsplan Nr. 15 „Stadtteil Himmelgarten“, Begründung, Entwurf vom 17.11.2026",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Die EWS verbietet feste Stoffe wie Schutt, Asche, Sand, Kies, Faserstoffe und Zement im Kanal, auch zerkleinert (§ 15 Abs. 2 Nr. 7).",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 15 Abs. 2 Nr. 7 (gescanntes PDF, S. 8)",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Die EWS verbietet unter anderem infektiöse Stoffe und Medikamente im Kanal (§ 15 Abs. 2 Nr. 2).",
+      "quote": "Dieses Verbot gilt insbesondere für […] infektiöse Stoffe, Medikamente",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 15 Abs. 2 Nr. 2 (gescanntes PDF, S. 8)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "In der Kläranlage Röthenbach werden ungelöste Stoffe durch Absetz- und Filtrationsvorgänge aus dem Abwasser entfernt.",
+      "quote": "Die ungelösten Stoffe können relativ einfach durch Absetz- und Filtrationsvorgänge aus dem Abwasser entfernt werden.",
+      "url": "https://www.roethenbach.de/rathaus-einrichtungen;klaeranlage;329;14;1.html",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Kläranlage (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Am Netzende in Himmelgarten liegt das Regenüberlaufbecken mit Pumpwerk RÜB+PW 03 (51 m³); das Pumpwerk leitet gedrosselt 5 l/s über eine Druckleitung in die Mischkanalisation von Röthenbach, bei Vollfüllung entlastet es in den Hirschgraben (Planentwurf vom 17.11.2026).",
+      "quote": "das Regenüberlaufbecken RÜB+PW 03 Himmelgarten mit einem Speichervolumen von 51 m³ angeordnet. Über das integrierte Pumpwerk wird ein Drosselabfluss von 5 l/s über Druckleitung in die Mischkanalisation des Ortsteils Röthenbach a.d.Pegnitz weitergeleitet, nach Vollfüllung erfolgt eine Entlastung in den Hirschgraben.",
+      "url": "https://www.roethenbach.de/media/uploads/aktuelles/begruendung-vom-17-11-2026.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: 1. Änderung Bebauungsplan Nr. 15 „Stadtteil Himmelgarten“, Begründung, Entwurf vom 17.11.2026",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Röthenbach zählt sich zu den Industriestädten im Großraum Nürnberg; entlang der Rückersdorfer Straße liegen Handel und Dienstleistung, im Gewerbepark Speckschlag ein Fachmarktzentrum.",
+      "quote": "Röthenbach a.d.Pegnitz gehört mit seiner leistungsstarken Industrie […] zu den Industriestädten im Großraum Nürnberg. […] die Innenstadt Röthenbach entlang der Rückersdorfer Straße ein breit gefächertes Angebot an Handel und Dienstleistung. […] Im Gewerbepark Speckschlag deckt ein Fachmarkzentrum alle Konsumbedürfnisse",
+      "url": "https://www.roethenbach.de/wirtschaft-standortdaten.htm",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Standort im Überblick (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Das Industriegebiet Röthenbachtal gehört seit dem 1. Januar 1978 zum Stadtgebiet.",
+      "quote": "Mit Wirkung vom 1.1.1978 wurde auch das gemeindefreie Industriegebiet \"Röthenbachtal\" […] in das Stadtgebiet Röthenbach eingegliedert.",
+      "url": "https://www.roethenbach.de/stadt-roethenbach-geschichte.htm",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Geschichte (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Können Fette oder Öle mit dem Abwasser abfließen, sind Fett- bzw. Leichtflüssigkeitsabscheider einzubauen; die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen (§ 16 EWS).",
+      "quote": "Sofern mit dem Abwasser Leichtflüssigkeiten (z. B. Benzin, Öle oder Fette) mitabgeschwemmt werden können, ist das Abwasser über in die Grundstücksentwässerungsanlage eingebaute Leichtflüssigkeits- bzw. Fettabscheider abzuleiten. […] Die Stadt kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 16 (gescanntes PDF, S. 9)",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Abwasser aus Industrie- und Gewerbebetrieben darf unter anderem nicht wärmer als +35 °C sein und keine aufschwimmenden Öle und Fette enthalten (§ 15 Abs. 2 Nr. 11 EWS).",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als +35 °C ist, […] das aufschwimmende Öle und Fette enthält",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 15 Abs. 2 Nr. 11 (gescanntes PDF, S. 8)",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Sprechzeiten Technik Tiefbau: Mo 8–12 und 14–17 Uhr, Di und Mi 8–12 Uhr, Do 8–12 und 14–18 Uhr, Fr 8–12 Uhr.",
+      "quote": "Montag 8.00 Uhr bis 12.00 Uhr und 14.00 Uhr bis 17.00 Uhr […] Dienstag und Mittwoch 8.00 Uhr bis 12.00 Uhr […] Donnerstag 8.00 Uhr bis 12.00 Uhr und 14.00 Uhr bis 18.00 Uhr […] Freitag 8.00 Uhr bis 12.00 Uhr",
+      "url": "https://www.roethenbach.de/rathaus-einrichtungen;technik-tiefbau-sb-31-3;284;14;1.html",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Technik Tiefbau, SB 31.3, Öffnungszeiten (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Öffnungszeiten der Kläranlage: Mo bis Do 6.30–12.00 und 12.30–15.30 Uhr, Fr 6.30–11.50 Uhr.",
+      "quote": "Mo. bis Do.: 6.30 Uhr bis 12.00 Uhr und 12.30 Uhr bis 15.30 Uhr […] Fr.: 6.30 Uhr bis 11.50 Uhr",
+      "url": "https://www.roethenbach.de/rathaus-einrichtungen;klaeranlage;329;14;1.html",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Kläranlage, Öffnungszeiten (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Die Stadtwerke Röthenbach haben einen Störungsdienst, 24 Stunden an 7 Tagen erreichbar; Wasserwerk: 0172 811 05 66.",
+      "quote": "unsere Störungsdienste sind immer für sie erreichbar […] 24 Stunden am Tag - 7 Tage die Woche […] Wasserwerk […] 0172 - 811 05 66",
+      "url": "https://www.stadtwerke-roethenbach.de/stoerungsdienst.html",
+      "source": "Stadtwerke Röthenbach a. d. Pegnitz: Störungsdienst (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Muss wegen Gefahr im Verzug sofort begonnen werden, ist der Beginn der Arbeiten innerhalb von 24 Stunden schriftlich anzuzeigen (§ 11 Abs. 1 Satz 2 EWS).",
+      "quote": "Muss wegen Gefahr im Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 11 Abs. 1 (gescanntes PDF, S. 6)",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und Grundstücksentwässerungsanlagen sind unverzüglich der Stadt anzuzeigen (§ 12 Abs. 3 EWS).",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und […] unverzüglich der Stadt anzuzeigen.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 12 Abs. 3 (gescanntes PDF, S. 7)",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Bei Starkregen im Moritzberggebiet bekommt der Bach Röthenbach starken Zufluss (Monatsblatt, Februar 2026).",
+      "quote": "Der Röthenbach führt daher nicht mehr soviel Wasser, wobei bei Starkregen im Moritzberggebiet schon mal starker Zufluss kommt",
+      "url": "https://www.roethenbach.de/media/uploads/aktuelles/monatsblatt-2026-02.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Röthenbacher Monatsblatt, Februar 2026 (Beitrag zur Geschichte des Röthenbachs)",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Der Härtebereich „mittel“ reicht von 8,4 bis 14 °dH.",
+      "quote": "von 8,4 bis 14 °dH",
+      "url": "https://www.stadtwerke-roethenbach.de/wasser-wasserhaerte.html",
+      "source": "Stadtwerke Röthenbach: Wasserhärte (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Anlieger der in Anlage 1 der Verordnung genannten Straßen müssen die Wasserabflussrinnen nicht reinigen.",
+      "quote": "Die Vorder- oder Hinterlieger der in Anlage 1 genannten Straßenzüge brauchen die Wasserabflussrinnen nicht zu reinigen.",
+      "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/reinigungs-und-sicherungsverordnung_5.pdf",
+      "source": "Stadt Röthenbach a.d.Pegnitz: Reinigungs- und Sicherungsverordnung vom 25. Januar 2018, § 5 Abs. 3",
+      "reused": false
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Röthenbach an der Pegnitz",
+      "seoTitle": "Abflussreinigung Röthenbach an der Pegnitz – Küche & Bad",
+      "metaDescription": "Abflussreinigung in Röthenbach an der Pegnitz: Spüle oder Dusche läuft schlecht ab? 24 h erreichbar. Was die Satzung zu Küchenabfällen sagt.",
+      "intro": [
+        "Röthenbacher Leitungswasser ist mittelhart, am Moritzberg mit rund 13 °dH etwas härter als in der Kernstadt und in Himmelgarten. Ob im Altbau der Conradty-Siedlung oder in einem Haus in Haimendorf: Läuft Spüle oder Dusche nur noch langsam ab, sitzt der Pfropfen aus Haaren, Fett und Seifenresten meist im Siphon oder kurz dahinter.",
+        "Wir lösen ihn mechanisch, ohne ätzende Mittel. Auf dieser Seite lesen Sie, was die Satzung der Stadt über Küchenabfälle im Ausguss sagt und warum Rohrreiniger-Chemie auch die Kläranlage belastet."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Abflüsse von Spüle, Waschtisch, Badewanne und Dusche in der Kernstadt, in der Conradty-Siedlung, in Himmelgarten und am Moritzberg. Meist genügt die Spirale; sitzt der Pfropfen tiefer, spülen wir die Anschlussleitung bis zum Fallrohr.",
+        "Sagen Sie uns am Telefon, welcher Ablauf betroffen ist, ob die Spülmaschine am selben Abfluss hängt und ob schon ein chemischer Reiniger im Becken steht. Davon hängt ab, womit wir anfangen."
+      ],
+      "sections": [
+        {
+          "heading": "Küchenabfälle im Ausguss: was die Röthenbacher Satzung dazu sagt",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt listet feste Stoffe auf, die nicht in den Kanal gelangen dürfen. Küchenabfälle stehen ausdrücklich darauf, und zwar auch in zerkleinerter Form."
+            },
+            {
+              "p": "Zerkleinert heißt: Auch was püriert wird oder durchs Sieb rutscht, ist nicht erlaubt. Reste von Kartoffeln, Reis oder Kaffeesatz verbinden sich mit Fett und bleiben an der Rohrwand hängen, vor allem in den flachen Stücken unter der Spüle."
+            },
+            {
+              "ul": [
+                "**Essensreste:** in die Biotonne oder den Restmüll, nicht in den Ausguss.",
+                "**Bratfett:** abkühlen lassen und mit Küchenpapier aus der Pfanne wischen.",
+                "**Spülmaschinensieb:** regelmäßig leeren, denn die Maschine entleert sich meist in denselben Abfluss wie die Spüle."
+              ]
+            },
+            {
+              "p": "Steht das Wasser trotzdem, öffnen wir den Siphon und arbeiten uns mit der Spirale vor. Zum Schluss testen wir mit viel Wasser und zeigen Ihnen, was im Rohr saß."
+            }
+          ],
+          "factIds": ["f23"]
+        },
+        {
+          "heading": "Mittelhartes Wasser und die Kläranlage am Mittelbügweg: warum wir ohne Chemie arbeiten",
+          "blocks": [
+            {
+              "p": "Laut den Stadtwerken hat das Leitungswasser in der Kernstadt und in Himmelgarten 9,8 °dH, am Moritzberg etwa 13 °dH. Beides liegt im mittleren Härtebereich, der von 8,4 bis 14 °dH reicht. Am Moritzberg setzt sich an Duschabläufen und Sieben deshalb etwas schneller Kalk ab."
+            },
+            {
+              "p": "Zusammen mit Seifenresten wird daraus ein zäher Belag. Ätzende Abflussreiniger lösen ihn selten ganz, gelangen aber in den Kanal. In der städtischen Kläranlage entfernen Bakterien die gelösten Stoffe aus dem Abwasser, und scharfe Chemie belastet genau diese biologische Stufe."
+            },
+            {
+              "p": "Wir tragen Beläge deshalb mechanisch ab, mit Spirale oder Spülung. Danach erklären wir Ihnen, wie Sie Sieb und Siphon so pflegen, dass der Abfluss länger frei bleibt."
+            }
+          ],
+          "factIds": ["f8", "f48", "f24"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Röthenbach Essensreste mit einem Küchenhäcksler in den Ausguss geben?",
+          "a": "Nein. Die Entwässerungssatzung der Stadt schließt Küchenabfälle ausdrücklich aus, auch wenn sie zerkleinert sind. Ein Häcksler unter der Spüle ändert daran nichts. Die Reste setzen sich außerdem mit Fett im Rohr ab und führen zu genau der Verstopfung, die Sie vermeiden wollen.",
+          "factIds": ["f23"]
+        },
+        {
+          "q": "Wir wohnen am Moritzberg. Kalkt unser Duschablauf schneller zu als unten in der Stadt?",
+          "a": "Etwas, denn die Stadtwerke geben für den Moritzberg rund 13 °dH an, für die Kernstadt 9,8 °dH. Beides gilt noch als mittelhart. Wischen Sie Gitter und Sieb regelmäßig ab. Sitzt der Belag schon im Rohr, tragen wir ihn mechanisch ab.",
+          "factIds": ["f8"]
+        },
+        {
+          "q": "Seit wir in unserer Wohnung in der Conradty-Siedlung eine Spülmaschine haben, läuft die Spüle schlecht ab. Woran liegt das?",
+          "a": "Oft hängt der Ablaufschlauch zu tief oder der Anschluss am Siphon ist zu eng, dann drückt das Wasser der Maschine in die Spüle. Auch ein Belag in der gemeinsamen Leitung bremst beide. Wir prüfen Siphon und Anschluss und reinigen die Leitung dahinter.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Röthenbach an der Pegnitz",
+      "seoTitle": "Kanalreinigung Röthenbach an der Pegnitz – Grundleitung",
+      "metaDescription": "Kanalreinigung in Röthenbach an der Pegnitz: Wasser steigt im Keller hoch? 24 h erreichbar. Mit Mischsystem in Himmelgarten und Kontrollschacht.",
+      "intro": [
+        "In Himmelgarten fließen Schmutz- und Regenwasser im selben Kanal ab, im Schumacherring hat die Stadt 2024 an einem eigenen Regenwasserkanal gebaut. Welches System vor Ihrem Haus liegt, spielt eine Rolle, wenn die Grundleitung zugeht und das Wasser im Keller steigt.",
+        "Wir reinigen Grundleitungen und Hausanschlüsse vom Kontrollschacht oder von einer Reinigungsöffnung aus. Diese Seite erklärt, was die Röthenbacher Satzung über den Schacht und über getrennte Kanäle festlegt."
+      ],
+      "localServiceInfo": [
+        "Wir spülen und fräsen Grundleitungen in der Kernstadt, in Himmelgarten, Renzenhof und Haimendorf. Sand, Fett und Wurzeln holen wir mit Hochdruck oder Fräse heraus; anschließend kann die Kamera zeigen, ob das Rohr Schäden hat.",
+        "Sagen Sie uns beim Anruf, wo der Kontrollschacht liegt, ob Regen- und Schmutzwasser getrennt abfließen und ob Wasser im Kellerablauf steht. Ist der Schacht überpflastert, hilft ein alter Entwässerungsplan beim Suchen."
+      ],
+      "sections": [
+        {
+          "heading": "Mischwasser in Himmelgarten, Regenwasserkanal im Schumacherring: was liegt in Ihrer Straße?",
+          "blocks": [
+            {
+              "p": "Röthenbach entwässert nicht überall gleich. Für Himmelgarten beschreibt die Begründung zum geänderten Bebauungsplan (Entwurf vom 17.11.2026) ein Mischsystem: Schmutz- und Regenwasser fließen gemeinsam ab, im südlichen Teil in Kanälen mit 250 Millimetern Durchmesser. Ein älterer Regenwasserkanal daneben ist inzwischen an den Mischkanal angeschlossen."
+            },
+            {
+              "p": "An anderen Stellen gibt es eigene Regenwasserkanäle. Wegen Bauarbeiten an einem solchen Kanal war 2024 der Schumacherring auf Höhe der Andreas-Maußner-Straße gesperrt."
+            },
+            {
+              "p": "Wo zwei Kanäle liegen, gilt nach der Satzung: In den Schmutzwasserkanal darf nur Schmutzwasser, in den Regenwasserkanal nur Niederschlagswasser. Für Ihre Grundleitung heißt das, dass Fallrohre und Hofabläufe am richtigen Strang hängen müssen. Bei Reinigung und Kamerafahrt lässt sich prüfen, wohin eine Leitung tatsächlich führt."
+            }
+          ],
+          "factIds": ["f26", "f27", "f28"]
+        },
+        {
+          "heading": "Der Kontrollschacht als Röthenbacher Übergabepunkt: so kommen wir an die Grundleitung",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung von 2023 nennt den Kontrollschacht einen Übergabeschacht, der zur Kontrolle und Wartung der Anlage dient. Bei Freispiegelkanälen reicht Ihr Grundstücksanschluss vom Kanal bis zu diesem Schacht. Von dort führen wir Düse oder Fräse in Richtung Straße und zurück zum Haus."
+            },
+            {
+              "p": "Wie verschieden alt die Leitungen in der Stadt sind, zeigt die Hollmann-Siedlung: 1967 hatten die Häuser dort zwar Wasser, aber noch keinen Kanal, 1968 kam die Siedlung von Wetzendorf zu Röthenbach. Wo Rohre aus mehreren Jahrzehnten aneinanderstoßen, dringen an undichten Muffen leicht Wurzeln ein."
+            },
+            {
+              "ul": [
+                "**Sand und Schlamm** spülen wir mit Hochdruck zum Schacht und holen sie dort heraus.",
+                "**Wurzeln** trägt die Fräse ab, danach wird nachgespült.",
+                "**Fettbeläge** aus der Küchenleitung löst die Düse von der Rohrwand."
+              ]
+            },
+            {
+              "p": "Fehlt ein Kontrollschacht oder ist er zugeschüttet, reinigen wir über eine Reinigungsöffnung im Keller. Ob ein neuer Schacht sinnvoll ist, besprechen wir danach mit Ihnen."
+            }
+          ],
+          "factIds": ["f29", "f30"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Hängt unser Haus in Himmelgarten am Mischkanal oder an einem Regenwasserkanal?",
+          "a": "Nach der Begründung zum Bebauungsplan von 2026 entwässert Himmelgarten im Mischsystem, auch der ältere Regenwasserkanal dort ist an den Mischkanal angeschlossen. Wie Ihr Grundstück im Einzelnen angeschlossen ist, zeigen der Entwässerungsplan aus den Bauunterlagen oder eine Auskunft im Bauamt.",
+          "factIds": ["f26"]
+        },
+        {
+          "q": "Darf ich in Röthenbach das Regenfallrohr an die Schmutzwasserleitung hängen?",
+          "a": "Nicht, wenn vor Ihrem Haus getrennte Kanäle liegen. Die Satzung erlaubt im Schmutzwasserkanal nur Schmutzwasser und im Regenwasserkanal nur Niederschlagswasser; nur der Mischkanal nimmt beides auf. Stimmen Sie Umbauten vorher mit dem Bauamt ab.",
+          "factIds": ["f28"]
+        },
+        {
+          "q": "Unser Kontrollschacht in Renzenhof liegt unter der Einfahrt. Kommen Sie trotzdem an die Leitung?",
+          "a": "Meist ja. Legen Sie den Deckel vor dem Termin frei, wenn das ohne großen Aufwand geht. Sonst arbeiten wir über eine Reinigungsöffnung im Keller. Gibt es gar keinen Zugang, schlagen wir Ihnen vor, wo sich ein Schacht nachrüsten lässt.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Röthenbach an der Pegnitz",
+      "seoTitle": "Hochdruckspülung Röthenbach an der Pegnitz – Laub & Sand",
+      "metaDescription": "Hochdruckspülung in Röthenbach an der Pegnitz: Sand im Rohr? 24 h erreichbar. Was nach Tauwetter und Laubfall in Abläufen landet.",
+      "intro": [
+        "Nach Unwettern und bei Tauwetter müssen Anlieger in Röthenbach Rinnen und Kanaleinläufe vor dem Haus freimachen, bei Glätte wird mit Sand oder Splitt gestreut. Auf dem eigenen Hof geht es genauso: Splitt und Laub spült der Regen in den Hofablauf, und was der Schlammfang nicht hält, setzt sich in der Grundleitung ab.",
+        "Eine Hochdruckspülung holt Sand, Schlamm und Fettbeläge nur mit Wasser aus der Leitung. Unten finden Sie, welche Stoffe die Röthenbacher Satzung im Kanal ausschließt und woran Sie eine verschlammte Leitung erkennen."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Hofabläufe, Grundleitungen und Fallrohre in der Kernstadt, in Haimendorf, Rockenbrunn und Himmelgarten. Die Düse führen wir über Schacht oder Reinigungsöffnung ein, der gelöste Schmutz wird zurück zum Zugang gespült und dort herausgeholt.",
+        "Sagen Sie uns, ob vor kurzem gebaut, gefliest oder gepflastert wurde und seit wann das Wasser langsamer abläuft. Bei alten Steinzeug- oder Gussrohren sehen wir zuerst mit der Kamera nach, welchen Druck die Leitung verträgt."
+      ],
+      "sections": [
+        {
+          "heading": "Splitt, Laub und Schlamm: was Röthenbacher Rinnen und Hofabläufe im Winter schlucken",
+          "blocks": [
+            {
+              "p": "Die Reinigungs- und Sicherungsverordnung der Stadt von 2018 verlangt, dass Anlieger die Wasserabflussrinnen kehren und Kehricht und Schlamm entfernen. Nach einem Unwetter und bei Tauwetter sind Rinnen und Kanaleinläufe freizumachen. Bei Glätte streuen Sie mit Sand oder Splitt; Tausalz ist nur an besonders gefährlichen Stellen wie Treppen erlaubt."
+            },
+            {
+              "p": "Auf dem Grundstück passiert dasselbe im Kleinen. Splitt von der Einfahrt, Erde aus Beeten und Laub vom Dach sammeln sich im Hofablauf. Ist der Schlammeimer voll, wandert der Rest in die Grundleitung und bleibt dort liegen, wo das Gefälle nachlässt."
+            },
+            {
+              "p": "In Himmelgarten schreibt der Bebauungsplan für Stellplätze und Zufahrten versickerungsfähige Beläge wie Rasenfugen- oder Drainpflaster vor. Die Begründung zum Planentwurf von 2026 hält fest, dass die Kanäle dort bei voller Bebauung stark ausgelastet wären. Bei Starkregen kann trotzdem Fugenmaterial in Rinnen und Abläufe gelangen; einen verschlammten Hofablauf spülen wir frei."
+            }
+          ],
+          "factIds": ["f31", "f32", "f33"]
+        },
+        {
+          "heading": "Sand, Kies, Zement: was die Röthenbacher Satzung aus dem Kanal heraushält",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung zählt feste Stoffe auf, die nicht eingeleitet werden dürfen, auch nicht in zerkleinerter Form. Dazu gehören Schutt, Asche, Sand, Kies und Zement."
+            },
+            {
+              "p": "Bei Bauarbeiten geraten sie trotzdem leicht ins Rohr: Fliesenkleber aus dem Eimer, der im Waschbecken ausgespült wird, Mörtelreste im Bodenablauf oder Sand aus einer offenen Baugrube. Zement bindet im Rohr ab und lässt sich danach nur noch fräsen."
+            },
+            {
+              "ul": [
+                "**Frischer Sand und Schlamm:** Die Hochdruckdüse spült sie zum Schacht.",
+                "**Abgebundener Mörtel:** Die Fräse trägt ihn ab, danach wird gespült.",
+                "**Unklare Reste:** Nach dem Spülen zeigt die Kamera, ob noch etwas im Rohr sitzt."
+              ]
+            },
+            {
+              "p": "Spülen Sie Werkzeug und Eimer deshalb nicht im Haus aus. Lassen Sie Reste im Eimer trocknen und geben Sie sie zum Bauschutt."
+            }
+          ],
+          "factIds": ["f34"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Muss ich in Röthenbach den Kanaleinlauf vor meinem Haus nach einem Gewitter selbst freimachen?",
+          "a": "Ja, die Reinigungs- und Sicherungsverordnung der Stadt verlangt das von Anliegern nach Unwettern und bei Tauwetter. Für die Rinnen einiger Straßen, die in einer Anlage zur Verordnung stehen, entfällt das Reinigen. Den Hofablauf auf Ihrem Grundstück halten Sie in jedem Fall selbst frei.",
+          "factIds": ["f31", "f50"]
+        },
+        {
+          "q": "Unter den Bäumen in Haimendorf läuft unser Hofablauf jeden Herbst schlechter ab. Was hilft?",
+          "a": "Leeren Sie den Schlammeimer nach dem Laubfall und nach jedem Unwetter. Läuft das Wasser danach immer noch langsam ab, liegt Schlamm in der Leitung dahinter. Dann spülen wir sie bis zum nächsten Schacht frei, ohne dass gegraben werden muss.",
+          "factIds": []
+        },
+        {
+          "q": "Wir haben in der Conradty-Siedlung das Bad neu gefliest, seitdem läuft die Dusche schlecht ab. Kann Mörtel im Rohr sein?",
+          "a": "Das ist gut möglich, wenn Fugenmasse oder Kleber in den Bodenablauf geraten ist. Frische Reste spülen wir heraus, ausgehärtete trägt die Fräse ab. Zement und ähnliche Stoffe gehören nach der Satzung der Stadt ohnehin nicht in den Kanal.",
+          "factIds": ["f34"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Röthenbach an der Pegnitz",
+      "seoTitle": "Kanalinspektion Röthenbach an der Pegnitz – 20-Jahres-Prüfung",
+      "metaDescription": "Kanalinspektion in Röthenbach an der Pegnitz: Prüfung fällig? 24 h erreichbar. Was die Satzung ab 2024 und die Frist für alte Leitungen verlangen.",
+      "intro": [
+        "Seit dem 1. Januar 2024 gilt in Röthenbach eine neue Entwässerungssatzung. Private Leitungen, die am Misch- oder Schmutzwasserkanal hängen, sind danach alle 20 Jahre ab Inbetriebnahme auf Mängel zu prüfen, und für ältere Anlagen läuft eine Übergangsfrist.",
+        "Die Kamera zeigt Risse, Wurzeln und Versätze, bevor sie zu einem Rückstau führen. Im Folgenden geht es darum, wen die Frist betrifft, was bei Neubau und Umbau gilt und wie wir den Befund festhalten."
+      ],
+      "localServiceInfo": [
+        "Wir befahren Grundleitungen und Hausanschlüsse mit der Kamera in der Kernstadt, in Haimendorf, Renzenhof und Rockenbrunn. Die Aufnahmen speichern wir mit Meterangabe, sodass sich jede Auffälligkeit später wiederfinden lässt.",
+        "Legen Sie, wenn vorhanden, Entwässerungsplan und Unterlagen einer früheren Prüfung bereit und nennen Sie uns das Baujahr. Je mehr wir vorher über Verlauf und Schächte wissen, desto gezielter setzen wir die Kamera an."
+      ],
+      "sections": [
+        {
+          "heading": "Prüffrist nach der Röthenbacher Satzung von 2024: wer bis wann prüfen lassen muss",
+          "blocks": [
+            {
+              "p": "Nach § 12 der Satzung lässt der Eigentümer Grundstücksanschluss und Grundstücksentwässerung, die an Misch- oder Schmutzwasserkanäle angeschlossen sind, alle 20 Jahre ab Inbetriebnahme von einem fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen und sich das Ergebnis bestätigen. In Wasserschutzgebieten gelten kürzere Abstände."
+            },
+            {
+              "p": "Für Anlagen, die schon vor 2024 bestanden, gibt es eine Übergangsregel. Wer nicht nachweisen kann, dass in den 15 Jahren vor dem Inkrafttreten geprüft wurde, muss spätestens fünf Jahre nach dem 1. Januar 2024 prüfen lassen."
+            },
+            {
+              "ul": [
+                "**Prüfbericht aus 2009 oder später vorhanden:** Datum und Umfang ansehen, er kann als Nachweis dienen.",
+                "**Kein Nachweis:** Die Prüfung steht bis spätestens Anfang 2029 an.",
+                "**Nur Regenwasser am Regenwasserkanal:** Solche Leitungen nennt § 12 nicht."
+              ]
+            },
+            {
+              "p": "Welche Bestätigung die Stadt annimmt und welchen Nachweis der fachlichen Eignung sie erwartet, klären Sie vorab mit dem Bauamt; wo der öffentliche Kanal liegt, sagt die Kanalauskunft unter 0911 9575 157. Unsere Kamerainspektion zeigt Ihnen den Zustand der Leitung und hält ihn in Bildern und Bericht fest."
+            }
+          ],
+          "factIds": ["f13", "f14", "f15", "f9"]
+        },
+        {
+          "heading": "Neubau oder neue Leitung in Röthenbach: Prüfung, bevor der Graben zugeht",
+          "blocks": [
+            {
+              "p": "Wer in Röthenbach eine Grundstücksentwässerung baut oder ändert, muss sie vor dem Verdecken der Leitungen auf satzungsgemäße Errichtung und vor der Inbetriebnahme auf Mängelfreiheit prüfen lassen. Das übernimmt ein fachlich geeigneter Unternehmer, der nicht selbst an der Ausführung beteiligt war. Hat ein Betrieb die Leitung verlegt, prüft also ein anderer."
+            },
+            {
+              "p": "Für Baugebiete von Bauträgern übernimmt die Abteilung Technik Tiefbau im Bauamt Oberbauleitung und Abnahme der Straßen- und Kanalarbeiten. Das öffentliche Kanalnetz mit Pumpstationen und Regenüberläufen überwacht die Stadt nach der Eigenkontrollverordnung. Für die Leitungen auf Ihrem Grundstück sind dagegen Sie selbst verantwortlich."
+            },
+            {
+              "p": "Auch vor einem Hauskauf zeigt die Kamera, ob Wurzeln, Risse oder Versätze eine Sanierung nötig machen. Wir reinigen die Leitung vorher, damit Ablagerungen keine Schäden verdecken."
+            }
+          ],
+          "factIds": ["f16", "f17"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Röthenbacher Reihenhaus ist von 1985 und wurde nie geprüft. Bis wann müssen wir das nachholen?",
+          "a": "Nach der Übergangsregel der Satzung sind bestehende Anlagen ohne Prüfnachweis aus den 15 Jahren vor 2024 spätestens fünf Jahre nach dem 1. Januar 2024 zu prüfen, also bis Anfang 2029. Einzelheiten klären Sie mit dem Bauamt. Die Kamerainspektion können Sie jederzeit vorziehen.",
+          "factIds": ["f15"]
+        },
+        {
+          "q": "Gilt die Prüfpflicht in Röthenbach auch für die Regenleitung zu unserer Zisterne in Himmelgarten?",
+          "a": "§ 12 nennt Anlagen, die an Misch- oder Schmutzwasserkanäle angeschlossen sind. Eine Leitung, die nur in die Zisterne führt, gehört nicht dazu. Läuft der Überlauf aber in den Kanal, bedenken Sie, dass Himmelgarten im Mischsystem entwässert. Fragen Sie im Zweifel beim Bauamt nach.",
+          "factIds": ["f14", "f26"]
+        },
+        {
+          "q": "Wir kaufen ein Haus in Haimendorf. Was zeigt uns die Kamera vor dem Notartermin?",
+          "a": "Sie sehen, wie die Grundleitung verläuft und ob Wurzeln, Risse oder Versätze vorhanden sind. Fragen Sie den Verkäufer zusätzlich nach einer Bestätigung über die letzte Prüfung. Fehlt sie und hängt das Haus am Kanal, steht nach der Röthenbacher Satzung bis Anfang 2029 eine Prüfung an.",
+          "factIds": ["f15"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Röthenbach an der Pegnitz",
+      "seoTitle": "Rohrsanierung Röthenbach an der Pegnitz – Altbau & Umbau",
+      "metaDescription": "Rohrsanierung in Röthenbach an der Pegnitz: Rohr undicht? 24 h erreichbar. Mit Zustimmung der Stadt und den Sanierungsgebieten.",
+      "intro": [
+        "Seit 1986 hat Röthenbach drei Sanierungsgebiete ausgewiesen: die Conradty-Siedlung, die Rückersdorfer Straße und das Gebiet Am Bahndamm, Grabenstraße, Friedenstraße. Wer dort oder anderswo ein älteres Haus erneuert, sollte die Abwasserrohre unter Bad, Keller und Hof gleich mit ansehen lassen.",
+        "Wir reparieren einzelne Stellen, kleiden Leitungen von innen aus oder verlegen sie neu. Auf dieser Seite lesen Sie, welche Unterlagen die Stadt vor einer Änderung verlangt und wann Sie den Beginn der Arbeiten melden müssen."
+      ],
+      "localServiceInfo": [
+        "Wir erneuern Grundleitungen, Anschlussleitungen und Fallrohre in der Conradty-Siedlung, in Himmelgarten, Haimendorf und Rockenbrunn. Am Anfang steht die Kamera, danach wählen wir mit Ihnen zwischen Reparatur, Schlauchliner und Neuverlegung.",
+        "Für das erste Gespräch helfen Baujahr, Entwässerungsplan und Fotos der feuchten Stelle oder des abgesackten Pflasters. Liegt schon ein Kamerabericht vor, schicken Sie ihn gern vorab."
+      ],
+      "sections": [
+        {
+          "heading": "Zustimmung, Anzeige, Fachbetrieb: was Röthenbach vor neuen Abwasserrohren verlangt",
+          "blocks": [
+            {
+              "p": "Bevor eine Grundstücksentwässerung hergestellt oder geändert wird, reichen Sie nach der Satzung von 2023 Pläne in doppelter Fertigung bei der Stadt ein. Darin steht unter anderem die höchste Grundwasseroberfläche. Die Zustimmung gilt als erteilt, wenn die Stadt sie nicht innerhalb von drei Monaten nach Eingang der vollständigen Unterlagen schriftlich verweigert."
+            },
+            {
+              "p": "Den Beginn der Arbeiten zeigen Sie spätestens drei Tage vorher schriftlich an und nennen dabei den ausführenden Betrieb. Das gilt auch für größere Unterhaltungsarbeiten. Arbeiten an der Grundstücksentwässerung dürfen nur fachlich geeignete Unternehmer ausführen, und die Stadt kann den Nachweis verlangen."
+            },
+            {
+              "p": "Ob ein Schlauchliner oder der Tausch eines kurzen Stücks schon als Änderung gilt, beantwortet das Bauamt. Wir stimmen den Zeitplan so ab, dass Fristen und Zustimmung zusammenpassen, und geben Ihnen die Angaben zu unserem Betrieb für die Anzeige."
+            }
+          ],
+          "factIds": ["f18", "f19", "f20"]
+        },
+        {
+          "heading": "Conradty-Siedlung und Sanierungsgebiete: Rohre erneuern, wenn ohnehin umgebaut wird",
+          "blocks": [
+            {
+              "p": "Für die Conradty-Siedlung erarbeitet die Stadt ein Gestaltungshandbuch, eine Gestaltungssatzung und ein Förderprogramm; im September 2026 fand dazu eine Bürgerwerkstatt statt. Ziel ist, den Zusammenhang der Siedlung zu erhalten und zugleich Anpassungen an heutige Wohnbedürfnisse zu ermöglichen."
+            },
+            {
+              "p": "Für die Sanierungsgebiete hat die Stadt kommunale Förderprogramme erarbeitet und eine Sanierungsberatung beauftragt, die auf Wunsch auch vor Ort berät. Ob Arbeiten an Abwasserleitungen dazugehören, erfahren Sie dort."
+            },
+            {
+              "p": "Praktisch heißt das: Wird das Bad erneuert oder der Hof gepflastert, sehen wir uns vorher die Leitung darunter an. Ein Schlauchliner lässt Hof und Kellerboden in der Regel geschlossen. Eine neue Leitung unter der Kellerdecke ist später leichter zu reinigen und zu prüfen."
+            }
+          ],
+          "factIds": ["f22", "f21"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Brauche ich in Röthenbach eine Zustimmung der Stadt, wenn nur ein Liner in die alte Leitung kommt?",
+          "a": "Die Satzung verlangt eine Zustimmung, bevor die Grundstücksentwässerung hergestellt oder geändert wird, und eine Anzeige vor größeren Unterhaltungsarbeiten. Ob Ihr Liner darunter fällt, beantwortet das Bauamt. Wir geben Ihnen dafür Kamerabericht und eine Beschreibung des Verfahrens mit.",
+          "factIds": ["f18", "f19"]
+        },
+        {
+          "q": "Wie lange dauert es in Röthenbach, bis die Stadt neuen Abwasserrohren zustimmt?",
+          "a": "Spätestens drei Monate nach Eingang der vollständigen Pläne gilt die Zustimmung als erteilt, wenn die Stadt sie nicht schriftlich verweigert hat. Reichen Sie die Unterlagen deshalb früh ein, am besten gleich nach der Kamerainspektion, und planen Sie Bad- oder Hofarbeiten danach.",
+          "factIds": ["f18"]
+        },
+        {
+          "q": "Wir sanieren ein Haus im Gebiet Am Bahndamm. Wer berät uns dort zu Fördermitteln?",
+          "a": "Für die Sanierungsgebiete hat die Stadt eine Sanierungsberatung beauftragt, die auch Termine vor Ort anbietet. Ob Abwasserleitungen gefördert werden können, klären Sie dort. Den Zustand Ihrer Rohre zeigen wir Ihnen vorher mit der Kamera, damit Sie wissen, was ansteht.",
+          "factIds": ["f21"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Röthenbach an der Pegnitz",
+      "seoTitle": "WC-Verstopfung Röthenbach an der Pegnitz – Toilette läuft über",
+      "metaDescription": "WC-Verstopfung in Röthenbach an der Pegnitz: Toilette läuft über? 24 h erreichbar. Zur Satzung und zum Pumpwerk in Himmelgarten.",
+      "intro": [
+        "Aus Himmelgarten fließt das Abwasser nicht nur im Gefälle ab: Ein Pumpwerk am Regenüberlaufbecken drückt es über eine Druckleitung in den Kanal der Kernstadt. Was in einer Röthenbacher Toilette verschwindet, muss durch Hausleitung, Kanal und mancherorts eine Pumpe, bevor die Kläranlage es herausholt.",
+        "Steht das Wasser in der Schüssel, lösen wir die Verstopfung mit Saugglocke, WC-Spirale oder über die Revisionsöffnung. Hier steht, was die Satzung der Stadt im WC verbietet und wie Sie Schäden in der Wohnung begrenzen."
+      ],
+      "localServiceInfo": [
+        "Wir beseitigen WC-Verstopfungen in Wohnungen, Reihenhäusern und Betrieben der Kernstadt, in Himmelgarten, Haimendorf und Rockenbrunn. Sitzt der Pfropfen hinter dem Anschluss, reinigen wir das Fallrohr bis zur Grundleitung.",
+        "Sagen Sie uns, ob nur ein WC betroffen ist oder auch Dusche und Waschbecken gluckern, in welchem Stockwerk Sie wohnen und ob im Keller eine Hebeanlage arbeitet."
+      ],
+      "sections": [
+        {
+          "heading": "Medikamente und Feuchttücher: was in Röthenbach nicht ins WC gehört",
+          "blocks": [
+            {
+              "p": "Die Entwässerungssatzung der Stadt verbietet Stoffe, die Menschen im Kanal gefährden oder den Betrieb erschweren. Ausdrücklich genannt sind unter anderem infektiöse Stoffe und Medikamente. Alte Tabletten und Säfte gehören deshalb nicht in die Toilette."
+            },
+            {
+              "p": "Feuchttücher, Wattepads und Hygieneartikel lösen sich im Wasser nicht auf. In Bögen verdrehen sie sich zu festen Strängen und wickeln sich um Pumpenräder. Die Kläranlage am Mittelbügweg holt solche ungelösten Stoffe zwar durch Absetzen und Filtern aus dem Abwasser, bis dorthin müssen sie aber erst einmal kommen."
+            },
+            {
+              "ul": [
+                "**In den Eimer neben dem WC:** Feuchttücher, Wattestäbchen, Binden, Tampons und Kondome.",
+                "**In den Restmüll:** Katzenstreu, Zahnseide und Haare aus der Bürste.",
+                "**Ins WC:** nur Toilettenpapier."
+              ]
+            }
+          ],
+          "factIds": ["f35", "f36"]
+        },
+        {
+          "heading": "Überlaufendes WC im Erdgeschoss: was in Röthenbacher Mehrfamilienhäusern dahintersteckt",
+          "blocks": [
+            {
+              "p": "Steigt das Wasser im unteren WC, sobald oben gespült wird, sitzt die Verstopfung meist im gemeinsamen Fallrohr oder in der Grundleitung. Saugglocke und Spirale am einzelnen WC helfen dann nicht mehr."
+            },
+            {
+              "p": "In Himmelgarten kommt eine Besonderheit dazu. Am Ende des Mischwassernetzes sammelt ein Regenüberlaufbecken mit 51 Kubikmetern das Wasser, ein Pumpwerk gibt es gedrosselt mit 5 Litern pro Sekunde über eine Druckleitung an die Kernstadt weiter. Ist das Becken voll, läuft es in den Hirschgraben über. Bei Gewitter führt der Kanal dort also auch Regenwasser."
+            },
+            {
+              "ul": [
+                "**Nicht nachspülen**, auch nicht in den oberen Stockwerken.",
+                "**Alle im Haus informieren**, damit niemand Wasch- oder Spülmaschine startet.",
+                "**Den Kellerablauf im Blick behalten:** Kommt dort Wasser hoch, rufen Sie uns sofort an."
+              ]
+            },
+            {
+              "p": "Wir öffnen die Revisionsöffnung am Fallrohr, reinigen bis zur Grundleitung und prüfen danach mit Wasser, ob alles frei ist."
+            }
+          ],
+          "factIds": ["f37"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Darf ich in Röthenbach abgelaufene Tabletten in der Toilette entsorgen?",
+          "a": "Nein. Die Entwässerungssatzung der Stadt nennt Medikamente ausdrücklich unter den Stoffen, die nicht in den Kanal dürfen. Wie Sie Arzneimittel richtig entsorgen, erfahren Sie in Ihrer Apotheke oder bei der Abfallberatung des Landkreises Nürnberger Land.",
+          "factIds": ["f35"]
+        },
+        {
+          "q": "Bei Gewitter steigt in unserem WC in Himmelgarten kurz das Wasser. Ist das gefährlich?",
+          "a": "Himmelgarten entwässert im Mischsystem, bei Starkregen führt der Kanal also auch Regenwasser und ist voller als sonst. Sinkt das Wasser im WC danach wieder, ist meist alles in Ordnung. Bleibt es stehen oder kommt es auch an trockenen Tagen hoch, sitzt eine Engstelle in Ihrer Leitung; dann reinigen wir sie.",
+          "factIds": ["f37"]
+        },
+        {
+          "q": "In unserem Haus an der Rückersdorfer Straße verstopft das WC im Erdgeschoss immer wieder. Woran liegt das?",
+          "a": "Im untersten Stockwerk kommt alles an, was oben im Fallrohr hängen bleibt, oft Feuchttücher oder ein Belag am Übergang zur Grundleitung. Wir reinigen das Fallrohr und sehen auf Wunsch mit der Kamera nach. Wohnen Sie zur Miete, informieren Sie vorher Vermieter oder Hausverwaltung.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Röthenbach an der Pegnitz",
+      "seoTitle": "Rohrwartung Röthenbach an der Pegnitz – Gastro & Gewerbe",
+      "metaDescription": "Rohrwartung in Röthenbach an der Pegnitz: Küche oder Betrieb verstopft öfter? 24 h erreichbar. Für Gewerbe von Speckschlag bis Röthenbachtal.",
+      "intro": [
+        "Röthenbach zählt sich zu den Industriestädten im Großraum Nürnberg, entlang der Rückersdorfer Straße liegen Handel und Dienstleistung, im Gewerbepark Speckschlag ein Fachmarktzentrum. Wo täglich gekocht, gespült und geputzt wird, setzen sich Fett und Schmutz in den Leitungen schneller ab als in einem Wohnhaus.",
+        "Eine geplante Reinigung findet statt, wenn es in Ihren Ablauf passt, etwa vor der Öffnung oder am Ruhetag. Hier lesen Sie, was die Röthenbacher Satzung von Betrieben mit Fett im Abwasser verlangt."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen Küchenleitungen, Bodenabläufe, Sanitärstränge und Grundleitungen für Gastronomie, Gewerbe und Hausverwaltungen in der Kernstadt, im Industriegebiet Röthenbachtal, in Haimendorf und am Moritzberg.",
+        "Für den ersten Termin brauchen wir die Art des Betriebs oder die Zahl der Wohnungen, die betroffenen Stränge und die letzten Störungen. Nach der ersten gründlichen Reinigung schlagen wir einen Abstand vor, der zu Ihrem Abwasser passt."
+      ],
+      "sections": [
+        {
+          "heading": "Fettabscheider-Pflicht in Röthenbach: was der Betrieb regelt und was wir reinigen",
+          "blocks": [
+            {
+              "p": "Kann mit dem Abwasser Fett oder Öl abfließen, verlangt die Röthenbacher Entwässerungssatzung einen Fett- oder Leichtflüssigkeitsabscheider in der Grundstücksentwässerung. Er ist regelmäßig zu warten, und die Stadt kann Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen."
+            },
+            {
+              "p": "Das Leeren des Abscheiders und die Entsorgung des Inhalts übernimmt ein Entsorgungsbetrieb, das gehört nicht zu unseren Leistungen. Wir halten die Leitungen davor und dahinter frei:"
+            },
+            {
+              "ul": [
+                "**Zulauf:** Fettbeläge, die sich zwischen Spüle, Kombidämpfer und Abscheider an der Rohrwand absetzen.",
+                "**Ablauf:** Reste, die hinter dem Abscheider bis zum Kanal haften bleiben.",
+                "**Bodenabläufe:** Schlamm und Speisereste aus Spülküche und Kühlraum."
+              ]
+            },
+            {
+              "p": "Planen Sie die Leitungsreinigung möglichst kurz vor der nächsten Entleerung des Abscheiders. Dann landet gelöstes Fett im Abscheider und wird mit abgefahren."
+            }
+          ],
+          "factIds": ["f40"]
+        },
+        {
+          "heading": "Heißes Spülwasser, aufschwimmendes Fett: Röthenbacher Grenzen für Betriebsabwasser",
+          "blocks": [
+            {
+              "p": "Für Abwasser aus Industrie- und Gewerbebetrieben setzt die Satzung Grenzen. Es darf unter anderem nicht wärmer als 35 °C sein und keine aufschwimmenden Öle und Fette enthalten. Heißes Fett bleibt in der Spülmaschine flüssig und wird erst im kühleren Rohr fest."
+            },
+            {
+              "p": "Seit 1978 gehört auch das Industriegebiet Röthenbachtal zum Stadtgebiet. Kantinen, Werkstätten mit Waschplatz und Sanitärräume, die viele Menschen nutzen, belasten Leitungen anders als ein Haushalt: mehr Fett, mehr Papier, mehr Urinstein."
+            },
+            {
+              "p": "Bei jedem Wartungstermin spülen wir die Leitungen mit Hochdruck, auf Wunsch mit Kamerakontrolle, und halten fest, wie viel sich seit dem letzten Mal abgesetzt hat. Danach richtet sich der Abstand zum nächsten Termin, ob in einer Werkskantine oder in einem Lokal an der Rückersdorfer Straße, wo sich Handel und Dienstleistung der Innenstadt bündeln."
+            }
+          ],
+          "factIds": ["f41", "f39", "f38"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir betreiben ein Lokal an der Rückersdorfer Straße. Leeren Sie auch unseren Fettabscheider?",
+          "a": "Nein, Entleerung und Entsorgung übernimmt ein Entsorgungsbetrieb. Wir reinigen die Leitungen davor und dahinter, damit sich kein Fett im Rohr festsetzt. Die Nachweise über Wartung und Entleerung, die die Stadt nach ihrer Satzung verlangen kann, bewahren Sie selbst auf.",
+          "factIds": ["f40"]
+        },
+        {
+          "q": "Spielt die Wasserhärte in Röthenbach für den Wartungsabstand unserer Mietshäuser eine Rolle?",
+          "a": "Ein wenig. Die Stadtwerke geben für die Kernstadt 9,8 °dH an, für den Moritzberg rund 13 °dH, beides gilt als mittelhart. In Küchensträngen entscheiden eher Fett und Nutzung, in WC-Strängen auch Urinstein. Den Abstand legen wir nach dem fest, was sich zwischen zwei Terminen ansammelt.",
+          "factIds": ["f8"]
+        },
+        {
+          "q": "Gilt die 35-Grad-Grenze der Röthenbacher Satzung auch für unsere Gewerbeküche?",
+          "a": "Die Satzung nennt sie für Abwasser aus Industrie- und Gewerbebetrieben. Spülmaschinen und Kochkessel geben oft sehr heißes Wasser ab, mit Fett darin setzt es sich erst weiter hinten ab. Wie Ihr Betrieb die Grenze einhält, klären Sie mit dem Bauamt; die Leitungen halten wir sauber.",
+          "factIds": ["f41"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Röthenbach an der Pegnitz",
+      "seoTitle": "Rohrreinigung Notdienst Röthenbach an der Pegnitz – 24 h",
+      "metaDescription": "Rohrreinigung Notdienst in Röthenbach an der Pegnitz: Wasser im Keller? 24 h erreichbar. Wen Sie nachts anrufen: Stadt, Stadtwerke oder uns.",
+      "intro": [
+        "Freitags ist die Abteilung Tiefbau im Röthenbacher Bauamt nur bis 12 Uhr besetzt, die Kläranlage bis 11.50 Uhr. Läuft am Wochenende oder nachts Abwasser in den Keller, erreichen Sie uns am Telefon rund um die Uhr.",
+        "Diese Seite zeigt, wer in der Stadt wofür zuständig ist, was Sie bis zu unserem Eintreffen selbst tun können und welche Meldung die Satzung nach einer Notreparatur am Hausanschluss verlangt."
+      ],
+      "localServiceInfo": [
+        "Unser Notdienst nimmt Anrufe aus der Kernstadt, aus Haimendorf, Renzenhof, Rockenbrunn und Himmelgarten Tag und Nacht entgegen. Wir lösen Rückstau im Keller, überlaufende Toiletten und verstopfte Grundleitungen.",
+        "Nennen Sie uns Straße und Ortsteil, wo das Wasser austritt und seit wann, und ob Strom oder bewohnte Räume betroffen sind. In einem Mehrfamilienhaus sagen Sie bitte auch, wer Zugang zu Keller und Kontrollschacht hat."
+      ],
+      "sections": [
+        {
+          "heading": "Stadt, Stadtwerke oder Rohrreinigung: wen Sie in Röthenbach nachts und am Wochenende anrufen",
+          "blocks": [
+            {
+              "p": "Für den öffentlichen Kanal ist die Stadt zuständig. Technik Tiefbau im Bauamt (0911 9575-156) ist montags von 8 bis 12 und 14 bis 17 Uhr erreichbar, dienstags, mittwochs und freitags von 8 bis 12 Uhr, donnerstags von 8 bis 12 und 14 bis 18 Uhr. Die Kläranlage am Mittelbügweg ist montags bis donnerstags von 6.30 bis 12 und 12.30 bis 15.30 Uhr besetzt, freitags bis 11.50 Uhr."
+            },
+            {
+              "ul": [
+                "**Abwasser steigt in Haus oder Hof:** Rufen Sie uns an, auch nachts.",
+                "**Trinkwasser tritt aus:** Schließen Sie den Haupthahn. Bei Störungen im Versorgungsnetz hilft der Störungsdienst des Wasserwerks der Stadtwerke, rund um die Uhr unter 0172 811 05 66. Leitungen im Haus repariert ein Installateur; an Trinkwasserleitungen arbeiten wir nicht.",
+                "**Ein Schacht in der Straße läuft über oder der Deckel fehlt:** Bei Gefahr wählen Sie 112, sonst melden Sie es dem Bauamt."
+              ]
+            },
+            {
+              "p": "Kommt das Wasser aus dem vollen Straßenkanal, hilft eine Reinigung im Haus nicht. Das sagen wir Ihnen am Telefon und besprechen, wie Sie den Keller bis dahin schützen."
+            }
+          ],
+          "factIds": ["f42", "f43", "f44", "f11"]
+        },
+        {
+          "heading": "Notreparatur am Röthenbacher Hausanschluss: Meldung an die Stadt binnen 24 Stunden",
+          "blocks": [
+            {
+              "p": "Bricht die Leitung zum Kanal oder tritt Abwasser aus dem Kontrollschacht, muss manchmal sofort gearbeitet werden. Die Entwässerungssatzung sieht das vor: Muss wegen Gefahr im Verzug sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich bei der Stadt anzuzeigen."
+            },
+            {
+              "p": "Außerdem sind Störungen und Schäden am Grundstücksanschluss und an der Grundstücksentwässerung unverzüglich der Stadt zu melden. Wir halten mit Fotos und auf Wunsch mit der Kamera fest, was wir vorgefunden und getan haben. Das hilft bei der Meldung und bei der Versicherung."
+            },
+            {
+              "p": "Bei Gewittern kommt eine zweite Gefahr dazu. Starkregen im Gebiet des Moritzbergs lässt den Bach Röthenbach kräftig anschwellen, wie ein Beitrag im Röthenbacher Monatsblatt vom Februar 2026 festhält. Nutzen Sie dann kein Wasser im Keller und behalten Sie den Bodenablauf im Blick."
+            }
+          ],
+          "factIds": ["f45", "f46", "f47"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Hausanschluss in Röthenbach ist am Samstag gebrochen. Müssen wir der Stadt Bescheid geben?",
+          "a": "Ja. Schäden am Grundstücksanschluss sind nach der Satzung unverzüglich zu melden. Muss wegen Gefahr im Verzug sofort gearbeitet werden, zeigen Sie den Beginn innerhalb von 24 Stunden schriftlich an. Wir geben Ihnen Fotos und eine kurze Beschreibung für die Meldung mit.",
+          "factIds": ["f45", "f46"]
+        },
+        {
+          "q": "Im Röthenbacher Keller spritzt Wasser aus einem Rohr. Kommt dafür der Notdienst?",
+          "a": "Ist es sauberes Leitungswasser, schließen Sie den Haupthahn und rufen Sie einen Installateur. Liegt die Störung im Versorgungsnetz, ist der Störungsdienst des Wasserwerks der Stadtwerke rund um die Uhr erreichbar. An Trinkwasserleitungen arbeiten wir nicht. Ist es Abwasser, rufen Sie uns an.",
+          "factIds": ["f44"]
+        },
+        {
+          "q": "Bei Gewitter am Moritzberg steigt bei uns in Haimendorf Wasser im Kellerablauf. Was tun?",
+          "a": "Lassen Sie dann im ganzen Haus kein Wasser laufen und räumen Sie Wertsachen vom Boden. Steigt das Wasser weiter, rufen Sie uns an. Wir klären, ob Ihre Grundleitung verstopft ist oder der Kanal voll läuft, und sagen Ihnen offen, was eine Reinigung dann bringt.",
+          "factIds": ["f47"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Die Entwässerungssatzung 2024 ist ein gescanntes PDF ohne Textebene. Alle 15 Zitate daraus (f14, f15, f16, f18, f19, f20, f23, f28, f29, f34, f35, f40, f41, f45, f46) wurden am 07.12.2026 von Hand am Scan (S. 2–11) geprüft und stimmen wörtlich. Eine automatische Zitatprüfung ist für diese Quelle nicht möglich; nach einer Satzungsänderung von Hand neu prüfen."
+  ]
+}

@@ -5,6 +5,7 @@ import type {
   DistrictGroup,
   DistrictLabel,
   CityLandingPage,
+  CityServicePage,
   FaqItem,
   HomePage,
   ImageAsset,
@@ -224,6 +225,26 @@ export const rawContentSchema = z.object({
       updatedAt: str,
     }),
   ),
+  cityServicePages: z
+    .array(
+      z.object({
+        id: str,
+        cityId: str,
+        serviceId: str,
+        seoTitle: strDefault(),
+        metaDescription: strDefault(),
+        h1: strDefault(),
+        intro: richTextSchema,
+        localServiceInfo: richTextSchema,
+        sections: sectionsSchema,
+        faqs: faqSchema,
+        status: statusSchema,
+        indexingAllowed: bool,
+        publishedAt: optStr,
+        updatedAt: str,
+      }),
+    )
+    .nullish(),
   categories: z.array(z.object({ id: str, title: str, slug: str, description: optStr, order: z.number().nullish() })),
   authors: z.array(z.object({ id: str, name: str, role: optStr, bio: optStr, isOrganization: z.boolean().nullish() })),
   posts: z.array(
@@ -523,6 +544,23 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
     updatedAt: p.updatedAt,
   }))
 
+  const cityServicePages: CityServicePage[] = (data.cityServicePages ?? []).map((p) => ({
+    id: p.id,
+    cityId: p.cityId,
+    serviceId: p.serviceId,
+    seoTitle: p.seoTitle,
+    metaDescription: p.metaDescription,
+    h1: p.h1,
+    intro: p.intro,
+    localServiceInfo: p.localServiceInfo,
+    sections: p.sections,
+    faqs: toFaqs(p.faqs),
+    status: p.status,
+    indexingAllowed: p.indexingAllowed,
+    publishedAt: p.publishedAt,
+    updatedAt: p.updatedAt,
+  }))
+
   const posts: BlogPost[] = data.posts.map((p) => ({
     id: p.id,
     slug: p.slug,
@@ -576,6 +614,7 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
     cities,
     services,
     landingPages,
+    cityServicePages,
     categories: data.categories.map((c) => ({ ...c, order: c.order ?? 100 })),
     authors: data.authors.map((a) => ({ ...a, isOrganization: a.isOrganization ?? true })),
     posts,

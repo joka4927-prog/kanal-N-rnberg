@@ -1,0 +1,849 @@
+{
+  "citySlug": "hilpoltstein",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Die Stadt setzt ihr Kanalnetz seit Jahren abschnittsweise instand. In den Einzugsgebieten der Regenüberlaufbecken Südost und Südwest südlich der Heidecker Straße wurden Kanäle und Schächte bereits per TV-Inspektion untersucht; der Abschluss der Bauarbeiten ist für 2027/2028 vorgesehen (Stand Juli 2021).",
+      "quote": "Die Stadt Hilpoltstein setzt das Kanalnetz und die Wasserversorgungsanlagen der Stadt seit […] Jahren sukzessive instand und modernisiert diese. […] Regenüberlaufbecken Südost und Südwest südlich der Heidecker Straße. […] Die Kanäle und Schächte wurden hierbei bereits […] mittels TV-Inspektion untersucht und hydrodynamisch überrechnet. […] Der Abschluss der Baumaßnahme ist vorgesehen für 2027/2028.",
+      "url": "https://ted.europa.eu/en/notice/348175-2021/pdf",
+      "source": "Amtsblatt der EU (TED): Stadt Hilpoltstein – Kanal- und Wasserleitung – 2. Sanierungsabschnitt, Bekanntmachung 348175-2021 (09.07.2021)",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "Für den Mischwasserkanal plant die Stadt in diesem Sanierungsabschnitt sowohl die Erneuerung in offener Bauweise als auch die Sanierung in geschlossener Bauweise (Stand Juli 2021).",
+      "quote": "Erneuerung Mischwasserkanalisation in offener […] Bauweise, Sanierung Mischwasserkanalisation in geschlossener Bauweise",
+      "url": "https://ted.europa.eu/en/notice/348175-2021/pdf",
+      "source": "Amtsblatt der EU (TED): Stadt Hilpoltstein – Kanal- und Wasserleitung – 2. Sanierungsabschnitt, Bekanntmachung 348175-2021 (09.07.2021)",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Die Stadt muss die Mischwasserkanäle im Ortsteil Lay sanieren; die Arbeiten an der Ortskanalisation sollten zusammen mit den Leitungen im Straßenbereich der Hauptstraße laufen, die Fertigstellung war bis Mitte 2024 vorgesehen (Stand April 2022).",
+      "quote": "Die Stadt Hilpoltstein muss die Trinkwasserleitungen und Mischwasserkanäle im Ortsteil Lay […] Ortsnetzleitungen, die im Straßenbereich der Hauptstraße liegen, aus […] Eine Fertigstellung der Gesamtmaßnahme bis Mitte 2024 ist",
+      "url": "https://ted.europa.eu/en/notice/171195-2022/pdf",
+      "source": "Amtsblatt der EU (TED): Stadt Hilpoltstein – Sanierung Ortsnetz Kanal- und Wasserleitungen, OT Lay, Bekanntmachung 171195-2022 (01.04.2022)",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Die Kläranlage Hilpoltstein hat einen Sandfang und eine Sandwaschanlage; geplant waren die Erneuerung der Sandwaschanlage und Arbeiten am vorhandenen Sandfang (Stand Dezember 2021).",
+      "quote": "mit Erneuerung der […] Sandwaschanlage […] Erneuerung Schieber mit Bedienpodesten und arbeitsschutztechnischen Maßnahmen am […] vorhandenen Sandfang",
+      "url": "https://ted.europa.eu/en/notice/675901-2021/pdf",
+      "source": "Amtsblatt der EU (TED): Stadt Hilpoltstein – Abwasseranlagen/Neubau Schlammbehandlung Kläranlage, Bekanntmachung 675901-2021 (31.12.2021)",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Die Kläranlage wurde Anfang der achtziger Jahre gebaut; geplant waren neue Pumpen im Zulaufpumpwerk und der Einbau eines Feinrechens im Rechengebäude (Stand Dezember 2021).",
+      "quote": "um die anfangs der achtziger Jahre gebaute Kläranlage an die […] Erneuerung Pumpen und Messeinrichtungen im vorhandenen Zulaufpumpwerk […] Einbau eines Feinrechens in vorhandenes Rechengebäude",
+      "url": "https://ted.europa.eu/en/notice/675901-2021/pdf",
+      "source": "Amtsblatt der EU (TED): Stadt Hilpoltstein – Abwasseranlagen/Neubau Schlammbehandlung Kläranlage, Bekanntmachung 675901-2021 (31.12.2021)",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Im Stadtkern (Altstadt) wurden rund 53 % der Gebäude zwischen 1949 und 1978 errichtet.",
+      "quote": "Detailbetrachtung Altstadt […] Das Betrachtungsgebiet liegt im Stadtkern, […] Rund 53 % der Gebäude […] wurden zwischen 1949 und 1978 errichtet.",
+      "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/4_Planen-Bauen/6_Kommunale-Waermeplanung/Abschlussbericht_KWP_Hilpoltstein_final__EXTERN_.pdf",
+      "source": "Stadt Hilpoltstein: Kommunale Wärmeplanung, Abschlussbericht Januar 2025, Kap. 5.1.1",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "In der Altstadt werden 37 % der Gebäude als Nichtwohngebäude genutzt.",
+      "quote": "Das Betrachtungsgebiet liegt im Stadtkern, […] sind Einfamilienhäuser, 37 % werden als […] Nichtwohngebäude genutzt.",
+      "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/4_Planen-Bauen/6_Kommunale-Waermeplanung/Abschlussbericht_KWP_Hilpoltstein_final__EXTERN_.pdf",
+      "source": "Stadt Hilpoltstein: Kommunale Wärmeplanung, Abschlussbericht Januar 2025, Kap. 5.1.1",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "In Meckenhausen wurden 61 % der Gebäude vor 1990 errichtet; im Südwesten des Orts ist ein Neubaugebiet geplant.",
+      "quote": "das geplante Neubaugebiet. 61 % der […] bäude in Meckenhausen wurden vor 1990 […] gebiet im Südwesten von Meckenhausen",
+      "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/4_Planen-Bauen/6_Kommunale-Waermeplanung/Abschlussbericht_KWP_Hilpoltstein_final__EXTERN_.pdf",
+      "source": "Stadt Hilpoltstein: Kommunale Wärmeplanung, Abschlussbericht Januar 2025, Fokusgebiet Meckenhausen",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "In Ober- und Unterrödel wurden 73 % der Gebäude vor 1978 errichtet, in Zell 66 %.",
+      "quote": "73 % der Gebäude in Ober […] und Unterrödel wurden vor 1978 errichtet. […] 66 % der Gebäude in Zell wurden vor 1978",
+      "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/4_Planen-Bauen/6_Kommunale-Waermeplanung/Abschlussbericht_KWP_Hilpoltstein_final__EXTERN_.pdf",
+      "source": "Stadt Hilpoltstein: Kommunale Wärmeplanung, Abschlussbericht Januar 2025, Fokusgebiete Ober-/Unterrödel und Zell",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Im Gewerbegebiet Am Kränzleinsberg werden 69 % der Gebäude nicht zum Wohnen genutzt; rund 51 % entstanden zwischen 1949 und 1978, 24 % erst 2009 oder später.",
+      "quote": "Detailbetrachtung Gewerbegebiet Am Kränzleinsberg […] 69 % als Nichtwohngebäude genutzt […] Rund 51 % der Gebäude wurden zwischen […] 1949 und 1978 errichtet. Es muss jedoch […] auch erwähnt werden, dass 24 % erst 2009 […] oder später entstanden sind.",
+      "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/4_Planen-Bauen/6_Kommunale-Waermeplanung/Abschlussbericht_KWP_Hilpoltstein_final__EXTERN_.pdf",
+      "source": "Stadt Hilpoltstein: Kommunale Wärmeplanung, Abschlussbericht Januar 2025, Kap. 5.1.2",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Die Gewerbegebiete sind von kleineren und mittelständischen Unternehmen geprägt, unter anderem aus Nahrungs- und Genussmitteln und Chemie; produzierendes Gewerbe sitzt überwiegend in den Gewerbegebieten Am Kränzleinsberg und An der Autobahn.",
+      "quote": "prägt von kleineren und mittelständischen […] Unternehmen aus verschiedenen Branchen […] wie Nahrungs- und Genussmittel, Chemie, […] überwiegend in den Gewerbegebieten Am […] Kränzleinsberg sowie An der Autobahn",
+      "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/4_Planen-Bauen/6_Kommunale-Waermeplanung/Abschlussbericht_KWP_Hilpoltstein_final__EXTERN_.pdf",
+      "source": "Stadt Hilpoltstein: Kommunale Wärmeplanung, Abschlussbericht Januar 2025, Kap. 4",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Am Freitagabend, 26. August 2022, meldete die Integrierte Leitstelle Schwabach für Eckersmühlen (im Artikel „Eckermühlen“) und Hilpoltstein 65 Einsätze wegen übergelaufener Rückhaltebecken, vollgelaufener Keller und überfluteter Straßen.",
+      "quote": "in Eckermühlen und Hilpoltstein im Landkreis Roth habe es 65 Einsätze wegen übergelaufener Rückhaltebecken, vollgelaufener Keller und überfluteter Straßen gegeben.",
+      "url": "https://www.infranken.de/lk/nuernberg/nuernberg-unwetter-gewitter-freitagabend-536-einsaetze-art-5529006",
+      "source": "inFranken.de: Über 500 Einsätze nach Gewitter und Starkregen – diese Orte wurden besonders hart getroffen (27.08.2022)",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Für einen neuen Anschluss stellt der Eigentümer bei der Stadt einen Antrag auf Kanal- und Wasseranschluss; das Bauamt bestätigt darauf, dass das Grundstück an die städtische Abwasserbeseitigung angeschlossen werden kann (Formular Stand 01.11.2023).",
+      "quote": "Antrag auf Kanal- und Wasseranschluss […] Das vorgenannte Grundstück kann an die städtischen Abwasserbeseitigungs- und […] Bauamt",
+      "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/B%C3%BCrger_Online/Wasserversorgung/kanal-und-wasseranschluss-stand-01112023.pdf",
+      "source": "Stadt Hilpoltstein: Antrag auf Kanal- und Wasseranschluss (Stand 01.11.2023)",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Entwässerungspläne betreut im Rathaus der Tiefbau im Fachbereich Planen & Bauen.",
+      "quote": "Fachbereich Planen & Bauen | Tiefbau […] Tiefbaumaßnahmen Entwässerungspläne",
+      "url": "https://www.hilpoltstein.de/rathaus-service/ansprechpersonen/fachbereich-planen-und-bauen/bautechnik",
+      "source": "Stadt Hilpoltstein: Bautechnik – Ansprechpersonen Fachbereich Planen & Bauen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Für die Abwasserentsorgung ist im Rathaus die Leitung Tiefbau im Fachbereich Planen & Bauen zuständig.",
+      "quote": "Fachbereich Planen & Bauen | Leitung Tiefbau […] Tiefbaumaßnahmen Wasserversorgung […] Abwasserentsorgung",
+      "url": "https://www.hilpoltstein.de/rathaus-service/ansprechpersonen/fachbereich-planen-und-bauen/bautechnik",
+      "source": "Stadt Hilpoltstein: Bautechnik – Ansprechpersonen Fachbereich Planen & Bauen (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Das Gewerbegebiet „An der Autobahn“ liegt unmittelbar an der A9 mit direktem Anschluss an die Ausfahrt Hilpoltstein; 5,5 ha sind als Sondergebiet für einen Autorasthof ausgewiesen.",
+      "quote": "Das Gewerbegebiet \"An der Autobahn\" liegt unmittelbar an Bayerns Hauptverkehrsader A9 […] mit direktem Anschluss an die Ausfahrt Hilpoltstein. […] aufgeteilt in 5,5 ha Sondergebiet (Autorasthof)",
+      "url": "https://www.hilpoltstein.de/bauen-infrastruktur-entwicklung/planen-bauen/gewerbegebiete",
+      "source": "Stadt Hilpoltstein: Gewerbegebiete (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Das Gewerbegebiet „Am Kränzleinsberg“ liegt am südwestlichen Ortsrand der Kernstadt an der Staatsstraße Hilpoltstein–Heideck; im Westen grenzt Hofstetten an.",
+      "quote": "Das Gewerbegebiet „Am Kränzleinsberg“ liegt am südwestlichen Ortsrand der Kernstadt Hilpoltstein mit direktem Anschluss an die Staatsstraße Hilpoltstein-Heideck. […] schließt sich im Westen der Rand des Ortsteils Hofstetten an.",
+      "url": "https://www.hilpoltstein.de/bauen-infrastruktur-entwicklung/planen-bauen/gewerbegebiete",
+      "source": "Stadt Hilpoltstein: Gewerbegebiete (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Das städtische Wasserwerk hat eine Rufbereitschaft unter 09174 978-941; bei einem Rohrbruch rückt sein Team aus.",
+      "quote": "Telefonnummer: 09174 978-941 (Rufbereitschaft) […] Kommt es doch einmal zu einem Rohrbruch, ist das Team zur Stelle",
+      "url": "https://www.hilpoltstein.de/rathaus-service/ansprechpersonen/fachbereich-planen-und-bauen/aussenstellen/wasserwerk",
+      "source": "Stadt Hilpoltstein: Wasserwerk (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Altes Speisefett ist im Landkreis Roth ein Wertstoff: Der Recyclinghof und die Umladestation Pyras zwischen Hilpoltstein und Pyras nehmen Altfett kostenlos an (Abfuhrplan 2024).",
+      "quote": "RECYCLINGHOF UND UMLADESTATION PYRAS […] Diese Stoffe können KOSTENLOS abgegeben werden: […] Zwischen Hilpoltstein und Pyras […] Altfett […] Altes Speisefett ist ein Wertstoff!",
+      "url": "https://www.landratsamt-roth.de/uwao-api/web/files/bypath/Themen/Abfall/Abfuhrplaene2024/AP2024_Hilpoltstein.pdf",
+      "source": "Landratsamt Roth: Abfuhrplan 2024 Hilpoltstein",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Die umwehrte Altstadt ist als Bodendenkmal eingetragen: archäologische Befunde des Mittelalters und der frühen Neuzeit (D-5-6833-0261).",
+      "quote": "D-5-6833-0261 […] Archäologische Befunde des Mittelalters und der frühen Neuzeit im Bereich der […] umwehrten Altstadt von Hilpoltstein.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_576127.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Stadt Hilpoltstein, Bodendenkmäler (Stand 30.11.2026)",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Wer Erdarbeiten vornimmt, wo Bodendenkmäler zu vermuten sind, braucht eine Erlaubnis; erlaubnisfrei ist unter anderem, Abwasserleitungen und Hausanschlüsse vollständig in bestehenden Leitungsgräben zu verlegen oder zu erneuern.",
+      "quote": "zu einem anderen Zweck Erdarbeiten auf einem Grundstück vornehmen will, obwohl er weiß oder vermutet oder den Umständen nach annehmen muß, daß sich dort Bodendenkmäler befinden, bedarf der Erlaubnis. […] Medien-, Wasser-, Abwasser-, Strom-, Wasserstoff- und Gasversorgungsleitungen einschließlich Leerrohren und Hausanschlüssen vollständig in bestehenden Leitungsgräben",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG-7",
+      "source": "Bayerisches Denkmalschutzgesetz, Art. 7 Abs. 1 und Abs. 3 Nr. 2 Buchst. a",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Für ein städtisches Baugrundstück an der Gemeindestraße „Am Schlossgraben“ nennt die Stadt als Anschluss die öffentliche Kanalisation im Mischsystem (Stand April 2026).",
+      "quote": "Schlossgraben“ mit folgenden Medien versorgt: - Öffentliche Kanalisation im Mischsystem",
+      "url": "https://ted.europa.eu/en/notice/224848-2026/pdf",
+      "source": "Amtsblatt der EU (TED): Sportstättenneubau an der Grundschule Hilpoltstein – ELT, Bekanntmachung 224848-2026 (01.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Das städtische Wasserwerk versorgt die Kernstadt und den Großteil der Ortsteile mit Trinkwasser.",
+      "quote": "Das städtische Wasserwerk versorgt die Kernstadt von Hilpoltstein und den Großteil seiner Ortsteile mit Trinkwasser.",
+      "url": "https://www.hilpoltstein.de/bauen-infrastruktur-entwicklung/energie-infrastruktur/wasserversorgung",
+      "source": "Stadt Hilpoltstein: Wasserversorgung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Die Stadtverwaltung in der Marktstraße 1 ist unter 09174 978-0 erreichbar; am Freitag endet die Öffnungszeit um 12 Uhr.",
+      "quote": "Stadtverwaltung Hilpoltstein Marktstraße 1 91161 Hilpoltstein Telefonnummer 09174 978-0 […] Freitag: 07:30 Uhr bis 12:00 Uhr",
+      "url": "https://www.hilpoltstein.de/rathaus-service/ansprechpersonen/fachbereich-planen-und-bauen/aussenstellen/klaeranlage",
+      "source": "Stadt Hilpoltstein: Kontakt & Öffnungszeiten (Fußzeile der städtischen Website, abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Der Anschluss war mit Pumpwerken und Druckleitung geplant.",
+      "quote": "der über Pumpwerke und Druckleitung funktionieren solle",
+      "url": "https://www.nordbayern.de/region/roth/millionensummen-fliessen-in-abwasser-und-wasser-1.2510907",
+      "source": "nordbayern.de: Millionensummen fließen in Abwasser und Wasser, 16.11.2012",
+      "reused": true
+    },
+    {
+      "id": "f26",
+      "claim": "Im Juli 2021 wurden in Zell vollgelaufene Keller ausgepumpt.",
+      "quote": "kämpften im Ortsteil Zell gegen die Wassermassen. […] wurden die vollgelaufenen Keller mit Hochleistungspumpen",
+      "url": "https://nordbayern.de/region/roth/hochwasser-land-unter-im-landkreis-roth-1.11208591",
+      "source": "nordbayern.de: Hochwasser – Land unter im Landkreis Roth, 10.07.2021",
+      "reused": true
+    },
+    {
+      "id": "f27",
+      "claim": "Kläranlage Hilpoltstein, Paulusmühle 3, Telefon 09174 978-950.",
+      "quote": "Kläranlage Hilpoltstein […] Paulusmühle 3 […] Telefonnummer: 09174 978-950",
+      "url": "https://www.hilpoltstein.de/rathaus-service/ansprechpersonen/fachbereich-planen-und-bauen/aussenstellen/klaeranlage",
+      "source": "Stadt Hilpoltstein: Kläranlage",
+      "reused": true
+    },
+    {
+      "id": "f28",
+      "claim": "Wasserhärte in Meckenhausen 1,57 mmol/l, Härtebereich mittel (Probe 24.03.2026).",
+      "quote": "Probenahme […] 24.03.2026 12:48 […] Grundschule Meckenhausen […] Gesamthärte 1,57 […] Härtebereich mittel",
+      "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/B%C3%BCrger_Online/Wasserversorgung/wasserwerte_ortsteile_2026.pdf",
+      "source": "Stadt Hilpoltstein: Wasserwerte für die Ortsteile 2026",
+      "reused": true
+    },
+    {
+      "id": "f29",
+      "claim": "Wasserhärte am Rathaus 1,52 mmol/l, Härtebereich mittel (Probe 24.03.2026).",
+      "quote": "Probenahme […] 24.03.2026 10:31 […] Rathaus, Anschlußraum […] Gesamthärte 1,52 […] Härtebereich mittel",
+      "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/B%C3%BCrger_Online/Wasserversorgung/wasserwerte_stadtgebiet_2026.pdf",
+      "source": "Stadt Hilpoltstein: Wasserwerte für das Stadtgebiet 2026",
+      "reused": true
+    },
+    {
+      "id": "f30",
+      "claim": "Weich ist Wasser unter 1,5 mmol/l, mittel von 1,5 bis 2,5 mmol/l.",
+      "quote": "Härtebereich weich weniger als 1,5 Millimol Calciumcarbonat je Liter, Härtebereich mittel 1,5 bis 2,5 Millimol Calciumcarbonat je Liter",
+      "url": "https://www.gesetze-im-internet.de/wrmg/__9.html",
+      "source": "Wasch- und Reinigungsmittelgesetz, § 9",
+      "reused": true
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Hilpoltstein",
+      "seoTitle": "Abflussreinigung Hilpoltstein – Spüle & Waschbecken",
+      "metaDescription": "Abflussreinigung in Hilpoltstein: Spüle oder Dusche läuft zäh ab? 24 h erreichbar. Dazu: wohin mit Altfett im Landkreis Roth.",
+      "intro": [
+        "In der Hilpoltsteiner Altstadt stammt gut die Hälfte der Häuser aus den Jahren 1949 bis 1978. Wurden Küche und Bad seitdem nicht erneuert, sind auch die Abflussrohre so alt, und an ihren Innenwänden halten sich Fett, Haare und Seifenreste leicht fest.",
+        "Läuft das Wasser in Spüle, Waschbecken oder Dusche nur noch zäh ab, reinigen wir den Abfluss mechanisch und ohne ätzende Mittel. Danach wissen Sie, was im Rohr saß."
+      ],
+      "localServiceInfo": [
+        "Abflüsse in Küche und Bad machen wir im ganzen Stadtgebiet frei, in der Altstadt ebenso wie in Jahrsdorf, Mindorf oder Sindersdorf. Unsere eigenen Monteure arbeiten mit Saugglocke, Spirale und, wenn der Belag tiefer sitzt, mit der Spülung.",
+        "Gut zu wissen ist für uns, welcher Ablauf betroffen ist, ob es gluckert und ob schon ein chemischer Reiniger im Becken steht. Dann bringen wir gleich das passende Werkzeug mit."
+      ],
+      "sections": [
+        {
+          "heading": "Wohin mit dem Bratfett in Hilpoltstein, damit die Spüle frei bleibt?",
+          "blocks": [
+            {
+              "p": "Eine Küchenspüle setzt sich fast nie über Nacht zu. Meist ist es Fett, das heiß in den Ausguss läuft, im kühlen Rohr erstarrt und dort eine Schicht bildet. Daran bleiben Kaffeesatz, Reis und Speisereste hängen, bis kaum noch Wasser durchkommt."
+            },
+            {
+              "p": "Im Landkreis Roth gilt altes Speisefett als Wertstoff. Laut Abfuhrplan 2024 nimmt der Recyclinghof zwischen Hilpoltstein und Pyras Altfett kostenlos an. Gießen Sie Fett aus Pfanne und Fritteuse deshalb abgekühlt in ein Gefäß mit Deckel, statt es in die Spüle zu kippen."
+            },
+            {
+              "ul": [
+                "**Pfanne auswischen:** Ein Blatt Küchenpapier nimmt den Fettfilm auf, bevor das Geschirr ins Becken kommt.",
+                "**Sieb einlegen:** Es fängt Reis, Nudeln und Kaffeesatz ab.",
+                "**Kein kochendes Wasser hinterher:** Es schiebt das Fett nur ein Stück weiter, wo es wieder fest wird."
+              ]
+            },
+            {
+              "p": "Sitzt der Pfropfen schon fest, lösen wir ihn mit der Spirale vom Siphon oder von der Reinigungsöffnung aus und testen danach den Ablauf mit reichlich Wasser."
+            }
+          ],
+          "factIds": ["f19"]
+        },
+        {
+          "heading": "Altbau in der Hilpoltsteiner Altstadt: Warum der Waschtisch langsamer abläuft als früher",
+          "blocks": [
+            {
+              "p": "Im Stadtkern von Hilpoltstein wurden laut kommunaler Wärmeplanung (Januar 2025) rund 53 Prozent der Gebäude zwischen 1949 und 1978 gebaut. Wo Bad und Küche seither nicht saniert wurden, sind die Abflüsse also seit Jahrzehnten in Betrieb."
+            },
+            {
+              "p": "Mit jedem Jahr wächst an der Rohrwand ein Belag aus Seifenresten, Hautfett und Haaren. Das Wasser bleibt dann nicht plötzlich stehen, sondern läuft Monat für Monat ein wenig langsamer ab."
+            },
+            {
+              "h3": "So gehen wir in einem älteren Haus vor"
+            },
+            {
+              "ul": [
+                "**Eingrenzen:** Steht das Wasser nur im Waschbecken oder auch in Dusche und Wanne? Daran erkennen wir, ob der Siphon oder die gemeinsame Leitung zu ist.",
+                "**Mechanisch reinigen:** Die Spirale löst den Belag, ohne alte Dichtungen mit Chemie anzugreifen.",
+                "**Bei Wiederholung nachsehen:** Läuft derselbe Abfluss bald wieder zäh, zeigt die Kamera, ob das Rohr selbst beschädigt ist."
+              ]
+            }
+          ],
+          "factIds": ["f6"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Gilt der Härtewert vom Hilpoltsteiner Rathaus auch für unser Haus in Meckenhausen?",
+          "a": "Für die Ortsteile misst die Stadt gesondert. An der Grundschule Meckenhausen lag die Gesamthärte im März 2026 bei 1,57 Millimol je Liter, am Rathaus bei 1,52. Beides gilt als „mittel“ (1,5 bis 2,5). Das städtische Wasserwerk versorgt aber nur den Großteil der Ortsteile, fragen Sie dort im Zweifel nach, woher Ihr Wasser kommt.",
+          "factIds": ["f28", "f29", "f30", "f23"]
+        },
+        {
+          "q": "Unser Haus in der Altstadt ist von 1960 – ist Rohrreiniger aus der Drogerie dann tabu?",
+          "a": "Wir raten in jedem Haus davon ab, in älteren ganz besonders. Die Mittel greifen Dichtungen und Metallrohre an und lösen einen Pfropfen aus Haaren oder Fett oft nicht vollständig. Haben Sie schon etwas eingefüllt, sagen Sie es uns bitte vor Beginn der Arbeit, denn Spritzer der Lauge verletzen Haut und Augen.",
+          "factIds": ["f6"]
+        },
+        {
+          "q": "Bei uns in Sindersdorf läuft nur die Dusche langsam ab – kann ich das selbst lösen?",
+          "a": "Oft ja. Nehmen Sie Sieb oder Abdeckung ab, entfernen Sie die Haare und arbeiten Sie mit der Saugglocke, den Überlauf dabei mit einem feuchten Tuch zuhalten. Bleibt das Wasser trotzdem stehen oder gluckert es auch im Waschbecken, sitzt die Ursache tiefer. Dann rufen Sie uns an.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Hilpoltstein",
+      "seoTitle": "Kanalreinigung Hilpoltstein – Grundleitung unterm Haus",
+      "metaDescription": "Kanalreinigung in Hilpoltstein: Wasser steigt im Kellerablauf? 24 h erreichbar. Grundleitung und Schacht, auch im Mischwassergebiet Lay.",
+      "intro": [
+        "Steigt in einem Hilpoltsteiner Keller Wasser aus dem Bodenablauf, sobald oben gespült wird, sitzt das Hindernis meist in der Grundleitung unter dem Haus. Durch sie fließt das gesamte Abwasser des Gebäudes zum Kanal der Stadt.",
+        "Wir machen sie mit Hochdruck frei und, wo Wurzeln oder Verkrustungen stecken, mit der Fräse. Gearbeitet wird über den Kontrollschacht oder eine Reinigungsöffnung, gegraben wird dafür in aller Regel nicht."
+      ],
+      "localServiceInfo": [
+        "Grundleitungen, Hausanschlüsse und Schächte reinigen wir in der Kernstadt und in den Ortsteilen, zum Beispiel in Lay, Weinsfeld oder Solar. Unsere Monteure haben Spültechnik, Fräse und Kamera dabei, damit nach der Reinigung gleich zu sehen ist, ob die Leitung heil ist.",
+        "Beschreiben Sie uns, wo das Wasser hochkommt, ob im Hof oder Garten ein Kontrollschacht liegt und wann die Leitung zuletzt Ärger gemacht hat."
+      ],
+      "sections": [
+        {
+          "heading": "Mischwasserkanäle wie in Lay: Warum bei Regen auch Ihre Grundleitung mehr tragen muss",
+          "blocks": [
+            {
+              "p": "Im Ortsteil Lay muss die Stadt Hilpoltstein ihre Mischwasserkanäle sanieren. So steht es in einer Ausschreibung vom April 2022; die Arbeiten an der Ortskanalisation sollten zusammen mit den Leitungen unter der Hauptstraße laufen und bis Mitte 2024 fertig sein."
+            },
+            {
+              "p": "Mischwasser heißt: Schmutzwasser aus Küche und Bad und Regenwasser fließen in einem gemeinsamen Kanal. Hängen auch die Fallrohre Ihrer Dachrinne an der Grundleitung, spült jeder Regenguss Sand, Laub und Moos hinein."
+            },
+            {
+              "p": "Bei einem kräftigen Gewitter füllt sich zudem der Straßenkanal. Steckt dann in Ihrer Grundleitung ein Pfropfen aus Fett und Feuchttüchern, kann das Abwasser nicht mehr ablaufen und drückt zuerst aus dem tiefsten Ablauf im Keller."
+            },
+            {
+              "p": "Eine verschlammte Grundleitung spülen wir deshalb vom Haus bis zum Kontrollschacht vollständig durch, statt nur ein Loch in den Pfropfen zu bohren."
+            }
+          ],
+          "factIds": ["f3"]
+        },
+        {
+          "heading": "Wer im Hilpoltsteiner Rathaus für den Kanal in Ihrer Straße zuständig ist",
+          "blocks": [
+            {
+              "p": "Für die Abwasserentsorgung ist im Rathaus der Tiefbau im Fachbereich Planen & Bauen zuständig. Dorthin wenden Sie sich, wenn das Hindernis vermutlich nicht auf Ihrem Grundstück, sondern im Straßenkanal liegt."
+            },
+            {
+              "p": "Auf Ihrem Grundstück liegen Grundleitung, Bodenabläufe und gegebenenfalls eine Hebeanlage. Wo genau Ihr Teil endet, legt die Entwässerungssatzung der Stadt fest."
+            },
+            {
+              "h3": "Was der Kontrollschacht verrät"
+            },
+            {
+              "p": "Ist der Schacht leer, während im Haus das Wasser zurückstaut, sitzt der Pfropfen zwischen Haus und Schacht. Diesen Abschnitt reinigen wir. Steht der Schacht dagegen bis oben voll, liegt das Problem weiter in Richtung Straße, und die Stadt sollte Bescheid bekommen."
+            },
+            {
+              "p": "Ist kein Schacht vorhanden, arbeiten wir von einer Reinigungsöffnung im Keller aus. Die Kamera zeigt danach, wie weit die Leitung frei ist."
+            }
+          ],
+          "factIds": ["f15"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Kontrollschacht im Garten in Weinsfeld steht voll Wasser – wer muss jetzt reinigen?",
+          "a": "Steht der Schacht bis zum Rand voll, liegt das Hindernis meist hinter ihm, also Richtung Straße. Melden Sie das dem Tiefbau der Stadt. Ist der Schacht leer und das Haus staut trotzdem, steckt der Pfropfen in Ihrer Grundleitung. Diesen Teil machen wir frei.",
+          "factIds": ["f15"]
+        },
+        {
+          "q": "Hängt die Dachrinne bei uns in Lay mit an der Abwasserleitung?",
+          "a": "Ohne Blick ins Rohr lässt sich das nicht sicher sagen. In Lay nimmt ein gemeinsamer Mischwasserkanal Schmutz- und Regenwasser auf, deshalb können Fallrohre dort an die Grundleitung angeschlossen sein. Die Kamera zeigt seitliche Zuläufe und damit auch, ob Regen Ihre Leitung zusätzlich belastet.",
+          "factIds": ["f3"]
+        },
+        {
+          "q": "Woran merke ich in einem Haus in Solar, dass die Grundleitung und nicht nur ein Abfluss verstopft ist?",
+          "a": "Typisch ist, dass mehrere Abläufe gleichzeitig langsamer werden, vor allem die untersten. Es gluckert in Dusche und Waschbecken, wenn oben die Toilette gespült wird, oder aus dem Kellerablauf riecht es. Benutzen Sie dann möglichst wenig Wasser und rufen Sie an, bevor es im Keller steht.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Hilpoltstein",
+      "seoTitle": "Hochdruckspülung Hilpoltstein – Sand & Fett ausspülen",
+      "metaDescription": "Hochdruckspülung in Hilpoltstein: Sand oder Fett im Rohr? 24 h erreichbar. Warum Regen im Mischsystem am Schlossgraben Sand mitbringt.",
+      "intro": [
+        "Zieht ein Gewitter über Hilpoltstein, nimmt das Regenwasser von Hof und Einfahrt auch Sand und Splitt mit in den Ablauf. Setzt sich das in der Leitung ab, wird der Querschnitt Stück für Stück enger, bis Fett und Papier daran hängen bleiben.",
+        "Die Hochdruckspülung holt diese Schicht heraus. Eine Düse zieht sich mit Wasserdruck durch das Rohr und spült Sand, Schlamm und Fett zurück zum Schacht."
+      ],
+      "localServiceInfo": [
+        "Hof- und Grundleitungen, Fallrohre und Hausanschlüsse spülen wir in der Kernstadt und in Ortsteilen wie Hofstetten, Heuberg oder Pierheim. Druck und Düse stellen unsere Monteure auf Material und Zustand Ihres Rohrs ein.",
+        "Hilfreich sind für uns das ungefähre Baujahr, die Lage von Schacht oder Reinigungsöffnung und ob vor allem Sand, Fett oder Papier im Spiel ist."
+      ],
+      "sections": [
+        {
+          "heading": "Mischsystem am Schlossgraben: Wie Regen in Hilpoltstein Sand in die Leitungen bringt",
+          "blocks": [
+            {
+              "p": "Für ein städtisches Baugrundstück an der Straße Am Schlossgraben nennt die Stadt in einer Ausschreibung vom April 2026 als Anschluss die öffentliche Kanalisation im Mischsystem. Regen- und Schmutzwasser teilen sich dort also einen Kanal."
+            },
+            {
+              "p": "Ist das auf Ihrem Grundstück genauso, münden Hofablauf, Dachrinne und Küche in dieselbe Grundleitung. Was der Regen von Pflaster und Dach mitnimmt, setzt sich dort ab, wo das Gefälle nachlässt: in Bögen, flachen Stücken und an versetzten Muffen."
+            },
+            {
+              "ul": [
+                "**Schlammeimer leeren:** Viele Hofabläufe haben unter dem Rost einen Eimer, der nach starkem Regen voll ist.",
+                "**Splitt zusammenkehren:** Streusplitt vom Winter gehört in die Tonne, bevor Tauwetter ihn in den Ablauf schwemmt.",
+                "**Bei Rückstau spülen lassen:** Läuft der Hof trotzdem nicht mehr ab, spülen wir die Leitung vom Schacht aus und holen das Material heraus."
+              ]
+            }
+          ],
+          "factIds": ["f22"]
+        },
+        {
+          "heading": "Was die Kläranlage Hilpoltstein über Sand im Abwasser verrät",
+          "blocks": [
+            {
+              "p": "Wie viel Sand im Abwasser mitkommt, zeigt sich am Ende des Wegs. Die Kläranlage Hilpoltstein hat einen eigenen Sandfang und eine Sandwaschanlage; für beide hat die Stadt 2021 Erneuerungsarbeiten geplant."
+            },
+            {
+              "p": "Bis dorthin muss der Sand aber erst einmal kommen. In Ihrer Grundleitung bleibt er an jeder flachen Stelle liegen und verbindet sich mit Fett zu einer festen Schicht."
+            },
+            {
+              "p": "Eine Spirale bohrt durch so eine Schicht nur ein Loch. Die Hochdruckdüse reinigt die ganze Rohrwand, und am Schacht holen wir das gelöste Material heraus, damit es nicht ein Stück weiter wieder liegen bleibt."
+            },
+            {
+              "h3": "Wann sich das Spülen lohnt"
+            },
+            {
+              "ul": [
+                "Die Leitung wird nach jeder Reinigung bald wieder langsamer.",
+                "Vor einer Kamerafahrt, damit Ablagerungen keine Schäden verdecken.",
+                "Nach Bauarbeiten am Haus, wenn Mörtel- oder Sandreste in den Ablauf geraten sind."
+              ]
+            }
+          ],
+          "factIds": ["f4"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in Pierheim ist über 50 Jahre alt – verträgt die Leitung den Wasserdruck?",
+          "a": "Ein intaktes älteres Rohr verträgt eine richtig eingestellte Spülung. Heikel sind Risse, Scherben und verschobene Verbindungen. Nennen Sie uns deshalb das Baujahr. Ist der Zustand unklar, fahren wir zuerst mit der Kamera durch und wählen danach Düse und Druck.",
+          "factIds": []
+        },
+        {
+          "q": "Kommt beim Spülen Dreck in unseren Keller in Heuberg zurück?",
+          "a": "In aller Regel nicht. Wir spülen vom Schacht oder von der Reinigungsöffnung aus und holen den Schmutz dort heraus. Während der Arbeit lässt bitte niemand Wasser laufen, und die WC-Deckel bleiben zu, weil im Rohr Druck entsteht. In einem Mehrfamilienhaus geben wir allen Parteien vorher Bescheid.",
+          "factIds": []
+        },
+        {
+          "q": "Nach dem Gewitter steht in Hofstetten Wasser über dem Hofablauf – spülen oder abwarten?",
+          "a": "Warten Sie, bis der Regen nachlässt, denn bei vollem Straßenkanal kann auch eine Spülung nichts abführen. Läuft das Wasser danach immer noch nicht ab, sind Ablauf oder Leitung zugesetzt. Dann holen wir Schlamm und Sand mit der Hochdruckspülung heraus.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Hilpoltstein",
+      "seoTitle": "Kanalinspektion Hilpoltstein – Kamera & Befundbericht",
+      "metaDescription": "Kanalinspektion in Hilpoltstein: Leitung unklar oder Neubau geplant? 24 h erreichbar. Kamerabefund, während die Stadt ihre Kanäle erneuert.",
+      "intro": [
+        "Südlich der Heidecker Straße hat die Stadt Hilpoltstein ihre Kanäle und Schächte mit der Kamera untersuchen lassen; die Erneuerung soll 2027/2028 abgeschlossen sein. Ihre eigene Leitung zwischen Haus und Kontrollschacht gehört nicht dazu.",
+        "Mit unserer Kamera sehen Sie, in welchem Zustand dieses Stück ist. Sie bekommen die Aufnahmen mit Entfernungsangaben und einen Bericht, den Sie aufbewahren oder weitergeben können."
+      ],
+      "localServiceInfo": [
+        "Grundleitungen und Hausanschlüsse befahren wir mit der Kamera in der Kernstadt ebenso wie in Meckenhausen, Riedersdorf oder Hagenbuch. Ist die Leitung verschmutzt, reinigen wir sie vorher, damit Ablagerungen keine Schäden verdecken.",
+        "Halten Sie, wenn vorhanden, den Entwässerungsplan bereit. Wichtig für uns: wo Schacht und Reinigungsöffnungen liegen und wofür Sie den Befund brauchen."
+      ],
+      "sections": [
+        {
+          "heading": "Kanalerneuerung südlich der Heidecker Straße: der richtige Moment für einen Blick in Ihre Leitung",
+          "blocks": [
+            {
+              "p": "Laut einer EU-Bekanntmachung vom Juli 2021 setzt die Stadt Hilpoltstein ihr Kanalnetz seit Jahren abschnittsweise instand. In den Einzugsgebieten der Regenüberlaufbecken Südost und Südwest südlich der Heidecker Straße wurden Kanäle und Schächte bereits mit der TV-Kamera untersucht."
+            },
+            {
+              "p": "Die Stadt kümmert sich um ihren Kanal, für die Leitungen auf Ihrem Grundstück sind Sie selbst verantwortlich. Wird vor Ihrem Haus ohnehin gebaut, lohnt die Frage, wie es dahinter aussieht. Eine undichte oder eingewachsene Grundleitung lässt sich jetzt besser planen als nach dem nächsten Rückstau."
+            },
+            {
+              "p": "Wir fahren vom Kontrollschacht oder von der Reinigungsöffnung aus durch die Leitung. Risse, Wurzeln, versetzte Muffen und seitliche Zuläufe sehen Sie im Bild, jeweils mit der Entfernung ab dem Startpunkt."
+            }
+          ],
+          "factIds": ["f1"]
+        },
+        {
+          "heading": "Neubau in Meckenhausen: Wie der Anschluss an den Kanal der Stadt Hilpoltstein beantragt wird",
+          "blocks": [
+            {
+              "p": "Im Südwesten von Meckenhausen plant die Stadt laut Wärmeplanung (Januar 2025) ein Neubaugebiet. Zugleich wurden im Ort 61 Prozent der Gebäude vor 1990 gebaut, neue und jahrzehntealte Leitungen liegen dort also nah beieinander."
+            },
+            {
+              "p": "Wer neu baut oder einen Anschluss ändert, stellt bei der Stadt einen Antrag auf Kanal- und Wasseranschluss. Das Bauamt bestätigt darauf, dass das Grundstück an die städtische Abwasserbeseitigung angeschlossen werden kann."
+            },
+            {
+              "p": "Eine Kamerafahrt nach dem Verlegen zeigt, ob Mörtel- oder Bauschuttreste im Rohr liegen, ob Wasser in Senken stehen bleibt und ob alle Verbindungen sauber sitzen, bevor Pflaster und Rasen darüber kommen. Ob die Stadt zusätzlich eine Dichtheitsprüfung verlangt, klären Sie mit dem Bauamt."
+            }
+          ],
+          "factIds": ["f8", "f13"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Reicht der Bericht Ihrer Kamera für das Bauamt in Hilpoltstein aus?",
+          "a": "Fragen Sie im Bauamt, in welcher Form ein Nachweis gebraucht wird und ob eine Dichtheitsprüfung verlangt ist. Ob wir diese amtliche Prüfung übernehmen können, klären wir vorab offen mit Ihnen. Bericht und Aufnahmen bekommen Sie in jedem Fall so, dass Sie sie aufbewahren und weitergeben können.",
+          "factIds": ["f13"]
+        },
+        {
+          "q": "In Riedersdorf weiß bei uns keiner mehr, wo die Leitung genau verläuft – findet die Kamera das heraus?",
+          "a": "Zum großen Teil ja. Die Kamera zeigt Bögen, Abzweige und seitliche Zuläufe, und jede Aufnahme trägt die Entfernung ab dem Startpunkt. So lässt sich der Verlauf auf dem Grundstück gut nachvollziehen. Liegt ein alter Entwässerungsplan vor, gleichen wir beides miteinander ab.",
+          "factIds": []
+        },
+        {
+          "q": "Die Stadt hat vor unserem Haus südlich der Heidecker Straße den Kanal erneuert – müssen wir jetzt auch etwas tun?",
+          "a": "Nicht automatisch, denn die Arbeiten der Stadt betreffen den öffentlichen Kanal. Ob Ihr Anschluss dabei verändert wurde und Ihre eigene Leitung in Ordnung ist, zeigt eine Kamerafahrt vom Kontrollschacht aus. Hat Ihnen die Stadt dazu geschrieben, legen Sie das Schreiben beim Termin bereit.",
+          "factIds": ["f1"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Hilpoltstein",
+      "seoTitle": "Rohrsanierung Hilpoltstein – Inliner oder neue Leitung",
+      "metaDescription": "Rohrsanierung in Hilpoltstein: Leitung gerissen oder eingewachsen? 24 h erreichbar. Was im Bodendenkmal Altstadt beim Graben gilt.",
+      "intro": [
+        "Die umwehrte Altstadt von Hilpoltstein steht als Bodendenkmal in der bayerischen Denkmalliste. Wer dort für eine neue Abwasserleitung einen Graben zieht, braucht in der Regel eine Erlaubnis, während ein Rohr, das von innen ausgekleidet wird, ohne Graben auskommt.",
+        "Wir zeigen Ihnen mit der Kamera, wo Ihr Rohr beschädigt ist, und erklären, ob Reparatur, Schlauchliner oder Neuverlegung passt. Die Arbeiten führen unsere eigenen Monteure aus."
+      ],
+      "localServiceInfo": [
+        "Abwasserleitungen reparieren, kleiden aus und verlegen wir in der Altstadt ebenso wie in Karm, Tandl oder Kauerlach. Am Anfang steht immer die Kamera, damit Sie sehen, was am Rohr wirklich zu tun ist.",
+        "Erzählen Sie uns, wie alt das Haus ist, ob die Leitung unter der Bodenplatte, im Hof oder unter der Kellerdecke verläuft und ob ein Umbau ansteht."
+      ],
+      "sections": [
+        {
+          "heading": "Graben in der Hilpoltsteiner Altstadt: Was das Bodendenkmal für Ihre Abwasserleitung bedeutet",
+          "blocks": [
+            {
+              "p": "Das Bayerische Landesamt für Denkmalpflege führt die archäologischen Befunde des Mittelalters und der frühen Neuzeit im Bereich der umwehrten Altstadt als Bodendenkmal (D-5-6833-0261). Unter Höfen und Kellern kann also Geschichte im Boden liegen."
+            },
+            {
+              "p": "Nach Art. 7 des Bayerischen Denkmalschutzgesetzes braucht eine Erlaubnis, wer Erdarbeiten vornimmt, obwohl dort Bodendenkmäler zu vermuten sind. Erlaubnisfrei ist unter anderem, Abwasserleitungen und Hausanschlüsse vollständig in bestehenden Leitungsgräben zu verlegen oder zu erneuern."
+            },
+            {
+              "p": "Für Ihre Planung heißt das: Ein Schlauchliner im alten Rohr oder ein Austausch im alten Graben ist meist der einfachere Weg. Soll die Leitung eine neue Trasse bekommen, klären Sie das vor Baubeginn mit der Denkmalbehörde, und wir richten die Arbeiten danach aus."
+            }
+          ],
+          "factIds": ["f20", "f21"]
+        },
+        {
+          "heading": "Offene oder geschlossene Bauweise: Was die Stadt Hilpoltstein bei ihren Kanälen macht und was zu Ihrem Haus passt",
+          "blocks": [
+            {
+              "p": "Auch die Stadt nutzt beide Wege. Für einen Sanierungsabschnitt ihres Mischwasserkanals nennt eine Ausschreibung von 2021 die Erneuerung in offener Bauweise und die Sanierung in geschlossener Bauweise, also ohne Graben."
+            },
+            {
+              "h3": "Auskleiden ohne Graben"
+            },
+            {
+              "p": "Dabei entsteht im alten Rohr ein neues, fugenloses Rohr aus ausgehärtetem Harz. Voraussetzung ist, dass die Leitung noch ihre Form hält und vorher gründlich gereinigt wurde."
+            },
+            {
+              "h3": "Neu verlegen"
+            },
+            {
+              "p": "Ist das Rohr eingebrochen, stimmt das Gefälle nicht oder soll der Verlauf sich ändern, verlegen wir eine neue Leitung, im Graben oder sichtbar unter der Kellerdecke. Eine Leitung, die man sieht, lässt sich später leichter prüfen."
+            },
+            {
+              "p": "Nach Auskleiden oder Neuverlegung fahren wir noch einmal mit der Kamera durch. Änderungen an der Grundstücksentwässerung stimmen Sie vorher mit der Stadt ab."
+            }
+          ],
+          "factIds": ["f2"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Unser Haus in Kauerlach ist aus den Siebzigern – muss die Leitung deshalb raus?",
+          "a": "Nein, das Alter allein entscheidet nicht. Steinzeug hält lange, solange die Verbindungen dicht sind. Maßgeblich ist das Kamerabild: Eine einzelne undichte Muffe lässt sich reparieren, Schäden über die ganze Strecke eher auskleiden. Neu verlegt wird erst, wenn das Rohr eingebrochen ist oder das Gefälle nicht stimmt.",
+          "factIds": []
+        },
+        {
+          "q": "Brauche ich für einen Inliner in der Hilpoltsteiner Altstadt eine Erlaubnis vom Denkmalschutz?",
+          "a": "Wird nicht gegraben, fallen keine Erdarbeiten an, für die Art. 7 des Denkmalschutzgesetzes eine Erlaubnis verlangt. Muss doch ein Zugang ausgehoben werden, klären Sie vorab mit der Denkmalbehörde, ob er erlaubnisfrei ist. Wir sagen Ihnen dafür genau, wo und wie tief gegraben würde.",
+          "factIds": ["f20", "f21"]
+        },
+        {
+          "q": "Wo bekomme ich in Hilpoltstein den Entwässerungsplan für mein Grundstück?",
+          "a": "Schauen Sie zuerst in Ihre Bauunterlagen. Fehlt der Plan dort, fragen Sie im Rathaus nach: Entwässerungspläne betreut der Tiefbau im Fachbereich Planen & Bauen. Gibt es gar keinen Plan, zeigt die Kamerafahrt mit ihren Entfernungsangaben, wie die Leitung verläuft.",
+          "factIds": ["f14"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Hilpoltstein",
+      "seoTitle": "WC-Verstopfung Hilpoltstein – Toilette läuft nicht ab",
+      "metaDescription": "WC-Verstopfung in Hilpoltstein: Toilette läuft über? 24 h erreichbar. Warum Feuchttücher bis zum Rechen der Kläranlage Ärger machen.",
+      "intro": [
+        "In Ober- und Unterrödel stammen fast drei Viertel der Häuser aus der Zeit vor 1978, in Zell zwei Drittel. Wurde dort das Bad modernisiert, hängt eine sparsame Toilette womöglich an einer Leitung, die für viel mehr Spülwasser gebaut wurde.",
+        "Ist das WC verstopft, holen wir den Pfropfen mit der WC-Spirale oder von der Reinigungsöffnung aus heraus. Die Keramik bleibt dabei meist an ihrem Platz."
+      ],
+      "localServiceInfo": [
+        "WC-Verstopfungen lösen wir in Wohnungen und Häusern in Oberrödel, Unterrödel, Zell, Eibach und im übrigen Stadtgebiet. Ist mehr als die Toilette betroffen, reinigen unsere Monteure auch Fall- und Grundleitung.",
+        "Erzählen Sie uns, ob das Wasser in der Schüssel steigt, ob es in Dusche oder Waschbecken gluckert und in welchem Stockwerk die Toilette liegt."
+      ],
+      "sections": [
+        {
+          "heading": "Vom Bad in Zell bis zur Kläranlage Hilpoltstein: Wo Feuchttücher hängen bleiben",
+          "blocks": [
+            {
+              "p": "Für den Anschluss von Oberrödel, Zell und Unterrödel an die zentrale Kläranlage plante die Stadt 2012 Pumpwerke und eine Druckleitung. Was dort in die Toilette fällt, muss also durch Pumpen, bevor es die Anlage erreicht."
+            },
+            {
+              "p": "In der Kläranlage, gebaut Anfang der achtziger Jahre, trifft das Abwasser zuerst auf Zulaufpumpwerk und Rechen. Für beide hat die Stadt 2021 Neues geplant: Pumpen im Zulaufpumpwerk und einen Feinrechen."
+            },
+            {
+              "p": "Feuchttücher, Wattepads und Hygieneartikel zerfallen nicht wie Toilettenpapier. Sie verdrehen sich zu Zöpfen, und die ersten bleiben schon am WC-Anschluss oder im ersten Bogen Ihrer Leitung hängen."
+            },
+            {
+              "ul": [
+                "**In den Restmüll:** Feuchttücher, auch mit dem Aufdruck „spülbar“, Wattestäbchen, Binden, Tampons.",
+                "**Ebenfalls nicht ins WC:** Katzenstreu, Haare, Zahnseide und Essensreste.",
+                "**Ins WC gehört:** nur Toilettenpapier."
+              ]
+            }
+          ],
+          "factIds": ["f25", "f5"]
+        },
+        {
+          "heading": "Häuser vor 1978 in Ober- und Unterrödel: Kann die neue Spartoilette die alte Leitung überfordern?",
+          "blocks": [
+            {
+              "p": "Laut kommunaler Wärmeplanung (Januar 2025) wurden in Ober- und Unterrödel 73 Prozent der Gebäude vor 1978 errichtet, in Zell 66 Prozent. Wird in so einem Haus nur das Bad erneuert, bleiben die Leitungen in Wand und Boden häufig die alten."
+            },
+            {
+              "p": "Eine moderne Toilette kommt mit wenig Wasser aus. In einem Rohr mit wenig Gefälle, rauen Stellen oder einem versetzten Übergang reicht diese Menge manchmal nicht, um alles bis zur Grundleitung zu tragen. Dann setzt sich Papier im ersten Bogen ab."
+            },
+            {
+              "h3": "Was dann hilft"
+            },
+            {
+              "ul": [
+                "**Große Spültaste bei Papier:** Die kleine Taste ist für das kleine Geschäft gedacht.",
+                "**Spirale statt Draht:** Eine WC-Spirale mit Schutzhülle schont die Keramik.",
+                "**Kamera bei Wiederholung:** Verstopft dieselbe Toilette alle paar Wochen, zeigt die Kamera, ob ein Versatz oder fehlendes Gefälle dahintersteckt."
+              ]
+            }
+          ],
+          "factIds": ["f9"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "In Zell läuft unsere Toilette über, sobald jemand duscht – was ist da los?",
+          "a": "Dann sitzt das Hindernis nicht in der Toilette, sondern in der Leitung, in die WC und Dusche gemeinsam münden. Benutzen Sie kein Wasser mehr und spülen Sie nicht nach. Wir reinigen die gemeinsame Leitung über eine Reinigungsöffnung und prüfen, ob das Wasser danach bis zum Kontrollschacht frei abläuft.",
+          "factIds": []
+        },
+        {
+          "q": "Im Keller in Eibach pumpt eine Hebeanlage das WC-Wasser nach oben – was ist bei einer Verstopfung anders?",
+          "a": "Feuchttücher und Hygieneartikel können die Pumpe der Hebeanlage blockieren. Dann meldet die Anlage eine Störung oder das WC läuft nicht mehr ab. Wir reinigen die Zulauf- und die Druckleitung. Ist die Pumpe selbst defekt, sagen wir Ihnen das, damit Sie die Reparatur veranlassen können.",
+          "factIds": []
+        },
+        {
+          "q": "Haben in Unterrödel gleich mehrere Nachbarn Probleme mit der Toilette – wen ruft man an?",
+          "a": "Steht in mehreren Häusern zugleich das Wasser, liegt die Ursache wahrscheinlich im öffentlichen Kanal und nicht in Ihrer Leitung. Melden Sie das der Kläranlage Hilpoltstein unter 09174 978-950. Ist nur Ihr Haus betroffen, sitzt der Pfropfen auf Ihrem Grundstück, und wir machen die Leitung frei.",
+          "factIds": ["f27"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Hilpoltstein",
+      "seoTitle": "Rohrwartung Hilpoltstein – Gastro, Gewerbe & Vermieter",
+      "metaDescription": "Rohrwartung in Hilpoltstein: Leitungen im Betrieb setzen sich zu? 24 h erreichbar. Reinigung nach Plan, vom Kränzleinsberg bis in die Altstadt.",
+      "intro": [
+        "Die Gewerbegebiete von Hilpoltstein prägen laut Wärmeplanung kleine und mittlere Betriebe, unter anderem aus der Lebensmittelbranche; produziert wird vor allem Am Kränzleinsberg und An der Autobahn. Wo täglich gespült, gekocht oder gefertigt wird, setzen sich Leitungen schneller zu als im Wohnhaus.",
+        "Mit einer Reinigung nach Plan legen Sie den Termin selbst fest, statt dass eine Verstopfung den Betrieb unterbricht."
+      ],
+      "localServiceInfo": [
+        "Leitungen nach Plan reinigen wir für Küchen, Betriebe und Hausverwaltungen am Kränzleinsberg ebenso wie in der Altstadt, in Hofstetten oder Mörlach. Die Termine legen wir so, dass Küche, Produktion oder Mieter möglichst wenig davon merken.",
+        "Nennen Sie uns die Art des Betriebs oder die Zahl der Wohnungen, die Leitungen, die Ärger machen, und wann es zuletzt verstopft war."
+      ],
+      "sections": [
+        {
+          "heading": "Gewerbegebiet Am Kränzleinsberg: Betriebsgebäude aus sieben Jahrzehnten, Leitungen in jedem Zustand",
+          "blocks": [
+            {
+              "p": "Das Gewerbegebiet Am Kränzleinsberg liegt am südwestlichen Rand der Kernstadt an der Staatsstraße nach Heideck, im Westen schließt Hofstetten an. Laut Wärmeplanung werden dort 69 Prozent der Gebäude nicht zum Wohnen genutzt."
+            },
+            {
+              "p": "Rund die Hälfte der Gebäude stammt aus den Jahren 1949 bis 1978, knapp ein Viertel kam 2009 oder später dazu. In einer älteren Halle hat sich womöglich über Jahrzehnte Belag gebildet. In einem neuen Gebäude wächst auch ein glattes Kunststoffrohr zu, wenn täglich Fett oder Schmutz hineingeht."
+            },
+            {
+              "h3": "So planen wir die Reinigung"
+            },
+            {
+              "ul": [
+                "**Erste Reinigung:** meist mit Hochdruck, auf Wunsch mit anschließender Kamerafahrt.",
+                "**Abstand festlegen:** Wie viel sich bis zum nächsten Termin ansammelt, entscheidet, ob er früher oder später kommt.",
+                "**Termine abstimmen:** außerhalb der Stoßzeiten von Küche, Lager oder Produktion."
+              ]
+            }
+          ],
+          "factIds": ["f17", "f10"]
+        },
+        {
+          "heading": "Rasthof an der A9 und Gaststätten in der Altstadt: Wo in Hilpoltstein viel Fett und Papier ins Rohr geht",
+          "blocks": [
+            {
+              "p": "Im Gewerbegebiet An der Autobahn, direkt an der Ausfahrt Hilpoltstein der A9, sind 5,5 Hektar als Sondergebiet für einen Autorasthof ausgewiesen. Eine Großküche mit vielen Toiletten belastet ihre Leitungen anders als ein Büro."
+            },
+            {
+              "p": "In der Altstadt werden laut Wärmeplanung 37 Prozent der Gebäude nicht zum Wohnen genutzt, etwa als Laden, Praxis oder Gaststätte. Teilen sich Betrieb und Wohnungen darüber eine Fallleitung, trifft eine Verstopfung alle im Haus."
+            },
+            {
+              "ul": [
+                "**Gastronomie:** Wir reinigen die Leitungen von der Spüle bis zum Fettabscheider und dahinter. Das Leeren des Abscheiders übernimmt ein Entsorgungsbetrieb.",
+                "**Viele Toiletten:** Urinstein und Papier engen WC- und Urinalleitungen ein; den Belag tragen wir mit der Fräse ab.",
+                "**Hausverwaltungen:** Küchenstränge und Grundleitung reinigen wir nach Plan, bevor Mieter Störungen melden."
+              ]
+            }
+          ],
+          "factIds": ["f16", "f7"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir betreiben eine Küche im Gewerbegebiet An der Autobahn – wie oft sollten die Leitungen gereinigt werden?",
+          "a": "Eine feste Zahl gibt es nicht. Wir reinigen einmal gründlich und sehen beim nächsten Termin, wie viel sich angesammelt hat. Ist die Leitung fast sauber, darf der Abstand wachsen, ist sie schon halb zu, wird er kürzer. Lebensmittelbetriebe mit viel Fett brauchen meist engere Termine als ein Büro.",
+          "factIds": ["f11"]
+        },
+        {
+          "q": "Unser Gasthaus in der Altstadt hat einen Fettabscheider – leeren Sie den mit?",
+          "a": "Nein. Das Leeren und Entsorgen des Abscheiderinhalts übernimmt ein Entsorgungsbetrieb. Wir reinigen die Leitungen davor und dahinter, also von Spüle und Bodenablauf bis zum Abscheider und weiter zum Kanal. Liegen beide Termine nah beieinander, ist die ganze Strecke auf einmal frei.",
+          "factIds": []
+        },
+        {
+          "q": "Lohnt sich ein Wartungsplan für ein Mehrfamilienhaus in Hofstetten?",
+          "a": "Wenn dieselbe Leitung mehrmals im Jahr verstopft oder Mieter immer wieder Störungen melden, ja. Wir reinigen Küchenstränge und Grundleitung einmal gründlich, auf Wunsch mit Kamera, und schlagen dann einen Abstand vor. Läuft danach alles gut ab, genügt manchmal auch ein einzelner Termin.",
+          "factIds": []
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Hilpoltstein",
+      "seoTitle": "Rohrreinigung Notdienst Hilpoltstein – 24 h erreichbar",
+      "metaDescription": "Rohrreinigung Notdienst in Hilpoltstein: Abwasser im Keller? 24 h erreichbar. Mit den Nummern von Kläranlage und Wasserwerk der Stadt.",
+      "intro": [
+        "Im Juli 2021 wurden in Zell vollgelaufene Keller ausgepumpt, im August 2022 folgte das nächste Unwetter über Hilpoltstein. Drückt Abwasser aus dem Bodenablauf oder läuft die Toilette über, hilft zuerst eines: kein Wasser mehr benutzen.",
+        "Danach rufen Sie uns an, auch nachts. Wir klären mit Ihnen, ob die Ursache in Ihrer Leitung oder im Straßenkanal liegt, und schicken unsere Monteure."
+      ],
+      "localServiceInfo": [
+        "Im Notfall kommen wir in die Kernstadt und in alle Ortsteile, von Grauwinkl bis Marquardsholz. Unsere Monteure lösen den Rückstau mit Spirale, Hochdruck oder Fräse und suchen bei Bedarf mit der Kamera nach der Ursache.",
+        "Nennen Sie uns die Adresse, wo das Wasser austritt und seit wann, und ob Strom oder bewohnte Räume betroffen sind."
+      ],
+      "sections": [
+        {
+          "heading": "Unwetter wie am 26. August 2022: Wenn in Hilpoltstein Wasser aus dem Kellerablauf drückt",
+          "blocks": [
+            {
+              "p": "Für Hilpoltstein und Eckersmühlen meldete die Integrierte Leitstelle Schwabach an jenem Freitagabend 65 Einsätze wegen vollgelaufener Keller, überfluteter Straßen und übergelaufener Rückhaltebecken. Schon im Juli 2021 mussten in Zell Keller leergepumpt werden."
+            },
+            {
+              "p": "Bei so einem Gewitter füllt sich der Straßenkanal schnell, und das Wasser sucht sich den Weg über den tiefsten Ablauf im Haus. Diese Schritte begrenzen den Schaden:"
+            },
+            {
+              "ul": [
+                "**Kein Wasser nachlaufen lassen:** nicht spülen, nicht duschen, Wasch- und Spülmaschine aus.",
+                "**Strom beachten:** Steht Wasser nahe an Steckdosen oder Geräten, schalten Sie die Sicherung aus.",
+                "**Rückstauschutz nutzen:** Lässt sich Ihr Rückstauverschluss von Hand schließen, tun Sie es jetzt.",
+                "**Fotos machen:** Sie helfen später bei der Versicherung."
+              ]
+            },
+            {
+              "p": "Ist der Regen vorbei und das Wasser läuft trotzdem nicht ab, liegt das Problem meist in Ihrer eigenen Leitung. Dann reinigen wir sie und prüfen, ob Sand oder Schlamm vom Unwetter darin liegen."
+            }
+          ],
+          "factIds": ["f12", "f26"]
+        },
+        {
+          "heading": "Kläranlage, Wasserwerk oder wir: Wen Sie in Hilpoltstein bei welchem Notfall anrufen",
+          "blocks": [
+            {
+              "p": "Nicht jeder Notfall mit Wasser gehört zu uns. Damit Sie gleich die richtige Stelle erreichen, hier die Nummern der Stadt und wofür sie gedacht sind."
+            },
+            {
+              "ul": [
+                "**Abwasser kommt im Haus hoch, Abfluss oder WC verstopft:** Rufen Sie uns an, rund um die Uhr.",
+                "**Mehrere Häuser in der Straße betroffen, Verdacht auf den öffentlichen Kanal:** Kläranlage Hilpoltstein, Telefon 09174 978-950.",
+                "**Trinkwasser sprudelt aus einer Leitung in der Straße:** Rufbereitschaft des städtischen Wasserwerks, Telefon 09174 978-941. An Trinkwasserleitungen arbeiten wir nicht.",
+                "**Gefahr für Menschen oder Strom im Wasser:** Notruf 112."
+              ]
+            },
+            {
+              "p": "Die Stadtverwaltung in der Marktstraße 1 erreichen Sie unter 09174 978-0, allerdings nur zu den Öffnungszeiten; freitags schließt sie um 12 Uhr. Nachts und am Wochenende hilft Ihnen diese Liste deshalb mehr als die Zentrale im Rathaus."
+            }
+          ],
+          "factIds": ["f27", "f18", "f24"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Kommen Sie nachts auch nach Grauwinkl oder Marquardsholz?",
+          "a": "Ja, unser Notdienst ist für das ganze Stadtgebiet mit allen Ortsteilen da und rund um die Uhr am Telefon. Wann jemand bei Ihnen sein kann, hängt von der Lage ab; das besprechen wir am Telefon offen. Bis dahin hilft es, kein Wasser zu benutzen und den Keller zu sichern.",
+          "factIds": []
+        },
+        {
+          "q": "Bei Starkregen steht in Hofstetten Wasser im Keller – zahlt das die Versicherung?",
+          "a": "Das hängt vom Vertrag ab. Schäden durch Rückstau und Starkregen sind oft nur mit einer Elementarschadenversicherung abgedeckt. Machen Sie Fotos, notieren Sie Datum und Uhrzeit und melden Sie den Schaden zügig. Auf unserer Rechnung stehen die Arbeiten einzeln, das hilft bei der Abrechnung.",
+          "factIds": []
+        },
+        {
+          "q": "Sonntag in Meckenhausen, die Toilette im Erdgeschoss läuft über – kann das bis Montag warten?",
+          "a": "Benutzen Sie die Toilette nicht mehr und läuft kein Wasser nach, richtet sie allein selten weiteren Schaden an. Steigt aber Wasser aus anderen Abläufen oder tritt Abwasser aus, warten Sie nicht. Rufen Sie an, dann besprechen wir gemeinsam, ob es bis Montag Zeit hat.",
+          "factIds": []
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Lay: Die Ausschreibung von April 2022 nennt als Ziel die Fertigstellung bis Mitte 2024. Ob die Sanierung der Mischwasserkanäle abgeschlossen ist, wurde nicht geprüft; der Text spricht deshalb nur von der Planung. Beim Tiefbau der Stadt nachfragen.",
+    "Kläranlage: Sandwaschanlage, Sandfang, Zulaufpumpwerk und Feinrechen sind als geplante Maßnahmen (Fertigstellung geplant Mitte 2024) belegt, nicht als umgesetzt. Der Text schreibt „geplant“.",
+    "Kanalerneuerung südlich der Heidecker Straße: Stand der Bekanntmachung Juli 2021, Abschluss „vorgesehen für 2027/2028“. Aktuellen Baufortschritt bei der Stadt prüfen.",
+    "Wärmeplanung (Januar 2025): Gebäudealter (Altstadt 53 % 1949–1978, Meckenhausen 61 % vor 1990, Ober-/Unterrödel 73 % und Zell 66 % vor 1978, Kränzleinsberg) beruhen laut Bericht auf Zensus-2011-Daten. Das geplante Neubaugebiet in Meckenhausen ist nur als Planung belegt.",
+    "Altfett: Quelle ist der Abfuhrplan 2024 des Landratsamts Roth (ein gedruckter Plan erscheint seit 2025 nicht mehr). Annahme am Recyclinghof Pyras vor Freigabe bei der Abfallberatung des Landratsamts bestätigen. Firmen- und Marktnamen der Sammelautomaten wurden bewusst nicht übernommen.",
+    "inFranken schreibt „Eckermühlen“; gemeint ist wohl der Rother Ortsteil Eckersmühlen. Im Text steht „Eckersmühlen“ – redaktionell prüfen.",
+    "Gewerbegebiet An der Autobahn: Belegt ist nur das ausgewiesene Sondergebiet (Autorasthof, 5,5 ha). Ob und wie ein Rasthof dort betrieben wird, wurde nicht geprüft; der Text beschreibt deshalb nur die Belastung einer Großküche allgemein.",
+    "Rohrsanierung: Die Aussagen zum Bodendenkmal beruhen auf Art. 7 BayDSchG (Erlaubnis für Erdarbeiten, Ausnahme für bestehende Leitungsgräben). Steht ein Haus selbst als Baudenkmal in der Liste oder im Ensemble „Altstadt Hilpoltstein mit Burg“ (E-5-76-127-1), können weitere Erlaubnisse nötig sein; nicht im Text, vor Freigabe ggf. ergänzen.",
+    "Die Entwässerungssatzung (Fassung 2017) liegt nur als gescanntes PDF vor; Zitate daraus lassen sich nicht maschinell prüfen. Deshalb nennt diese Datei keine Satzungsparagrafen (Prüffristen, Grenze am Kontrollschacht), sondern verweist allgemein auf die Satzung.",
+    "Kanalinspektion: Ob die Stadt für neue Anschlüsse eine Dichtheitsprüfung oder Abnahme verlangt, ist nicht belegt; der Text verweist ans Bauamt. Die Qualifikation für amtliche Dichtheitsnachweise ist beim Betrieb weiterhin offen.",
+    "Wasserversorgung: Welche Ortsteile nicht vom städtischen Wasserwerk versorgt werden, nennt die Stadt nicht."
+  ]
+}

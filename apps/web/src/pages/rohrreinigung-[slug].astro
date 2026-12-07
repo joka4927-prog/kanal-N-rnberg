@@ -45,10 +45,9 @@ const { page, city } = entry
 const path = paths.city(city.slug)
 const crumbs = breadcrumbs(site, path)
 
-const services = page.serviceIds.flatMap((id) => {
-  const service = site.serviceById.get(id)
-  return service && !service.isEmergency ? [service] : []
-})
+// Every published service (owner, 2026-12-07); a card leads to the service page of this town where it exists.
+const localServiceIds = new Set(site.cityServicePages.filter((e) => e.city.id === city.id).map((e) => e.service.id))
+const services = site.services
 // A small, contextual selection; the complete list lives on the area directory.
 const nearby = nearbyCityLinks(site, page, city, 6)
 const posts = relatedPosts(site, { postIds: page.articleIds, cityIds: [city.id], serviceIds: page.serviceIds, limit: 3 })
@@ -119,7 +118,11 @@ const jsonLd = [
         <h2 id="city-services-heading" class="text-2xl sm:text-[1.9rem]">
           Rohrreinigung und weitere Leistungen in {city.name}
         </h2>
-        <p class="mt-3 max-w-2xl text-muted">Die fachlichen Erklärungen zu jedem Verfahren finden Sie auf den Leistungsseiten.</p>
+        <p class="mt-3 max-w-2xl text-muted">
+          {localServiceIds.size > 0
+            ? `Zu jeder Leistung gibt es eine eigene Seite mit den Angaben, die in ${city.name} gelten.`
+            : 'Die fachlichen Erklärungen zu jedem Verfahren finden Sie auf den Leistungsseiten.'}
+        </p>
         <div class="mt-8">
           <ServicesGrid site={site} services={services} place={city} includeEmergency={site.content.settings.emergencyServiceConfirmed} />
         </div>

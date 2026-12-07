@@ -1,0 +1,1030 @@
+{
+  "citySlug": "hersbruck",
+  "researchedAt": "2026-12-07",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "Nach den Stadtwerken Hersbruck sind alle Hausanschlusskanäle bis zur Grundstücksgrenze öffentlich; das öffentliche Netz endet in der Regel an der Grundstücksgrenze bzw. am Kontrollschacht.",
+      "quote": "Bis zur Grundstücksgrenze sind alle Hausanschlusskanäle öffentlich. […] Das öffentliche Kanalnetz der Stadtwerke Hersbruck einschließlich des Grundstücksanschlusses endet in der Regel an der Grenze des zu entwässernden Grundstückes beziehungsweise am Kontrollschacht.",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Grundstuecksentwaesserung/",
+      "source": "Stadtwerke Hersbruck: Grundstücksentwässerung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f2",
+      "claim": "Nach der Entwässerungssatzung vom 23.11.2023 (§ 3 Nr. 8) reicht die private Grundstücksentwässerungsanlage bis einschließlich Kontrollschacht; ohne Kontrollschacht endet sie an der Grenze zum öffentlichen Straßengrund.",
+      "quote": "die der Beseitigung des Abwassers dienen, bis einschließlich des Kontrollschachts. […] kein Kontrollschacht vorhanden, endet die Grundstücksentwässerungsanlage an der Grenze des privaten Grundstücks zum öffentlichen Straßengrund.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, in Kraft seit 01.01.2024, § 3 Nr. 8",
+      "reused": false
+    },
+    {
+      "id": "f3",
+      "claim": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten; die Stadtwerke können ihn nachträglich fordern, wenn er für Überprüfung und Betrieb des Anschlusses nötig ist (§ 9 Abs. 3 EWS).",
+      "quote": "Am Ende der Grundstücksentwässerungsanlage ist ein Kontrollschacht zu errichten. […] kann die nachträgliche Herstellung eines Kontrollschachtes gefordert werden, wenn dies für die Überprüfung und den Betrieb des Grundstücksanschlusses notwendig ist.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 9 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f4",
+      "claim": "Der Kontrollschacht am Ende des Hausanschlusses muss jederzeit zugänglich sein und darf nicht überfüllt werden.",
+      "quote": "Am Ende des Hausanschlusses ist ein Kontrollschacht oder Revisionsschacht zu errichten. Er muss so gestaltet sein, dass er jederzeit zugänglich ist und darf nicht überfüllt werden.",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Grundstuecksentwaesserung/",
+      "source": "Stadtwerke Hersbruck: Grundstücksentwässerung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f5",
+      "claim": "Private Abwasseranlagen müssen frostfrei verlegt sowie wasserdicht, gasdicht und wurzelfest sein (§ 9 Abs. 2 EWS).",
+      "quote": "Grundstücksentwässerungsanlage muss frostfrei verlegt, stets in baulich gutem Zustand und vollkommen betriebsfähig, insbesondere wasserdicht, gasdicht und wurzelfest sein.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 9 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f6",
+      "claim": "Rund 14.000 Hausanschlüsse leiten jährlich rund 3,5 Millionen m³ Abwasser aus Hersbruck und vier Nachbargemeinden in das Kanalnetz (Stand Website 2026).",
+      "quote": "Aus rund 14.000 Hausanschlüssen und zirka 2.500 Kanalschächten fließen jährlich rund 3,5 Millionen m³ Abwasser aus Hersbruck und vier Nachbargemeinden in das Abwasserkanalnetz ein.",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Kanalnetz/",
+      "source": "Stadtwerke Hersbruck: Kanalnetz (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f7",
+      "claim": "Die Stadtwerke Hersbruck betreiben außer der Hauptkläranlage auch eine Kläranlage im Stadtteil Leutenbach.",
+      "quote": "Außerdem betreiben die Stadtwerke Hersbruck die Kläranlage im Stadtteil Leutenbach.",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Klaeranlage/",
+      "source": "Stadtwerke Hersbruck: Kläranlage (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f8",
+      "claim": "Die Kläranlage an der Fred-Schäfer-Straße im Westen Hersbrucks reinigt Abwasser aus Haushalt und Industrie, auch aus Nachbargemeinden, und ist für 36.000 Einwohnerwerte ausgelegt.",
+      "quote": "Unsere Kläranlage in der Fred-Schäfer-Straße im Hersbrucker Westen reinigt täglich je nach Wetterlage zwischen 5.500 und 17.000 m³ Abwasser aus Haushalt und Industrie – nicht nur aus Hersbruck. Ausgelegt für insgesamt 36.000 Einwohnerwerte",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Klaeranlage/",
+      "source": "Stadtwerke Hersbruck: Kläranlage (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f9",
+      "claim": "Die Rückstauebene ist in Hersbruck in der Regel die Straßenoberkante an der Anschlussstelle; legen die Stadtwerke eine andere fest, steht das in den Genehmigungsunterlagen.",
+      "quote": "Als Rückstauebene ist in der Regel die Höhe der Straßenoberkante an der Anschlussstelle des Grundstücksentwässerungskanals an die öffentliche Kanalisation festgelegt. […] Ein entsprechender Hinweis ist dann in den Genehmigungsunterlagen Ihrer Grundstücksentwässerungsanlage zu finden.",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Grundstuecksentwaesserung/",
+      "source": "Stadtwerke Hersbruck: Grundstücksentwässerung, Abschnitt Rückstauschutz (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f10",
+      "claim": "Die Stadtwerke nennen das Spülen von Leitungen neben Starkregen und Verstopfungen als Ursache für Rückstau; Bereiche mit Mischwassersystem sind besonders gefährdet.",
+      "quote": "Daher sind Bereiche mit einem Mischwassersystem besonders gefährdet. Aber auch verstopfte Leitungen oder das Spülen von Leitungen können zu einem Rückstau führen.",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Grundstuecksentwaesserung/",
+      "source": "Stadtwerke Hersbruck: Grundstücksentwässerung, Abschnitt Rückstauschutz (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f11",
+      "claim": "Zum Kanalunterhalt der Stadtwerke gehören vor allem die turnusmäßige Reinigung und Inspektion der Hauptkanäle, bei Bedarf mit Sonderfahrzeugen.",
+      "quote": "Zu den Aufgaben des Kanalunterhalts zählen hauptsächlich die turnusmäßige Reinigung und die Inspektion der Hauptkanäle. […] Bei Bedarf werden die Abwasserrohre dazu zunächst mit Sonderfahrzeugen gereinigt",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Kanalnetz/",
+      "source": "Stadtwerke Hersbruck: Kanalnetz (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f12",
+      "claim": "Die Satzung verbietet feste Stoffe wie Schutt, Asche, Sand, Kies oder Zement und flüssige Stoffe, die erhärten, im Kanal (§ 15 Abs. 2 Nr. 7 EWS).",
+      "quote": "feste Stoffe, auch in zerkleinerter Form, wie Schutt, Asche, Sand, Kies, Faserstoffe, Zement […] flüssige Stoffe, die erhärten",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 15 Abs. 2 Nr. 7",
+      "reused": false
+    },
+    {
+      "id": "f13",
+      "claim": "Im Trennsystem fließt Regenwasser über eigene Leitungen in ein Absetzbecken und dann ins nächste Gewässer; Putzwasser oder Chemikalien dürfen deshalb nicht in den Gully.",
+      "quote": "Das Regenwasser wird über separate Leitungen in einem Absetzbecken gesammelt, vom Straßenabrieb gereinigt und in das nächstgelegene Gewässer abgeleitet. Putzwasser oder Chemikalien dürfen daher keinesfalls über den Gully entsorgt werden!",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Kanalnetz/",
+      "source": "Stadtwerke Hersbruck: Kanalnetz (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f14",
+      "claim": "Überflutungen nach Starkregen reißen in Hersbruck nach Angaben der Stadt Gehölz und Sediment mit.",
+      "quote": "Tückisch sind die Überflutungen nach Starkregen, weil sie nicht nur Keller und Straßen überschwemmen, sondern auch allerlei Gehölz oder Sediment mitreißen.",
+      "url": "https://www.hersbruck.de/unser-hersbruck/bauen-und-wohnen/hochwasserschutz",
+      "source": "Stadt Hersbruck: Hochwasserschutz – Das geht jeden etwas an (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f15",
+      "claim": "Die EWS gilt seit 01.01.2024; bestehende Anlagen ohne Prüfnachweis aus den 15 Jahren davor sind spätestens fünf Jahre nach Inkrafttreten zu prüfen (§ 24 Abs. 2 EWS, rechnerisch bis 01.01.2029).",
+      "quote": "Diese Satzung tritt am 01. Januar 2024 in Kraft. […] bei denen nicht nachgewiesen wird, dass sie in den letzten 15 Jahren vor Inkrafttreten der Satzung nach den zur Zeit der Prüfung geltenden Rechtsvorschriften geprüft wurden, sind spätestens fünf Jahre nach Inkrafttreten der Satzung zu prüfen.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 24",
+      "reused": false
+    },
+    {
+      "id": "f16",
+      "claim": "Grundstücksanschlüsse und private Anlagen sind alle 20 Jahre ab Inbetriebnahme durch einen fachlich geeigneten Unternehmer zu prüfen; Bestätigung binnen vier Wochen, Mängel unverzüglich beheben, bei erheblichen Mängeln Nachprüfung binnen zwei Monaten; in Wasserschutzgebieten gilt die jeweilige Verordnung (§ 12 Abs. 1 EWS).",
+      "quote": "in Abständen von jeweils 20 Jahren ab Inbetriebnahme auf eigene Kosten durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen […] für Anlagen in Wasserschutzgebieten bleiben die Festlegungen in der jeweiligen Schutzgebietsverordnung unberührt. […] innerhalb von vier Wochen nach Abschluss der Prüfung unaufgefordert vorzulegen. […] erheblichen Mängeln ist innerhalb von zwei Monaten nach Ausstellung der Bestätigung eine Nachprüfung durchzuführen",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 12 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f17",
+      "claim": "Das Protokoll der Stadtwerke zur wiederkehrenden Prüfung (§ 12 EWS, Stand 2023-08) fragt ab, ob alle Grundleitungen und Schächte geprüft wurden, und nennt Drainagen und Abscheideranlagen als weitere Feststellungen.",
+      "quote": "Protokoll über den Zustand der Grundstücksentwässerungsanlage gem. § 12 der Entwässerungssatzung der Stadtwerke Hersbruck […] Alle Grundleitungen und Schächte wurden überprüft […] Sonstige Feststellungen, z.B. Drainagen, Prüfung von Abscheideranlagen",
+      "url": "https://stadtwerke-hersbruck.de/media/a2/15/e4/1692991714/2_Protokoll_wiederkehrende-Ueberpruefung_Zustand_Stand-2023-08.pdf",
+      "source": "Stadtwerke Hersbruck: Protokoll wiederkehrende Überprüfung – Zustand (Stand 2023-08)",
+      "reused": false
+    },
+    {
+      "id": "f18",
+      "claim": "Für Neu- und Umbauten gibt es ein eigenes Protokoll der Dichtheitsprüfung mit Lageplan der geprüften Leitungen und Schächte (Stand 2023-08).",
+      "quote": "Niederschrift über die Dichtheitsprüfung der Grundstücksentwässerungsanlagen bei Neu- und Umbauten […] Ein Lageplan mit Angabe der überprüften Leitungen und Schächte ist diesem Protokoll beizulegen.",
+      "url": "https://stadtwerke-hersbruck.de/media/53/33/ff/1729062904/2_Protokoll_Dichtheitspruefung_Stand-2023-08_neu.pdf",
+      "source": "Stadtwerke Hersbruck: Protokoll Dichtheitsprüfung (Stand 2023-08)",
+      "reused": false
+    },
+    {
+      "id": "f19",
+      "claim": "Neue oder geänderte Anlagen sind vor dem Verdecken und vor Inbetriebnahme durch einen nicht an der Bauausführung beteiligten, fachlich geeigneten Unternehmer zu prüfen; Dichtheitsprüfungen mit Wasser oder Luft (§ 11 Abs. 3 EWS).",
+      "quote": "vor Verdeckung der Leitungen auf satzungsgemäße Errichtung und vor ihrer Inbetriebnahme auf Mängelfreiheit durch einen nicht an der Bauausführung beteiligten fachlich geeigneten Unternehmer prüfen […] Dichtheitsprüfungen sind nach den allgemein anerkannten Regeln der Technik mit Wasser oder Luft durchzuführen.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 11 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f20",
+      "claim": "Arbeiten an Grundstücksentwässerungsanlagen dürfen nur fachlich geeignete Unternehmer ausführen; die Stadtwerke können den Nachweis der Eignung verlangen (§ 9 Abs. 6 EWS).",
+      "quote": "Die Grundstücksentwässerungsanlagen sowie Arbeiten daran dürfen nur durch fachlich geeignete Unternehmer ausgeführt werden. […] Kommunalunternehmen Stadtwerke Hersbruck kann den Nachweis der fachlichen Eignung verlangen.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 9 Abs. 6",
+      "reused": false
+    },
+    {
+      "id": "f21",
+      "claim": "Die HEWA fördert ihr Rohwasser in sieben Wasserschutzgebieten aus sechs Tiefbrunnen und fünf Quellen.",
+      "quote": "In unseren sieben weitgehend naturbelassenen Wasserschutzgebieten wird aus sechs Tiefbrunnen und fünf Quellen Rohwasser aus dem Grundwasser gefördert.",
+      "url": "https://www.hewagmbh.de/HEWA-Kategorien/Wasser/",
+      "source": "HEWA GmbH: Wasser (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f22",
+      "claim": "Die Bayerische Denkmalliste führt für Hersbruck das Ensemble Altstadt (vom Scheunenviertel im Nordosten bis zur Pegnitzinsel im Süden) und das Bodendenkmal D-5-6434-0207 „Befestigte mittelalterliche und frühneuzeitliche Altstadt von Hersbruck“.",
+      "quote": "umgrenzte historische Altstadt unter Einbeziehung des Scheunenviertels im Nordosten sowie der Pegnitzinsel im Süden […] D-5-6434-0207 Befestigte mittelalterliche und frühneuzeitliche Altstadt von Hersbruck.",
+      "url": "https://geodaten.bayern.de/denkmal_static_data/externe_denkmalliste/pdf/denkmalliste_merge_574132.pdf",
+      "source": "Bayerisches Landesamt für Denkmalpflege: Denkmalliste Hersbruck (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f23",
+      "claim": "Wer Erdarbeiten vornehmen will, obwohl er weiß oder annehmen muss, dass dort Bodendenkmäler liegen, braucht eine Erlaubnis (Art. 7 Abs. 1 BayDSchG).",
+      "quote": "zu einem anderen Zweck Erdarbeiten auf einem Grundstück vornehmen will, obwohl er weiß oder vermutet oder den Umständen nach annehmen muß, daß sich dort Bodendenkmäler befinden, bedarf der Erlaubnis.",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayDSchG-7",
+      "source": "Bayerisches Denkmalschutzgesetz, Art. 7 (gesetze-bayern.de)",
+      "reused": false
+    },
+    {
+      "id": "f24",
+      "claim": "Vor Herstellung oder Änderung einer privaten Anlage sind Unterlagen bei den Stadtwerken einzureichen; die Zustimmung gilt als erteilt, wenn sie nicht binnen drei Monaten schriftlich verweigert wird (§ 10 EWS).",
+      "quote": "Bevor die Grundstücksentwässerungsanlage hergestellt oder geändert wird, sind dem Kommunalunternehmen Stadtwerke Hersbruck folgende Unterlagen in doppelter Fertigung einzureichen […] nicht innerhalb von drei Monaten nach Zugang der vollständigen Planunterlagen seine Zustimmung schriftlich verweigert.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 10",
+      "reused": false
+    },
+    {
+      "id": "f25",
+      "claim": "Einen aktuellen Kanalbestandsplan beantragt man bei der Planauskunft der HEWA.",
+      "quote": "Ein aktueller Kanalbestandsplan ist bei der Planauskunft unter planauskunft@hewagmbh.de zu beantragen.",
+      "url": "https://stadtwerke-hersbruck.de/media/69/27/62/1692981851/2_Antrag_voruebergehende-Einleitung_Stand-2023-08.pdf",
+      "source": "Stadtwerke Hersbruck: Antrag zur vorübergehenden Einleitung von Grundwasser (Stand 2023-08)",
+      "reused": false
+    },
+    {
+      "id": "f26",
+      "claim": "Beginn des Herstellens, Änderns oder größerer Unterhaltungsarbeiten ist spätestens drei Tage vorher schriftlich anzuzeigen, mit Nennung des Unternehmers (§ 11 Abs. 1 EWS).",
+      "quote": "den Beginn des Herstellens, des Änderns, des Ausführens größerer Unterhaltungsarbeiten oder des Beseitigens spätestens drei Tage vorher schriftlich anzuzeigen und gleichzeitig den Unternehmer zu benennen.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 11 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f27",
+      "claim": "Im Sanierungsprotokoll der Stadtwerke (Stand 2023-08) wird die Dichtigkeit nach einer Reparatur per Kamerabefahrung, nach Renovierung/Erneuerung per Dichtheitsprüfung nach DIN EN 1610 nachgewiesen; es unterschreibt auch die durchführende Firma.",
+      "quote": "Protokoll über die Sanierung der Grundstücksentwässerungsanlage […] Renovierung / Erneuerung (B) […] nachgewiesen durch Durchführung einer Kamerabefahrung […] nachgewiesen durch Durchführung einer Dichtheitsprüfung nach DIN EN 1610 […] Unterschrift der durchführenden Firma",
+      "url": "https://stadtwerke-hersbruck.de/media/fe/a6/f8/1692991714/2_Protokoll_wiederkehrende-Ueberpruefung_Sanierung_Stand-2023-08.pdf",
+      "source": "Stadtwerke Hersbruck: Protokoll wiederkehrende Überprüfung – Sanierung (Stand 2023-08)",
+      "reused": false
+    },
+    {
+      "id": "f28",
+      "claim": "Beim Schlauchlining der Stadtwerke öffnet ein Roboter die Zuläufe der renovierten Strecke wieder; es entsteht ein naht- und muffenloses Rohr im Rohr.",
+      "quote": "Anschließend werden der Anfangs- und Endschacht sowie die Zuläufe innerhalb der renovierten Strecke von einem Roboter wieder geöffnet. Das Ergebnis ist ein naht- und muffenloses, formschlüssiges",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Kanalnetz/",
+      "source": "Stadtwerke Hersbruck: Kanalnetz, Abschnitt Schlauchlining (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f29",
+      "claim": "Zur öffentlichen Einrichtung gehören nur die im Straßengrund liegenden Teile der Grundstücksanschlüsse; den übrigen Teil stellt der Eigentümer her, erneuert und unterhält ihn (§ 1 Abs. 3, § 8 Abs. 1 EWS).",
+      "quote": "Zur Entwässerungseinrichtung gehören auch die im öffentlichen Straßengrund liegenden Teile der Grundstücksanschlüsse. […] Der Grundstücksanschluss wird, soweit er nicht nach § 1 Abs. 3 Bestandteil der Entwässerungseinrichtung ist, vom Grundstückseigentümer hergestellt, verbessert, erneuert, geändert und unterhalten",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 1 Abs. 3 und § 8 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f30",
+      "claim": "Die Längsschnitte zum Antrag müssen u. a. die höchste Grundwasseroberfläche zeigen (§ 10 Abs. 1 Buchst. c EWS).",
+      "quote": "Querschnitte und Gefälle der Kanäle, Schächte, höchste Grundwasseroberfläche zu ersehen sind",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 10 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f31",
+      "claim": "Grundwasser darf grundsätzlich nicht in die Kanalisation; eine vorübergehende Einleitung bei Bauvorhaben ist genehmigungspflichtig und setzt die wasserrechtliche Erlaubnis für die Absenkung voraus.",
+      "quote": "Die wasserrechtliche Erlaubnis für die Grundwasserabsenkung muss bereits vorhanden sein. Entsprechend § 14 EWS ist eine Einleitung von Grundwasser in die städtische Kanalisation nicht gestattet. Eine Ausnahme für eine vorübergehende Einleitung von Grundwasser ist genehmigungs- und kostenpflichtig.",
+      "url": "https://stadtwerke-hersbruck.de/media/69/27/62/1692981851/2_Antrag_voruebergehende-Einleitung_Stand-2023-08.pdf",
+      "source": "Stadtwerke Hersbruck: Antrag zur vorübergehenden Einleitung von Grundwasser (Stand 2023-08)",
+      "reused": false
+    },
+    {
+      "id": "f32",
+      "claim": "Pressemitteilung vom 29.04.2026: Eigentümer müssen auch melden, wenn sich ändert, wo oder wie Niederschlagswasser abgeleitet wird, und zwar unverzüglich mit Lageplan.",
+      "quote": "Datum: 29. April 2026 […] Das gilt auch bei Änderungen der Versiegelungsflächen oder der Frage, wo oder wie das Niederschlagswasser abgeleitet wird. […] Dieser muss unter Vorlage eines Lageplanes Veränderungen ebenso unverzüglich bei den Stadtwerken melden, wie auch eine Änderung des Einleitungsverhaltens.",
+      "url": "https://stadtwerke-hersbruck.de/media/70/11/56/1778151863/20260429_PM_Meldepflicht_bauliche_Aenderungen.pdf?ts=1778151863",
+      "source": "Stadtwerke Hersbruck: Pressemitteilung Meldepflicht für bauliche Änderungen (29.04.2026)",
+      "reused": false
+    },
+    {
+      "id": "f33",
+      "claim": "Im Abwasser, das an der Hersbrucker Kläranlage ankommt, sind Klopapierreste, Feuchttücher und Sand.",
+      "quote": "Das Schmutzwasser, das in der Kläranlage ankommt, ist nicht nur durch […] wie Klopapierreste, Feuchttücher oder Sand verunreinigt.",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Klaeranlage/",
+      "source": "Stadtwerke Hersbruck: Kläranlage (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f34",
+      "claim": "Zigarettenkippen, Feuchttücher und Wattestäbchen stören als falsch entsorgte Abfälle die Abwasserreinigung.",
+      "quote": "Aber auch über die Kanalisation falsch entsorgte Abfälle wie Zigarettenkippen, Feuchttücher oder Wattestäbchen stören die Abwasserreinigung",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Klaeranlage/",
+      "source": "Stadtwerke Hersbruck: Kläranlage, Abschnitt Besseres Abwasser (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f35",
+      "claim": "Wegen der Topografie kann nicht alles Abwasser im Freispiegelgefälle zur Kläranlage fließen; die Stadtwerke überwinden Höhenunterschiede mit Pumpstationen.",
+      "quote": "Aufgrund der topographischen Gegebenheiten können nicht alle […] im Freispiegelgefälle zur Zentralkläranlage abgeleitet werden. Um die Höhendifferenzen zu überwinden",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Kanalnetz/",
+      "source": "Stadtwerke Hersbruck: Kanalnetz (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f36",
+      "claim": "Eine für die Entwässerung nötige Hebeanlage gehört zur privaten Grundstücksentwässerungsanlage; bei fehlendem Gefälle können die Stadtwerke sie verlangen (§ 3 Nr. 8, § 9 Abs. 4 EWS).",
+      "quote": "Hierzu zählt auch die im Bedarfsfall erforderliche Hebeanlage zur ordnungsgemäßen Entwässerung eines Grundstücks (§ 9 Abs. 4). […] Besteht zum Kanal kein ausreichendes Gefälle, kann das Kommunalunternehmen Stadtwerke Hersbruck vom Grundstückseigentümer den Einbau und den Betrieb einer Hebeanlage",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 3 Nr. 8 und § 9 Abs. 4",
+      "reused": false
+    },
+    {
+      "id": "f37",
+      "claim": "Laut Merkblatt der Stadtwerke (Stand 2023-08) ist eine Hebeanlage mit Rückstauschleife der sicherste Schutz und pumpt auch bei Rückstau; sie wirkt nur, wenn sie regelmäßig gewartet und richtig bedient wird.",
+      "quote": "Der Betrieb einer Abwasserhebeanlage mit Rückstauschleife über die Rückstauebene ist der sicherste Schutz. Die Hebeanlage pumpt auch bei Rückstau das Abwasser aus den tiefgelegenen Räumen in die öffentliche Kanalisation. […] nur wirkungsvoll, wenn sie regelmäßig gewartet und richtig bedient werden.",
+      "url": "https://stadtwerke-hersbruck.de/media/fb/c4/48/1692981856/3_Info_Rueckstauschutz_Stand-2023-08.pdf",
+      "source": "Stadtwerke Hersbruck: Info Rückstauschutz (Stand 2023-08)",
+      "reused": false
+    },
+    {
+      "id": "f38",
+      "claim": "Abwasser, das Leichtflüssigkeiten wie Öle oder Fette mitführen kann, muss über einen Abscheider laufen; die Stadtwerke können Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen; Abscheidegut ist schadlos zu entsorgen (§ 16 EWS).",
+      "quote": "ist das Abwasser über in die Grundstücksentwässerungsanlage eingebaute Leichtflüssigkeits- bzw. Fettabscheider abzuleiten. […] kann den Nachweis der ordnungsgemäßen Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen. […] Abscheidegut ist schadlos zu entsorgen.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 16",
+      "reused": false
+    },
+    {
+      "id": "f39",
+      "claim": "Zum Entwässerungsantrag (Stand 2023-08) gehören bei Bedarf Detailzeichnungen oder Prospekte von Bauteilen wie Fettabscheidern und Hebeanlagen.",
+      "quote": "Detailzeichnungen / Prospekte (Bauteile wie z. B. Fettabscheider, Hebeanlagen)",
+      "url": "https://stadtwerke-hersbruck.de/media/3a/ed/39/1750145967/2_Entwaesserungsantrag_Stand_2023-08.pdf?ts=1750145967",
+      "source": "Stadtwerke Hersbruck: Entwässerungsantrag (Stand 2023-08)",
+      "reused": false
+    },
+    {
+      "id": "f40",
+      "claim": "Abwasser aus Industrie- und Gewerbebetrieben darf nicht wärmer als 35 °C sein und keine aufschwimmenden Öle und Fette enthalten (§ 15 Abs. 2 Nr. 11 EWS).",
+      "quote": "Abwasser aus Industrie- und Gewerbebetrieben, […] das wärmer als + 35° C ist, […] das aufschwimmende Öle und Fette enthält,",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 15 Abs. 2 Nr. 11",
+      "reused": false
+    },
+    {
+      "id": "f41",
+      "claim": "Die Pflichten der Satzung gelten auch für Wohnungs- und Teileigentümer; von mehreren dinglich Berechtigten ist jeder verpflichtet, sie haften als Gesamtschuldner (§ 2 Abs. 2 EWS).",
+      "quote": "Wohnungseigentümer, […] mehreren dinglich Berechtigten ist jeder berechtigt und verpflichtet; sie haften als Gesamtschuldner.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 2 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f42",
+      "claim": "Die Einleitung von Abwasser bei Freiluftveranstaltungen ist genehmigungspflichtig; bei fetthaltigem Abwasser nur mit vorgeschalteter Fettabscheidung (§ 14 Abs. 2 EWS).",
+      "quote": "Die Einleitung des bei Freiluftveranstaltungen anfallenden Abwassers ist genehmigungspflichtig. Bei Anfall von fetthaltigem Abwasser wird die Genehmigung nur erteilt, wenn entsprechende Fettabscheidevorrichtungen vorgeschaltet werden.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 14 Abs. 2",
+      "reused": false
+    },
+    {
+      "id": "f43",
+      "claim": "Für mobile Entwässerungseinheiten (z. B. Spülmobil, Imbiss, WC-Container) gibt es ein eigenes Antragsformular; den Kanalbestandsplan liefert die Planauskunft der HEWA (Stand 2023-08).",
+      "quote": "Antrag zum Anschluss von mobilen Entwässerungseinheiten an die städtische Kanalisation […] Spülmobil […] Imbiss […] Ein aktueller Kanalbestandsplan ist bei der Planauskunft unter planauskunft@hewagmbh.de zu beantragen.",
+      "url": "https://stadtwerke-hersbruck.de/media/30/f8/1a/1692981850/2_Anschluss-mobiler-Entwaesserungsanlagen_Stand-2023-08.pdf",
+      "source": "Stadtwerke Hersbruck: Antrag zum Anschluss mobiler Entwässerungsanlagen (Stand 2023-08)",
+      "reused": false
+    },
+    {
+      "id": "f44",
+      "claim": "Die HEWA ordnet ihr Wasser dem Härtebereich mittel zu; dieser umfasst 1,5 bis 2,5 mmol Calciumcarbonat je Liter bzw. 8,4 bis 14 °dH.",
+      "quote": "Die Härtebereiche beruhen auf europäischem Recht. […] Millimol Calciumcarbonat je Liter: 1,5 bis 2,5 – entspricht° deutscher Härte: 8,4 bis 14 °dH",
+      "url": "https://www.hewagmbh.de/HEWA-Kategorien/Wasser/",
+      "source": "HEWA GmbH: Wasser, Abschnitt Härtegrad (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f45",
+      "claim": "Vom Lindlberg werden Altensittenbach und weite Teile der Stadt versorgt; Ellenbach und Leutenbach erhalten ihr Wasser über den Hochbehälter Kruppacher Weg (mit Wasser der Scharrer- und Arzbergquelle) und den Hochbehälter Bergseestraße.",
+      "quote": "Vom Lindlberg aus werden Altensittenbach und weite Teile des Stadtgebiets Hersbrucks versorgt. […] In ihm sammelt sich auch das Wasser der Scharrer- und der Arzbergquelle. Vom Kruppacher Weg wird ein Teil des Trinkwassers in den Hochbehälter Bergseestraße gepumpt, um Ellenbach und Leutenbach zu versorgen.",
+      "url": "https://www.hewagmbh.de/HEWA-Kategorien/Wasser/",
+      "source": "HEWA GmbH: Wasser, Abschnitt Versorgung (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f46",
+      "claim": "Die Stadtwerke zählen Öle und Fette, Essensreste, Chemikalien, Medikamente und Säuren zu den Stoffen, die nicht in Ausguss oder Toilette gehören.",
+      "quote": "Was darf nicht in den Ausguss oder die Toilette? […] Öle und Fette […] Essensreste […] Chemikalien, Gifte oder auch Kupfer […] Medikamente […] Säuren und Fette",
+      "url": "https://stadtwerke-hersbruck.de/Service-Links/FAQ/",
+      "source": "Stadtwerke Hersbruck: FAQ (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f47",
+      "claim": "Beim Unwetter am Abend des 21. Mai 2024 waren in Hersbruck vor allem im Stadtteil Buchgebiet Straßen überflutet; Treibgut verstopfte die Durchläufe eines Entwässerungsgrabens, die Feuerwehr öffnete mehrere Kanalschächte.",
+      "quote": "das Unwetter am Dienstagabend (21. Mai 2024) vor allem in der Hersbrucker Schweiz […] war vor allem der Stadtteil Buchgebiet von überfluteten Straßen betroffen […] Treibgut im Entwässerungsgraben verstopften die Durchläufe und das Wasser suchte sich seinen Weg über die Straße. […] mussten mehrere Kanalschächte öffnen",
+      "url": "https://www.infranken.de/lk/nuernberg/blaulicht/unwetter-in-hersbrucker-schweiz-landwirte-werden-zu-rettern-in-not-art-5873026",
+      "source": "inFranken.de: Unwetter in Hersbrucker Schweiz (aktualisiert 22.05.2024)",
+      "reused": false
+    },
+    {
+      "id": "f48",
+      "claim": "Wegen der Lage zwischen Arzberg und Reschenberg im Süden und Steinberg sowie Großem und Kleinem Hansgörgl im Norden fließt Starkregen in Hersbruck fast überall Richtung Pegnitz.",
+      "quote": "In Hersbruck suchen sich die Niederschläge nach so einem Starkregen fast überall ihren Weg in Richtung Pegnitz",
+      "url": "https://www.hersbruck.de/unser-hersbruck/bauen-und-wohnen/hochwasserschutz",
+      "source": "Stadt Hersbruck: Hochwasserschutz – Das geht jeden etwas an (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f49",
+      "claim": "Bei Starkregen können in ein bis zwei Stunden mehr als 100 Liter pro Quadratmeter fallen, etwa ein Achtel des üblichen Jahresniederschlags in Hersbruck.",
+      "quote": "In ein bis zwei Stunden können dann mehr als 100 Liter pro Quadratmeter fallen. Das entspricht etwa einem Achtel der Regenmenge, die in Hersbruck normalerweise pro Jahr vom Himmel kommt.",
+      "url": "https://www.hersbruck.de/unser-hersbruck/bauen-und-wohnen/hochwasserschutz",
+      "source": "Stadt Hersbruck: Hochwasserschutz – Das geht jeden etwas an (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f50",
+      "claim": "Die Stadtwerke Hersbruck sind Mo–Fr 8–12 Uhr sowie Mo, Di, Do 13.30–16 Uhr erreichbar; ihre Notfallnummern gelten für Strom sowie Gas/Wasser.",
+      "quote": "Montag bis Freitag […] 08.00 bis 12.00 Uhr […] Montag, Dienstag, Donnerstag […] 13.30 Uhr bis 16.00 Uhr […] Strom: 09151/8197-60 […] Gas/Wasser: 09151/8197-61",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Kanalnetz/",
+      "source": "Stadtwerke Hersbruck: Kanalnetz, Kontakt- und Öffnungszeitenblock (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "f51",
+      "claim": "Störungen und Schäden an Grundstücksanschlüssen und privaten Anlagen sind den Stadtwerken unverzüglich anzuzeigen (§ 12 Abs. 3 EWS).",
+      "quote": "Der Grundstückseigentümer hat Störungen und Schäden an den Grundstücksanschlüssen, Messschächten, Grundstücksentwässerungsanlagen, Überwachungseinrichtungen und Abwasserbehandlungsanlagen unverzüglich dem Kommunalunternehmen Stadtwerke Hersbruck anzuzeigen.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 12 Abs. 3",
+      "reused": false
+    },
+    {
+      "id": "f52",
+      "claim": "Muss wegen Gefahr in Verzug sofort gearbeitet werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen (§ 11 Abs. 1 EWS).",
+      "quote": "wegen Gefahr in Verzug mit den Arbeiten sofort begonnen werden, ist der Beginn innerhalb von 24 Stunden schriftlich anzuzeigen.",
+      "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033",
+      "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 11 Abs. 1",
+      "reused": false
+    },
+    {
+      "id": "f53",
+      "claim": "Bei Rückstau können laut Merkblatt auch Hofflächen, Garageneinfahrten, Lichtschächte und Außentreppen überflutet werden.",
+      "quote": "Dies betrifft aber auch andere tiefliegende Flächen, wie beispielsweise Hofflächen, Garageneinfahrten, Lichtschächte und Außentreppen.",
+      "url": "https://stadtwerke-hersbruck.de/media/fb/c4/48/1692981856/3_Info_Rueckstauschutz_Stand-2023-08.pdf",
+      "source": "Stadtwerke Hersbruck: Info Rückstauschutz (Stand 2023-08)",
+      "reused": false
+    },
+    {
+      "id": "f54",
+      "claim": "Die Stadt Hersbruck beobachtet zunehmend häufigere und heftigere Hochwasser und verweist auf die Pflicht zur Eigenvorsorge nach § 5 Abs. 2 WHG sowie auf den Schutz vor Rückstau.",
+      "quote": "Hochwasser treten auch in Hersbruck zunehmend häufiger und heftiger auf […] Jeder, der von Hochwasser betroffen sein kann, ist im Rahmen seiner Möglichkeiten und des Zumutbaren verpflichtet, eigene Vorsorgemaßnahmen […] Wichtig ist auch der Schutz Ihres Gebäudes vor eindringendem Kanalisationswasser (Rückstau).",
+      "url": "https://www.hersbruck.de/unser-hersbruck/bauen-und-wohnen/hochwasserschutz",
+      "source": "Stadt Hersbruck: Hochwasserschutz – Das geht jeden etwas an (abgerufen 07.12.2026)",
+      "reused": false
+    },
+    {
+      "id": "h1",
+      "claim": "Das Netz umfasst 85,8 km Rohrkanäle; Misch- und Trennsystem sind beide im Einsatz.",
+      "quote": "Zur Abwasserableitung dienen 85,8 Kilometer Rohrkanäle. […] In Hersbruck sind für die Grundstücksentwässerung folgende zwei Entwässerungssysteme im Einsatz.",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Kanalnetz/",
+      "source": "Stadtwerke Hersbruck: Kanalnetz",
+      "reused": true
+    },
+    {
+      "id": "h6",
+      "claim": "Seit März 2021 werden nach und nach alle öffentlichen Kanäle per Kamera inspiziert.",
+      "quote": "werden seit März 2021 Stück für Stück alle öffentlichen Kanäle mittels TV-Befahrung inspiziert",
+      "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Kanalnetz/",
+      "source": "Stadtwerke Hersbruck: Kanalnetz",
+      "reused": true
+    },
+    {
+      "id": "h11",
+      "claim": "Trinkwasser im Hochbehälter Lindelberg: Gesamthärte 12,0 °dH (Probe vom 15.10.2025).",
+      "quote": "Probenahme: HB Lindelberg (Reinwasser) vom 15.10.2025 […] Gesamthärte ber. als Calciumcarbonat […] 12,0",
+      "url": "https://www.hewagmbh.de/media/bf/48/46/1795680575/Pruefbericht-Trinkwasserqualitaet-aktuell.PDF?ts=1795680575",
+      "source": "HEWA GmbH: Prüfbericht Trinkwasser, Probe vom 15.10.2025",
+      "reused": true
+    },
+    {
+      "id": "h13",
+      "claim": "Bei Überschwemmung auf privatem Grund kann eine Rohrreinigungsfirma beauftragt werden, bei akuter Überschwemmungsgefahr im öffentlichen Netz Feuerwehr 112, bei übertretendem Gullydeckel kanal@stadtwerke-hersbruck.de.",
+      "quote": "Bei Überschwemmung auf privatem Grund können Sie eine Rohrreinigungsfirma beauftragen. […] wenden Sie sich bitte an die Feuerwehr unter 112. […] Bei Übertreten eines Gullideckels oder einem Rohrbruch melden Sie sich unter",
+      "url": "https://stadtwerke-hersbruck.de/Service-Links/FAQ/",
+      "source": "Stadtwerke Hersbruck: FAQ",
+      "reused": true
+    }
+  ],
+  "pages": [
+    {
+      "serviceSlug": "abflussreinigung",
+      "h1": "Abflussreinigung Hersbruck",
+      "seoTitle": "Abflussreinigung Hersbruck – Spüle, Dusche & Kalk",
+      "metaDescription": "Abflussreinigung in Hersbruck: Spüle läuft langsam ab? 24 h erreichbar. Mit Härtewerten der HEWA und was nicht in den Ausguss gehört.",
+      "intro": [
+        "Das Leitungswasser in Hersbruck stammt aus Tiefbrunnen und Quellen der HEWA und zählt zum Härtebereich mittel. In Duschsieb, Siphon und Waschtischablauf setzt sich deshalb mit der Zeit ein Kalkfilm ab, in dem sich Haare und Seifenreste sammeln.",
+        "Läuft das Waschbecken nur noch zögerlich ab oder steht Wasser in der Duschtasse, holen wir den Belag mechanisch aus Siphon und Anschlussleitung. Ätzende Reiniger aus dem Handel brauchen Sie dafür nicht."
+      ],
+      "localServiceInfo": [
+        "Wir reinigen verstopfte Abflüsse von Waschbecken, Dusche, Badewanne und Küchenspüle, in Wohnungen der Altstadt ebenso wie in Häusern in Altensittenbach, Ellenbach und Kühnhofen. Meist genügt eine Spirale durch Siphon oder Revisionsöffnung.",
+        "Sagen Sie uns beim Anruf, welcher Ablauf betroffen ist, ob die Spülmaschine am selben Anschluss hängt und ob schon ein Reiniger im Becken steht. So wissen unsere Monteure, womit sie anfangen und worauf sie achten müssen."
+      ],
+      "sections": [
+        {
+          "heading": "Härtebereich mittel vom Lindlberg: was das für Hersbrucker Abflüsse bedeutet",
+          "blocks": [
+            {
+              "p": "Die HEWA ordnet ihr Trinkwasser dem Härtebereich mittel zu, das sind nach den europäischen Härtebereichen 8,4 bis 14 Grad deutscher Härte. Im Prüfbericht für den Hochbehälter am Lindlberg, Probe vom 15. Oktober 2025, steht eine Gesamthärte von 12,0 °dH."
+            },
+            {
+              "p": "Vom Lindlberg aus werden Altensittenbach und weite Teile der Stadt versorgt. Ellenbach und Leutenbach bekommen ihr Wasser über den Hochbehälter am Kruppacher Weg, in dem auch Wasser der Scharrer- und der Arzbergquelle zusammenläuft, und von dort über die Bergseestraße."
+            },
+            {
+              "h3": "Woran Sie Kalk im Abfluss erkennen"
+            },
+            {
+              "p": "Weiße Ränder am Duschsieb und ein rauer, grauer Belag im ausgebauten Siphon sind typische Zeichen. Wir lösen solche Beläge mit der Spirale und tragen feste Krusten in der Leitung mit einem Fräskopf ab. Danach spülen wir nach und prüfen, ob das Wasser wieder frei abläuft."
+            }
+          ],
+          "factIds": ["f44", "h11", "f45"]
+        },
+        {
+          "heading": "Öle, Essensreste, Säuren: was die Stadtwerke Hersbruck nicht im Ausguss wollen",
+          "blocks": [
+            {
+              "p": "Auf ihrer Seite mit häufigen Fragen listen die Stadtwerke Hersbruck auf, was nicht in Ausguss oder Toilette gehört. Für Küche und Bad sind diese Punkte die wichtigsten:"
+            },
+            {
+              "ul": [
+                "**Öle und Fette:** Bratfett fließt warm ab und wird im kühleren Rohr fest. Dort hält es Krümel und Kaffeesatz fest.",
+                "**Essensreste:** Sie setzen sich in Bögen und flachen Leitungsstücken ab und gären dort.",
+                "**Säuren und Chemikalien:** Sie greifen Dichtungen und ältere Metallrohre an, einen festen Pfropfen lösen sie trotzdem selten.",
+                "**Medikamente:** Sie gehören nicht ins Waschbecken, auch nicht in kleinen Mengen."
+              ]
+            },
+            {
+              "p": "Ist der Abfluss trotzdem zu, reinigen wir Siphon und Anschlussleitung mechanisch. Danach zeigen wir Ihnen, was wir herausgeholt haben, damit Sie wissen, woher der Pfropfen kam und wie Sie den nächsten vermeiden."
+            }
+          ],
+          "factIds": ["f46"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Ist das Wasser in Ellenbach genauso hart wie am Lindlberg?",
+          "a": "Das lässt sich aus den veröffentlichten Daten nicht sicher sagen. Die HEWA nennt für ihr Wasser den Härtebereich mittel, der Messwert von 12,0 °dH stammt aber vom Hochbehälter am Lindlberg. Ellenbach wird über den Kruppacher Weg versorgt, wo Quellwasser hinzukommt. Den Wert für Ihre Straße erfahren Sie bei der HEWA.",
+          "factIds": ["f45", "h11"]
+        },
+        {
+          "q": "Die Stadtwerke Hersbruck wollen keine Fette im Ausguss – gilt das auch für einen Rest Bratfett?",
+          "a": "Ja. Die Stadtwerke nennen Öle und Fette ohne Mengengrenze unter den Stoffen, die nicht ins Abwasser gehören. Heißes Wasser schiebt das Fett nur ein Stück weiter, wo es an der kühleren Rohrwand erstarrt. Wischen Sie Pfanne und Teller mit Küchenpapier aus und geben Sie es in den Restmüll.",
+          "factIds": ["f46"]
+        },
+        {
+          "q": "In unserer Küche in Kühnhofen drückt die Spülmaschine Wasser in die Spüle – woran liegt das?",
+          "a": "Spülmaschine und Spüle hängen meist am selben Abfluss. Pumpt die Maschine ab und das Wasser steigt im Becken, sitzt der Belag hinter dem Abzweig in der gemeinsamen Leitung. Lassen Sie die Maschine bis zur Reinigung aus. Wir reinigen die Leitung bis zur Fallleitung und testen danach mit einem Spülgang."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalreinigung",
+      "h1": "Kanalreinigung Hersbruck",
+      "seoTitle": "Kanalreinigung Hersbruck – Grundleitung bis zum Schacht",
+      "metaDescription": "Kanalreinigung in Hersbruck: Grundleitung verstopft? 24 h erreichbar. Wo Ihr Teil endet: Grundstücksgrenze oder Kontrollschacht nach Satzung.",
+      "intro": [
+        "Zwischen Kellerwand und Kontrollschacht liegt in Hersbruck der Teil der Abwasserleitung, um den sich die Eigentümer selbst kümmern. Setzt er sich zu, steigt das Wasser zuerst im Bodenablauf im Keller oder in der untersten Toilette.",
+        "Wir machen diese Grundleitung mit Hochdruckdüse und Fräskopf wieder durchgängig. Den Weg hinein nehmen wir über den Kontrollschacht im Hof oder Vorgarten oder über eine Reinigungsöffnung im Haus."
+      ],
+      "localServiceInfo": [
+        "Grundleitungen und Hausanschlüsse reinigen wir in der Kernstadt ebenso wie in Altensittenbach, Leutenbach und Großviehberg. Gelöstes Material spülen wir zum Schacht und holen es dort heraus.",
+        "Hilfreich ist, wenn Sie uns am Telefon sagen, wo der Kontrollschacht liegt und ob er frei zugänglich ist. Erwähnen Sie auch, ob Regenwasser vom Dach in dieselbe Leitung läuft und ob Bäume nahe der Leitung stehen."
+      ],
+      "sections": [
+        {
+          "heading": "Grundstücksgrenze oder Kontrollschacht: wo in Hersbruck Ihr Leitungsteil endet",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke Hersbruck schreiben, dass alle Hausanschlusskanäle bis zur Grundstücksgrenze öffentlich sind. Ihr Netz endet in der Regel an der Grenze des Grundstücks oder am Kontrollschacht."
+            },
+            {
+              "p": "Die Entwässerungssatzung vom 23. November 2023 rechnet alles bis einschließlich Kontrollschacht zur privaten Grundstücksentwässerungsanlage. Gibt es keinen Schacht, endet die private Anlage an der Grenze zum öffentlichen Straßengrund."
+            },
+            {
+              "h3": "Warum der Schacht frei bleiben muss"
+            },
+            {
+              "p": "Der Kontrollschacht muss nach Angaben der Stadtwerke jederzeit zugänglich sein und darf nicht überfüllt werden. Für uns ist er der Einstieg: Von dort spülen wir die Grundleitung Richtung Haus frei und sehen am Wasserstand, ob sich das Wasser vor oder hinter dem Schacht staut."
+            }
+          ],
+          "factIds": ["f1", "f2", "f4"]
+        },
+        {
+          "heading": "Wurzelfest und dicht: was die Hersbrucker Satzung von Grundleitungen verlangt",
+          "blocks": [
+            {
+              "p": "Nach § 9 der Satzung müssen private Leitungen frostfrei liegen und wasserdicht, gasdicht und wurzelfest sein. Eine Schwachstelle meldet sich oft zuerst als Verstopfung, wenn Wurzeln durch eine undichte Muffe wachsen und Papier und Fett abfangen."
+            },
+            {
+              "p": "Das öffentliche Netz, an das Ihre Leitung anschließt, ist 85,8 Kilometer lang und arbeitet je nach Straße als Misch- oder Trennsystem. Rund 14.000 Hausanschlüsse aus Hersbruck und vier Nachbargemeinden leiten nach Angaben der Stadtwerke hinein."
+            },
+            {
+              "ul": [
+                "**Hochdruckdüse:** löst Fett, Sand und Schlamm und spült sie zum Schacht.",
+                "**Fräskopf:** schneidet eingewachsene Wurzeln aus dem Rohr.",
+                "**Kamera:** zeigt danach auf Wunsch die Muffe, durch die sie gekommen sind."
+              ]
+            }
+          ],
+          "factIds": ["f5", "h1", "f6"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Fließt das Abwasser aus Leutenbach auch zur Kläranlage an der Fred-Schäfer-Straße?",
+          "a": "Die Stadtwerke betreiben im Stadtteil Leutenbach eine eigene Kläranlage. Die Hauptanlage an der Fred-Schäfer-Straße im Westen der Stadt ist für 36.000 Einwohnerwerte ausgelegt und reinigt auch Abwasser aus Nachbargemeinden. Für Ihre Grundleitung ändert das nichts: Bis zum Kontrollschacht gehört sie zu Ihrem Grundstück.",
+          "factIds": ["f7", "f8", "f2"]
+        },
+        {
+          "q": "Bei unserem Haus in Kühnhofen finden wir keinen Kontrollschacht – müssen wir einen bauen lassen?",
+          "a": "Die Satzung sieht am Ende jeder privaten Anlage einen Kontrollschacht vor. Fehlt er, können die Stadtwerke ihn nachträglich verlangen, wenn er für Prüfung und Betrieb des Anschlusses nötig ist. Fragen Sie dort nach. Bis dahin reinigen wir die Leitung über eine Reinigungsöffnung im Keller.",
+          "factIds": ["f3"]
+        },
+        {
+          "q": "Wo legen die Stadtwerke Hersbruck die Rückstauebene für mein Haus fest?",
+          "a": "In der Regel auf Höhe der Straßenoberkante an der Stelle, an der Ihre Leitung an den öffentlichen Kanal anschließt. In Einzelfällen setzen die Stadtwerke eine andere Höhe fest, das steht dann in den Genehmigungsunterlagen Ihrer Anlage. Alle Abläufe darunter brauchen einen Schutz gegen Rückstau.",
+          "factIds": ["f9"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "hochdruckspuelung",
+      "h1": "Hochdruckspülung Hersbruck",
+      "seoTitle": "Hochdruckspülung Hersbruck – Sand, Fett & Sediment",
+      "metaDescription": "Hochdruckspülung in Hersbruck: Sand oder Fett in der Leitung? 24 h erreichbar. Warum die Stadtwerke auch Spülen als Rückstau-Ursache nennen.",
+      "intro": [
+        "Ein Starkregen über Hersbruck reißt nach Angaben der Stadt Gehölz und Sediment mit. Was davon über Hofabläufe in die Grundleitung gelangt, kann sich dort als Schicht am Rohrboden absetzen.",
+        "Dazu kommen Fett aus Küchenleitungen und Sand von Bauarbeiten am Haus. Die Düse löst diese Beläge von der ganzen Rohrwand und spült sie zum Schacht, wo wir sie herausholen."
+      ],
+      "localServiceInfo": [
+        "Wir spülen Fallleitungen, Grundleitungen und Hofabläufe, vom Mehrfamilienhaus in Altensittenbach bis zum Einfamilienhaus in Weiher oder Ellenbach. Druck, Wassermenge und Düse stellen wir auf Material und Alter des Rohrs ein.",
+        "Nennen Sie uns beim Anruf das ungefähre Baujahr, wo Schacht und Reinigungsöffnung liegen und ob Regenwasser mit in die Leitung fließt. Bei alten oder beschädigten Rohren schauen wir zuerst mit der Kamera hinein."
+      ],
+      "sections": [
+        {
+          "heading": "Rückstau durch Spülen: worauf die Stadtwerke Hersbruck hinweisen",
+          "blocks": [
+            {
+              "p": "Auf ihrer Seite zur Grundstücksentwässerung nennen die Stadtwerke Hersbruck neben starkem Regen und verstopften Leitungen auch das Spülen von Leitungen als Ursache für Rückstau. Gebiete mit Mischwassersystem gelten dort als besonders gefährdet."
+            },
+            {
+              "p": "Bei einer Spülung im Haus muss das gelöste Material deshalb ungehindert Richtung Kanal abfließen können. Bevor wir Druck aufbauen, gehen wir mit Ihnen diese Punkte durch:"
+            },
+            {
+              "ul": [
+                "**Abläufe im Keller:** Liegen sie unter der Rückstauebene, behalten wir sie während der Arbeit im Blick.",
+                "**WC-Deckel:** Sie bleiben zu, weil in der Leitung Druck entsteht.",
+                "**Wasser im Haus:** Alle Bewohner lassen während der Spülung nichts laufen.",
+                "**Richtung:** Wir spülen so, dass der Schmutz zum Schacht wandert und nicht ins Haus."
+              ]
+            }
+          ],
+          "factIds": ["f10"]
+        },
+        {
+          "heading": "Sediment nach Starkregen, Sand vom Umbau: was in Hersbrucker Leitungen liegen bleibt",
+          "blocks": [
+            {
+              "p": "Die Stadt Hersbruck beschreibt auf ihrer Seite zum Hochwasserschutz, dass Überflutungen nach Starkregen nicht nur Keller und Straßen treffen, sondern auch Gehölz und Sediment mitreißen. Über Hofabläufe und Lichtschächte kann ein Teil davon in die Grundleitung gelangen."
+            },
+            {
+              "p": "Absichtlich darf so etwas nicht in den Kanal. Die Entwässerungssatzung der Stadtwerke verbietet feste Stoffe wie Sand, Kies, Schutt oder Zement und flüssige Stoffe, die erhärten, etwa Reste aus dem Mörteleimer nach einem Umbau."
+            },
+            {
+              "p": "Liegt solches Material schon im Rohr, löst die Düse Sand und Schlamm und spült sie zum Schacht. Ausgehärtete Reste tragen wir vorher mit dem Fräskopf ab, damit die Leitung ihren vollen Querschnitt zurückbekommt."
+            }
+          ],
+          "factIds": ["f14", "f12"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Spülen die Stadtwerke Hersbruck auch die Leitung von meinem Haus zum Kanal?",
+          "a": "Zum Kanalunterhalt der Stadtwerke gehören vor allem die turnusmäßige Reinigung und Inspektion der Hauptkanäle, bei Bedarf mit Sonderfahrzeugen. Ihre Hausleitung gehört nicht dazu. Wir spülen sie, wenn sie sich zusetzt oder vor einer Kamerabefahrung sauber sein muss.",
+          "factIds": ["f11"]
+        },
+        {
+          "q": "Darf Putzwasser vom Hof in Hersbruck in den Straßengully laufen?",
+          "a": "Nein. In Straßen mit Trennsystem fließt das Regenwasser über eigene Leitungen in ein Absetzbecken und dann ins nächste Gewässer. Die Stadtwerke schreiben deshalb, dass Putzwasser oder Chemikalien keinesfalls über den Gully entsorgt werden dürfen. Kehren Sie Sand vorher zusammen und gießen Sie das Wasser in einen Ablauf im Haus.",
+          "factIds": ["f13"]
+        },
+        {
+          "q": "Hält eine alte Leitung in der Hersbrucker Altstadt den Spüldruck aus?",
+          "a": "Intakte Rohre vertragen eine richtig eingestellte Spülung. Bei alten Häusern kennen Eigentümer Material und Zustand ihrer Leitung oft nicht. Dann fahren wir zuerst mit der Kamera durch und wählen Druck und Düse nach dem, was wir sehen. Risse oder Scherben spülen wir nicht mit vollem Druck."
+        }
+      ]
+    },
+    {
+      "serviceSlug": "kanalinspektion",
+      "h1": "Kanalinspektion Hersbruck",
+      "seoTitle": "Kanalinspektion Hersbruck – Prüfpflicht bis 2029",
+      "metaDescription": "Kanalinspektion in Hersbruck: Prüfung der Hausleitung fällig? 24 h erreichbar. Was die Satzung für bestehende Häuser bis 2029 verlangt.",
+      "intro": [
+        "Seit dem 1. Januar 2024 gilt in Hersbruck die neue Entwässerungssatzung der Stadtwerke. Wer seine Abwasserleitungen in den 15 Jahren davor nicht prüfen ließ, muss die Prüfung innerhalb von fünf Jahren nachholen.",
+        "Mit der Kamera sehen Sie, in welchem Zustand Grundleitung, Anschlusskanal und Schächte sind. Sie schauen die Bilder mit uns an und erhalten einen Bericht, in dem jede Auffälligkeit mit ihrer Lage steht."
+      ],
+      "localServiceInfo": [
+        "Wir befahren Abwasserleitungen mit der Kamera, im Altstadthaus ebenso wie in Altensittenbach, Kühnhofen oder Großviehberg. Ist das Rohr verschmutzt, reinigen wir es vorher, damit Ablagerungen keinen Riss verdecken.",
+        "Sagen Sie uns, wann das Haus gebaut wurde, ob es einen Entwässerungsplan gibt und ob die Stadtwerke eine Prüfung verlangt haben. Beim Hauskauf brauchen wir die Zustimmung des Verkäufers und einen freien Zugang zum Schacht."
+      ],
+      "sections": [
+        {
+          "heading": "Prüfpflicht nach § 12: was die Hersbrucker Satzung für bestehende Häuser verlangt",
+          "blocks": [
+            {
+              "p": "Nach § 12 der Entwässerungssatzung lassen Eigentümer ihre Grundstücksanschlüsse und Grundstücksentwässerungsanlagen alle 20 Jahre ab Inbetriebnahme von einem fachlich geeigneten Unternehmer auf Mängel prüfen. Die Bestätigung geht innerhalb von vier Wochen unaufgefordert an die Stadtwerke."
+            },
+            {
+              "p": "Für Anlagen, die schon vor 2024 bestanden, gilt eine Übergangsregel: Fehlt ein Prüfnachweis aus den 15 Jahren vor dem Inkrafttreten, ist die Prüfung spätestens fünf Jahre danach fällig, also bis zum 1. Januar 2029."
+            },
+            {
+              "ul": [
+                "**Mängel** sind unverzüglich zu beheben.",
+                "**Bei erheblichen Mängeln** folgt innerhalb von zwei Monaten eine Nachprüfung.",
+                "**Im Protokoll** der Stadtwerke wird angekreuzt, ob alle Grundleitungen und Schächte geprüft wurden; Drainagen und Abscheider stehen als weitere Punkte darauf."
+              ]
+            }
+          ],
+          "factIds": ["f16", "f15", "f17"]
+        },
+        {
+          "heading": "Neubau oder Anbau in Hersbruck: Prüfung, bevor der Graben zugeschüttet wird",
+          "blocks": [
+            {
+              "p": "Wird eine Leitung neu verlegt oder geändert, verlangt § 11 der Satzung eine Prüfung vor dem Verdecken und vor der Inbetriebnahme. Prüfen darf ein fachlich geeigneter Unternehmer, der an der Bauausführung nicht beteiligt war. Dichtheitsprüfungen laufen mit Wasser oder Luft."
+            },
+            {
+              "p": "Für Neu- und Umbauten haben die Stadtwerke ein eigenes Protokoll. Darin werden Anschlusskanal, Grundleitungen und Kontrollschacht getrennt eingetragen, ein Lageplan der geprüften Leitungen und Schächte gehört dazu."
+            },
+            {
+              "p": "Die Stadtwerke können vom Unternehmer einen Nachweis seiner fachlichen Eignung verlangen. Fragen Sie deshalb vorher nach, welche Nachweise sie für Ihre Prüfung erwarten. Unsere Kamerabefahrung mit Dokumentation zeigt Ihnen den Zustand der Leitung in jedem Fall."
+            }
+          ],
+          "factIds": ["f19", "f18", "f20"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die Stadtwerke fahren unseren Straßenkanal mit der Kamera ab – ist meine Hausleitung damit auch geprüft?",
+          "a": "Nein. Seit März 2021 inspizieren die Stadtwerke nach und nach die öffentlichen Kanäle. Ihre Grundleitung und der private Teil des Anschlusses gehören zu Ihrer eigenen Anlage und fallen unter die Prüfpflicht der Satzung. Wenn ohnehin in Ihrer Straße gearbeitet wird, ist ein guter Moment, auch die eigene Leitung anzusehen.",
+          "factIds": ["h6", "f16"]
+        },
+        {
+          "q": "Gilt die 20-Jahres-Frist auch, wenn mein Haus in einem Hersbrucker Wasserschutzgebiet liegt?",
+          "a": "Die Satzung lässt die Festlegungen der jeweiligen Schutzgebietsverordnung ausdrücklich unberührt. Die HEWA fördert ihr Rohwasser aus sieben Wasserschutzgebieten. Liegt Ihr Grundstück in einem davon, können dort eigene Fristen gelten. Welche das sind, steht in der Verordnung für das Schutzgebiet.",
+          "factIds": ["f16", "f21"]
+        },
+        {
+          "q": "Wir kaufen ein Haus in Altensittenbach – woran sehen wir, ob die Leitungen schon geprüft wurden?",
+          "a": "Fragen Sie den Verkäufer nach dem Protokoll der wiederkehrenden Prüfung, das die Stadtwerke für § 12 vorsehen, und nach dessen Datum. Fehlt es oder ist die Prüfung lange her, zeigt eine Kamerabefahrung vor dem Kauf, ob eine Sanierung ansteht. Dafür sollten Schacht und Reinigungsöffnung zugänglich sein.",
+          "factIds": ["f17"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "abwasserrohre-erneuern",
+      "h1": "Rohrsanierung Hersbruck",
+      "seoTitle": "Rohrsanierung Hersbruck – Liner oder neues Rohr",
+      "metaDescription": "Rohrsanierung in Hersbruck: Leitung undicht oder gebrochen? 24 h erreichbar. Zum Bodendenkmal Altstadt und zur Zustimmung der Stadtwerke.",
+      "intro": [
+        "Unter der Hersbrucker Altstadt liegt ein eingetragenes Bodendenkmal, die befestigte mittelalterliche und frühneuzeitliche Stadt. Wer dort für eine neue Grundleitung graben will, braucht vorher eine Erlaubnis nach dem Denkmalschutzgesetz.",
+        "Oft geht es ohne Graben: Ein Schlauchliner kleidet die alte Leitung von innen aus. Ob das passt, zeigt die Kamera, danach planen wir mit Ihnen Reparatur, Auskleidung oder neues Rohr."
+      ],
+      "localServiceInfo": [
+        "Wir reparieren, kleiden aus und verlegen Abwasserleitungen neu, im Altstadthaus ebenso wie im Einfamilienhaus in Ellenbach, Leutenbach oder Weiher. Alle Arbeiten erledigen unsere eigenen Monteure.",
+        "Legen Sie, wenn vorhanden, den genehmigten Entwässerungsplan bereit und sagen Sie uns, ob das Haus in der Altstadt liegt. Gibt es schon Kamerabilder Ihrer Leitung, schicken Sie sie uns vorab."
+      ],
+      "sections": [
+        {
+          "heading": "Graben im Bodendenkmal: Leitungen erneuern in der Hersbrucker Altstadt",
+          "blocks": [
+            {
+              "p": "Die Bayerische Denkmalliste führt für Hersbruck das Bodendenkmal „Befestigte mittelalterliche und frühneuzeitliche Altstadt von Hersbruck“. Das Ensemble Altstadt reicht nach der Liste vom Scheunenviertel im Nordosten bis zur Pegnitzinsel im Süden."
+            },
+            {
+              "p": "Nach Artikel 7 des Bayerischen Denkmalschutzgesetzes braucht eine Erlaubnis, wer Erdarbeiten vornehmen will und weiß oder annehmen muss, dass dort Bodendenkmäler liegen. Für eine neue Grundleitung im Hof oder unter dem Kellerboden klären wir das mit Ihnen, bevor gegraben wird."
+            },
+            {
+              "h3": "Liner statt Graben"
+            },
+            {
+              "p": "Ist das alte Rohr noch stabil, ziehen wir einen harzgetränkten Schlauch ein und härten ihn aus. Hof und Kellerboden bleiben dabei in der Regel geschlossen. Einzelne undichte Muffen dichten wir mit einem Kurzliner ab."
+            }
+          ],
+          "factIds": ["f22", "f23"]
+        },
+        {
+          "heading": "Zustimmung, Anzeige, Protokoll: eine Erneuerung mit den Stadtwerken Hersbruck",
+          "blocks": [
+            {
+              "p": "Bevor eine private Abwasseranlage geändert wird, sehen Satzung und Formulare der Stadtwerke Hersbruck mehrere Schritte vor:"
+            },
+            {
+              "ul": [
+                "**Unterlagen einreichen:** Lageplan, Grundrisse und Längsschnitte gehen an die Stadtwerke. Gebaut wird, wenn die Zustimmung vorliegt oder nach drei Monaten ohne schriftliche Ablehnung als erteilt gilt.",
+                "**Leitungsbestand klären:** Einen aktuellen Kanalbestandsplan beantragen Sie bei der Planauskunft der HEWA.",
+                "**Beginn anzeigen:** Spätestens drei Tage vorher wird schriftlich gemeldet, wann es losgeht und welche Firma arbeitet.",
+                "**Ergebnis belegen:** Im Sanierungsprotokoll wird die Dichtigkeit nach einer Reparatur per Kamerabefahrung nachgewiesen, nach Renovierung oder Erneuerung per Dichtheitsprüfung nach DIN EN 1610."
+              ]
+            },
+            {
+              "p": "Das Sanierungsprotokoll unterschreiben Eigentümer und durchführende Firma. Die Aufnahmen vor und nach der Arbeit bekommen Sie für Ihre Hausakte."
+            }
+          ],
+          "factIds": ["f24", "f25", "f26", "f27"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Die Stadtwerke haben unseren Straßenkanal per Schlauchlining saniert – ist mein Hausanschluss damit auch neu?",
+          "a": "Nein. Beim Schlauchlining der Stadtwerke öffnet ein Roboter die Zuläufe in der sanierten Strecke wieder, im Kanal entsteht ein Rohr im Rohr ohne Muffen. Den Teil Ihres Anschlusses außerhalb des Straßengrunds stellt nach § 8 der Satzung der Eigentümer her und erneuert ihn auch.",
+          "factIds": ["f28", "f29"]
+        },
+        {
+          "q": "Muss ich in Pegnitznähe für eine neue Grundleitung den Grundwasserstand angeben?",
+          "a": "Ja. Die Längsschnitte, die Sie nach § 10 der Hersbrucker Satzung einreichen, zeigen unter anderem die höchste Grundwasseroberfläche. Pumpen Sie die Baugrube leer, darf das Grundwasser nur mit einer Ausnahmegenehmigung der Stadtwerke in den Kanal, und die wasserrechtliche Erlaubnis für die Absenkung muss dann schon vorliegen.",
+          "factIds": ["f30", "f31"]
+        },
+        {
+          "q": "Ich hänge beim Erneuern die Dachrinne an eine Zisterne – müssen die Stadtwerke Hersbruck das wissen?",
+          "a": "Ja. In einer Mitteilung vom 29. April 2026 erinnern die Stadtwerke daran, dass Eigentümer melden müssen, wenn sich ändert, wo oder wie Niederschlagswasser abgeleitet wird. Die Meldung geht unverzüglich und mit Lageplan an die Stadtwerke. Für den Umbau der Leitung selbst brauchen Sie außerdem deren Zustimmung.",
+          "factIds": ["f32", "f24"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "wc-verstopfung",
+      "h1": "WC-Verstopfung Hersbruck",
+      "seoTitle": "WC-Verstopfung Hersbruck – Toilette & Fallrohr frei",
+      "metaDescription": "WC-Verstopfung in Hersbruck: Toilette läuft nicht ab? 24 h erreichbar. Was die Kläranlage herausholt und wann eine Hebeanlage nötig ist.",
+      "intro": [
+        "An der Kläranlage der Stadtwerke Hersbruck kommen mit dem Abwasser auch Feuchttücher, Klopapierreste und Sand an. Was es nicht bis dorthin schafft, bleibt im WC-Anschluss, in der Fallleitung oder vor einer Hebeanlage hängen.",
+        "Bleibt das Wasser in der Schüssel stehen, hilft weiteres Spülen nicht. Wir arbeiten uns mit einer WC-Spirale mit Schutzhülle bis zum Pfropfen vor oder reinigen die Leitung dahinter über eine Revisionsöffnung."
+      ],
+      "localServiceInfo": [
+        "Wir beseitigen WC-Verstopfungen in Wohnungen und Häusern in der Altstadt, in Altensittenbach, Großviehberg oder Weiher. Sitzt der Pfropfen tiefer, reinigen wir auch Fall- und Grundleitung.",
+        "Sagen Sie uns beim Anruf, ob nur die Toilette betroffen ist oder auch Dusche und Waschbecken, in welchem Stockwerk sie liegt und ob im Keller eine Hebeanlage arbeitet."
+      ],
+      "sections": [
+        {
+          "heading": "Klopapierreste, Feuchttücher, Sand: was an der Hersbrucker Kläranlage ankommt",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke beschreiben das Schmutzwasser, das an ihrer Kläranlage an der Fred-Schäfer-Straße ankommt, ganz offen: Es enthält groben Dreck wie Klopapierreste, Feuchttücher oder Sand. Zigarettenkippen, Feuchttücher und Wattestäbchen nennen sie als falsch entsorgte Abfälle, die die Abwasserreinigung stören."
+            },
+            {
+              "p": "Im Haus beginnen die Schwierigkeiten früher. Feuchttücher zerfallen nicht wie Toilettenpapier, sie verfangen sich an Rohrverbindungen und Bögen. Kommt Papier dazu, entsteht ein Zopf, der den WC-Anschluss verschließt."
+            },
+            {
+              "p": "Landen Tücher, Wattestäbchen und Kippen im Restmüll, bleibt der Anschluss deutlich länger frei. Ist es schon passiert, ziehen wir den Zopf mit der Spirale heraus und prüfen, ob die Leitung dahinter frei ist."
+            }
+          ],
+          "factIds": ["f8", "f33", "f34"]
+        },
+        {
+          "heading": "Toilette im Keller, Haus am Hang: Hebeanlagen in Hersbruck",
+          "blocks": [
+            {
+              "p": "Wegen der Topografie kann in Hersbruck nach Angaben der Stadtwerke nicht alles Abwasser im freien Gefälle zur Kläranlage fließen, deshalb betreiben sie Pumpstationen und ein Pumpwerk. Im eigenen Haus gilt Ähnliches: Fehlt zum Kanal das Gefälle, können die Stadtwerke nach § 9 der Satzung eine Hebeanlage verlangen."
+            },
+            {
+              "p": "Laut Merkblatt der Stadtwerke ist eine Hebeanlage mit Rückstauschleife über die Rückstauebene der sicherste Schutz, weil sie auch bei Rückstau weiterpumpt. Wirksam bleibt sie nur, wenn sie regelmäßig gewartet und richtig bedient wird."
+            },
+            {
+              "p": "Verstopft eine Kellertoilette, kann der Pfropfen in der Leitung zur Hebeanlage sitzen. Diese Leitung reinigen wir."
+            }
+          ],
+          "factIds": ["f35", "f36", "f37"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Gehört die Hebeanlage in meinem Keller den Stadtwerken Hersbruck?",
+          "a": "Nein. Nach der Entwässerungssatzung zählt eine Hebeanlage, die für die Entwässerung eines Grundstücks nötig ist, zur privaten Grundstücksentwässerungsanlage. Betrieb und Wartung liegen damit beim Eigentümer. Wir reinigen die Leitungen davor und dahinter, wenn sie verstopft sind.",
+          "factIds": ["f36"]
+        },
+        {
+          "q": "Unser WC in Altensittenbach gluckert, wenn oben jemand duscht – ist das schon eine Verstopfung?",
+          "a": "Es kann ein früher Hinweis sein. Gluckern entsteht, wenn Wasser in einer engen Leitung Luft vor sich herschiebt oder ansaugt. Liegt der Belag in der gemeinsamen Fallleitung, reagieren mehrere Abläufe. Sagen Sie uns, in welchem Stockwerk es gluckert, dann wissen wir, wo wir ansetzen."
+        },
+        {
+          "q": "Dürfen Zigarettenkippen in Hersbruck ins WC, wenn man gut nachspült?",
+          "a": "Nein. Die Stadtwerke Hersbruck zählen Zigarettenkippen zu den falsch entsorgten Abfällen, die die Abwasserreinigung stören. Im Rohr können sich die Filter mit Papier und Tüchern verhaken. Werfen Sie Kippen in den Restmüll, dann bleibt auch der WC-Anschluss frei.",
+          "factIds": ["f34"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "rohrwartung",
+      "h1": "Rohrwartung Hersbruck",
+      "seoTitle": "Rohrwartung Hersbruck – Gastronomie, Gewerbe & WEG",
+      "metaDescription": "Rohrwartung in Hersbruck: Küche oder Wohnanlage verstopft oft? 24 h erreichbar. Mit Abscheider-Pflicht nach § 16 und Regeln für Feste.",
+      "intro": [
+        "Wer in Hersbruck Abwasser mit Ölen oder Fetten einleitet, muss es nach der Entwässerungssatzung über einen Abscheider führen. Die Leitungen davor und dahinter setzen sich trotzdem mit der Zeit zu.",
+        "Bei einer Rohrwartung reinigen wir diese Leitungen in festen Abständen, für Gastronomie, Gewerbe und Hausverwaltungen. Den Termin legen Sie mit uns fest, bevor ein Ablauf mitten im Betrieb stehen bleibt."
+      ],
+      "localServiceInfo": [
+        "Wir warten Leitungen von Restaurants und Cafés in der Altstadt, von Gewerbebetrieben und von Wohnanlagen in Altensittenbach oder Kühnhofen. Die Termine legen wir so, dass Küche, Betrieb oder Mieter möglichst wenig davon merken.",
+        "Für die Planung brauchen wir die Art des Betriebs oder die Zahl der Wohnungen, die betroffenen Stränge und die letzten Verstopfungen. Gibt es einen Fettabscheider, sagen Sie uns, wo er liegt und wann er zuletzt geleert wurde."
+      ],
+      "sections": [
+        {
+          "heading": "Abscheider-Pflicht nach § 16: was Hersbrucker Küchen und Werkstätten wissen sollten",
+          "blocks": [
+            {
+              "p": "Nach § 16 der Satzung der Stadtwerke Hersbruck muss Abwasser, das Benzin, Öle oder Fette mitführen kann, über einen eingebauten Leichtflüssigkeits- oder Fettabscheider laufen. Die Stadtwerke können Nachweise über Eigenkontrolle, Wartung, Entleerung und Generalinspektion verlangen."
+            },
+            {
+              "p": "Wer einen Betrieb neu anschließt oder umbaut, legt dem Entwässerungsantrag Detailzeichnungen oder Prospekte von Bauteilen wie Fettabscheidern und Hebeanlagen bei. Gewerbeabwasser darf außerdem nicht wärmer als 35 °C sein und keine aufschwimmenden Öle und Fette enthalten."
+            },
+            {
+              "h3": "Wer was übernimmt"
+            },
+            {
+              "p": "Leeren und Generalinspektion des Abscheiders übernehmen dafür zuständige Fachbetriebe, nicht wir. Wir reinigen die Zuläufe von Spüle, Kombidämpfer und Bodenablauf bis zum Abscheider und die Leitung dahinter bis zum Kontrollschacht."
+            }
+          ],
+          "factIds": ["f38", "f39", "f40"]
+        },
+        {
+          "heading": "Wohnungseigentümer und Hausverwaltungen in Hersbruck: wer für die Leitung einsteht",
+          "blocks": [
+            {
+              "p": "Die Pflichten der Hersbrucker Entwässerungssatzung gelten nicht nur für Alleineigentümer, sondern ausdrücklich auch für Wohnungs- und Teileigentümer. Von mehreren Berechtigten ist jeder verpflichtet, sie haften als Gesamtschuldner."
+            },
+            {
+              "p": "Für eine Hausverwaltung heißt das: Eine verstopfte Grundleitung im Mehrfamilienhaus betrifft alle Parteien, und für den Zustand der gemeinsamen Leitungen stehen alle ein. Geplante Reinigungen ersparen Ihnen und den Mietern manchen Anruf am Wochenende."
+            },
+            {
+              "ul": [
+                "**Küchenstränge** in Mehrfamilienhäusern, in denen sich Fett aus vielen Haushalten sammelt",
+                "**Grundleitung** bis zum Kontrollschacht, auf Wunsch mit anschließender Kamerabefahrung",
+                "**Abstände** nach Befund: kürzer, wenn die Leitung schon wieder halb zu ist, länger, wenn sie fast sauber bleibt"
+              ]
+            }
+          ],
+          "factIds": ["f41"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wir bewirten bei einem Fest in der Hersbrucker Altstadt – brauchen wir für das Spülwasser eine Genehmigung?",
+          "a": "Ja. Nach § 14 der Satzung ist die Einleitung von Abwasser bei Freiluftveranstaltungen genehmigungspflichtig, fetthaltiges Abwasser nur mit vorgeschalteter Fettabscheidung. Für Imbiss, Spülmobil oder WC-Container haben die Stadtwerke ein eigenes Antragsformular. Den Kanalbestandsplan dazu gibt es über die Planauskunft der HEWA.",
+          "factIds": ["f42", "f43"]
+        },
+        {
+          "q": "Muss der Fettabscheider unseres Lokals nach der Satzung der Stadtwerke Hersbruck geleert werden – und machen Sie das?",
+          "a": "Die Satzung verlangt, dass Abscheider regelmäßig gewartet werden und das Abscheidegut schadlos entsorgt wird. Das Leeren übernimmt ein Entsorgungsfachbetrieb, wir bieten es nicht an. Wir reinigen die Leitungen davor und dahinter. Am besten legen Sie unseren Termin kurz nach der Leerung.",
+          "factIds": ["f38"]
+        },
+        {
+          "q": "Wie oft sollte die Grundleitung einer Wohnanlage in Kühnhofen gereinigt werden?",
+          "a": "Eine feste Zahl gibt es nicht. Nach der ersten Reinigung sehen wir beim nächsten Termin, wie viel sich angesammelt hat, und legen den Abstand danach fest. Die Wartung ersetzt nicht die Prüfung auf Mängel, die die Satzung alle 20 Jahre verlangt; beides lässt sich aber verbinden.",
+          "factIds": ["f16"]
+        }
+      ]
+    },
+    {
+      "serviceSlug": "notdienst",
+      "h1": "Rohrreinigung Notdienst Hersbruck",
+      "seoTitle": "Rohrreinigung Notdienst Hersbruck – Wasser im Keller",
+      "metaDescription": "Rohrreinigung Notdienst in Hersbruck: Wasser im Keller? 24 h erreichbar. Was der Starkregen im Buchgebiet am 21. Mai 2024 gezeigt hat.",
+      "intro": [
+        "Am Abend des 21. Mai 2024 standen im Hersbrucker Buchgebiet Straßen unter Wasser, weil Treibgut die Durchläufe eines Entwässerungsgrabens verstopft hatte. Die Feuerwehr öffnete mehrere Kanalschächte, damit das Wasser ablaufen konnte.",
+        "Steht bei Ihnen Abwasser im Keller oder läuft die Toilette über, erreichen Sie uns rund um die Uhr am Telefon. Wir klären mit Ihnen, ob Ihre Leitung verstopft ist oder der Kanal zurückstaut, und machen Ihre Leitung frei, wenn die Ursache dort liegt."
+      ],
+      "localServiceInfo": [
+        "Unser Notdienst arbeitet in ganz Hersbruck, vom Buchgebiet über die Altstadt bis nach Leutenbach und Großviehberg. Wir reinigen verstopfte WC-, Fall- und Grundleitungen mit Spirale oder Hochdruck.",
+        "Nennen Sie am Telefon Adresse und Stockwerk, wo das Wasser austritt und ob es gerade regnet. Sagen Sie auch, ob Steckdosen oder Geräte in der Nähe sind und wer den Keller aufschließen kann."
+      ],
+      "sections": [
+        {
+          "heading": "Starkregen in Hersbruck: was der 21. Mai 2024 im Buchgebiet gezeigt hat",
+          "blocks": [
+            {
+              "p": "Den Ablauf hat inFranken.de nach dem Einsatzbericht der Feuerwehr Hersbruck geschildert: Das Wasser suchte sich im Buchgebiet seinen Weg über die Straße, erst geöffnete Kanalschächte ließen es kontrolliert abfließen."
+            },
+            {
+              "p": "Warum das Wasser hier so schnell kommt, erklärt die Stadt auf ihrer Seite zum Hochwasserschutz: Zwischen Arzberg und Reschenberg im Süden und Steinberg und Hansgörgl im Norden sucht sich der Regen fast überall den Weg zur Pegnitz. Bei Starkregen können in ein bis zwei Stunden mehr als 100 Liter pro Quadratmeter fallen, etwa ein Achtel des üblichen Jahresregens."
+            },
+            {
+              "p": "In so einer Lage kann der öffentliche Kanal voll sein und Wasser aus tiefen Abläufen zurückdrücken. Eine Reinigung im Haus ändert daran nichts, das sagen wir Ihnen am Telefon offen."
+            }
+          ],
+          "factIds": ["f47", "f48", "f49"]
+        },
+        {
+          "heading": "Nachts in Hersbruck: wer bei welchem Problem hilft",
+          "blocks": [
+            {
+              "p": "Die Stadtwerke erreichen Sie zu den Öffnungszeiten, montags bis freitags von 8 bis 12 Uhr und montags, dienstags und donnerstags zusätzlich am Nachmittag. Die Notfallnummern auf ihrer Website gelten für Strom sowie für Gas und Wasser."
+            },
+            {
+              "p": "Für den Ernstfall unterscheiden die Stadtwerke in ihren häufigen Fragen drei Fälle:"
+            },
+            {
+              "ul": [
+                "**Abwasser im eigenen Haus oder Hof:** Hier verweisen die Stadtwerke auf eine Rohrreinigungsfirma. Wir sind dafür rund um die Uhr am Telefon.",
+                "**Ein Gullydeckel auf der Straße wird hochgedrückt oder ein Rohr bricht:** Das betrifft das öffentliche Netz und wird den Stadtwerken per E-Mail gemeldet.",
+                "**Aus dem öffentlichen Kanal droht eine Überschwemmung:** Dann ist die Feuerwehr unter 112 zuständig."
+              ]
+            }
+          ],
+          "factIds": ["f50", "h13"]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bei Gewitter läuft Wasser über unsere Kellertreppe in Altensittenbach – ist das Rückstau aus dem Kanal?",
+          "a": "Nicht unbedingt. Das Merkblatt der Stadtwerke zählt Hofflächen, Garageneinfahrten, Lichtschächte und Außentreppen zu den tiefen Flächen, die bei Rückstau überflutet werden können. Läuft das Wasser aber von oben über die Stufen herein, ist es Oberflächenwasser. Ein Bodeneinlauf vor der Kellertür hilft nur, wenn er frei ist; den reinigen wir.",
+          "factIds": ["f53"]
+        },
+        {
+          "q": "Ein Rohr unter unserem Hof in Kühnhofen ist gebrochen und muss sofort repariert werden – müssen wir auf die Stadtwerke warten?",
+          "a": "Nein. Muss wegen Gefahr in Verzug sofort gearbeitet werden, verlangt die Satzung, den Beginn innerhalb von 24 Stunden schriftlich bei den Stadtwerken anzuzeigen. Schäden am Grundstücksanschluss melden Sie dort ohnehin unverzüglich. Wir sagen Ihnen, welche Angaben in die Meldung gehören.",
+          "factIds": ["f52", "f51"]
+        },
+        {
+          "q": "Die Stadt Hersbruck schreibt von immer häufigeren Hochwassern – muss ich meinen Keller selbst schützen?",
+          "a": "Ja. Die Stadt verweist auf § 5 Abs. 2 des Wasserhaushaltsgesetzes: Wer von Hochwasser betroffen sein kann, muss im Rahmen des Zumutbaren selbst vorsorgen, auch gegen Rückstau aus dem Kanal. Wir halten Ihre Leitungen frei. Für Rückstauklappen und Hebeanlagen wenden Sie sich an einen Sanitärbetrieb.",
+          "factIds": ["f54"]
+        }
+      ]
+    }
+  ],
+  "openPoints": [
+    "Schreibweise: Die HEWA-Website schreibt „Lindlberg“, der Prüfbericht „HB Lindelberg“. Im Text steht „Lindlberg“; beide meinen denselben Hochbehälter (prüfen).",
+    "Der Härtewert 12,0 °dH stammt nur vom Hochbehälter Lindelberg (Probe 15.10.2025). Ellenbach und Leutenbach werden über Kruppacher Weg/Bergseestraße mit Quellwasseranteil versorgt; ihr Wert ist nicht veröffentlicht.",
+    "Prüffrist „bis zum 1. Januar 2029“ ist aus § 24 Abs. 2 EWS berechnet (fünf Jahre nach Inkrafttreten am 01.01.2024) – Datum mit den Stadtwerken bestätigen lassen.",
+    "Entwässerungssatzung: Die Seite „Grundstücksentwässerung“ verlinkt eine gescannte Fassung ohne Textebene; zitiert wurde die Textfassung aus dem Download-Center („1_EWS_Entwaesserungssatzung_Stadtwerke Hersbruck_2024.pdf“, EWS vom 23.11.2023).",
+    "Fachlich geeigneter Unternehmer (§ 3 Nr. 14, § 9 Abs. 6 EWS): Die Stadtwerke können einen Eignungsnachweis verlangen. Ob der Betrieb ihn erbringen kann, muss der Inhaber bestätigen; die Seiten versprechen nur Kamerabefahrung und Dokumentation, keine Bestätigung nach § 12.",
+    "§ 11 Abs. 3 EWS: Die Prüfung neuer oder geänderter Leitungen vor dem Verdecken macht ein Unternehmer, der nicht gebaut hat. Wenn wir selbst verlegen, prüft also eine andere Firma – bei Angeboten beachten.",
+    "Bodendenkmal D-5-6434-0207: Die genaue Fläche (BayernAtlas/Denkmal-Atlas) wurde nicht geprüft; ob ein Grundstück darin liegt, im Einzelfall bei der Unteren Denkmalschutzbehörde klären.",
+    "Wasserschutzgebiete: Ob bebaute Teile Hersbrucks in einem der sieben HEWA-Schutzgebiete liegen, wurde nicht geprüft; die Seite formuliert deshalb nur bedingt.",
+    "Öffnungszeiten (Mo–Fr 8–12, Mo/Di/Do 13.30–16 Uhr) stehen im allgemeinen Kontaktblock der Stadtwerke-Website, nicht ausdrücklich beim Geschäftsbereich Abwasser.",
+    "Unwetter 21.05.2024: Quelle ist ein Bericht von inFranken.de (aktualisiert 22.05.2024), der den Einsatzbericht der Feuerwehr Hersbruck zitiert. „Buchgebiet“ ist ein Wohngebiet, kein Stadtteil der Stadtteilliste.",
+    "Pressemitteilung vom 29.04.2026 betrifft Kanalbeitrag und Niederschlagswassergebühr; verwendet wurde nur die Meldepflicht bei geänderter Ableitung, keine Gebühren.",
+    "Hebeanlagen und Rückstauklappen: Wartung wird nicht angeboten; die Seiten verweisen auf Fachbetriebe. Fettabscheider: Leerung und Generalinspektion werden nicht angeboten."
+  ]
+}
