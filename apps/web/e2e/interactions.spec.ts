@@ -430,9 +430,23 @@ test.describe('new homepage sections', () => {
     await expect(footer.getByRole('link', { name: 'Kanalreinigung Nürnberg' })).toHaveAttribute('href', '/leistungen/kanalreinigung/')
     await expect(footer.getByRole('link', { name: 'Rohrreinigung im Detail' })).toHaveAttribute('href', '/leistungen/rohrreinigung/')
     const cards = page.locator('#leistungen')
+    // Rohrreinigung is the town page itself: plain heading, the link goes to the shared explanation.
     await expect(cards.getByRole('heading', { name: 'Rohrreinigung in Fürth', exact: true })).toBeVisible()
-    await expect(cards.getByRole('link', { name: /Fürth/ })).toHaveCount(0)
     await expect(cards.getByRole('link', { name: 'Rohrreinigung im Detail' })).toHaveAttribute('href', '/leistungen/rohrreinigung/')
+    await expect(cards.getByRole('link', { name: /^Rohrreinigung (in )?Fürth$/ })).toHaveCount(0)
+    // Every other published service has its own page for Fürth (owner, 2026-12-07): the link text is that
+    // page's H1 and leads there – one phrase, one URL. The fixture keeps the Notdienst unconfirmed.
+    const servicePages = [
+      ['Abflussreinigung Fürth', '/abflussreinigung-fuerth/'],
+      ['Kanalreinigung Fürth', '/kanalreinigung-fuerth/'],
+      ['Hochdruckspülung Fürth', '/hochdruckspuelung-fuerth/'],
+      ['Kanalinspektion Fürth', '/kanalinspektion-fuerth/'],
+      ['Rohrsanierung Fürth', '/rohrsanierung-fuerth/'],
+      ['WC-Verstopfung Fürth', '/wc-verstopfung-fuerth/'],
+      ['Rohrwartung Fürth', '/rohrwartung-fuerth/'],
+    ] as const
+    await expect(cards.getByRole('link', { name: /Fürth/ })).toHaveText(servicePages.map(([name]) => name))
+    for (const [name, href] of servicePages) await expect(cards.getByRole('link', { name, exact: true })).toHaveAttribute('href', href)
   })
 
   test('contact card: confirmed office address with map link, otherwise the service area', async ({ page }) => {
