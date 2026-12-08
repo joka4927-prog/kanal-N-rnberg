@@ -33,8 +33,6 @@ export const pages: PageSeed[] = [
       p(
         'Wenn Sie anrufen oder das Rückrufformular nutzen, wird zuerst geklärt, worum es geht und ob Ihr Einsatzort im Einsatzgebiet liegt. Danach besprechen wir das voraussichtliche Vorgehen und wie die Kosten berechnet werden. Erst wenn Sie einverstanden sind, wird ein Termin vereinbart.',
       ),
-      h2('Angaben zum Unternehmen'),
-      p('Firmenname, Anschrift und Kontaktdaten des Unternehmens finden Sie im Impressum.'),
       h2('Einsatzgebiet'),
       p(
         'Unser Einsatzgebiet umfasst Nürnberg und die Umgebung, unter anderem Fürth, Erlangen, Schwabach und Zirndorf. Auf der Seite „Einsatzgebiete“ finden Sie alle Orte mit Karte und einer eigenen Seite für jede Stadt und Gemeinde.',

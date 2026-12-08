@@ -1,0 +1,435 @@
+---
+import { emergencyLink, paths, regionDirectory, serviceLinks, type Breadcrumb, type SiteModel, type StaticPage } from '@nsp/domain'
+import RegionMap from '../../features/geography/RegionMap.astro'
+import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
+import { mapEntriesFromDirectory } from '../../lib/mapLayout'
+import { phoneView, showEditorNotes } from '../../lib/view'
+import RichText from '../content/RichText.astro'
+import Icon from '../ui/Icon.astro'
+import BusinessModelNote from './BusinessModelNote.astro'
+import ContactCard from './ContactCard.astro'
+
+/**
+ * „Über uns“ (owner, 2026-12-08: the structure of a reference page, filled with this business; then
+ * „much more modern“): split hero with glass fact tiles and a jump menu, then numbered sections in an
+ * editorial layout (sticky label left, content right) – 01 Anspruch (CMS text + methods), 02 Werte
+ * (trust points), 03 Team (photo with role cards floating over its lower edge), 04 Fakten (counted
+ * from the content) – and the service area with map and contact card.
+ * Every statement comes from the CMS or from facts the owner confirmed (own Monteure, 24-h phone,
+ * specialist without waiting line); nothing is shown for a service that has no page in this build.
+ * The big outline numbers are drawn by CSS (no duplicate text for readers without CSS); the count-up
+ * of the facts is an enhancement: the HTML carries the final numbers, reduced motion skips it.
+ */
+interface Props {
+  site: SiteModel
+  page: StaticPage
+  crumbs: Breadcrumb[]
+}
+const { site, page, crumbs } = Astro.props
+const settings = site.content.settings
+const phone = phoneView(site)
+const allDay = settings.emergencyServiceConfirmed
+const ownStaff = settings.businessModel === 'direct'
+
+const serviceBySlug = (slug: string) => site.services.find((service) => service.slug === slug)
+const linkFor = (slug: string) => {
+  const service = serviceBySlug(slug)
+  return service ? serviceLinks(site, [service.id], { withPlace: true })[0] : undefined
+}
+const servicesHref = site.registry.has(paths.services()) ? paths.services() : undefined
+const areasHref = site.registry.has(paths.areas()) ? paths.areas() : undefined
+const contactPath = paths.page('kontakt')
+
+// 01: the methods the trust point „Passende Technik“ names, each with its own service page.
+const methods = [
+  { slug: 'rohrreinigung', icon: 'pipe' },
+  { slug: 'hochdruckspuelung', icon: 'jet' },
+  { slug: 'kanalinspektion', icon: 'camera' },
+].flatMap(({ slug, icon }) => {
+  const service = serviceBySlug(slug)
+  const link = linkFor(slug)
+  return service && link ? [{ icon, title: service.shortTitle, text: service.summary, link }] : []
+})
+
+// 02: technique, service area and phone have their own blocks on this page.
+const coveredElsewhere = new Set(['wrench', 'map', 'phone'])
+const values = site.content.home.trustPoints.filter((point) => !coveredElsewhere.has(point.icon))
+
+// 03: who does what – roles, no names (no invented staff).
+const inspectionLink = linkFor('kanalinspektion')
+const maintenance = serviceBySlug('rohrwartung')
+const maintenanceLink = linkFor('rohrwartung')
+const roles = [
+  {
+    icon: 'phone',
+    title: 'Am Telefon',
+    text: `Sie sprechen direkt mit einem Fachmann, ohne Warteschleife${allDay ? ' und rund um die Uhr' : ''}. Im Gespräch klären wir, was passiert ist und wie es weitergeht.`,
+    link: emergencyLink(site),
+  },
+  {
+    icon: 'user',
+    title: 'Monteure vor Ort',
+    text: `${ownStaff ? 'Jeden Einsatz übernehmen unsere eigenen Monteure. Sie' : 'Unsere Monteure'} erklären Ihnen jeden Schritt und hinterlassen Ihre Räume sauber.`,
+    link: linkFor('rohrreinigung'),
+  },
+  ...(inspectionLink
+    ? [
+        {
+          icon: 'camera',
+          title: 'Kamera-Inspektion',
+          text: 'Kehrt eine Verstopfung wieder, sehen wir mit der Kamera nach, wo die Ursache in der Leitung liegt.',
+          link: inspectionLink,
+        },
+      ]
+    : []),
+  ...(maintenance && maintenanceLink
+    ? [{ icon: maintenance.icon, title: maintenance.shortTitle, text: maintenance.summary, link: maintenanceLink }]
+    : []),
+]
+
+// Team photo: AI-generated symbol image (owner, 2026-12-08). The owner removed the visible caption the
+// same day; the alt text keeps „Symbolbild“.
+const teamFiles = import.meta.glob<string>('../../assets/about/kanalreinigung-zentrale-team-nuernberg*.webp', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+})
+const teamSources = Object.entries(teamFiles)
+  .map(([file, url]) => ({ url, width: file.endsWith('-800.webp') ? 800 : 1600 }))
+  .sort((a, b) => a.width - b.width)
+const teamPhoto = teamSources.at(-1)
+
+// 04 and the hero: counted from the content, so the numbers follow the CMS.
+const directory = regionDirectory(site)
+const places = directory.flatMap((group) => group.entries).filter((entry) => entry.city.isPrimary || entry.city.coverage === 'confirmed')
+const serviceCount = site.services.filter((service) => site.serviceHref(service.id)).length
+const forWhom = maintenance ? 'Haushalte, Gewerbe und Hausverwaltungen' : 'Haus- und Wohnungseigentümer'
+const stats = [
+  { icon: 'pin', label: 'Einsatzgebiet', value: 'Nürnberg und Umgebung' },
+  { icon: 'pipe', label: 'Schwerpunkt', value: 'Rohr- und Kanalreinigung' },
+  { icon: 'user', label: 'Für wen', value: forWhom },
+  { icon: allDay ? 'clock' : 'phone', label: 'Erreichbar', value: allDay ? '24 h am Telefon' : 'Telefonisch' },
+]
+const facts = [
+  places.length > 1 && { value: String(places.length), count: places.length, text: 'Städte und Gemeinden im Einsatzgebiet' },
+  serviceCount > 1 && { value: String(serviceCount), count: serviceCount, text: 'Leistungen rund um Rohr und Kanal' },
+  allDay && { value: '24 h', count: undefined, text: 'täglich telefonisch erreichbar' },
+  ownStaff && { value: 'Eigene', count: undefined, text: 'Monteure übernehmen jeden Einsatz' },
+].filter((fact) => fact !== false)
+
+const jump = [
+  { id: 'anspruch', number: '01', label: 'Anspruch' },
+  values.length > 0 && { id: 'werte', number: '02', label: 'Werte' },
+  { id: 'team', number: '03', label: 'Team' },
+  facts.length > 0 && { id: 'fakten', number: '04', label: 'Fakten' },
+  { id: 'einsatzgebiet', number: '05', label: 'Einsatzgebiet' },
+].filter((item) => item !== false)
+const brandLine = [settings.brandName, 'Rohr- & Kanaltechnik'].filter(Boolean).join(' · ')
+---
+
+<section class="blueprint blueprint-hero text-white" aria-labelledby="page-title">
+  <div class="container-page pt-10 pb-20 sm:pt-12 lg:pb-28">
+    <Breadcrumbs items={crumbs} tone="dark" />
+    <div class="mt-8 grid gap-10 lg:mt-10 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-16">
+      <div>
+        <p class="eyebrow eyebrow-light">{brandLine}</p>
+        <h1 id="page-title" class="display mt-4 text-white">
+          {page.title}
+        </h1>
+        {page.intro && <p class="mt-6 max-w-2xl text-lg leading-relaxed text-white/80 sm:text-xl">{page.intro}</p>}
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href={phone.href} class="btn btn-primary px-6 text-[1.05rem]">
+            <Icon name="phone" class="size-5" />
+            <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
+          </a>{' '}
+          {servicesHref && (
+            <a href={servicesHref} class="btn btn-ghost-light px-6 text-[1.05rem]">
+              Alle Leistungen <Icon name="arrow-right" class="size-5" />
+            </a>
+          )}
+        </div>
+      </div>
+      <ul class="grid grid-cols-2 gap-3 sm:gap-4" aria-label="Kurz gesagt">
+        {stats.map((stat, index) => (
+          <li
+            class:list={[
+              'rounded-2xl border border-white/12 bg-white/[0.06] p-4 backdrop-blur-sm sm:p-6',
+              index % 2 === 1 && 'lg:translate-y-6',
+            ]}
+          >
+            <span class="inline-flex size-10 items-center justify-center rounded-xl bg-teal text-white sm:size-11">
+              <Icon name={stat.icon} class="size-5" />
+            </span>
+            <p class="mt-4 text-[0.7rem] font-semibold tracking-[0.14em] text-teal-300 uppercase sm:mt-5 sm:text-[0.75rem]">{stat.label}</p>{' '}
+            <p class="mt-1 leading-snug font-semibold hyphens-auto text-white sm:text-lg">{stat.value}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+{/* jump menu over the lower edge of the hero */}
+<nav aria-label="Auf dieser Seite" class="relative z-10 -mt-8">
+  <div class="container-page">
+    <ul class="about-jump flex gap-1 overflow-x-auto rounded-2xl border border-line bg-surface p-1.5 shadow-(--shadow-lift)">
+      {jump.map((item) => (
+        <li class="shrink-0 lg:flex-1">
+          <a
+            href={`#${item.id}`}
+            class="flex min-h-12 items-center justify-center gap-2 rounded-xl px-4 text-[0.95rem] font-semibold whitespace-nowrap text-navy no-underline transition-colors duration-200 hover:bg-canvas hover:text-navy"
+          >
+            <span class="text-xs text-teal-700 tabular-nums">{item.number}</span> {item.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</nav>
+
+{/* 01 – CMS text, then the methods */}
+<section id="anspruch" class="bg-surface pt-20 pb-20 sm:pt-28 sm:pb-28" aria-labelledby="about-claim">
+  <div class="container-page grid gap-8 lg:grid-cols-[19rem_minmax(0,1fr)] lg:gap-20">
+    <div class="lg:sticky lg:top-32 lg:self-start">
+      <span class="about-index" data-index="01" aria-hidden="true"></span>
+      <p id="about-claim" class="eyebrow mt-4">
+        Unser Anspruch
+      </p>
+    </div>
+    <div>
+      <RichText value={page.body} />
+    </div>
+  </div>
+  {methods.length > 0 && (
+    <div class="container-page mt-16 sm:mt-20" role="group" aria-labelledby="about-tech">
+      <div class="flex flex-col gap-2 border-t border-line pt-10 md:flex-row md:items-end md:justify-between md:gap-10">
+        <h2 id="about-tech" class="text-[1.75rem] leading-tight sm:text-[2.1rem]">
+          Unsere Technik
+        </h2>
+        <p class="text-lg text-muted">Welches Verfahren passt, richtet sich nach Leitung und Ursache.</p>
+      </div>
+      <ul class="mt-8 grid gap-5 md:grid-cols-3" data-reveal-group>
+        {methods.map((method) => (
+          <li class="group relative flex flex-col rounded-3xl border border-line bg-surface p-6 transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-1 hover:border-teal hover:shadow-(--shadow-lift) sm:p-7">
+            <span class="inline-flex size-12 items-center justify-center rounded-2xl bg-teal-50 text-teal-700 transition-colors duration-300 group-hover:bg-teal group-hover:text-white">
+              <Icon name={method.icon} class="size-6" />
+            </span>
+            <h3 class="mt-5 text-xl font-semibold text-navy">{method.title}</h3>
+            <p class="mt-2 flex-1 leading-relaxed text-muted">{method.text}</p>
+            <a href={method.link.href} class="mt-5 inline-flex items-center gap-1 font-semibold after:absolute after:inset-0">
+              {method.link.label}
+              <Icon name="arrow-right" class="size-4 transition-transform duration-300 group-hover:translate-x-0.5" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+</section>
+
+{/* 02 – values: the trust points from the homepage document */}
+{values.length > 0 && (
+  <section id="werte" class="bg-canvas py-20 sm:py-28" aria-labelledby="about-values">
+    <div class="container-page grid gap-8 lg:grid-cols-[19rem_minmax(0,1fr)] lg:gap-20">
+      <div class="lg:sticky lg:top-32 lg:self-start">
+        <span class="about-index" data-index="02" aria-hidden="true"></span>
+        <p class="eyebrow mt-4">Werte</p>
+        <h2 id="about-values" class="mt-2 text-[1.9rem] leading-tight sm:text-[2.2rem]">
+          Woran Sie uns messen können
+        </h2>
+      </div>
+      <ol class="divide-y divide-line border-y border-line" data-reveal-group>
+        {values.map((value) => (
+          <li class="grid gap-4 py-8 sm:grid-cols-[3.5rem_minmax(0,1fr)] sm:gap-6 sm:py-10">
+            <span class="inline-flex size-14 items-center justify-center rounded-2xl bg-surface text-teal-700 shadow-(--shadow-card)">
+              <Icon name={value.icon} class="size-6" />
+            </span>
+            <div>
+              <h3 class="text-[1.35rem] leading-snug font-semibold text-navy sm:text-[1.5rem]">{value.title}</h3>
+              <p class="mt-2 max-w-2xl text-lg leading-relaxed text-muted">{value.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+)}
+
+{/* 03 – team: symbol photo, roles floating over its lower edge */}
+<section id="team" class="bg-surface py-20 sm:py-28" aria-labelledby="about-team">
+  <div class="container-page">
+    <div class="grid gap-8 lg:grid-cols-[19rem_minmax(0,1fr)] lg:items-end lg:gap-20">
+      <div>
+        <span class="about-index" data-index="03" aria-hidden="true"></span>
+        <p class="eyebrow mt-4">Team</p>
+      </div>
+      <h2 id="about-team" class="max-w-3xl text-[1.9rem] leading-tight sm:text-[2.6rem]">
+        Ihr Team für professionelle Rohr- und Kanaltechnik
+      </h2>
+    </div>
+    {teamPhoto ? (
+      <figure class="mt-10 sm:mt-14">
+        <img
+          src={teamPhoto.url}
+          srcset={teamSources.map((source) => `${source.url} ${source.width}w`).join(', ')}
+          sizes="(min-width: 1280px) 1216px, calc(100vw - 2.5rem)"
+          width="1600"
+          height="900"
+          alt="Symbolbild eines Teams für Rohrreinigung und Kanaltechnik in Nürnberg: sechs Monteure in dunkelblauer Arbeitskleidung vor einem Kanalreinigungsfahrzeug"
+          loading="lazy"
+          decoding="async"
+          class="aspect-[16/9] w-full rounded-3xl object-cover lg:rounded-[2rem]"
+        />
+      </figure>
+    ) : (
+      showEditorNotes(site) && (
+        <p class="mt-10 rounded-2xl border border-dashed border-line p-6 text-sm text-muted">
+          Redaktion: Hier erscheint das Teamfoto (apps/web/src/assets/about/kanalreinigung-zentrale-team-nuernberg.webp).
+        </p>
+      )
+    )}
+    <ul class:list={['relative z-10 mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4', teamPhoto && 'lg:-mt-16 lg:px-8']} data-reveal-group>
+      {roles.map((role) => (
+        <li class="group relative flex flex-col rounded-3xl border border-line bg-surface p-6 shadow-(--shadow-lift) transition-[border-color,transform] duration-300 has-[a:hover]:-translate-y-1 has-[a:hover]:border-teal">
+          <span class="inline-flex size-12 items-center justify-center rounded-2xl bg-orange-50 text-orange-600">
+            <Icon name={role.icon} class="size-6" />
+          </span>
+          <h3 class="mt-5 text-lg font-semibold text-navy">{role.title}</h3>
+          <p class="mt-2 flex-1 text-[0.98rem] leading-relaxed text-muted">{role.text}</p>
+          {role.link && (
+            <a href={role.link.href} class="mt-4 inline-flex items-center gap-1 text-[0.95rem] font-semibold after:absolute after:inset-0">
+              {role.link.label}
+              <Icon name="arrow-right" class="size-4" />
+            </a>
+          )}
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+{/* 04 – facts counted from the content */}
+{facts.length > 0 && (
+  <section id="fakten" class="blueprint py-20 text-white sm:py-28" aria-labelledby="about-facts">
+    <div class="container-page grid gap-10 lg:grid-cols-[19rem_minmax(0,1fr)] lg:gap-20">
+      <div>
+        <span class="about-index about-index-light" data-index="04" aria-hidden="true"></span>
+        <p class="eyebrow eyebrow-light mt-4">Fakten</p>
+        <h2 id="about-facts" class="mt-2 text-[1.9rem] leading-tight text-white sm:text-[2.2rem]">
+          Was uns ausmacht
+        </h2>
+      </div>
+      <ul class="grid gap-x-10 sm:grid-cols-2">
+        {facts.map((fact) => (
+          <li class="border-t border-white/15 py-7 sm:py-9">
+            <p>
+              <span
+                class="block text-[3.2rem] leading-none font-bold tracking-tight text-teal-300 tabular-nums sm:text-[4.2rem]"
+                data-count={fact.count}
+              >
+                {fact.value}
+              </span>{' '}
+              <span class="mt-3 block text-lg leading-snug text-white/85">{fact.text}</span>
+            </p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
+{/* service area: map and contact */}
+<section id="einsatzgebiet" class="bg-canvas py-20 sm:py-28" aria-labelledby="about-area">
+  <div class="container-page grid gap-10 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-16">
+    <div>
+      <span class="about-index" data-index="05" aria-hidden="true"></span>
+      <p class="eyebrow mt-4">Einsatzgebiet</p>
+      <h2 id="about-area" class="mt-2 text-[1.9rem] leading-tight sm:text-[2.2rem]">
+        Im Einsatz in Nürnberg und Umgebung
+      </h2>
+      {places.length > 1 && (
+        <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">
+          Wir sind in Nürnberg und {places.length - 1} Städten und Gemeinden der Umgebung im Einsatz. Auf der Seite „Einsatzgebiete“ finden
+          Sie alle Orte mit Karte.
+        </p>
+      )}
+      {areasHref && (
+        <a href={areasHref} class="btn btn-secondary mt-7 px-6">
+          Alle Einsatzgebiete mit Karte <Icon name="arrow-right" class="size-5" />
+        </a>
+      )}
+      <div class="mt-10 rounded-3xl border border-line bg-surface p-4 shadow-(--shadow-card) sm:p-6">
+        <RegionMap entries={mapEntriesFromDirectory(directory)} height={380} />
+      </div>
+      <BusinessModelNote site={site} class="mt-6" />
+    </div>
+    {site.primaryCity && (
+      <div class="lg:sticky lg:top-32 lg:self-start">
+        <ContactCard
+          site={site}
+          city={site.primaryCity}
+          title="Brauchen Sie Hilfe? Rufen Sie uns an."
+          button={site.registry.has(contactPath)}
+          requestHref={`${contactPath}#rueckruf`}
+        />
+      </div>
+    )}
+  </div>
+</section>
+
+<style>
+  /* Big outline section numbers: drawn by CSS, so text-only readers see no stray digits. */
+  .about-index::before {
+    content: attr(data-index);
+    display: block;
+    font-size: clamp(4.25rem, 8vw, 6.5rem);
+    font-weight: 700;
+    line-height: 0.8;
+    letter-spacing: -0.04em;
+    color: transparent;
+    -webkit-text-stroke: 1.5px color-mix(in oklab, var(--color-teal) 60%, transparent);
+  }
+  .about-index-light::before {
+    -webkit-text-stroke-color: rgb(255 255 255 / 0.35);
+  }
+  .about-jump {
+    scrollbar-width: none;
+  }
+  .about-jump::-webkit-scrollbar {
+    display: none;
+  }
+</style>
+
+<script>
+  // Count-up of the numeric facts when they come into view (≤ 1 s). The HTML holds the final numbers.
+  const counters = document.querySelectorAll<HTMLElement>('[data-count]')
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  if (counters.length > 0 && !calm && 'IntersectionObserver' in window) {
+    const show = (el: HTMLElement) => (el.textContent = el.dataset.count ?? el.textContent)
+    const run = (el: HTMLElement) => {
+      const target = Number(el.dataset.count)
+      const start = performance.now()
+      const step = (now: number) => {
+        const t = Math.min(1, (now - start) / 900)
+        el.textContent = String(Math.round(target * (1 - (1 - t) ** 3)))
+        if (t < 1) requestAnimationFrame(step)
+      }
+      requestAnimationFrame(step)
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue
+          observer.unobserve(entry.target)
+          run(entry.target as HTMLElement)
+        }
+      },
+      { threshold: 0.6 },
+    )
+    counters.forEach((el) => {
+      if (el.getBoundingClientRect().top > window.innerHeight) el.textContent = '0'
+      observer.observe(el)
+    })
+    window.addEventListener('beforeprint', () => counters.forEach(show))
+  }
+</script>

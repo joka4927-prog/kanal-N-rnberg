@@ -2,7 +2,12 @@
 import type { TrustPoint } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
 
-/** Three short reasons directly below the hero: equipment, people, availability. */
+/**
+ * Three short reasons directly below the hero: equipment, people, availability.
+ * One white panel that overlaps the lower edge of the dark hero (the hero keeps enough bottom padding),
+ * three columns divided by thin lines. The items are not links, so hover only lifts the icon a little
+ * (none with prefers-reduced-motion).
+ */
 interface Props {
   items: TrustPoint[]
 }
@@ -10,20 +15,20 @@ const { items } = Astro.props
 ---
 
 {items.length > 0 && (
-  <section class="border-b border-line bg-surface py-10 sm:py-12" aria-labelledby="highlights-heading" data-highlights>
+  <section class="relative z-10 -mt-10 sm:-mt-12 lg:-mt-14" aria-labelledby="highlights-heading" data-highlights>
     <div class="container-page">
       <h2 id="highlights-heading" class="sr-only">
         Was Sie von uns erwarten können
       </h2>
-      <ul class="grid gap-7 md:grid-cols-3 md:gap-8 lg:gap-12">
+      <ul class="grid divide-y divide-line overflow-hidden rounded-3xl border border-line bg-surface shadow-lift md:grid-cols-3 md:divide-x md:divide-y-0">
         {items.map((item) => (
-          <li class="flex items-start gap-4">
-            <span class="inline-flex size-12 shrink-0 items-center justify-center rounded-2xl bg-teal-50 text-teal-700">
+          <li class="group flex gap-4 p-5 sm:p-7 md:block lg:p-8">
+            <span class="inline-flex size-12 shrink-0 items-center justify-center rounded-2xl bg-teal text-white ring-4 ring-teal-50 transition-transform duration-300 motion-safe:group-hover:-translate-y-0.5">
               <Icon name={item.icon} class="size-6" />
             </span>
-            <div>
-              <h3 class="text-lg font-semibold text-navy">{item.title}</h3>
-              <p class="mt-1 text-[0.98rem] text-muted">{item.text}</p>
+            <div class="md:mt-5">
+              <h3 class="text-lg font-semibold text-navy lg:text-xl">{item.title}</h3>
+              <p class="mt-1.5 text-[0.98rem] leading-relaxed text-muted">{item.text}</p>
             </div>
           </li>
         ))}

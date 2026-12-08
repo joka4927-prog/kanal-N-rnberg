@@ -84703,34 +84703,6 @@
           "style": "normal"
         },
         {
-          "_key": "30ff4c94747a",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "6c4619a118f0",
-              "_type": "span",
-              "marks": [],
-              "text": "Angaben zum Unternehmen"
-            }
-          ],
-          "markDefs": [],
-          "style": "h2"
-        },
-        {
-          "_key": "ee97fdf2ba53",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "feff000bb643",
-              "_type": "span",
-              "marks": [],
-              "text": "Firmenname, Anschrift und Kontaktdaten des Unternehmens finden Sie im Impressum."
-            }
-          ],
-          "markDefs": [],
-          "style": "normal"
-        },
-        {
           "_key": "eacd462de706",
           "_type": "block",
           "children": [
