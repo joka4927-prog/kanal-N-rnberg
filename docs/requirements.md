@@ -61,7 +61,7 @@ The contexts share one deployment for the website (static build) and are separat
 | F-05b | „Stadtteile im Detail“ from `district` documents: Nürnberg (10 statistical Stadtteile, 87 statistical Bezirke, searchable) on the homepage, each place's Stadt-/Ortsteile on its page; statistical lists labelled as such; no district pages | Content test (district mapping); E2E interactions | verified (integration + E2E) |
 | F-06 | Blog with categories, TOC, author, dates, related posts | Templates + E2E | designed / E2E |
 | F-07 | Redirect management from the CMS, validated | Domain tests (`validateRedirects`), `_redirects` artifact | verified (unit) |
-| F-08 | Lead form with server-side validation, honest success/error states | lead-api tests, contracts tests, E2E validation | verified (unit/integration) |
+| F-08 | Lead form with server-side validation, honest success/error states; without a configured lead API the form is replaced by the phone number (no disabled form) | lead-api tests, contracts tests, E2E validation | verified (unit/integration) |
 | F-09 | Emergency page only when confirmed | Domain test | verified (unit) |
 | F-10 | Production build refuses incomplete identity / legal pages / unapproved homepage | Domain tests; real Sanity production build fails as expected | verified |
 
@@ -76,6 +76,9 @@ The 2023 revision has nine product-quality characteristics. Each row gives a mea
 | QF-1 | 100 % of internal links in a production build resolve to generated pages | Route registry; links built only from registry entries; output check | `pnpm check:output` (fails on any broken internal link) | verified on fixture build when CI runs |
 | QF-2 | Every generated HTML page has exactly one `<h1>`, a unique `<title>` and unique meta description | Templates; output check | `check:output` | designed / CI |
 | QF-3 | Sitemap contains exactly the indexable pages; no `noindex` page in sitemap | `sitemapXml(registry.indexable())`; output check | `check:output`, domain tests | verified (unit) |
+| QF-4 | No two words run together where elements meet (text without CSS reads correctly) | `{' '}` between neighbouring elements; output check `gluedWords` | `check:output`, web unit tests | verified on the Sanity preview build 2026-12-08 (257 pages, 0 issues) |
+| QF-5 | No button, link or text invites a callback while the form cannot send; no editor note on an indexed build | `callbackActive()`, `showEditorNotes()`, `phoneInsteadOfCallback()` for CMS rich text; output check: `#rueckruf` links need a callback form | web unit tests; preview build checked 2026-12-08; E2E covers the active form | verified on build |
+| QF-6 | Phone numbers of others in the main text never appear in Google snippets; the text around them may | `src/middleware.ts` → `hideOtherPhones()` (`data-nosnippet` per number); output check `exposedPhones` | web unit tests, `check:output` | verified on build; confirmed in Google only after recrawl |
 
 ### 5.2 Performance efficiency
 

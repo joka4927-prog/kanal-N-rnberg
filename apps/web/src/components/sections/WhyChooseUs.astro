@@ -2,6 +2,7 @@
 import { cityLinkLabel, linkableSurroundingCities, regionDirectory, type InternalLink, type SiteModel } from '@nsp/domain'
 import RegionMap from '../../features/geography/RegionMap.astro'
 import { mapEntriesFromDirectory } from '../../lib/mapLayout'
+import { showEditorNotes } from '../../lib/view'
 import Icon from '../ui/Icon.astro'
 import SectionHeading from '../ui/SectionHeading.astro'
 import FeatureIllustration from './FeatureIllustration.astro'
@@ -65,7 +66,7 @@ const mapEntries = mapEntriesFromDirectory(directory).filter((entry) => entry.st
                     <FeatureIllustration visual={row.visual === 'pricing' ? 'pricing' : 'equipment'} />
                   </div>
                 )}
-                {preview && !row.image?.rightsConfirmed && (
+                {showEditorNotes(site) && !row.image?.rightsConfirmed && (
                   <p class="mt-2 text-xs text-muted">
                     Redaktion: Hier ein eigenes Foto (Team, Fahrzeug, Technik) mit bestätigten Nutzungsrechten einsetzen – Sanity:
                     Startseite → Abschnitte.

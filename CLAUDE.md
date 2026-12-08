@@ -41,13 +41,14 @@ Service × town pages exist because the owner asked for all of them (2026-12-07)
   - every figure has a source and a date. **No prices, also no market ranges** (owner, 2026-12-04: „just say call us and we will let you know about the prices and the process“): name what the price depends on, then „Rufen Sie uns an oder fordern Sie einen Rückruf an. Wir informieren Sie über Preis und Ablauf.“;
   - **never name, quote or link a competitor**, also not as a source. The ADAC counts as one, it offers drain cleaning itself (owner, 2026-12-04; `pnpm check:output` fails on it). Sources are authorities, laws, municipalities, consumer advice centres, insurance information and the press;
   - one article per question, old URLs stay. „Rohrreinigung Notdienst: Ist das schon ein Notfall?“ only helps to decide; the service is `/notdienst/`. Toilet, shower and sink articles treat the one drain, „Rohr verstopft“ treats finding the spot, „Kanalreinigung“ the pipe under house and yard.
-- **Titles and descriptions** (owner asked for optimised ones, 2026-12-04): the search phrase comes first in both. Town titles are „Rohrreinigung {Ort} – …“, town descriptions are „Rohrreinigung in {Ort}: {problem}? 24 h erreichbar. {something only this page has}“. Every one is unique and fits into Google (title ≤ 580 px, description ≤ 920 px; `pnpm check:output` fails otherwise). The brand is added to the title only where it fits.
+- **Titles and descriptions** (owner asked for optimised ones, 2026-12-04; made more sales-oriented after the owner's SEO audit of 2026-12-08): the search phrase comes first in both. Town titles are „Rohrreinigung {Ort} – …“, town descriptions are „Rohrreinigung in {Ort}: {problem}? 24-h-Notdienst. {what we do about a local problem only this page names}. Jetzt anrufen!“ – the local part says what we do (lösen Kalk, entfernen Wurzeln), not what the page explains; no rules, intervals or third-party phone numbers in descriptions. The audit's suggested descriptions („Professionelle Rohrreinigung in {Ort} …“ with only the name swapped) were not used: that is the template pattern the uniqueness rule forbids. The homepage title is „Rohrreinigung Nürnberg – Notdienst“, so that the brand fits behind it (`buildPageTitle`; Google's site name). Services under `/leistungen/` name Nürnberg in the description, except Rohrreinigung (that phrase belongs to the homepage). Every one is unique and fits into Google (title ≤ 580 px, description ≤ 920 px; `pnpm check:output` fails otherwise). The brand is added to the title only where it fits. The 192 service × town descriptions keep their 2026-12-07 form („… 24 h erreichbar. {local topic}“).
 - German, Sie-form, plain. The place is named in H1, headings, cards and CTAs – no keyword stuffing (no repeated „Rohrreinigung {Ort}“ in body text, no lists of town names as text).
 
 ## Honesty (non-negotiable)
 
 - Never invent business facts: company name, address, phone, prices, response times, years of experience, certifications, reviews, completed jobs. Placeholders stay visible (`[COMPANY_NAME]`) until the owner provides real data.
 - Reviews only when verified + consented (§ 5b UWG). Example cards appear only where search engines do not index the site (never on an indexed build).
+- Notes for editors („Redaktion: …“, „Platz für Referenzen …“, „Mustertext …“) follow the same rule: `showEditorNotes(site)`, never on an indexed build (the audit of 2026-12-08 found them in Google's copy).
 - No customer data in the public Sanity dataset.
 
 ## Publishing rules
@@ -79,7 +80,7 @@ The order follows the visitor's questions: can you help, what happens, were othe
 4. Ablauf in vier Schritten
 5. Kundenstimmen (live only with real, verified reviews)
 6. Einsatzgebiete (directly below the reviews, owner's wish)
-7. Call band (`CtaBand`, jumps to the form on the same page)
+7. Call band (`CtaBand`, jumps to the form on the same page; while the form cannot send it only offers the phone number)
 8. Warum Eigentümer auf uns setzen, with the link to „Über uns“
 9. Stadtteile im Detail
 10. Blick ins Rohr
@@ -107,6 +108,10 @@ The owner's wording was „Modernstes Equipment“ and „ohne Schäden“. Both
 - No pipe or scroll indicator along the left edge (owner, 2026-12-02). Phones and tablets keep the thin line under the header.
 - `ContactCard` (phone, request, address, e-mail on a schematic map) is the contact block for one place: town pages, homepage and Kontakt (Nürnberg), and beside every Ratgeber article (Nürnberg; stays in view while reading, on phones below the text – owner, 2026-12-03).
 - „Inhalt“ of an article stands in the side column (`TableOfContents`; owner, 2026-12-04): from 1280 px left of the text, in view while reading, with the current section marked; on small laptops above the contact card; on phones above the text.
+- **Callback only when it works** (audit 2026-12-08): without a configured lead API (`callbackActive()`) no button, link or text invites a callback; the form's place shows the phone number (`ContactForm` call panel; on the homepage the contact card), the mobile call bar has one full-width call button. CMS rich text „Rufen Sie uns an oder [fordern Sie einen Rückruf an]“ is shown as „Rufen Sie uns an unter {phone}“ (`phoneInsteadOfCallback`, owner's review 2026-12-08); the stored text stays. With the API configured everything comes back by itself. `pnpm check:output` fails on any `#rueckruf` link whose target has no callback form. CMS texts (FAQs, Datenschutz, AGB) still describe the form.
+- **Snippets:** header, menu, mobile call bar, footer, cookie dialog, source lines and photo credits carry `data-nosnippet` (Google showed the phone number twice and a municipal number in snippets). Never on main content – with one exception: phone numbers of others in the main text (town halls, sewer services, utilities) each get their own `<span data-nosnippet>` when the page is built (`src/middleware.ts`, `lib/snippets.ts`); the text around them stays in snippets. `pnpm check:output` fails on such a number without it (`exposedPhones`). Snippet changes count as confirmed only after Google has recrawled the page.
+- **No run-together words:** text in two neighbouring elements needs a space between them (`{' '}`), also where CSS adds a gap – readers without CSS (AI crawlers, some snippet extraction) see one word. `pnpm check:output` fails on it (`gluedWords`).
+- Favicons: `favicon.ico` (16/32/48 px), `favicon.svg`, `favicon-192.png`, `apple-touch-icon.png` (192 px, no transparency), all from the same drawing; every declared icon is a multiple of 48 px (Google).
 - Do not use `content-visibility` on page sections: it saves layout time but the „Rückruf anfordern“ jump then misses the form (measured 2026-12-02).
 
 ## Images

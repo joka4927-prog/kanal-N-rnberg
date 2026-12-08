@@ -2,7 +2,7 @@
 import { emergencyLink, primaryNavigation, type SiteModel } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
 import Logo from '../ui/Logo.astro'
-import { phoneView } from '../../lib/view'
+import { callbackActive, phoneView } from '../../lib/view'
 
 interface Props {
   site: SiteModel
@@ -12,6 +12,7 @@ const { site, currentPath } = Astro.props
 const nav = primaryNavigation(site)
 const phone = phoneView(site)
 const emergency = emergencyLink(site)
+const callback = callbackActive()
 const isActive = (href: string) => currentPath === href || (href !== '/' && currentPath.startsWith(href))
 ---
 
@@ -19,7 +20,8 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
   Zum Inhalt springen
 </a>
 
-<div class="relative z-30 hidden bg-navy-950 text-sm text-white/80 md:block">
+<!-- Header, menu and footer repeat on every page: data-nosnippet keeps them out of Google's snippets (SEO audit 2026-12-08). -->
+<div class="relative z-30 hidden bg-navy-950 text-sm text-white/80 md:block" data-nosnippet>
   <div class="container-page flex h-10 items-center justify-between gap-6">
     <p class="truncate">Rohr-, Abfluss- und Kanalreinigung für Nürnberg und Umgebung</p>
     <div class="flex shrink-0 items-center gap-5">
@@ -28,7 +30,7 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
           <Icon name="alert" class="size-4 text-orange" />
           {emergency.label}
         </a>
-      )}
+      )}{' '}
       <a href={phone.href} class="inline-flex items-center gap-1.5 text-white no-underline hover:text-orange">
         <Icon name="phone" class="size-4" />
         <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
@@ -37,7 +39,7 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
   </div>
 </div>
 
-<header class="sticky top-0 z-50 border-b border-line bg-surface" data-site-header>
+<header class="sticky top-0 z-50 border-b border-line bg-surface" data-site-header data-nosnippet>
   <div class="scroll-pipe" aria-hidden="true">
     <span></span>
   </div>
@@ -111,10 +113,15 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
           <Icon name="phone" class="size-5" />
           <span>Jetzt anrufen{phone.isPlaceholder ? '' : `: ${phone.display}`}</span>
         </a>
-        <a href="/kontakt/#rueckruf" class="btn btn-secondary w-full">
-          <Icon name="callback" class="size-5" />
-          Rückruf anfordern
-        </a>
+        {callback && (
+          <>
+            {' '}
+            <a href="/kontakt/#rueckruf" class="btn btn-secondary w-full">
+              <Icon name="callback" class="size-5" />
+              Rückruf anfordern
+            </a>
+          </>
+        )}
       </div>
     </nav>
   </div>

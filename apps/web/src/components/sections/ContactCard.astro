@@ -1,6 +1,6 @@
 ---
 import { branchAddress, type City, type SiteModel } from '@nsp/domain'
-import { emailView, phoneView } from '../../lib/view'
+import { callbackActive, emailView, phoneView } from '../../lib/view'
 import Icon from '../ui/Icon.astro'
 
 /**
@@ -12,23 +12,17 @@ interface Props {
   site: SiteModel
   city: City
   title?: string
-  /** Button to the callback form; switch it off where the form is right next to the card. */
+  /** Button to the callback form (only while it can send); switch it off where the form is right next to the card. */
   button?: boolean
   /** Pages without their own form pass the form on the contact page. */
   requestHref?: string
   headingLevel?: 'h2' | 'h3'
   class?: string
 }
-const {
-  site,
-  city,
-  title = 'Anliegen kurz schildern – wir melden uns.',
-  button = true,
-  requestHref = '#rueckruf',
-  headingLevel = 'h3',
-  class: className,
-} = Astro.props
+const { site, city, title, button = true, requestHref = '#rueckruf', headingLevel = 'h3', class: className } = Astro.props
 const Heading = headingLevel
+const callback = callbackActive()
+const heading = title ?? (callback ? 'Anliegen kurz schildern – wir melden uns.' : 'Rufen Sie an und schildern Sie kurz Ihr Anliegen.')
 const phone = phoneView(site)
 const email = emailView(site)
 const address = branchAddress(city, site.indexing)
@@ -93,7 +87,7 @@ const chip = 'inline-flex size-11 shrink-0 items-center justify-center rounded-f
       Kontakt {city.name}
     </p>
     <Heading class="mt-5 max-w-[13rem] text-[1.6rem] leading-[1.12] sm:max-w-[15rem] sm:text-[1.8rem] @max-[21rem]:max-w-[12rem] @max-[21rem]:text-[1.6rem]">
-      {title}
+      {heading}
     </Heading>
 
     <ul class="mt-8 space-y-3">
@@ -108,7 +102,7 @@ const chip = 'inline-flex size-11 shrink-0 items-center justify-center rounded-f
           </span>
         </a>
       </li>
-      {button && (
+      {button && callback && (
         <li>
           <a href={requestHref} class="btn btn-teal min-h-13 w-full rounded-2xl text-[1.05rem]">
             Anfrage senden <Icon name="arrow-right" class="size-5" />

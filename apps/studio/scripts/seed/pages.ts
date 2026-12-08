@@ -46,10 +46,10 @@ export const pages: PageSeed[] = [
     title: 'Kontakt',
     kind: 'contact',
     intro:
-      'Rufen Sie an oder fordern Sie einen Rückruf an. Je genauer Sie Ihr Anliegen beschreiben, desto besser kann die Situation eingeschätzt werden.',
-    seoTitle: 'Kontakt – Rückruf anfordern',
+      'Rufen Sie uns an und schildern Sie kurz Ihr Anliegen. Je genauer Sie es beschreiben, desto besser kann die Situation eingeschätzt werden.',
+    seoTitle: 'Kontakt – 24 h erreichbar',
     metaDescription:
-      'Kontakt für Rohr- und Kanalreinigung in Nürnberg und Umgebung: 24 h anrufen oder einen Rückruf anfordern und kurz das Problem schildern.',
+      'Kontakt für Rohr- und Kanalreinigung in Nürnberg und Umgebung: Rufen Sie an, schildern Sie kurz das Problem. Wir sind 24 Stunden erreichbar.',
     body: pt(
       h2('Diese Angaben helfen bei der Einschätzung'),
       ul([

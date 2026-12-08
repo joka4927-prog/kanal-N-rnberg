@@ -73,9 +73,9 @@ export function homePage(featuredPostIds: string[], featuredCityIds: string[] = 
       },
     ],
     reviewsHeading: 'Was Kundinnen und Kunden aus Nürnberg sagen',
-    seoTitle: 'Rohrreinigung Nürnberg – 24-h-Notdienst, Abfluss & Kanal',
+    seoTitle: 'Rohrreinigung Nürnberg – Notdienst',
     metaDescription:
-      'Rohrreinigung in Nürnberg: Abfluss, WC oder Kanal verstopft? Hilfe mit Spirale, Hochdruck und Kamera, 24 h erreichbar. Kosten klären wir vorab.',
+      'Rohrreinigung in Nürnberg: Abfluss, WC oder Kanal verstopft? 24-h-Notdienst mit Spirale, Hochdruck und Kamera, Kosten vorab. Jetzt anrufen!',
     heroEyebrow: 'Rohr- und Kanalreinigung im Großraum Nürnberg',
     heroTitle: 'Rohrreinigung in Nürnberg und Umgebung',
     heroIntro:

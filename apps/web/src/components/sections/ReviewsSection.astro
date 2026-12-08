@@ -115,7 +115,7 @@ const decimal = new Intl.NumberFormat('de-DE', { minimumFractionDigits: 1, maxim
           <SectionHeading id="reviews-heading" eyebrow="Kundenstimmen" title={title} />
           <p class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-muted">
             <Stars value={summary.average} />
-            <strong class="font-semibold text-navy">{decimal.format(summary.average)} von 5 Sternen</strong>
+            <strong class="font-semibold text-navy">{decimal.format(summary.average)} von 5 Sternen</strong>{' '}
             <span>
               {isExample
                 ? `Beispiel · ${summary.count} Mustertexte`
@@ -164,7 +164,7 @@ const decimal = new Intl.NumberFormat('de-DE', { minimumFractionDigits: 1, maxim
                     aria-hidden="true"
                   >
                     {initials(card.authorName)}
-                  </span>
+                  </span>{' '}
                   <span class="min-w-0">
                     <span class="block font-semibold text-navy">{card.authorName}</span> <span class="block text-muted">{card.meta}</span>{' '}
                     {card.date && <span class="block text-muted">{formatGermanDate(card.date)}</span>}

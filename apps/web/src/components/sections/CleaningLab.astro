@@ -93,7 +93,7 @@ const tiles = Array.from({ length: 8 }, (_, i) => i * W)
           <label class="group relative flex cursor-pointer items-center justify-between gap-4 rounded-xl border border-white/20 bg-white/5 px-5 py-4 transition-colors hover:border-water has-checked:border-orange has-checked:bg-white has-checked:text-navy has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-orange">
             <input type="radio" name="lab-cause" value={item.key} checked={index === 1} class="sr-only" />
             <span>
-              <span class="block text-lg leading-snug font-semibold">{item.cause}</span>
+              <span class="block text-lg leading-snug font-semibold">{item.cause}</span>{' '}
               <span class="block text-sm opacity-80">löst die {item.tool}</span>
             </span>
             <span

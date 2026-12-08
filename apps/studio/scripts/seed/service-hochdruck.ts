@@ -91,6 +91,6 @@ export const hochdruckspuelung: ServiceSeed = {
   order: 35,
   seoTitle: 'Hochdruckspülung Nürnberg – Rohr & Kanal spülen',
   metaDescription:
-    'Hochdruckspülung für Rohr und Kanal: wie sie funktioniert, wann sie besser hilft als die Spirale und wovon die Kosten abhängen. Ohne Chemie.',
+    'Hochdruckspülung in Nürnberg: Fett, Sand oder Schlamm im Rohr? Wir spülen die Leitung ohne Chemie frei, 24 h erreichbar. Jetzt anrufen!',
   status: 'in_review',
 }

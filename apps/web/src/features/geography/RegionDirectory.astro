@@ -78,11 +78,11 @@ const searchText = (entry: DirectoryGroup['entries'][number]) =>
               {entry.href ? (
                 <div class="group relative flex min-h-11 items-center justify-between gap-3 rounded-md px-2 font-medium hover:bg-teal-50">
                   <span class="flex items-baseline gap-2">
-                    {ranked && <span class="w-6 shrink-0 text-right text-sm font-normal text-muted tabular-nums">{index + 1}.</span>}
+                    {ranked && <span class="w-6 shrink-0 text-right text-sm font-normal text-muted tabular-nums">{index + 1}.</span>}{' '}
                     <a href={entry.href} class="text-navy no-underline after:absolute after:inset-0">
                       {entry.label}
                     </a>
-                  </span>
+                  </span>{' '}
                   <span class="flex shrink-0 items-center gap-2">
                     {ranked && entry.city.population && (
                       <span class="text-sm font-normal text-muted tabular-nums">{people.format(entry.city.population.count)} Einw.</span>
@@ -93,9 +93,8 @@ const searchText = (entry: DirectoryGroup['entries'][number]) =>
               ) : (
                 <span class="flex min-h-11 items-center justify-between gap-3 px-2 text-muted">
                   <span class="flex items-baseline gap-2">
-                    {ranked && <span class="w-6 shrink-0 text-right text-sm tabular-nums">{index + 1}.</span>}
-                    <span>{entry.label}</span>
-                  </span>
+                    {ranked && <span class="w-6 shrink-0 text-right text-sm tabular-nums">{index + 1}.</span>} <span>{entry.label}</span>
+                  </span>{' '}
                   <span class="shrink-0 rounded-full bg-canvas px-2 py-0.5 text-xs whitespace-nowrap ring-1 ring-line">
                     {entry.state === 'covered' ? 'Seite folgt' : 'in Planung'}
                   </span>

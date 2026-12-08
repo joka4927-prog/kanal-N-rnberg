@@ -19,7 +19,7 @@ import RelatedArticles from '../../features/blog/RelatedArticles.astro'
 import ServiceScene from '../../features/services/ServiceScene.astro'
 import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
-import { phoneView } from '../../lib/view'
+import { callbackActive, phoneView } from '../../lib/view'
 import CtaBand from './CtaBand.astro'
 import ProcessSteps from './ProcessSteps.astro'
 
@@ -31,6 +31,7 @@ interface Props {
 }
 const { site, service, path } = Astro.props
 const phone = phoneView(site)
+const callback = callbackActive()
 const crumbs = breadcrumbs(site, path)
 const related = serviceLinks(site, service.relatedServiceIds, { excludeId: service.id, withPlace: true })
 const posts = relatedPosts(site, { serviceIds: [service.id], limit: 3 })
@@ -81,10 +82,12 @@ const jsonLd = [
             <Icon name="phone" class="size-5" />
             Jetzt anrufen
           </a>
-          <a href="/kontakt/#rueckruf" class="btn btn-ghost-light px-6">
-            <Icon name="callback" class="size-5" />
-            Rückruf anfordern
-          </a>
+          {callback && (
+            <a href="/kontakt/#rueckruf" class="btn btn-ghost-light px-6">
+              <Icon name="callback" class="size-5" />
+              Rückruf anfordern
+            </a>
+          )}
         </div>
       </div>
       {service.symptoms.length > 0 && (
@@ -135,10 +138,12 @@ const jsonLd = [
         <a href={phone.href} class="btn btn-primary mt-4 w-full">
           <Icon name="phone" class="size-5" />
           {phone.isPlaceholder ? 'Jetzt anrufen' : phone.display}
-        </a>
-        <a href="/kontakt/#rueckruf" class="btn btn-secondary mt-2 w-full">
-          Rückruf anfordern
-        </a>
+        </a>{' '}
+        {callback && (
+          <a href="/kontakt/#rueckruf" class="btn btn-secondary mt-2 w-full">
+            Rückruf anfordern
+          </a>
+        )}
       </div>
       {related.length > 0 && (
         <nav class="card p-6" aria-labelledby="related-services-heading">

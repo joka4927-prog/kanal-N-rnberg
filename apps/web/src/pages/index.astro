@@ -20,11 +20,12 @@ import ContactForm from '../features/leads/ContactForm.astro'
 import ServicesGrid from '../features/services/ServicesGrid.astro'
 import { getSite } from '../infrastructure/content'
 import BaseLayout from '../layouts/BaseLayout.astro'
-import { phoneView } from '../lib/view'
+import { callbackActive, phoneView } from '../lib/view'
 
 const site = await getSite()
 const { home, settings } = site.content
 const phone = phoneView(site)
+const callback = callbackActive()
 const previewLinks = featuredCityLinks(site, home.featuredCityIds, 8)
 const allAreaLinks = featuredCityLinks(site, [], Infinity)
 const previewIds = new Set(previewLinks.map((l) => l.city.id))
@@ -62,10 +63,12 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
             <Icon name="phone" class="size-5" />
             Jetzt anrufen
           </a>
-          <a href="#rueckruf" class="btn btn-ghost-light px-6 text-[1.05rem]">
-            <Icon name="callback" class="size-5" />
-            Rückruf anfordern
-          </a>
+          {callback && (
+            <a href="#rueckruf" class="btn btn-ghost-light px-6 text-[1.05rem]">
+              <Icon name="callback" class="size-5" />
+              Rückruf anfordern
+            </a>
+          )}
         </div>
         {phone.isPlaceholder && (
           <p class="mt-3 text-sm text-white/60">
@@ -129,7 +132,7 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
   <CtaBand
     site={site}
     heading="Rohr oder Abfluss verstopft? Wir helfen Ihnen weiter."
-    text="Rufen Sie an oder fordern Sie einen Rückruf an. Vorgehen und Kosten besprechen wir, bevor gearbeitet wird."
+    text={`Rufen Sie an${callback ? ' oder fordern Sie einen Rückruf an' : ''}. Vorgehen und Kosten besprechen wir, bevor gearbeitet wird.`}
     requestHref="#rueckruf"
   />
 
@@ -176,10 +179,19 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
           <SectionHeading id="faq-heading" eyebrow="Fragen & Antworten" title={home.faqHeading} />
           <div class="mt-8 hidden rounded-(--radius-card) border border-line bg-surface p-6 lg:block">
             <p class="font-semibold text-navy">Ihre Frage ist nicht dabei?</p>
-            <p class="mt-2 text-[0.95rem] text-muted">Schildern Sie uns Ihr Anliegen am Telefon oder fordern Sie einen Rückruf an.</p>
-            <a href="#rueckruf" class="btn btn-teal mt-4">
-              Rückruf anfordern
-            </a>
+            <p class="mt-2 text-[0.95rem] text-muted">
+              Schildern Sie uns Ihr Anliegen am Telefon{callback ? ' oder fordern Sie einen Rückruf an' : ''}.
+            </p>
+            {callback ? (
+              <a href="#rueckruf" class="btn btn-teal mt-4">
+                Rückruf anfordern
+              </a>
+            ) : (
+              <a href={phone.href} class="btn btn-teal mt-4">
+                <Icon name="phone" class="size-5" />
+                Jetzt anrufen
+              </a>
+            )}
           </div>
         </div>
         <FAQAccordion items={home.faqs} />
@@ -187,17 +199,30 @@ const jsonLd = [websiteJsonLd(site.siteUrl, site.brand), organizationJsonLd(sett
     </section>
   )}
 
-  <!-- Contact -->
+  <!-- Contact. Until the callback form can send, the contact card takes its place (SEO audit 2026-12-08). -->
   <section class="bg-surface py-16 sm:py-24" aria-labelledby="contact-heading">
     <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:items-start lg:gap-16">
       <div>
-        <SectionHeading id="contact-heading" eyebrow="Kontakt" title={home.contactHeading} intro={home.contactIntro} />
-        {site.primaryCity && (
+        <SectionHeading
+          id="contact-heading"
+          eyebrow="Kontakt"
+          title={callback ? home.contactHeading : 'So erreichen Sie uns'}
+          intro={
+            callback
+              ? home.contactIntro
+              : 'Rufen Sie an und beschreiben Sie kurz Ihr Anliegen und den Einsatzort. Wir geben Ihnen eine Einschätzung und klären, ob und wann eine Hilfe möglich ist.'
+          }
+        />
+        {callback && site.primaryCity && (
           <ContactCard site={site} city={site.primaryCity} title="Lieber gleich sprechen? Rufen Sie an." button={false} class="mt-8" />
         )}
         <BusinessModelNote site={site} class="mt-6" />
       </div>
-      <ContactForm site={site} />
+      {callback || !site.primaryCity ? (
+        <ContactForm site={site} />
+      ) : (
+        <ContactCard site={site} city={site.primaryCity} title="Rufen Sie an – wir helfen weiter." button={false} />
+      )}
     </div>
   </section>
 </BaseLayout>

@@ -28,6 +28,7 @@ import ContactForm from '../features/leads/ContactForm.astro'
 import ServicesGrid from '../features/services/ServicesGrid.astro'
 import { getSite } from '../infrastructure/content'
 import BaseLayout from '../layouts/BaseLayout.astro'
+import { callbackActive, showEditorNotes } from '../lib/view'
 
 /** City landing page template. One generated page per published CityLandingPage. */
 export async function getStaticPaths() {
@@ -39,6 +40,7 @@ interface Props {
   entry: PublishedCityPage
 }
 const site = await getSite()
+const callback = callbackActive()
 // `astro dev` caches getStaticPaths props; re-resolve from the current content so CMS edits show on reload.
 const entry = site.cityPages.find((e) => e.city.id === Astro.props.entry.city.id) ?? Astro.props.entry
 const { page, city } = entry
@@ -65,9 +67,9 @@ const pageNav = [
   ...(city.districtGroups.length > 0 ? [{ id: 'stadtteile', label: city.districtLabel }] : []),
   { id: 'kosten', label: 'Kosten' },
   ...(page.faqs.length > 0 ? [{ id: 'fragen', label: 'Häufige Fragen' }] : []),
-  { id: 'kontakt', label: 'Rückruf' },
+  { id: 'kontakt', label: callback ? 'Rückruf' : 'Kontakt' },
 ]
-const preview = site.env !== 'production'
+const editorNotes = showEditorNotes(site)
 
 const jsonLd = [
   breadcrumbJsonLd(crumbs, site.siteUrl, path),
@@ -145,7 +147,7 @@ const jsonLd = [
           <RichText value={section.body} class="prose-content mt-4" />
         </section>
       ))}
-      {page.sections.length === 0 && preview && (
+      {page.sections.length === 0 && editorNotes && (
         <p class="rounded-lg border border-dashed border-warn/50 bg-warn-bg p-5 text-sm text-warn">
           Redaktioneller Platzhalter: Für {city.name} fehlen noch Abschnitte mit örtlichem Bezug. Ohne sie besteht die Seite die
           Qualitätsprüfung nicht.
@@ -171,7 +173,7 @@ const jsonLd = [
           </div>
         </section>
       ) : (
-        preview && (
+        editorNotes && (
           <p class="rounded-lg border border-dashed border-line-strong bg-surface p-5 text-sm text-muted">
             Platz für Referenzen aus {city.name}: Erscheint erst, wenn ein realer Einsatz mit Genehmigung des Kunden im CMS freigegeben ist.
           </p>
@@ -204,14 +206,15 @@ const jsonLd = [
     </aside>
   </div>
 
-  <section id="kontakt" class="bg-surface py-14 sm:py-20" aria-label={`Rückruf für ${city.name}`}>
+  <section id="kontakt" class="bg-surface py-14 sm:py-20" aria-label={`${callback ? 'Rückruf' : 'Kontakt'} für ${city.name}`}>
     <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
       <div>
         <p class="eyebrow">Kontakt</p>
         <h2 class="mt-3 text-[1.9rem] sm:text-[2.2rem]">Rohrreinigung in {city.name} anfragen</h2>
         <p class="mt-4 text-lg text-muted">
-          Nennen Sie uns kurz das Problem und den Einsatzort in {city.name}. Wir rufen zurück und besprechen Vorgehen und Kosten, bevor
-          Arbeiten beginnen.
+          {callback
+            ? `Nennen Sie uns kurz das Problem und den Einsatzort in ${city.name}. Wir rufen zurück und besprechen Vorgehen und Kosten, bevor Arbeiten beginnen.`
+            : `Nennen Sie uns am Telefon kurz das Problem und den Einsatzort in ${city.name}. Wir besprechen Vorgehen und Kosten, bevor Arbeiten beginnen.`}
         </p>
       </div>
       <ContactForm site={site} defaultLocation={city.name} />

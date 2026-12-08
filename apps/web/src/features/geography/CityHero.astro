@@ -2,7 +2,7 @@
 import { emergencyLink, type Breadcrumb, type City, type CityLandingPage, type ServiceIcon, type SiteModel } from '@nsp/domain'
 import RichText from '../../components/content/RichText.astro'
 import Icon from '../../components/ui/Icon.astro'
-import { phoneView } from '../../lib/view'
+import { callbackActive, phoneView } from '../../lib/view'
 import ServiceScene from '../services/ServiceScene.astro'
 import Breadcrumbs from '../seo/Breadcrumbs.astro'
 
@@ -42,10 +42,12 @@ const image = page.heroImage && (page.heroImage.rightsConfirmed || site.env !== 
           <Icon name="phone" class="size-5" />
           Jetzt anrufen
         </a>
-        <a href="#rueckruf" class="btn btn-ghost-light px-6 text-[1.05rem]">
-          <Icon name="callback" class="size-5" />
-          Rückruf für {city.name} anfordern
-        </a>
+        {callbackActive() && (
+          <a href="#rueckruf" class="btn btn-ghost-light px-6 text-[1.05rem]">
+            <Icon name="callback" class="size-5" />
+            Rückruf für {city.name} anfordern
+          </a>
+        )}
       </div>
       {emergency && (
         <p class="mt-5">
@@ -69,7 +71,11 @@ const image = page.heroImage && (page.heroImage.rightsConfirmed || site.env !== 
           decoding="async"
           class="aspect-[4/3] w-full rounded-3xl object-cover shadow-2xl shadow-navy-950/50 lg:aspect-square"
         />
-        {image.credit && <figcaption class="mt-3 text-xs leading-snug text-white/65">{image.credit}</figcaption>}
+        {image.credit && (
+          <figcaption data-nosnippet class="mt-3 text-xs leading-snug text-white/65">
+            {image.credit}
+          </figcaption>
+        )}
       </figure>
     )}
     {!image && scene && (

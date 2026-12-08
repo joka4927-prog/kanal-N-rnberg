@@ -162,7 +162,7 @@ export const services: ServiceSeed[] = [
     order: 20,
     seoTitle: 'Abflussreinigung Nürnberg – Küche, Bad & Dusche',
     metaDescription:
-      'Abfluss in Küche oder Bad verstopft? Typische Ursachen, warum Chemie keine gute Lösung ist und wie eine Abflussreinigung in Nürnberg abläuft.',
+      'Abflussreinigung in Nürnberg: Spüle, Waschbecken oder Dusche verstopft? Wir reinigen den Abfluss ohne Chemie, 24 h erreichbar. Jetzt anrufen!',
     status: 'in_review',
   },
   {
@@ -230,7 +230,7 @@ export const services: ServiceSeed[] = [
     order: 30,
     seoTitle: 'Kanalreinigung Nürnberg – Grundleitung & Hausanschluss',
     metaDescription:
-      'Kanalreinigung von Grundleitung und Hausanschluss: wer zuständig ist, wann Hochdruck oder Fräse nötig ist und wie die Reinigung abläuft.',
+      'Kanalreinigung in Nürnberg: Grundleitung oder Hausanschluss verstopft? Wir reinigen mit Hochdruck und Fräse, 24 h erreichbar. Jetzt anrufen!',
     status: 'in_review',
   },
   {
@@ -330,7 +330,7 @@ export const services: ServiceSeed[] = [
     order: 40,
     seoTitle: 'Kanalinspektion Nürnberg – Kanal-TV-Untersuchung',
     metaDescription:
-      'Kanal-TV-Untersuchung mit Kamera: wann die Kanalinspektion sinnvoll ist, was sie zeigt, wovon die Kosten abhängen und was im Bericht steht.',
+      'Kanalinspektion in Nürnberg: Die Kamera zeigt, wo das Rohr verstopft, undicht oder eingewachsen ist. Mit Bericht, 24 h erreichbar. Jetzt anrufen!',
     status: 'in_review',
   },
   {
@@ -402,7 +402,7 @@ export const services: ServiceSeed[] = [
     order: 50,
     seoTitle: 'WC verstopft in Nürnberg? Hilfe bei verstopfter Toilette',
     metaDescription:
-      'WC verstopft: Was Sie sofort tun sollten, welche Ursachen typisch sind und wann die Fallleitung betroffen ist. Praktische Hinweise ohne Chemie.',
+      'WC verstopft in Nürnberg? Wir lösen die Verstopfung in Toilette und Fallleitung, ohne Chemie und 24 h erreichbar. Jetzt anrufen!',
     status: 'in_review',
   },
   {

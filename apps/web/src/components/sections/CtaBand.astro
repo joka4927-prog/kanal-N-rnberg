@@ -1,9 +1,9 @@
 ---
 import type { SiteModel } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
-import { phoneView } from '../../lib/view'
+import { callbackActive, phoneView } from '../../lib/view'
 
-/** Primary call-to-action band (call + callback). */
+/** Primary call-to-action band: call, plus callback while the callback form can send. */
 interface Props {
   site: SiteModel
   heading: string
@@ -13,6 +13,7 @@ interface Props {
 }
 const { site, heading, text, requestHref = '/kontakt/#rueckruf' } = Astro.props
 const phone = phoneView(site)
+const callback = callbackActive()
 ---
 
 <section class="bg-surface py-14" aria-label={heading}>
@@ -26,11 +27,13 @@ const phone = phoneView(site)
         <a href={phone.href} class="btn btn-primary">
           <Icon name="phone" class="size-5" />
           {phone.isPlaceholder ? 'Jetzt anrufen' : phone.display}
-        </a>
-        <a href={requestHref} class="btn btn-ghost-light">
-          <Icon name="callback" class="size-5" />
-          Rückruf anfordern
-        </a>
+        </a>{' '}
+        {callback && (
+          <a href={requestHref} class="btn btn-ghost-light">
+            <Icon name="callback" class="size-5" />
+            Rückruf anfordern
+          </a>
+        )}
       </div>
     </div>
   </div>

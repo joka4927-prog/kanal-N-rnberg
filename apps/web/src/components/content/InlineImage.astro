@@ -32,6 +32,10 @@ const portrait = height > width * 0.85
       decoding="async"
       class="h-auto w-full rounded-(--radius-card)"
     />
-    {node.credit && <figcaption class="mt-2 text-sm text-muted">{node.credit}</figcaption>}
+    {node.credit && (
+      <figcaption data-nosnippet class="mt-2 text-sm text-muted">
+        {node.credit}
+      </figcaption>
+    )}
   </figure>
 )}

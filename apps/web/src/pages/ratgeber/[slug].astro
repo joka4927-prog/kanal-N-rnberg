@@ -92,18 +92,18 @@ const jsonLd = [
             <span class="inline-flex items-center gap-1.5">
               <Icon name="user" class="size-4" />
               {authorName}
-            </span>
+            </span>{' '}
             {post.publishedAt && (
               <span class="inline-flex items-center gap-1.5">
                 <Icon name="calendar" class="size-4" />
                 Veröffentlicht am <time datetime={post.publishedAt}>{formatGermanDate(post.publishedAt)}</time>
               </span>
-            )}
+            )}{' '}
             {updated && (
               <span>
                 Aktualisiert am <time datetime={post.updatedAt}>{formatGermanDate(post.updatedAt)}</time>
               </span>
-            )}
+            )}{' '}
             <span class="inline-flex items-center gap-1.5">
               <Icon name="clock" class="size-4" />
               {minutes} Min. Lesezeit
@@ -126,7 +126,11 @@ const jsonLd = [
           fetchpriority="high"
           decoding="async"
         />
-        {image.credit && <figcaption class="mt-2 text-sm text-muted">{image.credit}</figcaption>}
+        {image.credit && (
+          <figcaption data-nosnippet class="mt-2 text-sm text-muted">
+            {image.credit}
+          </figcaption>
+        )}
       </figure>
     )}
 

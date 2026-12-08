@@ -32,7 +32,11 @@ const { site, path, ...seo } = Astro.props
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#102B46" />
+    <!-- ICO (16–48 px), 192-px PNG and touch icon: Google shows favicons whose size is a multiple of 48 px; SVG for modern browsers. -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="192x192" />
     <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
     <SeoHead site={site} path={path} {...seo} />
   </head>

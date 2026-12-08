@@ -24,6 +24,7 @@ import RelatedArticles from '../blog/RelatedArticles.astro'
 import CityHero from '../geography/CityHero.astro'
 import NearbyCities from '../geography/NearbyCities.astro'
 import ContactForm from '../leads/ContactForm.astro'
+import { callbackActive } from '../../lib/view'
 
 /**
  * One service in one town (/kanalreinigung-fuerth/, owner 2026-12-07). The local text, sections and
@@ -44,13 +45,14 @@ const serviceHref = site.serviceHref(service.id)
 const posts = relatedPosts(site, { serviceIds: [service.id], cityIds: [city.id], limit: 3 })
 const costArticle = site.posts.find((p) => p.slug.startsWith('was-kostet'))
 const name = service.shortTitle
+const callback = callbackActive()
 
 const pageNav = [
   { id: 'vor-ort', label: `${name} in ${city.name}` },
   ...(page.sections[0] ? [{ id: `section-${page.sections[0].key}`, label: `${city.name} vor Ort` }] : []),
   { id: 'kosten', label: 'Kosten' },
   ...(page.faqs.length > 0 ? [{ id: 'fragen', label: 'Häufige Fragen' }] : []),
-  { id: 'kontakt', label: 'Rückruf' },
+  { id: 'kontakt', label: callback ? 'Rückruf' : 'Kontakt' },
 ]
 
 const jsonLd = [
@@ -135,7 +137,8 @@ const jsonLd = [
         </h2>
         <p class="mt-3 text-muted">
           Der Preis richtet sich nach dem Aufwand: welche Leitung betroffen ist, wie gut sie zugänglich ist, welches Verfahren nötig ist und
-          wann der Einsatz stattfindet. Rufen Sie uns an oder fordern Sie einen Rückruf an. Wir informieren Sie über Preis und Ablauf.
+          wann der Einsatz stattfindet. Rufen Sie uns an{callback ? ' oder fordern Sie einen Rückruf an' : ''}. Wir informieren Sie über
+          Preis und Ablauf.
         </p>
         {costArticle && (
           <p class="mt-4 text-sm">
@@ -184,16 +187,17 @@ const jsonLd = [
     </aside>
   </div>
 
-  <section id="kontakt" class="bg-surface py-14 sm:py-20" aria-label={`Rückruf für ${city.name}`}>
+  <section id="kontakt" class="bg-surface py-14 sm:py-20" aria-label={`${callback ? 'Rückruf' : 'Kontakt'} für ${city.name}`}>
     <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
       <div>
         <p class="eyebrow">Kontakt</p>
         <h2 class="mt-3 text-[1.9rem] sm:text-[2.2rem]">
-          {name} in {city.name}: Rückruf anfordern
+          {name} in {city.name}
+          {callback ? ': Rückruf anfordern' : ' anfragen'}
         </h2>
         <p class="mt-4 text-lg text-muted">
-          Beschreiben Sie kurz, was los ist, und nennen Sie den Einsatzort in {city.name}. Wir rufen zurück und klären Vorgehen und Kosten,
-          bevor die Arbeit beginnt.
+          {callback ? 'Beschreiben Sie kurz' : 'Beschreiben Sie am Telefon kurz'}, was los ist, und nennen Sie den Einsatzort in {city.name}
+          .{callback ? 'Wir rufen zurück und klären' : 'Wir klären'} Vorgehen und Kosten, bevor die Arbeit beginnt.
         </p>
       </div>
       <ContactForm site={site} defaultLocation={city.name} />

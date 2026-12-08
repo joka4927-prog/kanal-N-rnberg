@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import type { City } from '@nsp/domain'
-import { checkOutput, extractFacts, linkPhrase } from '../scripts/output-checks'
+import { checkOutput, exposedPhones, extractFacts, gluedWords, linkPhrase } from '../scripts/output-checks'
 import { validateLeadForm } from '../src/features/leads/validate'
+import { dropCallbackOffers, isCallbackHref, phoneInsteadOfCallback, withoutCallbackOffers } from '../src/lib/callback'
+import { hideOtherPhones, phoneDigits } from '../src/lib/snippets'
 import { tableOfContents } from '../src/lib/headings'
 import { layoutMap } from '../src/lib/mapLayout'
 import { autoCleanPosition, cleaningStatus, LAB_FREE_FROM, waterState, type DrainSection } from '../src/lib/pipes'
@@ -34,6 +36,282 @@ describe('lead form validation (client)', () => {
     })
     expect(Object.keys(errors).sort()).toEqual(['email', 'location', 'name', 'phone', 'privacyAccepted', 'service'])
     expect(errors.phone).toMatch(/Telefonnummer/)
+  })
+})
+
+describe('phone instead of a callback link', () => {
+  const phone = { href: 'tel:+49911123456', display: '0911 123456' }
+  const block = (children: object[], markDefs: object[] = [{ _key: 'cb', _type: 'link', href: '/kontakt/#rueckruf' }]) => ({
+    _type: 'block',
+    _key: 'b1',
+    style: 'normal',
+    markDefs,
+    children,
+  })
+  const plain = (blocks: ReturnType<typeof phoneInsteadOfCallback>) => blocks.map((b) => (b.children ?? []).map((c) => c.text).join(''))
+
+  it('turns „… oder <Rückruf-Link>“ into the phone number with a tel: link', () => {
+    const [result] = phoneInsteadOfCallback(
+      [
+        block([
+          { _type: 'span', _key: 's1', text: 'Das hängt ab. Rufen Sie uns an oder ', marks: [] },
+          { _type: 'span', _key: 's2', text: 'fordern Sie einen Rückruf an', marks: ['cb'] },
+          { _type: 'span', _key: 's3', text: '. Wir informieren Sie über Preis und Ablauf.', marks: [] },
+        ]),
+      ],
+      phone,
+    )
+    expect(plain([result!])).toEqual(['Das hängt ab. Rufen Sie uns an unter 0911 123456. Wir informieren Sie über Preis und Ablauf.'])
+    // the whole block: „ unter “ is plain text, only the number links to tel:, every key stays unique
+    expect(result).toEqual({
+      _type: 'block',
+      _key: 'b1',
+      style: 'normal',
+      markDefs: [
+        { _key: 'cb', _type: 'link', href: '/kontakt/#rueckruf' },
+        { _key: 'b1-phone', _type: 'link', href: 'tel:+49911123456' },
+      ],
+      children: [
+        { _type: 'span', _key: 's1', text: 'Das hängt ab. Rufen Sie uns an', marks: [] },
+        { _type: 'span', _key: 's2-unter', text: ' unter ', marks: [] },
+        { _type: 'span', _key: 's2-phone', text: '0911 123456', marks: ['b1-phone'] },
+        { _type: 'span', _key: 's3', text: '. Wir informieren Sie über Preis und Ablauf.', marks: [] },
+      ],
+    })
+  })
+
+  it('handles bold callback links, extra spaces and an earlier „oder“ in the sentence', () => {
+    const [result] = phoneInsteadOfCallback(
+      [
+        block([
+          { _type: 'span', _key: 's1', text: 'Ob Abfluss oder Kanal: Rufen Sie uns an  oder  ', marks: [] },
+          { _type: 'span', _key: 's2', text: 'fordern Sie einen Rückruf an', marks: ['strong', 'cb'] },
+          { _type: 'span', _key: 's3', text: '.', marks: [] },
+        ]),
+      ],
+      phone,
+    )
+    expect(plain([result!])).toEqual(['Ob Abfluss oder Kanal: Rufen Sie uns an unter 0911 123456.'])
+  })
+
+  it('keeps ordinary links after „oder“ and plain text after „oder“', () => {
+    const input = block(
+      [
+        { _type: 'span', _key: 's1', text: 'Rufen Sie an oder ', marks: [] },
+        { _type: 'span', _key: 's2', text: 'schreiben Sie uns', marks: ['mail'] },
+        { _type: 'span', _key: 's3', text: '. Wasser oder ', marks: [] },
+        { _type: 'span', _key: 's4', text: 'Fett', marks: [] },
+        { _type: 'span', _key: 's5', text: ' im Rohr? Bitte ', marks: [] },
+        { _type: 'span', _key: 's6', text: 'Rückruf anfordern', marks: ['cb'] },
+      ],
+      [
+        { _key: 'mail', _type: 'link', href: '/kontakt/' },
+        { _key: 'cb', _type: 'link', href: '/kontakt/#rueckruf' },
+      ],
+    )
+    expect(phoneInsteadOfCallback([input], phone)[0]).toBe(input)
+    // a callback link as the very first span has nothing before it
+    const first = block([{ _type: 'span', _key: 's1', text: 'Rückruf anfordern', marks: ['cb'] }])
+    expect(phoneInsteadOfCallback([first], phone)[0]).toBe(first)
+    // a block with a callback link but no text
+    const empty = { _type: 'block', _key: 'b2', markDefs: [{ _key: 'cb', _type: 'link', href: '#rueckruf' }] }
+    expect(phoneInsteadOfCallback([empty], phone)[0]).toBe(empty)
+  })
+
+  it('also inside a list item that starts with bold words', () => {
+    const [result] = phoneInsteadOfCallback(
+      [
+        {
+          ...block([
+            { _type: 'span', _key: 's1', text: 'Melden Sie sich.', marks: ['strong'] },
+            { _type: 'span', _key: 's2', text: ' Rufen Sie uns an oder ', marks: [] },
+            { _type: 'span', _key: 's3', text: 'fordern Sie einen Rückruf an', marks: ['cb'] },
+            { _type: 'span', _key: 's4', text: '.', marks: [] },
+          ]),
+          listItem: 'number',
+        },
+      ],
+      phone,
+    )
+    expect(plain([result!])).toEqual(['Melden Sie sich. Rufen Sie uns an unter 0911 123456.'])
+    expect(result!.listItem).toBe('number')
+  })
+
+  it('leaves blocks alone that have no callback link, or no „oder“ before it', () => {
+    const other = block([{ _type: 'span', _key: 's1', text: 'Siehe Satzung', marks: ['x'] }], [{ _key: 'x', _type: 'link', href: '/a/' }])
+    const noOr = block([
+      { _type: 'span', _key: 's1', text: 'Bitte ', marks: [] },
+      { _type: 'span', _key: 's2', text: 'Rückruf anfordern', marks: ['cb'] },
+    ])
+    const image = { _type: 'imageWithRights', _key: 'i1' }
+    const input = [other, noOr, image]
+    const result = phoneInsteadOfCallback(input, phone)
+    expect(result[0]).toBe(other)
+    expect(result[1]).toBe(noOr)
+    expect(result[2]).toBe(image)
+  })
+
+  it('knows callback links on this page and on other pages', () => {
+    expect(isCallbackHref('#rueckruf')).toBe(true)
+    expect(isCallbackHref('/kontakt/#rueckruf')).toBe(true)
+    expect(isCallbackHref('/kontakt/')).toBe(false)
+    expect(isCallbackHref('#rueckruf-name')).toBe(false)
+    expect(isCallbackHref(undefined)).toBe(false)
+  })
+
+  it('drops offers of the callback form from plain text and keeps the call', () => {
+    const cases: [string, string][] = [
+      ['Rufen Sie an oder nutzen Sie das Rückrufformular. Ein paar Angaben genügen.', 'Rufen Sie an. Ein paar Angaben genügen.'],
+      ['Telefonisch oder über das Rückrufformular auf dieser Website. Nennen Sie Ihren Ort.', 'Telefonisch. Nennen Sie Ihren Ort.'],
+      ['Sie rufen an oder schicken das Rückrufformular.', 'Sie rufen an.'],
+      [
+        'Rufen Sie uns an oder fordern Sie einen Rückruf an. Sagen Sie uns, wo das Haus steht.',
+        'Rufen Sie uns an. Sagen Sie uns, wo das Haus steht.',
+      ],
+      [
+        'Wenn Sie anrufen oder das Rückrufformular nutzen, wird zuerst geklärt, worum es geht.',
+        'Wenn Sie anrufen, wird zuerst geklärt, worum es geht.',
+      ],
+      ['Rufen Sie im Notfall an, statt das Rückrufformular zu nutzen.', 'Rufen Sie im Notfall an.'],
+      ['Rufen Sie direkt an. Weniger dringende Fälle können Sie jederzeit über das Rückrufformular schildern.', 'Rufen Sie direkt an.'],
+      ['Weniger dringende Fälle können Sie über das Rückrufformular schildern. Rufen Sie an.', 'Rufen Sie an.'],
+    ]
+    for (const [text, expected] of cases) expect(dropCallbackOffers(text), text).toBe(expected)
+    // several offers in one text
+    expect(
+      dropCallbackOffers(
+        'Rufen Sie an oder nutzen Sie das Rückrufformular. Sie rufen an oder fordern Sie einen Rückruf an. ' +
+          'Rufen Sie im Notfall an, statt das Rückrufformular zu nutzen. Schreiben Sie uns, statt auf einen Rückruf zu warten.',
+      ),
+    ).toBe('Rufen Sie an. Sie rufen an. Rufen Sie im Notfall an. Schreiben Sie uns.')
+    // asks the reader to call: stays; „oder“ far from the callback: stays; texts without „Rückruf“: unchanged
+    const stays = [
+      'Rufen Sie bei austretendem Abwasser oder einem Rückstau direkt an und warten Sie nicht auf einen Rückruf.',
+      'Wasser oder Fett im Rohr, dazu kein Rückruf möglich.',
+      'Rufen Sie uns an oder schreiben Sie uns. ',
+    ]
+    for (const text of stays) expect(dropCallbackOffers(text), text).toBe(text)
+    // a span that ends with a space keeps it
+    expect(dropCallbackOffers('Rufen Sie an oder nutzen Sie das Rückrufformular, ')).toBe('Rufen Sie an, ')
+  })
+
+  it('rewrites every text of the content except legal pages', () => {
+    const content = {
+      settings: {
+        processSteps: [{ title: 'Anfrage stellen', text: 'Rufen Sie an oder nutzen Sie das Rückrufformular.' }],
+        updated: new Date(0),
+      },
+      pages: [
+        {
+          kind: 'info',
+          faqs: [{ question: 'Termin?', answer: 'Telefonisch oder über das Rückrufformular auf dieser Website.' }],
+          body: [
+            { _type: 'imageWithRights', _key: 'i1' },
+            block([
+              { _type: 'span', _key: 's1', text: 'Rufen Sie uns an oder ', marks: [] },
+              { _type: 'span', _key: 's2', text: 'fordern Sie einen Rückruf an', marks: ['cb'] },
+              { _type: 'span', _key: 's3', text: '. Weniger dringende Fälle können Sie über das Rückrufformular schildern.', marks: [] },
+            ]),
+          ],
+        },
+        { kind: 'legal', body: 'Wenn Sie das Rückrufformular nutzen, speichern wir Ihre Angaben.' },
+      ],
+      count: 3,
+      nothing: null,
+      missing: undefined,
+    }
+    const result = withoutCallbackOffers(content, phone)
+    expect(result.nothing).toBeNull()
+    expect(result.missing).toBeUndefined()
+    expect(result.settings.processSteps[0]?.text).toBe('Rufen Sie an.')
+    expect(result.settings.updated).toBe(content.settings.updated)
+    expect(result.pages[0]?.faqs?.[0]?.answer).toBe('Telefonisch.')
+    expect(plain(result.pages[0]?.body as never)).toEqual(['', 'Rufen Sie uns an unter 0911 123456.'])
+    expect(result.pages[1]).toBe(content.pages[1])
+    expect(result.count).toBe(3)
+    // the stored content is not changed
+    expect(content.settings.processSteps[0]?.text).toBe('Rufen Sie an oder nutzen Sie das Rückrufformular.')
+  })
+})
+
+describe('phone numbers of others stay out of snippets', () => {
+  const doc = (body: string) => `<html><head><title>0911 231-4537</title></head><body>${body}</body></html>`
+
+  it('wraps each number of others in data-nosnippet and leaves our own number alone', () => {
+    const html = doc(
+      '<p>Stadtentwässerung: 0911 231-4537 oder 0911 231-8551 (Stand 2026).</p><p>Bauamt (0911 9575-156), mobil 0172 811 05 66.</p>' +
+        '<a href="tel:+4915111268299">0151 112 68299</a>',
+    )
+    const result = hideOtherPhones(html, ['+4915111268299'])
+    expect(result).toBe(
+      doc(
+        '<p>Stadtentwässerung: <span data-nosnippet>0911 231-4537</span> oder <span data-nosnippet>0911 231-8551</span> (Stand 2026).</p>' +
+          '<p>Bauamt (<span data-nosnippet>0911 9575-156</span>), mobil <span data-nosnippet>0172 811 05 66</span>.</p>' +
+          '<a href="tel:+4915111268299">0151 112 68299</a>',
+      ),
+    )
+    expect(exposedPhones(result)).toEqual([])
+    expect(exposedPhones(html)).toEqual(['0911 231-4537', '0911 231-8551', '0911 9575-156', '0172 811 05 66'])
+  })
+
+  it('leaves the head, attributes, scripts, dates, years and short numbers alone', () => {
+    const untouched = doc(
+      '<p data-x="0911 231-4537">Stand 2026-12-07, Bau 2027/2028, um 08:30, 0,5 m, PLZ 90403, 0911-1.</p>' +
+        '<script type="application/ld+json">{"t":"0911 231-4537"}</script><svg><text>0911 231-4537</text></svg>',
+    )
+    expect(hideOtherPhones(untouched, [])).toBe(untouched)
+    expect(exposedPhones(untouched)).toEqual([])
+    // comments are not page text
+    const comment = doc('<p>A</p><!-- Rathaus 0911 231-4537,\n alt 0911 231-0 --><p>B</p>')
+    expect(hideOtherPhones(comment, [])).toBe(comment)
+    expect(exposedPhones(comment)).toEqual([])
+  })
+
+  it('knows the usual ways of writing a number, from six digits on', () => {
+    const formats = ['0911/2314537', '0911 / 231 4537', '0911-2314537', '0911–231 4537', '+49911 6801-0', '+49 911 6801-0', '09191 7']
+    for (const number of formats) {
+      expect(hideOtherPhones(`<p>Telefon ${number}.</p>`, []), number).toBe(`<p>Telefon <span data-nosnippet>${number}</span>.</p>`)
+      expect(exposedPhones(`<p>Telefon ${number}.</p>`), number).toEqual([number])
+    }
+    // five digits are not a phone number here; text without <body> is handled the same way
+    expect(hideOtherPhones('<body><p>Rathaus 0911 231-4537, Fach 0911-1</p></body>', [])).toBe(
+      '<body><p>Rathaus <span data-nosnippet>0911 231-4537</span>, Fach 0911-1</p></body>',
+    )
+  })
+
+  it('reads +49 and 0 as the same number', () => {
+    expect(phoneDigits('+49 151 112 68299')).toBe('015111268299')
+    expect(phoneDigits('0151 112 68299')).toBe('015111268299')
+    expect(hideOtherPhones(doc('<p>+49 911 6801-0 und 0911 6801-0</p>'), ['+499116801 0'])).toBe(
+      doc('<p>+49 911 6801-0 und 0911 6801-0</p>'),
+    )
+  })
+
+  it('reports numbers of others outside data-nosnippet, also inside nested elements', () => {
+    expect(
+      exposedPhones(doc('<footer data-nosnippet><p><b>Rathaus 09129 401-0</b></p></footer><p>Kläranlage <b>09181 41434</b></p>')),
+    ).toEqual(['09181 41434'])
+    expect(exposedPhones(doc('<p>Zentrale<br>09621 10-0<img src="x" alt="" /></p>'))).toEqual(['09621 10-0'])
+    // our number is the one of the tel: links on the page
+    expect(exposedPhones(doc('<a href="tel:+4991112345">0911 12345</a> <p>0911 12345</p>'))).toEqual([])
+    // a void or self-closed element with data-nosnippet hides nothing after it; a stray end tag changes nothing
+    expect(exposedPhones('<p><img src="x" alt="" data-nosnippet>Rathaus 0911 6801-0</p>')).toEqual(['0911 6801-0'])
+    expect(exposedPhones('<p><x-icon data-nosnippet />Rathaus 0911 6801-0</p>')).toEqual(['0911 6801-0'])
+    expect(exposedPhones('<p>A</p></div><p>Rathaus 0911 6801-0</p>')).toEqual(['0911 6801-0'])
+    // the first element of a fragment closes like any other
+    expect(exposedPhones('<div data-nosnippet>x</div><p>Rathaus 0911 6801-0</p>')).toEqual(['0911 6801-0'])
+  })
+
+  it('fails the output check on an exposed number', () => {
+    const page = `<html><head><title>T</title><meta name="description" content="D"><meta name="robots" content="noindex"><link rel="canonical" href="https://x.de/a/"></head><body><h1>A</h1><p>Rathaus 0911 6801-0</p></body></html>`
+    const messages = checkOutput({
+      siteUrl: 'https://x.de',
+      sitemap: [],
+      redirectSources: [],
+      assets: new Set(),
+      pages: [{ path: '/a/', html: page }],
+    })
+    expect(messages.map((i) => i.message)).toEqual(['phone number of others without data-nosnippet: "0911 6801-0"'])
   })
 })
 
@@ -225,6 +503,89 @@ describe('output checks', () => {
     ])
   })
 
+  it('finds words that run together where two elements meet', () => {
+    expect(gluedWords(page('/a/', '<p><span>E-Mail</span><a href="mailto:a@b.de">a@b.de</a></p>'))).toEqual(['E-Mail|a@b.de'])
+    expect(gluedWords(page('/a/', '<p>Redaktion</p><span>Stand <time>4. Dezember 2026</time></span><span>3 Min.</span>'))).toEqual([
+      '2026|3',
+    ])
+    // runs of several inline tags, an entity and a quoted ">" inside an attribute
+    expect(gluedWords(page('/a/', '<p><b><i>Rohr</i></b><span class="[&>svg]:size-4"><em>&amp;Kanal</em></span></p>'))).toEqual([])
+    expect(gluedWords(page('/a/', '<p><b><i>Rohr</i></b><span class="[&>svg]:size-4"><em>Kanal</em></span></p>'))).toEqual(['Rohr|Kanal'])
+    expect(gluedWords(page('/a/', "<p><span data-x='a>b'>Rohr</span><span>Kanal</span></p>"))).toEqual(['Rohr|Kanal'])
+    // superscripts, subscripts and word breaks stay inside their word; a comment does not separate words
+    expect(gluedWords(page('/a/', '<p><span>10 m<sup>3</sup></span><span>Wasser</span></p>'))).toEqual(['m3|Wasser'])
+    expect(gluedWords(page('/a/', '<p><span>CO<sub>2</sub></span><span>frei</span></p>'))).toEqual(['CO2|frei'])
+    expect(gluedWords(page('/a/', '<p><span>Rohr<wbr>reinigung</span><span>Fürth</span></p>'))).toEqual(['Rohrreinigung|Fürth'])
+    expect(gluedWords(page('/a/', '<p><span>Rohr</span><!-- x --><span>Kanal</span></p>'))).toEqual(['Rohr|Kanal'])
+    // fine: a space, block elements, punctuation after a link, superscripts, word breaks, hidden code
+    const fine = [
+      '<p><span>E-Mail:</span> <a href="mailto:a@b.de">a@b.de</a></p>',
+      '<li>Fürth</li><li>Erlangen</li><div>8 km</div>',
+      '<p>Siehe <a href="/b/">Satzung</a>, § 9.</p>',
+      '<p>10 m<sup>3</sup> Wasser, Rohr<wbr>reinigung</p>',
+      '<span>Text</span><script>var a="<b>x</b>"</script><svg><title>Pfeil</title></svg><!-- x --><span>y</span>',
+      '<p>A</p><script>\n  const t = "<b>Rohr</b><i>Kanal</i>"\n</script><!-- <b>Rohr</b>\n<i>Kanal</i> --><p>B</p>',
+    ]
+    for (const body of fine) expect(gluedWords(page('/a/', body)), body).toEqual([])
+    // the <title> in <head> is not page text
+    expect(gluedWords('<html><head><title>A</title></head><body><p>B</p></body></html>')).toEqual([])
+  })
+
+  it('reports run-together words on every page, also on pages that are not indexed', () => {
+    const messages = checkOutput({
+      siteUrl: 'https://x.de',
+      sitemap: [],
+      redirectSources: [],
+      assets: new Set(),
+      pages: [{ path: '/a/', html: page('/a/', '<h1>A</h1><p><a href="tel:+49">0151 1</a><a href="#k">Rückruf</a></p>', 'noindex') }],
+    }).map((i) => i.message)
+    expect(messages).toEqual(['words run together between two elements: "1Rückruf"'])
+  })
+
+  it('reports callback links that do not reach a callback form', () => {
+    const form = '<h1>K</h1><form id="rueckruf" method="post"></form>'
+    const panel = '<h1>K</h1><section id="rueckruf" data-call-panel></section>'
+    const run = (kontakt: string) =>
+      checkOutput({
+        siteUrl: 'https://x.de',
+        sitemap: ['/a/', '/kontakt/'],
+        redirectSources: [],
+        assets: new Set(),
+        pages: [
+          { path: '/a/', html: page('/a/', '<h1>A</h1><p>Bitte <a href="/kontakt/#rueckruf">Rückruf anfordern</a>.</p>') },
+          { path: '/kontakt/', html: page('/kontakt/', `${kontakt} <a href="#rueckruf">Formular öffnen</a>`) },
+        ],
+      }).map((i) => `${i.path} ${i.message}`)
+    expect(run(form)).toEqual([])
+    expect(run(panel)).toEqual([
+      '/a/ offers the callback form ("Rückruf an"), but no page has one that can send',
+      '/a/ link asks for a callback, but /kontakt/ has no callback form: /kontakt/#rueckruf',
+      '/kontakt/ link asks for a callback, but /kontakt/ has no callback form: #rueckruf',
+    ])
+  })
+
+  it('counts only the visible text of indexable pages as an offer of the callback form', () => {
+    const run = (body: string, robots = 'index, follow') =>
+      checkOutput({
+        siteUrl: 'https://x.de',
+        sitemap: ['/a/'],
+        redirectSources: [],
+        assets: new Set(),
+        pages: [{ path: '/a/', html: page('/a/', `<h1>A</h1>${body}`, robots).replace('<title>T /a/', '<title>Rückruf anfordern') }],
+      }).map((i) => i.message)
+    const hidden =
+      '<script>\n  const t = "Rückrufformular"\n</script><style>\n .x::after { content: "Rückruf an" }\n</style><a aria-label="Rückruf anfordern" href="tel:+49">Anrufen</a>'
+    expect(run(hidden)).toEqual([])
+    expect(run('<p>Rufen Sie an oder nutzen Sie das <b>Rückrufformular</b>.</p>')).toEqual([
+      'offers the callback form ("Rückrufformular"), but no page has one that can send',
+    ])
+    expect(run('<p>Oder fordern Sie einen Rückruf\n   an.</p>')).toEqual([
+      'offers the callback form ("Rückruf an"), but no page has one that can send',
+    ])
+    // legal pages are noindex and may describe the form
+    expect(run('<p>Wenn Sie das Rückrufformular nutzen …</p>', 'noindex, follow')).toEqual(['noindex page listed in sitemap.xml'])
+  })
+
   it('treats "in {Ort}" and "{Ort}" as the same search phrase', () => {
     expect(linkPhrase('Rohrreinigung in Fürth')).toBe(linkPhrase('Rohrreinigung  Fürth'))
     expect(linkPhrase('Rohrreinigung Fürth')).not.toBe(linkPhrase('Kanalreinigung Fürth'))
@@ -253,8 +614,8 @@ describe('output checks', () => {
     // fine: same target (with and without fragment), in-page, phone and external links
     expect(
       run(
-        '<a href="/b/">Rohrreinigung Fürth</a><a href="#kontakt">Kontakt</a><a href="tel:+49911">Anrufen</a>',
-        '<a href="/b/#kosten">Rohrreinigung in Fürth</a><a href="/a/">Kontakt</a><a href="https://a.de/">Anrufen</a><a href="//b.de/">Kontakt</a>',
+        '<a href="/b/">Rohrreinigung Fürth</a> <a href="#kontakt">Kontakt</a> <a href="tel:+49911">Anrufen</a>',
+        '<a href="/b/#kosten">Rohrreinigung in Fürth</a> <a href="/a/">Kontakt</a> <a href="https://a.de/">Anrufen</a> <a href="//b.de/">Kontakt</a>',
       ),
     ).toEqual([])
   })

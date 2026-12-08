@@ -36,10 +36,12 @@ flowchart TB
 |---|---|---|
 | `infrastructure/sanity/queries.ts` | `SITE_CONTENT_QUERY` (`defineQuery`) | The **only** place with GROQ. Projects every type into a raw snapshot with ids, references (`…Ids`), rich text with resolved `internalLink` targets, and image asset metadata. |
 | `infrastructure/content/schema.ts` | `rawContentSchema`, `mapContent()`, `ContentValidationError` | Zod validation at the boundary. GROQ `null`s become safe defaults; malformed required data fails the build with field paths. Image URLs are built with `@sanity/image-url` (respecting crop/hotspot). |
-| `infrastructure/content/index.ts` | `getSite()`, `buildReport()` | Selects the adapter from `CONTENT_SOURCE`, maps, calls `buildSite()` with `SITE_ENV` and `import.meta.env.SITE`. Refuses fixture content when `DEPLOY=true`. |
+| `infrastructure/content/index.ts` | `getSite()`, `buildReport()` | Selects the adapter from `CONTENT_SOURCE`, maps, removes offers of the callback form while it cannot send (`withoutCallbackOffers`), calls `buildSite()` with `SITE_ENV` and `import.meta.env.SITE`. Refuses fixture content when `DEPLOY=true`. |
 | `fixtures/scenario.ts` | `applyScenario()`, `SCENARIO` | Deterministic test data on top of a recorded snapshot. |
 | `features/seo/SeoHead.astro` | title, description, robots, canonical, OG, JSON-LD | Robots and canonical come from the route registry (`site.isIndexable(path)`). |
 | `features/leads/lead-form.ts` | `initLeadForms()` | Progressive enhancement; shows success only after a 2xx `ok: true` response; loads Turnstile on first interaction; idempotency key per form instance. |
+| `lib/callback.ts` | `withoutCallbackOffers()`, `phoneInsteadOfCallback()`, `dropCallbackOffers()` | While no lead API is configured: „… oder Rückrufformular“ clauses leave the built text, a „… oder [Rückruf-Link]“ becomes the phone number. Stored CMS texts stay; legal pages are left alone. |
+| `lib/snippets.ts`, `middleware.ts` | `hideOtherPhones()` | Runs on every built page: phone numbers of others in the text get their own `<span data-nosnippet>`. |
 | `lib/mapLayout.ts` | `layoutMap()` | Projects city coordinates into an SVG, de-overlaps labels, draws 10/20/40 km rings. No third-party tiles. |
 | `integrations/cloudflare-artifacts.mjs` | `astro:build:done` hook | Renames the redirects endpoint output to `_redirects`, moves the build report out of the public output. |
 

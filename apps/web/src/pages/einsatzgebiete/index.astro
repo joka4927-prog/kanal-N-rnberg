@@ -9,6 +9,7 @@ import RegionMap from '../../features/geography/RegionMap.astro'
 import { getSite } from '../../infrastructure/content'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import { mapEntriesFromDirectory } from '../../lib/mapLayout'
+import { callbackActive } from '../../lib/view'
 
 const site = await getSite()
 const path = paths.areas()
@@ -55,7 +56,8 @@ const populationDates = [...new Set(cities.flatMap((c) => (c.population ? [c.pop
         <div class="card flex gap-4 p-5 text-[0.95rem]">
           <Icon name="info" class="mt-0.5 size-5 shrink-0 text-teal" />
           <p class="text-muted">
-            Ihr Ort fehlt? Rufen Sie an oder fordern Sie einen Rückruf an. Wir sagen Ihnen ehrlich, ob ein Einsatz bei Ihnen möglich ist.
+            Ihr Ort fehlt? Rufen Sie an{callbackActive() ? ' oder fordern Sie einen Rückruf an' : ''}. Wir sagen Ihnen ehrlich, ob ein
+            Einsatz bei Ihnen möglich ist.
           </p>
         </div>
       </div>

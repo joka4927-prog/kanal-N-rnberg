@@ -27,7 +27,7 @@ const km = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 0 })
                 class="block font-semibold text-navy no-underline after:absolute after:inset-0 after:rounded-(--radius-card)"
               >
                 {link.label}
-              </a>
+              </a>{' '}
               {typeof link.distanceKm === 'number' && link.distanceKm > 0 && (
                 <span class="text-sm text-muted">ca. {km.format(link.distanceKm)} km Luftlinie</span>
               )}

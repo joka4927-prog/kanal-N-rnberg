@@ -74,6 +74,19 @@ The Studio shows most rules while editing:
 
 The build remains authoritative.
 
+### Output checks on the generated HTML (`pnpm check:output`)
+
+Run on every build in CI (`apps/web/scripts/output-checks.ts`). Besides one H1, title, description, robots, canonical, sitemap, broken links, placeholders, SERP widths, duplicates, competitors and link texts, they fail on **words that run together between two elements** (`gluedWords`, added after the SEO audit of 2026-12-08). Example: `<span>E-Mail</span><a>…</a>` reads „E-Mailkontakt@…“ for every reader that takes the text without the CSS layout, e.g. AI crawlers and some snippet extraction. Fix: a space between the elements (`{' '}` in Astro). Inline elements (a, span, strong, time …) join text; block elements, `sup`/`sub`/`wbr`, scripts, SVG and comments do not count. The check runs on every generated page, indexed or not.
+
+Two more checks came with the owner's review of 2026-12-08:
+
+- **Callback links need a form:** a link to `#rueckruf` fails when its target page has no `<form id="rueckruf">` (while the lead API is missing, the phone panel takes the form's place).
+- **Phone numbers of others:** a phone number in the page text that is not our own (the number of the page's `tel:` links) fails unless it sits inside a `data-nosnippet` element (`exposedPhones`).
+
+### Search snippets
+
+Header, menu, mobile call bar, footer, cookie dialog, source lines and photo credits carry `data-nosnippet`, so that Google builds snippets from the page's own content (before, it showed the phone number twice and a municipal phone number). Never put it on main content, with one exception: each phone number of others in the main text (town halls, sewer services, utilities) is wrapped in its own `<span data-nosnippet>` while the page is built (`src/middleware.ts` → `hideOtherPhones` in `lib/snippets.ts`). Readers still see the number; Google can quote the sentence but not the number. Editor notes appear only in builds that search engines do not index (`showEditorNotes`). Snippet changes are confirmed only after Google has recrawled the page (URL inspection in Search Console).
+
 ## 3. Editorial requirements (human review)
 
 Before setting **Freigabestatus → Freigegeben**, the reviewer confirms:

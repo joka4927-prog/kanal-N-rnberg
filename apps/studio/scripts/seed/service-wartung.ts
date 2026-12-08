@@ -96,6 +96,6 @@ export const rohrwartung: ServiceSeed = {
   order: 55,
   seoTitle: 'Rohrwartung Nürnberg – regelmäßige Rohrreinigung',
   metaDescription:
-    'Regelmäßige Rohrreinigung für Gastronomie, Gewerbe und Hausverwaltungen in Nürnberg: wie die Wartung abläuft und wie oft sie sinnvoll ist.',
+    'Rohrwartung in Nürnberg: regelmäßige Rohrreinigung für Gastronomie, Gewerbe und Hausverwaltungen, bevor etwas verstopft. Jetzt anrufen!',
   status: 'in_review',
 }

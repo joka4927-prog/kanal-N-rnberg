@@ -4,6 +4,7 @@
  */
 // The file itself, not the package: Node runs this script without a bundler.
 import { SERP_LIMITS, descriptionWidthPx, titleWidthPx } from '../../../packages/domain/src/serp.ts'
+import { PHONE_IN_TEXT, phoneDigits } from '../src/lib/snippets.ts'
 
 export interface PageFile {
   /** URL path, e.g. /rohrreinigung-fuerth/ */
@@ -43,6 +44,22 @@ export interface Anchor {
   text: string
 }
 
+/** The callback form that `#rueckruf` links jump to; while it cannot send, the phone panel takes its id. */
+const CALLBACK_FORM = /<form\b[^>]*\sid="rueckruf"/
+/** Text that offers the callback form („nutzen Sie das Rückrufformular“, „fordern Sie einen Rückruf an“). */
+const CALLBACK_OFFER = /Rückrufformular|Rückruf an/
+
+/** The text of `<body>` as a reader sees it, without scripts, styles and SVG. */
+function pageText(html: string): string {
+  return decodeEntities(
+    html
+      .slice(Math.max(0, html.search(/<body\b/i)))
+      .replace(/<(script|style|svg|template)\b[\s\S]*?<\/\1>/gi, ' ')
+      .replace(/<[^>]+>/g, ' ')
+      .replace(/\s+/g, ' '),
+  )
+}
+
 /** Competitors the owner does not want named or linked anywhere (2026-12-04). */
 const COMPETITOR = /\bADAC\b|\badac\.de\b/
 
@@ -60,6 +77,69 @@ function linkText(openingTag: string, inner: string): string {
     .replace(/\s+/g, ' ')
     .trim()
   return decodeEntities(text || alts.join(' ').trim())
+}
+
+/** Elements that add no break of their own: text on both sides runs on without a space. */
+const INLINE_TAGS = new Set('a abbr b bdi bdo cite code data dfn em i kbd mark q s samp small span strong time u var'.split(' '))
+/** Elements that belong to the word they sit in: m<sup>3</sup>, Rohr<wbr>reinigung. */
+const IN_WORD_TAGS = new Set(['sub', 'sup', 'wbr'])
+/** A start or end tag; quoted attribute values may contain ">". */
+const TAG = /<\/?([a-z][a-z0-9-]*)\b(?:[^>"']|"[^"]*"|'[^']*')*>/gi
+/** Marks where an inline element started or ended (a private-use character, never in page text). */
+const JOIN = ''
+/** A word character, one or more element borders without a space, a word character. */
+const GLUED = /([^\s]{0,20}[\p{L}\p{N}.:!?)])+([\p{L}\p{N}(„][^\s]{0,20})/gu
+
+/**
+ * Words that run together where two elements meet without a space: `<span>E-Mail</span><a>kontakt@…`
+ * reads „E-Mailkontakt@…“ for everything that takes the text without the layout (Google's snippets
+ * at times, AI crawlers, screen readers in some modes). Returns „left|right“ pairs, each once.
+ */
+export function gluedWords(html: string): string[] {
+  // <head> has no text of its own besides <title>, <script> and <style>, which go with the hidden code.
+  const visible = html.replace(/<(script|style|svg|noscript|template|title)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, '')
+  const text = decodeEntities(
+    visible.replace(TAG, (_, name: string) => {
+      const tag = name.toLowerCase()
+      return IN_WORD_TAGS.has(tag) ? '' : INLINE_TAGS.has(tag) ? JOIN : '\n'
+    }),
+  )
+  const pairs = new Set<string>()
+  for (const m of text.matchAll(GLUED)) pairs.add(`${m[1]}|${m[2]}`)
+  return [...pairs]
+}
+
+const VOID_TAGS = new Set('area base br col embed hr img input link meta source track wbr'.split(' '))
+
+/**
+ * Phone numbers of others (town halls, utilities) that Google could show in a snippet: in the page
+ * text and outside every `data-nosnippet` element. Our own number is the one of the page's `tel:` links.
+ */
+export function exposedPhones(html: string): string[] {
+  const own = new Set([...html.matchAll(/href="tel:([^"]+)"/gi)].map((m) => phoneDigits(m[1] ?? '')))
+  const visible = html.replace(/<(script|style|svg|noscript|template|title)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<!--[\s\S]*?-->/g, '')
+  const open: { name: string; nosnippet: boolean }[] = []
+  const found = new Set<string>()
+  let last = 0
+  const scan = (text: string) => {
+    if (open.some((e) => e.nosnippet)) return
+    for (const [number] of decodeEntities(text).matchAll(PHONE_IN_TEXT)) {
+      if (number.replace(/\D/g, '').length >= 6 && !own.has(phoneDigits(number))) found.add(number)
+    }
+  }
+  for (const m of visible.matchAll(TAG)) {
+    scan(visible.slice(last, m.index))
+    last = m.index + m[0].length
+    const name = (m[1] ?? '').toLowerCase()
+    if (m[0].startsWith('</')) {
+      const at = open.map((e) => e.name).lastIndexOf(name)
+      if (at >= 0) open.length = at
+    } else if (!VOID_TAGS.has(name) && !m[0].endsWith('/>')) {
+      open.push({ name, nosnippet: /\sdata-nosnippet\b/i.test(m[0]) })
+    }
+  }
+  scan(visible.slice(last))
+  return [...found]
 }
 
 /** "Rohrreinigung in Fürth" and "Rohrreinigung Fürth" are the same search phrase. */
@@ -127,6 +207,9 @@ export interface CheckInput {
 export function checkOutput(input: CheckInput): OutputIssue[] {
   const issues: OutputIssue[] = []
   const pagePaths = new Set(input.pages.map((p) => p.path))
+  const htmlByPath = new Map(input.pages.map((p) => [p.path, p.html]))
+  /** Without a page that has the callback form, no indexable page may offer it. */
+  const callbackForm = input.pages.some((p) => CALLBACK_FORM.test(p.html))
   const sitemap = new Set(input.sitemap)
   const titles = new Map<string, string>()
   const descriptions = new Map<string, string>()
@@ -163,6 +246,8 @@ export function checkOutput(input: CheckInput): OutputIssue[] {
     if (indexable) {
       const placeholder = PLACEHOLDER.exec(page.html)
       if (placeholder) add(`placeholder "${placeholder[0]}" on an indexable page`)
+      const offer = callbackForm ? null : CALLBACK_OFFER.exec(pageText(page.html))
+      if (offer) add(`offers the callback form ("${offer[0]}"), but no page has one that can send`)
       const titlePx = titleWidthPx(facts.title ?? '')
       if (titlePx > SERP_LIMITS.titlePx) add(`title is ${titlePx} px wide, Google shows about ${SERP_LIMITS.titlePx}`)
       const descriptionPx = descriptionWidthPx(decodeEntities(facts.description ?? ''))
@@ -191,6 +276,18 @@ export function checkOutput(input: CheckInput): OutputIssue[] {
 
     const competitor = COMPETITOR.exec(page.html)
     if (competitor) add(`names the competitor "${competitor[0]}"`)
+
+    for (const pair of gluedWords(page.html)) add(`words run together between two elements: "${pair.replace('|', '')}"`)
+
+    for (const number of exposedPhones(page.html)) add(`phone number of others without data-nosnippet: "${number}"`)
+
+    // A request for a callback must reach a form that can take it (not the phone panel in its place).
+    for (const raw of facts.links) {
+      const href = decodeEntities(raw)
+      if (!href.endsWith('#rueckruf')) continue
+      const target = href.startsWith('#') ? page.path : (href.split(/[?#]/)[0] ?? '')
+      if (!CALLBACK_FORM.test(htmlByPath.get(target) ?? '')) add(`link asks for a callback, but ${target} has no callback form: ${href}`)
+    }
 
     for (const { href, text } of facts.anchors) {
       if (!text) add(`link without text: ${href}`)

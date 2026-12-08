@@ -1,5 +1,7 @@
 import { buildSite, type SiteModel } from '@nsp/domain'
 import { CONTENT_SOURCE, PREVIEW_INDEXING, SITE_ENV } from 'astro:env/server'
+import { withoutCallbackOffers } from '../../lib/callback'
+import { callbackActive } from '../../lib/view'
 import { memoizeLoad } from './cache'
 import { fixtureSource } from './fixtureSource'
 import { mapContent } from './schema'
@@ -30,10 +32,16 @@ async function resolveSource(): Promise<ContentSource> {
 async function loadSite(): Promise<SiteModel> {
   const source = await resolveSource()
   const raw = await source.load()
-  const content = mapContent(raw, {
+  const mapped = mapContent(raw, {
     projectId: import.meta.env.PUBLIC_SANITY_PROJECT_ID || 'ooyooxhm',
     dataset: import.meta.env.PUBLIC_SANITY_DATASET || 'production',
   })
+  // While the callback form cannot send, no CMS text offers it (lib/callback.ts); the stored texts stay.
+  const { phoneE164, phoneDisplay } = mapped.settings
+  const phone = phoneE164
+    ? { href: `tel:${phoneE164}`, display: phoneDisplay || phoneE164 }
+    : { href: '/kontakt/', display: '[TELEFONNUMMER]' }
+  const content = callbackActive() ? mapped : withoutCallbackOffers(mapped, phone)
   return buildSite(content, { env: SITE_ENV, previewIndexing: PREVIEW_INDEXING, siteUrl: import.meta.env.SITE ?? 'http://localhost:4321' })
 }
 

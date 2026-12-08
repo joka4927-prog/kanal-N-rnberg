@@ -13,7 +13,7 @@ export const landingPagesEast: LandingPageSeed[] = [
     h1: 'Rohrreinigung Lauf an der Pegnitz',
     seoTitle: 'Rohrreinigung Lauf an der Pegnitz – Kanal & Dichtheit',
     metaDescription:
-      'Rohrreinigung in Lauf an der Pegnitz: Abfluss verstopft oder Dichtheitsnachweis fällig? Reinigung und Kamera, 24 h erreichbar.',
+      'Rohrreinigung in Lauf an der Pegnitz: Abfluss verstopft oder Kanaluntersuchung fällig? 24-h-Notdienst, Reinigung und Kamera. Jetzt anrufen!',
     intro: pt(
       p(
         'Lauf an der Pegnitz ist Sitz des Landratsamts Nürnberger Land. Die Pegnitz durchfließt die Stadt von Ost nach West, und auf einer Insel im Fluss steht das Wenzelschloss. Zum Stadtgebiet gehören neben der Kernstadt zahlreiche Ortsteile, etwa Bullach oder Simmelberg. Das öffentliche Kanalnetz betreibt die Stadt selbst.',
@@ -89,7 +89,7 @@ export const landingPagesEast: LandingPageSeed[] = [
     h1: 'Rohrreinigung Röthenbach an der Pegnitz',
     seoTitle: 'Rohrreinigung Röthenbach an der Pegnitz – Notdienst',
     metaDescription:
-      'Rohrreinigung in Röthenbach an der Pegnitz: Abfluss verstopft? 24 h erreichbar. So sehen Sie, ob Wohnung, Haus oder Kanal betroffen ist.',
+      'Rohrreinigung in Röthenbach an der Pegnitz: Abfluss verstopft? 24-h-Notdienst. Wir finden die Stelle, ob Wohnung, Haus oder Kanal. Jetzt anrufen!',
     intro: pt(
       p(
         'Röthenbach an der Pegnitz liegt am linken Ufer der Pegnitz zwischen Nürnberg und Lauf. Die Stadt ist stark von Industrie geprägt, deren Anfänge auf die Fabrik von Conrad Conradty im 19. Jahrhundert zurückgehen; die zwischen 1892 und 1914 gebaute Conradty-Siedlung gilt als Denkmal der Industriegeschichte. Zum Stadtgebiet gehören außerdem Ortsteile wie Haimendorf, Renzenhof, Rockenbrunn und Moritzberg.',
@@ -164,7 +164,7 @@ export const landingPagesEast: LandingPageSeed[] = [
     h1: 'Rohrreinigung Altdorf bei Nürnberg',
     seoTitle: 'Rohrreinigung Altdorf bei Nürnberg – 24-h-Notdienst',
     metaDescription:
-      'Rohrreinigung in Altdorf bei Nürnberg: Abfluss verstopft? 24 h erreichbar. So erkennen Sie, ob es am Regen oder an einer Verstopfung liegt.',
+      'Rohrreinigung in Altdorf bei Nürnberg: Abfluss verstopft? 24-h-Notdienst. Wir klären, ob Regen oder eine Verstopfung dahintersteckt. Jetzt anrufen!',
     intro: pt(
       p(
         'Altdorf bei Nürnberg liegt rund 25 Kilometer südöstlich von Nürnberg im Landkreis Nürnberger Land. Geprägt hat die Stadt ihre Vergangenheit als Hochschulort: Ab 1575 bestand hier eine Hohe Schule, die später Universitätsrang erhielt und 1809 aufgelöst wurde. Am Marktplatz stehen bis heute zwei Stadttore, und zur Stadt gehören 25 Gemeindeteile, darunter Rasch, Ludersheim, Eismannsberg und Grünsberg.',
@@ -239,7 +239,7 @@ export const landingPagesEast: LandingPageSeed[] = [
     h1: 'Rohrreinigung Feucht',
     seoTitle: 'Rohrreinigung Feucht – Abfluss, WC & Kanal, 24 h',
     metaDescription:
-      'Rohrreinigung in Feucht: Abfluss oder WC verstopft? 24 h erreichbar. Dazu: Störungsnummern und wer in der Mietwohnung zahlt.',
+      'Rohrreinigung in Feucht: Abfluss oder WC verstopft? 24-h-Notdienst. Wir lösen Haare, Feuchttücher und Fett aus dem Rohr. Jetzt anrufen!',
     intro: pt(
       p(
         'Der Markt Feucht grenzt direkt an den südöstlichen Stadtrand von Nürnberg und ist rundum vom Reichswald umgeben. Durch den Ort fließt der Gauchsbach, am westlichen Rand verläuft die A9. Zum Gemeindegebiet gehören neben Feucht selbst Moosbach, Weiherhaus, Hahnhof und die Gauchsmühle.',
@@ -315,7 +315,7 @@ export const landingPagesEast: LandingPageSeed[] = [
     h1: 'Rohrreinigung Hersbruck',
     seoTitle: 'Rohrreinigung Hersbruck – 24-h-Notdienst & Kanal',
     metaDescription:
-      'Rohrreinigung in Hersbruck: Abfluss oder Kanal verstopft? 24 h erreichbar. Dazu: Grundwasser im Schacht und Ratten am Abfluss.',
+      'Rohrreinigung in Hersbruck: Abfluss oder Kanal verstopft? 24-h-Notdienst. Wir lösen Tücher im Rohr und helfen bei Rückstau. Jetzt anrufen!',
     intro: pt(
       p(
         'Hersbruck liegt an der Pegnitz im Osten des Landkreises Nürnberger Land. Den Kern bildet die Altstadt mit dem Rathaus und drei historischen Tortürmen – Nürnberger Tor, Spitaltor und Wassertor. Zur Stadt gehören außerdem Ortsteile wie Altensittenbach, wo der Sittenbach in die Pegnitz mündet, Ellenbach, Kühnhofen und Großviehberg.',
@@ -392,7 +392,7 @@ export const landingPagesEast: LandingPageSeed[] = [
     h1: 'Rohrreinigung Amberg',
     seoTitle: 'Rohrreinigung Amberg – 24-h-Notdienst & Kanalreinigung',
     metaDescription:
-      'Rohrreinigung in Amberg: Abfluss oder Kanal verstopft? 24 h erreichbar. Dazu: alte Kanäle in der Altstadt und wen Sie bei der Stadt anrufen.',
+      'Rohrreinigung in Amberg: Abfluss oder Kanal verstopft? 24-h-Notdienst. Wir lösen festes Fett in Küche und Grundleitung. Jetzt anrufen!',
     intro: pt(
       p(
         'Amberg ist kreisfreie Stadt in der Oberpfalz und liegt an der Vils, rund 55 Kilometer östlich von Nürnberg. Die Altstadt ist von einer weitgehend erhaltenen Ringmauer umgeben; über die Vils führt die Stadtbrille, ein Torbau, dessen Bögen sich im Wasser zu zwei Kreisen ergänzen. Zum Stadtgebiet gehören 23 Gemeindeteile, darunter Raigering, Gailoh, Karmensölden und Oberammersricht.',

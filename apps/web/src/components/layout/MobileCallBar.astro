@@ -1,24 +1,33 @@
 ---
 import type { SiteModel } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
-import { phoneView } from '../../lib/view'
+import { callbackActive, phoneView } from '../../lib/view'
 
-/** Sticky click-to-call bar on small screens (no overlay, no urgency timers). */
+/**
+ * Sticky click-to-call bar on small screens (no overlay, no urgency timers). The callback button
+ * appears only while the callback form can send; until then the call button takes the full width.
+ */
 interface Props {
   site: SiteModel
 }
 const phone = phoneView(Astro.props.site)
+const callback = callbackActive()
 ---
 
-<div class="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface p-2.5 md:hidden" data-mobile-call-bar>
-  <div class="grid grid-cols-2 gap-2">
+<div class="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface p-2.5 md:hidden" data-mobile-call-bar data-nosnippet>
+  <div class:list={['grid gap-2', callback && 'grid-cols-2']}>
     <a href={phone.href} class="btn btn-primary w-full px-3">
       <Icon name="phone" class="size-5" />
-      Anrufen
+      {callback ? 'Anrufen' : 'Jetzt anrufen'}
     </a>
-    <a href="/kontakt/#rueckruf" class="btn btn-secondary w-full px-3">
-      <Icon name="callback" class="size-5" />
-      Rückruf
-    </a>
+    {callback && (
+      <>
+        {' '}
+        <a href="/kontakt/#rueckruf" class="btn btn-secondary w-full px-3">
+          <Icon name="callback" class="size-5" />
+          Rückruf
+        </a>
+      </>
+    )}
   </div>
 </div>

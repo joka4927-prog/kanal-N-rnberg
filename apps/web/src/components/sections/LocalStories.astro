@@ -45,7 +45,11 @@ const stories = posts.map((post) => ({
         <span class="btn btn-secondary pointer-events-none mt-auto group-hover:border-teal" aria-hidden="true">
           Weiterlesen <Icon name="arrow-right" class="size-4" />
         </span>
-        {photo?.credit && <p class="mt-5 text-xs text-muted">{photo.credit}</p>}
+        {photo?.credit && (
+          <p data-nosnippet class="mt-5 text-xs text-muted">
+            {photo.credit}
+          </p>
+        )}
       </div>
     </article>
   ))}
