@@ -58,5 +58,25 @@ describe('Impressum cards', () => {
 
   it('returns no cards for an empty body', () => {
     expect(imprintSections([])).toEqual([])
+    expect(imprintSections([], { street: 'Katzwanger Straße 150', postalCode: '90461', city: 'Nürnberg' })).toEqual([])
+  })
+
+  it('adds the German office before the registered office, once, and only when given', () => {
+    const office = { street: 'Katzwanger Straße 150', postalCode: '90461', city: 'Nürnberg' }
+    const rows = imprintSections(body, office)[0]!.rows
+    expect(rows).toEqual([
+      { label: 'Büro in Deutschland', value: [{ text: 'Katzwanger Straße 150, 90461 Nürnberg, Deutschland' }] },
+      { label: 'Sitz der Gesellschaft', value: [{ text: 'Monomark House, London' }] },
+    ])
+    // the other cards stay as they are
+    expect(imprintSections(body, office)[1]!.rows).toEqual(sections[1]!.rows)
+    // a CMS text that already names the office is not doubled
+    const written = [
+      ...body.slice(0, 4),
+      item([span('Büro in Deutschland:', ['strong']), span(' Katzwanger Straße 150')]),
+      ...body.slice(4),
+    ]
+    expect(imprintSections(written, office)[0]!.rows.filter((r) => r.label === 'Büro in Deutschland')).toHaveLength(1)
+    expect(imprintSections(body)[0]!.rows.map((r) => r.label)).toEqual(['Sitz der Gesellschaft'])
   })
 })

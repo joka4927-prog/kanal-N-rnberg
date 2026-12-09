@@ -1,5 +1,5 @@
 ---
-import type { RichText } from '@nsp/domain'
+import type { PostalAddress, RichText } from '@nsp/domain'
 import { imprintSections, type Segment } from '../../lib/imprint'
 import Icon from '../ui/Icon.astro'
 
@@ -9,8 +9,10 @@ import Icon from '../ui/Icon.astro'
  */
 interface Props {
   body: RichText
+  /** The company's own office where it may be shown (domain: officeAddress). */
+  office?: PostalAddress
 }
-const sections = imprintSections(Astro.props.body)
+const sections = imprintSections(Astro.props.body, Astro.props.office)
 const icon = (heading: string) => (/kontakt/i.test(heading) ? 'phone' : /register/i.test(heading) ? 'document' : 'building')
 ---
 

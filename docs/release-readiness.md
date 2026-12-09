@@ -104,7 +104,7 @@ On 2026-12-09 the owner named the operator: Kanalreinigung Zentrale is an offer 
 
 | Detail | Where it is needed | Status |
 |---|---|---|
-| German office address („Büro in Deutschland“ in the owner's model) | Impressum | missing; the address the owner gave (Innerer Laufer Platz 3, 90403 Nürnberg) is the city's Ordnungsamt/Gewerbeamt and was not used |
+| German office address („Büro in Deutschland“ in the owner's model) | Impressum, Nürnberg contact card, footer, Kontakt, JSON-LD | entered 2026-12-09: Katzwanger Straße 150, 90461 Nürnberg (`siteSettings.address`), hidden on the live site until the owner confirms the contractual right to use it (`addressVerified`). The earlier address (Innerer Laufer Platz 3) is the city's Ordnungsamt/Gewerbeamt and is not used |
 | Director (vertretungsberechtigte Person of the Ltd) | Impressum (§ 5 Abs. 1 Nr. 1 DDG) | missing; section removed at the owner's request, the lawyer decides |
 | VAT identification number, Handwerkskammer, liability insurance, person responsible for the Ratgeber (§ 18 Abs. 2 MStV), Verbraucherstreitbeilegung (§ 36 VSBG) | Impressum | sections removed at the owner's request (2026-12-09); the lawyer decides which must come back |
 | Means of payment, Verbraucherstreitbeilegung (§ 36 VSBG) | AGB | left out on 2026-12-09 like the owner's other AGB; Gerichtsstand for merchants is „unser Geschäftssitz“ (London). The lawyer decides |

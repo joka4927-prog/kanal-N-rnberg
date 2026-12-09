@@ -1,13 +1,13 @@
 ---
-import { branchAddress, type City, type SiteModel } from '@nsp/domain'
+import { contactAddress, type City, type SiteModel } from '@nsp/domain'
 import { callbackActive, emailView, phoneView } from '../../lib/view'
 import Icon from '../ui/Icon.astro'
 
 /**
  * Contact card for one town: a schematic street map with the pin as header, then the call
  * button, the request button (only while the form can send) and one list with address and
- * e-mail. The address is shown live only after the business confirmed its own office there
- * (domain: branchAddress); otherwise the row names the service area.
+ * e-mail. Nürnberg shows the company office, other towns their branch; live only after the business
+ * confirmed it (domain: contactAddress); otherwise the row names the service area.
  */
 interface Props {
   site: SiteModel
@@ -26,10 +26,10 @@ const callback = callbackActive()
 const heading = title ?? (callback ? 'Anliegen kurz schildern – wir melden uns.' : 'Rufen Sie an und schildern Sie kurz Ihr Anliegen.')
 const phone = phoneView(site)
 const email = emailView(site)
-const address = branchAddress(city, site.indexing)
+const address = contactAddress(city, site.content.settings, site.indexing)
 const mapHref =
   address &&
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${address.street}, ${address.postalCode} ${city.name}`)}`
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${address.street}, ${address.postalCode} ${address.city}`)}`
 const [mailName, mailDomain] = email?.display.split('@') ?? []
 const row = 'flex items-center gap-3.5 px-4 py-3.5 text-navy no-underline'
 const rowLink = `${row} transition-colors duration-300 hover:bg-canvas hover:text-navy`
@@ -105,14 +105,20 @@ const chip = 'inline-flex size-10 shrink-0 items-center justify-center rounded-x
     <ul class="mt-4 divide-y divide-line overflow-hidden rounded-2xl border border-line bg-surface">
       <li>
         {address ? (
-          <a href={mapHref} rel="noopener noreferrer" class={rowLink} data-branch-address>
+          <a
+            href={mapHref}
+            rel="noopener noreferrer"
+            class={rowLink}
+            data-branch-address={address.office ? undefined : ''}
+            data-office-address={address.office ? '' : undefined}
+          >
             <span class:list={[chip, 'bg-orange-50 text-orange-600']}>
               <Icon name="pin" class="size-5" />
             </span>
             <span class="flex-1 leading-snug font-medium">
               <span class="block">{address.street},</span>{' '}
               <span class="block">
-                {address.postalCode} {city.name}
+                {address.postalCode} {address.city}
               </span>{' '}
               <span class="sr-only">(Karte bei Google Maps öffnen)</span>
             </span>

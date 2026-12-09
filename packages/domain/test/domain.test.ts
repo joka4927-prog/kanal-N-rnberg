@@ -7,6 +7,8 @@ import {
   LEGACY_REDIRECTS,
   RouteRegistry,
   branchAddress,
+  contactAddress,
+  officeAddress,
   breadcrumbs,
   buildMetaDescription,
   buildPageTitle,
@@ -524,6 +526,38 @@ describe('internal linking', () => {
     for (const indexed of [true, false]) expect(branchAddress(city('roth', 'Roth'), indexed)).toBeUndefined()
   })
 
+  it('shows the company office on indexed builds only after its use is confirmed', () => {
+    const address = { street: 'Katzwanger Straße 150', postalCode: '90461', city: 'Nürnberg' }
+    expect(officeAddress({ address, addressVerified: false }, true)).toBeUndefined()
+    expect(officeAddress({ address, addressVerified: true }, true)).toEqual(address)
+    expect(officeAddress({ address, addressVerified: false }, false)).toEqual(address)
+    for (const indexed of [true, false]) expect(officeAddress({ address: undefined, addressVerified: true }, indexed)).toBeUndefined()
+  })
+
+  it('puts the company office on the card of the primary city and branches on the other towns', () => {
+    const address = { street: 'Katzwanger Straße 150', postalCode: '90461', city: 'Nürnberg' }
+    const branch = { street: 'Rathausplatz 1', postalCode: '90403', confirmed: true }
+    const nuernberg = city('nuernberg', 'Nürnberg', { isPrimary: true, branch })
+    const fuerth = city('fuerth', 'Fürth', { branch: { ...branch, postalCode: '90762' } })
+    // the office wins over the primary city's branch
+    expect(contactAddress(nuernberg, { address, addressVerified: true }, true)).toEqual({ ...address, office: true })
+    // not confirmed on a live build: the primary city falls back to its own (confirmed) branch
+    expect(contactAddress(nuernberg, { address, addressVerified: false }, true)).toEqual({
+      street: 'Rathausplatz 1',
+      postalCode: '90403',
+      city: 'Nürnberg',
+      office: false,
+    })
+    // other towns never show the company office
+    expect(contactAddress(fuerth, { address, addressVerified: true }, true)).toEqual({
+      street: 'Rathausplatz 1',
+      postalCode: '90762',
+      city: 'Fürth',
+      office: false,
+    })
+    expect(contactAddress(city('roth', 'Roth'), { address, addressVerified: true }, true)).toBeUndefined()
+  })
+
   describe('link texts: one search phrase, one URL', () => {
     const base = site.services[0]!
     const pipe = { ...base, shortTitle: 'Rohrreinigung' }
@@ -696,12 +730,24 @@ describe('SEO metadata', () => {
     expect(organizationJsonLd(settings(), SITE, false)).toBeNull()
     const org = organizationJsonLd(settings({ address: { street: 'Teststr. 1', postalCode: '90402', city: 'Nürnberg' } }), SITE, true)
     expect(org).not.toHaveProperty('address')
+    expect(org).toHaveProperty('@type', 'Organization')
+    // a confirmed flag without an address is still no local business
+    expect(organizationJsonLd(settings({ address: undefined, addressVerified: true }), SITE, true)).toHaveProperty('@type', 'Organization')
     const verified = organizationJsonLd(
       settings({ address: { street: 'Teststr. 1', postalCode: '90402', city: 'Nürnberg' }, addressVerified: true }),
       SITE,
       true,
     )
-    expect(verified).toHaveProperty('address.postalCode', '90402')
+    expect(verified).toHaveProperty('@type', 'HomeAndConstructionBusiness')
+    expect(verified).toMatchObject({
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Teststr. 1',
+        postalCode: '90402',
+        addressLocality: 'Nürnberg',
+        addressCountry: 'DE',
+      },
+    })
   })
 
   it('describes the contact page and names the business only for a verified identity', () => {

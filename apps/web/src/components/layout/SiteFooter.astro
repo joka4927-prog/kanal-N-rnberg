@@ -1,5 +1,5 @@
 ---
-import { cityLinkLabel, copyrightName, linkableSurroundingCities, paths, serviceLinks, type SiteModel } from '@nsp/domain'
+import { cityLinkLabel, copyrightName, linkableSurroundingCities, officeAddress, paths, serviceLinks, type SiteModel } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
 import Logo from '../ui/Logo.astro'
 import { CURRENT_YEAR, emailView, phoneView } from '../../lib/view'
@@ -32,6 +32,8 @@ const legalLinks = [
   { href: paths.page('agb'), label: 'AGB' },
 ].filter((l) => site.registry.has(l.href))
 const owner = copyrightName(site)
+// The company office (owner 2026-12-09) completes name, address and phone; live only once confirmed.
+const office = officeAddress(settings, site.indexing)
 ---
 
 <footer class="bg-navy-950 text-white/75" aria-labelledby="footer-heading" data-nosnippet>
@@ -46,6 +48,14 @@ const owner = copyrightName(site)
       </a>
       {settings.serviceAreaStatement && <p class="max-w-sm text-sm leading-relaxed">{settings.serviceAreaStatement}</p>}
       <ul class="space-y-2.5 text-sm">
+        {office && (
+          <li class="flex items-start gap-2" data-office-address>
+            <Icon name="pin" class="mt-0.5 size-4 shrink-0 text-orange" />
+            <span>
+              {office.street}, {office.postalCode} {office.city}
+            </span>
+          </li>
+        )}
         <li>
           <a href={phone.href} class="inline-flex items-center gap-2 text-white no-underline hover:text-orange">
             <Icon name="phone" class="size-4 text-orange" />

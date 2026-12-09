@@ -45,13 +45,17 @@ export function organizationId(siteUrl: string): string {
 /**
  * Organization data. Returns null unless the identity is complete, so demo
  * builds never publish structured data about a business that does not exist.
- * A postal address is only included when it has been verified.
+ * A postal address is only included when it has been verified; with it the business is a
+ * LocalBusiness (HomeAndConstructionBusiness – owner 2026-12-09 asked for LocalBusiness data;
+ * "Plumber" would claim the Installateur trade). Without a confirmed address it stays an
+ * Organization, because a LocalBusiness needs one.
  */
 export function organizationJsonLd(settings: SiteSettings, siteUrl: string, identityVerified: boolean, logoUrl?: string): JsonLd | null {
   if (!identityVerified) return null
+  const local = Boolean(settings.address && settings.addressVerified)
   const data: JsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
+    '@type': local ? 'HomeAndConstructionBusiness' : 'Organization',
     '@id': organizationId(siteUrl),
     name: settings.brandName,
     legalName: settings.legalName,

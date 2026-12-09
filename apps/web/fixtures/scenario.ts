@@ -10,7 +10,8 @@
  * - service pages of towns (/kanalreinigung-fuerth/): approved and indexable for the three approved towns,
  *   all others "in_review" → must NOT be routed
  *   (the scenario is independent of what the editors have approved in the live dataset)
- * - office addresses: Fürth confirmed (shown), Erlangen unconfirmed (must stay hidden), all others none
+ * - branch addresses: Fürth confirmed (shown), Erlangen unconfirmed (must stay hidden), all others none;
+ *   the company office (Nürnberg card, footer, Impressum, LocalBusiness) is confirmed
  * - one blog post kept "in_review" → must NOT be routed
  * - the emergency service stays unconfirmed → /notdienst/ must NOT exist
  * - one CMS redirect (old URL scheme → city page) to prove the _redirects pipeline
@@ -59,6 +60,9 @@ export function applyScenario(input: unknown): Snapshot {
     phoneDisplay: '0911 0000000',
     phoneE164: '+499110000000',
     email: 'kontakt@example.org',
+    // company office, confirmed (tests the Nürnberg card, footer, Impressum row and LocalBusiness data)
+    address: { street: 'Testweg 3', postalCode: '99999', city: 'Nürnberg' },
+    addressVerified: true,
     businessModel: 'direct',
     emergencyServiceConfirmed: false,
     serviceAreaStatement: 'Testdaten: Einsatzgebiet Nürnberg, Fürth, Erlangen und Zirndorf.',

@@ -14,6 +14,9 @@ export const siteSettings = {
   legalName: 'MEDIA MARKETING LIMITED',
   copyrightHolder: 'MEDIA MARKETING LIMITED',
   businessModel: 'direct',
+  // Office in Nürnberg (owner, 2026-12-09). Shown on the indexed site only after the owner confirms the
+  // contractual right to use it (Studio: „Anschrift bestätigt“) – never set that on the owner's behalf.
+  address: { street: 'Katzwanger Straße 150', postalCode: '90461', city: 'Nürnberg' },
   addressVerified: false,
   openingHours: [],
   openingHoursVerified: false,

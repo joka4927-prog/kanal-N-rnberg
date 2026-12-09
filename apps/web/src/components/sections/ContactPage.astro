@@ -2,6 +2,7 @@
 import {
   emergencyLink,
   findPlaceholder,
+  officeAddress,
   paths,
   populationDirectory,
   regionDirectory,
@@ -53,6 +54,7 @@ const serviceCount = site.services.filter((service) => site.serviceHref(service.
 const operator = settings.legalName.trim() && !findPlaceholder(settings.legalName) ? settings.legalName.trim() : undefined
 const OPERATOR_SEAT = 'London (Vereinigtes Königreich)'
 const imprintHref = site.pageHref('impressum')
+const office = officeAddress(settings, site.indexing)
 // „Einsatzgebiete“ card (owner, 2026-12-09, after the owner's other contact page): every place with a
 // published page as a linked chip, Nürnberg first, then by population – navigation, not a keyword list.
 const areaChips = populationDirectory(site)
@@ -218,6 +220,7 @@ const phoneButton = 'btn btn-primary px-6 text-[1.05rem]'
       {operator && operator !== site.brand && (
         <p class="mt-6 max-w-xl text-sm leading-relaxed text-muted" data-operator>
           {site.brand} ist ein Angebot der {operator} mit Sitz der Gesellschaft in {OPERATOR_SEAT}.
+          {office && ` Unser Büro in Nürnberg: ${office.street}, ${office.postalCode} ${office.city}.`}
           {ownStaff && ' Ihre Aufträge führen unsere eigenen Monteure in Nürnberg und Umgebung aus.'}
           {imprintHref && (
             <>

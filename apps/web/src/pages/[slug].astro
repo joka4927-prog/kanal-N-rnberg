@@ -5,6 +5,7 @@ import {
   buildMetaDescription,
   contactPageJsonLd,
   formatGermanDate,
+  officeAddress,
   paths,
   richTextToPlain,
   type PublishedCityServicePage,
@@ -99,7 +100,7 @@ const description = page ? buildMetaDescription(page.metaDescription, page.intro
 
     {imprint && (
       <div class="container-page py-12 sm:py-16">
-        <ImprintCards body={page.body} />
+        <ImprintCards body={page.body} office={officeAddress(site.content.settings, site.indexing)} />
       </div>
     )}
 

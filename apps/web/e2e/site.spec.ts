@@ -17,7 +17,19 @@ test.describe('homepage and navigation', () => {
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'http://127.0.0.1:8790/')
     await expect(page.locator('[data-preview-banner]')).toHaveCount(0)
     const jsonLd = await page.locator('script[type="application/ld+json"]').allTextContents()
-    expect(jsonLd.map((j) => JSON.parse(j)['@type'])).toEqual(expect.arrayContaining(['WebSite', 'Organization']))
+    const data = jsonLd.map((j) => JSON.parse(j))
+    // the fixtures confirm the company office → LocalBusiness subtype with the postal address
+    expect(data.map((d) => d['@type'])).toEqual(expect.arrayContaining(['WebSite', 'HomeAndConstructionBusiness']))
+    expect(data.find((d) => d['@type'] === 'HomeAndConstructionBusiness')).toMatchObject({
+      telephone: '+499110000000',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Testweg 3',
+        postalCode: '99999',
+        addressLocality: 'Nürnberg',
+        addressCountry: 'DE',
+      },
+    })
   })
 
   test('2 · main navigation reaches every section', { tag: '@smoke' }, async ({ page }) => {

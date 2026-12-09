@@ -1,4 +1,4 @@
-import type { RichText } from '@nsp/domain'
+import type { PostalAddress, RichText } from '@nsp/domain'
 
 /**
  * The Impressum as cards (owner, 2026-12-09: like the model page the owner sent). The text stays
@@ -45,7 +45,22 @@ function row(parts: Segment[]): ImprintRow | undefined {
   return value.length > 0 ? { label, value } : undefined
 }
 
-export function imprintSections(body: RichText): ImprintSection[] {
+export const OFFICE_LABEL = 'Büro in Deutschland'
+
+/**
+ * Cards from the CMS text. With the company's own office (`officeAddress`, owner 2026-12-09) the first
+ * card gets the row „Büro in Deutschland“ before the registered office, so the two stay apart and the
+ * office appears only where the address may be shown.
+ */
+export function imprintSections(body: RichText, office?: PostalAddress): ImprintSection[] {
+  const sections = parseSections(body)
+  const first = sections[0]
+  if (office && first && !first.rows.some((r) => r.label === OFFICE_LABEL))
+    first.rows.unshift({ label: OFFICE_LABEL, value: [{ text: `${office.street}, ${office.postalCode} ${office.city}, Deutschland` }] })
+  return sections
+}
+
+function parseSections(body: RichText): ImprintSection[] {
   const sections: ImprintSection[] = []
   for (const block of body) {
     if (block._type !== 'block') continue

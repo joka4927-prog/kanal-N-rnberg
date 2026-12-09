@@ -292,7 +292,14 @@ test.describe('new homepage sections', () => {
     await page.goto('/ratgeber/abfluss-kanal-verstopft-nuernberg/')
     const card = page.getByRole('complementary', { name: 'Kontakt' }).locator('[data-contact-card]')
     await expect(card.getByRole('link', { name: /Jetzt anrufen/ })).toHaveAttribute('href', /^tel:\+49/)
-    await expect(card.locator('[data-service-area]')).toContainText('Nürnberg')
+    // Nürnberg shows the company office (confirmed in the fixtures) with a map link
+    await expect(card.locator('[data-office-address]')).toContainText('Testweg 3')
+    await expect(card.locator('[data-office-address]')).toHaveAttribute(
+      'href',
+      /^https:\/\/www\.google\.com\/maps\/search\/\?api=1&query=Testweg/,
+    )
+    // name, address and phone also in the footer
+    await expect(page.locator('footer [data-office-address]')).toHaveText(/Testweg 3, 99999 Nürnberg/)
     await expect(card.getByRole('link', { name: /@/ })).toHaveAttribute('href', /^mailto:/)
     // it stays in view while reading
     await page.getByRole('heading', { name: /^Fall 3/ }).scrollIntoViewIfNeeded()

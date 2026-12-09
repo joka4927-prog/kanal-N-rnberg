@@ -81,7 +81,8 @@ export const siteSettings = defineType({
       title: 'Geschäftsanschrift',
       type: 'object',
       group: 'contact',
-      description: 'Nur die tatsächliche, ladungsfähige Anschrift eintragen.',
+      description:
+        'Büro in Deutschland (Betriebsstätte). Erscheint auf der Kontaktkarte für Nürnberg, im Footer, auf der Kontaktseite, im Impressum („Büro in Deutschland“) und in den strukturierten Daten. Der Sitz der Gesellschaft (London) steht getrennt im Impressum.',
       fields: [
         defineField({ name: 'street', title: 'Straße und Hausnummer', type: 'string' }),
         defineField({
@@ -98,7 +99,8 @@ export const siteSettings = defineType({
       title: 'Anschrift bestätigt',
       type: 'boolean',
       group: 'contact',
-      description: 'Erst nach Bestätigung erscheint die Anschrift in strukturierten Daten.',
+      description:
+        'Erst setzen, wenn das Nutzungsrecht am Büro vertraglich gesichert ist. Vorher erscheint die Anschrift nur in der nicht indexierten Vorschau, nicht auf der Website.',
       initialValue: false,
     }),
     defineField({

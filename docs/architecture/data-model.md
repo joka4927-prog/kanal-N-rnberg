@@ -146,6 +146,8 @@ Source of the seeded texts: `apps/studio/scripts/seed/cityServices/{town}.json` 
 ### Site settings (`siteSettings`, singleton) — "Business Settings"
 `brandName`, `legalName` (operator named in the Impressum), `copyrightHolder` (only the copyright line in the footer; falls back to `legalName`, then the brand), `businessModel` (`unconfirmed` \| `direct` \| `intermediary`), `intermediaryDisclosure` (required when intermediary), `phoneDisplay`, `phoneE164` (E.164), `email`, `address {street, postalCode, city}`, `addressVerified`, `openingHours[]`, `openingHoursVerified`, `emergencyServiceConfirmed`, `serviceAreaStatement`, `socialLinks[]`, `defaultMetaDescription`, `defaultOgImage`.
 
+`address` is the company's office in Germany (owner 2026-12-09: Katzwanger Straße 150, 90461 Nürnberg), `addressVerified` is set by the owner once the right to use it is contractually confirmed. `officeAddress(settings, indexed)` returns it on indexed builds only when verified; `contactAddress(city, settings, indexed)` puts it on the primary city's contact card (otherwise the town's branch). Verified, it also appears in the footer, the Kontakt operator line, the Impressum („Büro in Deutschland“) and the homepage JSON-LD (`HomeAndConstructionBusiness` with `PostalAddress`; without it `Organization`).
+
 Unverified opening hours and addresses are never shown or emitted as structured data. An incomplete identity blocks production builds.
 
 ### Home page (`homePage`, singleton)
