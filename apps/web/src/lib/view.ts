@@ -31,7 +31,7 @@ export function isPreview(site: SiteModel): boolean {
 }
 
 /**
- * Notes for editors („Redaktion: …“, „Platz für …“, „Mustertext …“) appear only where search engines
+ * Notes for editors („Redaktion: …“, „Platz für …“) appear only where search engines
  * do not index the site – the same rule as the example reviews. The preview on the real domain is
  * indexed since 2026-12-06, and an SEO audit (2026-12-08) found such notes in Google's copy.
  */

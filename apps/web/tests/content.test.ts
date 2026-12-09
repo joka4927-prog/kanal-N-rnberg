@@ -4,7 +4,8 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { applyScenario } from '../fixtures/scenario'
 import { ContentValidationError, mapContent, toDistricts } from '../src/infrastructure/content/schema'
-import { caseGroups, SEARCHED_QUESTIONS } from '../src/lib/cases'
+import caseNotes from '../src/lib/caseNotes.json'
+import { caseGroups, localNote, SEARCHED_QUESTIONS } from '../src/lib/cases'
 
 /**
  * Integration tests of the content pipeline on the recorded GROQ snapshot:
@@ -214,5 +215,55 @@ describe('cases on town pages („Ihr Fall“)', () => {
     expect(new Set(phrases).size).toBe(phrases.length)
     const towns = mapContent(snapshot, options).cities.map((c) => c.name)
     for (const phrase of phrases) expect(towns.filter((town) => new RegExp(`(?<!\\p{L})${town}(?!\\p{L})`, 'u').test(phrase))).toEqual([])
+  })
+
+  it('adds the local notes of the town to its cases, and only of that town', () => {
+    const site = build()
+    const notes = (slug?: string) =>
+      Object.fromEntries(
+        caseGroups(site, slug)
+          .flatMap((g) => g.cases)
+          .filter((c) => c.note)
+          .map((c) => [c.title, c.note]),
+      )
+    expect(notes()).toEqual({})
+    expect(notes('a-town-without-notes')).toEqual({})
+    const fuerth = notes('fuerth')
+    expect(Object.keys(fuerth).sort()).toEqual([
+      'Dichtheitsprüfung',
+      'Kanal verstopft',
+      'Urinstein und Kalk im Rohr',
+      'Wasser kommt aus dem Abfluss hoch',
+    ])
+    expect(fuerth['Urinstein und Kalk im Rohr']).toEqual(localNote('fuerth', 'kalk'))
+    expect(notes('erlangen')['Kanal verstopft']).not.toEqual(fuerth['Kanal verstopft'])
+    // A case without a note key never gets one; an unpublished case takes its note with it.
+    expect(localNote('fuerth', undefined)).toBeUndefined()
+    const withoutKalk = build((c) =>
+      c.posts.forEach((p) => p.slug === 'urinstein-kalk-im-abflussrohr-entfernen' && (p.status = 'in_review')),
+    )
+    expect(caseGroups(withoutKalk, 'fuerth').flatMap((g) => g.cases.map((c) => c.title))).not.toContain('Urinstein und Kalk im Rohr')
+  })
+
+  it('keeps every local note short, sourced and free of claims the site may not make', () => {
+    const towns = new Set(mapContent(snapshot, options).cities.map((c) => c.slug))
+    const entries = Object.entries(caseNotes.towns).flatMap(([slug, notes]) =>
+      Object.entries(notes).map(([key, note]) => ({ slug, key, note })),
+    )
+    expect(entries.length).toBeGreaterThan(60)
+    for (const { slug, key, note } of entries) {
+      expect(towns.has(slug), slug).toBe(true)
+      expect(['kalk', 'rueckstau', 'kanal', 'dichtheit']).toContain(key)
+      expect(note.text.split(/\s+/).length, `${slug}/${key}`).toBeLessThanOrEqual(36)
+      expect(note.facts.length, `${slug}/${key}`).toBeGreaterThan(0)
+      expect(note.sources.length, `${slug}/${key}`).toBeGreaterThan(0)
+      for (const source of note.sources) {
+        expect(source.source.trim()).not.toBe('')
+        expect(source.url).toMatch(/^https:\/\//)
+        expect(source.url).not.toMatch(/wikipedia/i)
+      }
+      // No prices, no promises about us, no competitor (CLAUDE.md: honesty, Ratgeber rules).
+      expect(note.text, `${slug}/${key}`).not.toMatch(/€|\bEuro\b|\bwir\b|\bunser|\buns\b|\bADAC\b|zertifi|garantier/i)
+    }
   })
 })

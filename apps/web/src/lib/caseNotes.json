@@ -1,0 +1,1082 @@
+{
+  "$comment": "Local notes for „Ihr Fall“ on town pages (lib/cases.ts). Every note rests on quoted facts (ids in cityServices/{town}.json or townResearch.json); checked 2026-12-09. Re-check once a year.",
+  "checkedAt": "2026-12-09",
+  "towns": {
+    "altdorf-bei-nuernberg": {
+      "kalk": {
+        "text": "Das Trinkwasser der Stadtwerke Altdorf hat 7,7 °dH und liegt im Härtebereich „weich“ (Analyse März 2026). Eismannsberg bekommt sein Wasser vom Zweckverband Hammerbachtal, Ludersheim vom Zweckverband Winkelhaid.",
+        "facts": ["d12", "d13"],
+        "sources": [
+          {
+            "source": "Stadtwerke Altdorf: Trinkwasseranalyse März 2026",
+            "url": "https://www.stadtwerke-altdorf.de/fileadmin/user_upload/2026_Maerz_Trinkwasseranalyse.pdf"
+          },
+          {
+            "source": "Stadtwerke Altdorf: versorgte Ortsteile",
+            "url": "https://www.stadtwerke-altdorf.de/wasser/versorgte-ortsteile"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Laut Satzung muss sich in Altdorf jeder Anschlussnehmer selbst gegen Rückstau aus dem öffentlichen Kanal schützen. Ende Juni 2017 kamen in Ludersheim die kleinen Abwasserkanäle nach einem Starkregen nicht mehr hinterher.",
+        "facts": ["f6", "d9"],
+        "sources": [
+          {
+            "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+            "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf"
+          },
+          {
+            "source": "N-LAND, 23.11.2019",
+            "url": "https://n-land.de/lokales/nuernberger-land/bodenlos"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Im städtischen Gebiet von Altdorf stellt der Eigentümer den Grundstücksanschluss her und unterhält ihn. Im Gebiet des Zweckverbands Schwarzachgruppe gehört er im Straßengrund und bis höchstens 1 m hinter der Grundstücksgrenze zur öffentlichen Einrichtung.",
+        "facts": ["f18", "f19"],
+        "sources": [
+          {
+            "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+            "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf"
+          },
+          {
+            "source": "KZV „Schwarzachgruppe“: Entwässerungssatzung vom 23.10.2017",
+            "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Nach der Altdorfer Entwässerungssatzung gilt in Wasserschutzgebieten die Schutzgebietsverordnung. Regelt sie nichts, ist die Dichtheit alle fünf Jahre per Sichtprüfung und alle zehn Jahre per Druckprobe oder gleichwertigem Verfahren nachzuweisen.",
+        "facts": ["f14"],
+        "sources": [
+          {
+            "source": "Stadt Altdorf b. Nürnberg: Entwässerungssatzung vom 05.04.2019 mit Änderung vom 26.09.2019",
+            "url": "https://www.altdorf.de/eigene_dateien/rathaus-verwaltung/pdf-satzungen/entwaesserung/ews_05.04.2019_inkl._der_ersten_aenderungen_vom_str_26.09.2019_.pdf"
+          }
+        ]
+      }
+    },
+    "amberg": {
+      "kalk": {
+        "text": "Die Stadtwerke Amberg nennen für das Urspringer Quellwasser, das die Altstadt versorgt, 3 °dH und für das Engelsdorfer Grundwasser im restlichen Stadtgebiet 7 °dH. Beides ist „weich“ (abgerufen im Dezember 2026).",
+        "facts": ["a7", "a8", "f20"],
+        "sources": [
+          {
+            "source": "Stadtwerke Amberg: Wasserqualität",
+            "url": "https://www.stadtwerke-amberg.de/wasser-wasser-der-stadtwerke-amberg"
+          },
+          {
+            "source": "Stadtwerke Amberg: Wasser der Stadtwerke Amberg, Härtebereiche (abgerufen 2026-12-07)",
+            "url": "https://www.stadtwerke-amberg.de/wasser-wasser-der-stadtwerke-amberg"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Die Amberger Entwässerungssatzung verpflichtet jeden Anschlussnehmer, sich selbst gegen Rückstau zu schützen. Für die Luitpoldhöhe hält das Handlungskonzept der Stadt von 2022 fest, dass Starkregen die Regenwasserrohre in den unteren Lagen überlastet.",
+        "facts": ["f33", "a12"],
+        "sources": [
+          {
+            "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 9 Abs. 5",
+            "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf"
+          },
+          {
+            "source": "Stadt Amberg: Integriertes Handlungskonzept Luitpoldhöhe, April 2022",
+            "url": "https://amberg.de/fileadmin/Luitpoldhoehe/Anlage_1_Integriertes_Handlungskonzept_Stand_April_2022.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "In Amberg zählt der Grundstücksanschluss nicht zur öffentlichen Entwässerungseinrichtung: Der Eigentümer stellt ihn her und unterhält ihn, Zahl, Art, Nennweite und Führung legt die Stadt fest.",
+        "facts": ["f3"],
+        "sources": [
+          {
+            "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 1 Abs. 3 und § 8 Abs. 1 und 2",
+            "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Laut Satzung müssen Amberger Eigentümer Grundstücksanschluss und Entwässerungsanlage alle 20 Jahre ab Inbetriebnahme von einem fachlich geeigneten Unternehmer prüfen lassen und die Bestätigung binnen vier Wochen unaufgefordert der Stadt vorlegen.",
+        "facts": ["f32"],
+        "sources": [
+          {
+            "source": "Stadt Amberg: Entwässerungssatzung (EWS) vom 14.10.2013, § 12 Abs. 1",
+            "url": "https://amberg.de/fileadmin/Stadtrecht/5306.pdf"
+          }
+        ]
+      }
+    },
+    "ansbach": {
+      "kalk": {
+        "text": "Die Stadtwerke Ansbach geben für ihr Trinkwasser eine Gesamthärte von circa 16 °dH und eine Karbonathärte von circa 13 °dH an, Härtebereich „hart“ (abgerufen im Dezember 2026).",
+        "facts": ["a8", "f27"],
+        "sources": [
+          {
+            "source": "Stadtwerke Ansbach, FAQ Wasser",
+            "url": "https://www.stwan.de/Privatkunden/Wasser/FAQ/"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Laut awean müssen Ansbacher Hauseigentümer alle Abläufe unterhalb der Rückstauebene sichern und die Sicherungen betriebsfähig halten.",
+        "facts": ["f38"],
+        "sources": [
+          {
+            "source": "awean: Service – Schutz vor Rückstau aus dem Kanalnetz",
+            "url": "https://www.awean.de/ansbachGips/Ansbach/stwan.de/Privatkunden/Abwasser/Abwasser/Service-Blatt-zum-Rueckstauschutz.pdf"
+          }
+        ]
+      }
+    },
+    "bamberg": {
+      "kalk": {
+        "text": "Die Stadtwerke Bamberg nennen für Gaustadt 17,9, für das Inselgebiet 18,0 und für das Berggebiet 18,2 °dH, Härtebereich „hart“; in Bamberg-Ost sind es 13,1 °dH, „mittel“ (Prüfberichte April 2026).",
+        "facts": ["f1"],
+        "sources": [
+          {
+            "source": "Stadtwerke Bamberg: Wasserhärtegrade und Trinkwasseranalysen",
+            "url": "https://www.stadtwerke-bamberg.de/wasser/haertegrade"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Rückstauebene ist laut Bamberger Satzung die Höhe der Straßenoberkante an der Anschlussstelle, wenn im Einzelfall keine andere festgesetzt wird. Ersatzansprüche gegen die Stadt für Schäden durch fehlende oder mangelhafte Rückstausicherung schließt die Satzung aus.",
+        "facts": ["f42", "f43"],
+        "sources": [
+          {
+            "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 10 Abs. 5",
+            "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "In Bamberg gehört der Grundstücksanschluss laut Entwässerungssatzung nicht zur öffentlichen Einrichtung. Gibt es keinen Kontrollschacht, endet er an der Grenze des öffentlichen Straßengrunds.",
+        "facts": ["f3", "f20"],
+        "sources": [
+          {
+            "source": "Entwässerungssatzung der Stadt Bamberg",
+            "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588"
+          },
+          {
+            "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 3 Nr. 9",
+            "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Bamberger Eigentümer müssen ihre Grundstücksentwässerung im Abstand von 20 Jahren ab Inbetriebnahme durch einen fachlich geeigneten Unternehmer auf Mängelfreiheit prüfen lassen. Die Stadt kann die vollständige Prüfdokumentation anfordern.",
+        "facts": ["f27"],
+        "sources": [
+          {
+            "source": "Stadt Bamberg: Entwässerungssatzung (EWS) vom 16.05.2014, zuletzt geändert 28.01.2022, § 14 Abs. 1",
+            "url": "https://www.stadt.bamberg.de/media/custom/332_52_1.PDF?1651569588"
+          }
+        ]
+      }
+    },
+    "burgthann": {
+      "kalk": {
+        "text": "Laut Wasserwerten der Gemeinde vom 13.02.2026 hat das Burgthanner Trinkwasser 8,8 °dH. Der Härtebereich „mittel“ umfasst 8,4 bis 14 °dH.",
+        "facts": ["b11", "f4"],
+        "sources": [
+          {
+            "source": "Gemeinde Burgthann: Wasserwerte, 13.02.2026",
+            "url": "https://burgthann.de/download/ahpjdokbdbg52462uiedpqh13hn/2026_02_13%20Wasserwerte%20Internet.pdf"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Nach der Satzung des Zweckverbands Schwarzachgruppe muss sich jeder Anschlussnehmer selbst gegen Rückstau schützen. Für Rückstauschäden aus unvermeidbaren Betriebsstörungen haftet der Verband laut Satzung nicht.",
+        "facts": ["f59", "f60"],
+        "sources": [
+          {
+            "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+            "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Im Netz des Zweckverbands Schwarzachgruppe entwässern die nördlichen Burgthanner Ortsteile über den Sammler im Schwarzachtal, der Süden mit Ezelsdorf, Ober- und Unterferrieden und Mimberg über den Mühlbachtalsammler.",
+        "facts": ["f6"],
+        "sources": [
+          {
+            "source": "KZV Schwarzachgruppe: Broschüre „Über 60 Jahre“ (undatiert)",
+            "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/System/119722_Schwarzachgruppe_210x297_20p_WEB_S.17_schwarz.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Der Zweckverband Schwarzachgruppe verlangt alle 20 Jahre ab Inbetriebnahme eine Prüfung durch einen fachlich geeigneten Unternehmer. Geprüft werden laut Verband alle erdverlegten Leitungen, auch unter der Bodenplatte, nicht aber die Leitungen im Haus.",
+        "facts": ["f63", "f24"],
+        "sources": [
+          {
+            "source": "KZV Schwarzachgruppe: Entwässerungssatzung (EWS) vom 23.10.2017",
+            "url": "https://www.kzv-schwarzachgruppe.de/entwaesserung-23102017.html"
+          },
+          {
+            "source": "KZV Schwarzachgruppe: Häufig gestellte Fragen zur Dichtheitsprüfung (Januar 2018)",
+            "url": "https://www.kzv-schwarzachgruppe.de/files/kzv/Haeufig%20gestellte%20Fragen.pdf"
+          }
+        ]
+      }
+    },
+    "eckental": {
+      "kalk": {
+        "text": "Das Eckentaler Trinkwasser vom Zweckverband zur Wasserversorgung der Schwabachgruppe hat 14,1 °dH, Härtebereich „hart“ (Analyse vom 8. Juni 2026). In der Tabelle des Zweckverbands beginnt „hart“ bei 14 °dH.",
+        "facts": ["f14", "n2"],
+        "sources": [
+          {
+            "source": "Zweckverband zur Wasserversorgung der Schwabachgruppe (Markt Eckental)",
+            "url": "https://eckental.de/zweckverbande-wasser-abwasser/"
+          },
+          {
+            "source": "Markt Eckental: Trinkwasser – Zweckverband zur Wasserversorgung der Schwabachgruppe (abgerufen 07.12.2026)",
+            "url": "https://eckental.de/zweckverbande-wasser-abwasser/"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Als Rückstauebene legt die Eckentaler Entwässerungssatzung die Straßenmitte vor dem Grundstück fest, soweit im Einzelfall nichts anderes bestimmt ist. Gegen Rückstau aus dem Kanal schützt sich jeder Anschlussnehmer selbst.",
+        "facts": ["n36", "n37"],
+        "sources": [
+          {
+            "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+            "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Die Eckentaler Satzung verlangt, dass Eigentümer ihre Grundstücksentwässerung im Abstand von zehn Jahren durch eine fachlich geeignete Firma auf Bauzustand und Dichtigkeit untersuchen lassen und dem Markt deren Bestätigung vorlegen.",
+        "facts": ["n12"],
+        "sources": [
+          {
+            "source": "Markt Eckental: Entwässerungssatzung (EWS) vom 06.06.1997 mit Änderungen 2002, 2007 und 2021 (gescanntes PDF)",
+            "url": "https://eckental.de/wp-content/uploads/2026/05/Satzung-fuer-die-oeffentlichen-Entwaesserungsanlagen-des-Marktes-Eckental-Entwaesserungssatzu.pdf"
+          }
+        ]
+      }
+    },
+    "erlangen": {
+      "kalk": {
+        "text": "Die Erlanger Stadtwerke ordnen ihr Trinkwasser im Versorgungsgebiet der Stadt dem Härtebereich mittel zu, in den südlichen Ortsteilen der Eltersdorfer Gruppe dem Härtebereich hart (Stand 03.02.2026).",
+        "facts": ["e9"],
+        "sources": [
+          {
+            "source": "Erlanger Stadtwerke, Wasserhärte in Grenzen, Stand 03.02.2026",
+            "url": "https://www.estw.de/de/Energie-Wasser/Wasser/Trinkwasserqualitaet/Wasserhaerte-in-Grenzen/Wasserhaerte-in-Grenzen.html"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "In Erlangen gilt laut Entwässerungssatzung die Straßenoberkante an der Anschlussstelle als Rückstauebene, sofern keine andere festgesetzt ist. Für den Schutz gegen Rückstau aus dem Kanal ist jeder Anschlussnehmer selbst verantwortlich.",
+        "facts": ["f54", "f50"],
+        "sources": [
+          {
+            "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 3 Nr. 14",
+            "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf"
+          },
+          {
+            "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 9 Abs. 5",
+            "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Laut Erlanger Entwässerungssatzung ist der Grundstücksanschluss Sache des Grundstückseigentümers: Herstellung und Unterhalt der Leitung vom Kanal bis zum Kontrollschacht liegen bei ihm.",
+        "facts": ["e8"],
+        "sources": [
+          {
+            "source": "Stadt Erlangen, Entwässerungssatzung i. d. F. vom 29.09.2022, § 3 und § 8",
+            "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Die Erlanger Entwässerungssatzung schreibt für Grundstücksanschluss und private Anlage regelmäßige Untersuchungen nach DIN 1986-30 vor. Die Prüfunterlagen samt dokumentierter optischer Inspektion hebt der Eigentümer bis zur nächsten Prüfung auf.",
+        "facts": ["f15", "f24"],
+        "sources": [
+          {
+            "source": "Stadt Erlangen: Entwässerungssatzung (EWS) i. d. F. vom 29.09.2022, § 12 Abs. 1",
+            "url": "https://erlangen.de/uwao-api/faila/files/bypath/Dokumente/Stadtrecht/051.00_entwaesserungssatzung.pdf"
+          }
+        ]
+      }
+    },
+    "feucht": {
+      "kalk": {
+        "text": "In Feucht ist das Trinkwasser laut Prüfbericht der Feuchter Gemeindewerke mit 4,9 °dH weich (Stand 09.10.2026).",
+        "facts": ["f13"],
+        "sources": [
+          {
+            "source": "Feuchter Gemeindewerke: Trinkwasser, Prüfbericht Stand 09.10.2026",
+            "url": "https://www.feucht-gw.de/strom-wasser/wasser/produktinformation-formulare"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Für Rückstauschäden, die auf unvermeidbaren Betriebsstörungen beruhen, haftet der Markt Feucht laut seiner Entwässerungssatzung ausdrücklich nicht.",
+        "facts": ["f60"],
+        "sources": [
+          {
+            "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+            "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "In Feucht gehört der Grundstücksanschluss nicht zur öffentlichen Entwässerungseinrichtung des Marktes; Herstellung und Unterhalt sind Sache des Grundstückseigentümers.",
+        "facts": ["f17"],
+        "sources": [
+          {
+            "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+            "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Nach der Feuchter Entwässerungssatzung von 2015 ist die wiederkehrende Prüfung bei häuslichem Abwasser alle 25 Jahre ab Inbetriebnahme fällig, bei gewerblichem oder industriellem Abwasser alle 10 Jahre.",
+        "facts": ["f31", "f56"],
+        "sources": [
+          {
+            "source": "Markt Feucht: Entwässerungssatzung (EWS) vom 7. April 2015",
+            "url": "https://www.feucht.de/fileadmin/Dateien/Dateien/Rathaus_und_Service/Ortsrecht/150407_Satzung_Entwaesserung.pdf"
+          }
+        ]
+      }
+    },
+    "forchheim": {
+      "kalk": {
+        "text": "Die Stadtwerke Forchheim stufen ihr Trinkwasser als hart ein; ihr Prüfbericht 2026 nennt für die Probe vom 22. Juni 2026 eine Gesamthärte von 20,63 °dH.",
+        "facts": ["f12", "f8"],
+        "sources": [
+          {
+            "source": "Stadtwerke Forchheim: Trinkwasser (Website, abgerufen 07.12.2026)",
+            "url": "https://www.stadtwerke-forchheim.de/unsere-leistungen/wasser/trinkwasser/"
+          },
+          {
+            "source": "Stadtwerke Forchheim, Trinkwasser-Prüfbericht 2026",
+            "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Pflichtveroeffentlichungen/Trinkwasser/Trinkwasser_Pruefbericht_2026.pdf"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Laut Stadtwerken Forchheim gilt bei ebenem Gelände die Straßenoberkante an der Anschlussstelle als Rückstauebene. Flächen unterhalb davon müssen so entwässert werden, dass selbst ein Jahrhundertregen an oder in Gebäuden keinen Schaden anrichtet.",
+        "facts": ["f65", "f64"],
+        "sources": [
+          {
+            "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+            "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Fehlt an der Grundstücksgrenze ein Revisionsschacht, kann die Stadt Forchheim den Anschlusskanal unter öffentlichem Grund laut Stadtwerken nicht regelmäßig reinigen und inspizieren; bei einer Verstopfung gibt es dann keine Kostenübernahme.",
+        "facts": ["f16"],
+        "sources": [
+          {
+            "source": "Stadtwerke Forchheim KU: Muster Kanalauskunft mit allgemeinen Hinweisen (Stand 05.06.2026)",
+            "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Muster_Kanalauskunft_Stand_260605.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Die Forchheimer Entwässerungssatzung verlangt eine Prüfung privater Anlagen alle 20 Jahre ab Inbetriebnahme. In Wasserschutzgebieten sind die Fristen kürzer; regelt die Schutzgebietsverordnung nichts, gilt: Sichtprüfung alle fünf, Druckprobe alle zehn Jahre.",
+        "facts": ["f32"],
+        "sources": [
+          {
+            "source": "Stadtwerke Forchheim KU: Entwässerungssatzung vom 30.11.2023, in Kraft seit 01.01.2024, § 12 Abs. 1",
+            "url": "https://www.stadtwerke-forchheim.de/fileadmin/Downloads/Downloads/Abwasser/Entwaesserungssatzung_ab_01.01.2024.pdf"
+          }
+        ]
+      }
+    },
+    "fuerth": {
+      "kalk": {
+        "text": "Laut infra fürth (Stand 2026) hat das Fürther Trinkwasser in der Hochdruckzone, etwa in Burgfarrnbach oder Vach, 16,6 °dH (hart), in der Niederdruckzone mit Innenstadt und Südstadt 13,3 °dH (mittel).",
+        "facts": ["f9", "f10"],
+        "sources": [
+          {
+            "source": "infra fürth: Trinkwasserwerte Hochdruckzone 2026",
+            "url": "https://www.infra-fuerth.de/files/documents/pdf-downloads/Wasser/20260909_Flyer-Hochdruckzone-2026.pdf"
+          },
+          {
+            "source": "infra fürth: Trinkwasserwerte Niederdruckzone 2026",
+            "url": "https://www.infra-fuerth.de/files/documents/pdf-downloads/Wasser/20260909_Flyer-Niederdruckzone-2026.pdf"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Nach der Fürther Entwässerungssatzung muss jeder Anschlussnehmer selbst für seinen Rückstauschutz sorgen; bei unvermeidbaren Betriebsstörungen haftet die Stadt nicht für Rückstauschäden.",
+        "facts": ["f50"],
+        "sources": [
+          {
+            "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 9 Abs. 5 und § 18 Abs. 1",
+            "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "In Fürth ist laut Entwässerungssatzung der Grundstückseigentümer für den Grundstücksanschluss zuständig: Er stellt ihn her, erneuert, ändert und unterhält ihn.",
+        "facts": ["f16"],
+        "sources": [
+          {
+            "source": "Stadt Fürth: Entwässerungssatzung (EWS) vom 10.11.2017 i. d. F. vom 02.12.2024, § 8 Abs. 1",
+            "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Die Fürther Entwässerungssatzung verlangt alle 20 Jahre eine Prüfung. Wird vor dem Grundstück der Kanal erneuert oder die Straße ausgebaut, ist der Anschluss optisch zu inspizieren, falls die letzte Prüfung über 15 Jahre zurückliegt.",
+        "facts": ["f15", "f32"],
+        "sources": [
+          {
+            "source": "Stadt Fürth: Entwässerungssatzung, § 12 Abs. 1",
+            "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf"
+          },
+          {
+            "source": "Stadt Fürth: Entwässerungssatzung (EWS), § 8 Abs. 4",
+            "url": "https://fuerth.de/fileadmin/redaktion/01-Rathaus/Ortsrecht/70_1_entwaesserungssatzung_ews_der_stadt_fuerth-1.pdf"
+          }
+        ]
+      }
+    },
+    "hersbruck": {
+      "kalk": {
+        "text": "In Hersbruck gibt die HEWA für ihr Trinkwasser einen mittleren Härtegrad an; ihr Prüfbericht nennt für den Hochbehälter Lindelberg 12,0 °dH (Probe vom 15.10.2025).",
+        "facts": ["h12", "h11"],
+        "sources": [
+          {
+            "source": "HEWA GmbH: Wasser",
+            "url": "https://www.hewagmbh.de/HEWA-Kategorien/Wasser/"
+          },
+          {
+            "source": "HEWA GmbH: Prüfbericht Trinkwasser, Probe vom 15.10.2025",
+            "url": "https://www.hewagmbh.de/media/bf/48/46/1795680575/Pruefbericht-Trinkwasserqualitaet-aktuell.PDF?ts=1795680575"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Die Stadtwerke Hersbruck nennen neben Starkregen auch verstopfte Leitungen und das Spülen von Leitungen als Ursachen für Rückstau; Bereiche mit Mischwassersystem gelten als besonders gefährdet.",
+        "facts": ["f10"],
+        "sources": [
+          {
+            "source": "Stadtwerke Hersbruck: Grundstücksentwässerung, Abschnitt Rückstauschutz (abgerufen 07.12.2026)",
+            "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Grundstuecksentwaesserung/"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "In Hersbruck sind Hausanschlusskanäle laut Stadtwerken bis zur Grundstücksgrenze öffentlich; den übrigen Teil des Grundstücksanschlusses stellt nach der Entwässerungssatzung der Eigentümer her, erneuert und unterhält ihn.",
+        "facts": ["f1", "f29"],
+        "sources": [
+          {
+            "source": "Stadtwerke Hersbruck: Grundstücksentwässerung (abgerufen 07.12.2026)",
+            "url": "https://stadtwerke-hersbruck.de/Abwasserentsorgung/Grundstuecksentwaesserung/"
+          },
+          {
+            "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 1 Abs. 3 und § 8 Abs. 1",
+            "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Die Hersbrucker Entwässerungssatzung verlangt alle 20 Jahre ab Inbetriebnahme eine Prüfung. Anlagen ohne Prüfnachweis aus den 15 Jahren vor ihrem Inkrafttreten am 01.01.2024 sind spätestens fünf Jahre danach zu prüfen.",
+        "facts": ["f16", "f15"],
+        "sources": [
+          {
+            "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 12 Abs. 1",
+            "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033"
+          },
+          {
+            "source": "Stadtwerke Hersbruck: Entwässerungssatzung (EWS) vom 23.11.2023, § 24",
+            "url": "https://stadtwerke-hersbruck.de/media/57/34/9c/1768212033/1_EWS_Entwaesserungssatzung_Stadtwerke%20Hersbruck_2024.pdf?ts=1768212033"
+          }
+        ]
+      }
+    },
+    "herzogenaurach": {
+      "kalk": {
+        "text": "Laut Trinkwasseranalyse der Herzo Werke (Werte aus 2026) ist das Wasser in Herzogenaurach hart: 16,5 °dH in der Tiefzone mit Stadtgebiet und Niederndorf, 20,9 °dH in der Hochzone, etwa in Haundorf oder Zweifelsheim.",
+        "facts": ["h8", "h9"],
+        "sources": [
+          {
+            "source": "Herzo Werke, Trinkwasseranalyse 2026",
+            "url": "https://www.herzowerke.de/de/leistungen/trinkwasser/wasseranalyse/"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Laut Tiefbauamt (2020) verkraftet der Herzogenauracher Kanal Regen bis zum sogenannten dreijährigen Ereignis. Für Rückstauschäden aus unvermeidbaren Betriebsstörungen haftet die Stadt laut Entwässerungssatzung nicht.",
+        "facts": ["f42", "f21"],
+        "sources": [
+          {
+            "source": "inFranken / Fränkischer Tag: Am Tag, als der Regen kam (31.10.2020)",
+            "url": "https://www.infranken.de/lk/gem/am-tag-als-der-regen-kam-art-5105585,PRINT"
+          },
+          {
+            "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+            "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "In Herzogenaurach endet die private Grundstücksentwässerung an einem Revisionsschacht; von dort führt der Anschlusskanal, beim Trennsystem führen mehrere, zur städtischen Kanalisation.",
+        "facts": ["f5"],
+        "sources": [
+          {
+            "source": "Stadt Herzogenaurach: Aufgaben der Grundstückseigentümer (abgerufen 07.12.2026)",
+            "url": "https://www.herzogenaurach.de/stadtraum/natur-umwelt/buerger"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Die Herzogenauracher Entwässerungssatzung schreibt alle 20 Jahre ab Inbetriebnahme eine Prüfung durch einen fachlich geeigneten Unternehmer vor; der Eigentümer reicht die Bestätigung innerhalb von vier Wochen bei der Stadt ein.",
+        "facts": ["f15"],
+        "sources": [
+          {
+            "source": "Stadt Herzogenaurach: Entwässerungssatzung (EWS) i. d. F. vom 24.10.2014",
+            "url": "https://www.herzogenaurach.de/fileadmin/user_upload/Content/Satzungen/e-h/ENTWAESSERUNGSSATZ.pdf"
+          }
+        ]
+      }
+    },
+    "hilpoltstein": {
+      "kalk": {
+        "text": "Zwei Proben der Stadt Hilpoltstein vom 24.03.2026 lagen im Härtebereich mittel: 1,52 mmol/l Gesamthärte am Rathaus, 1,57 mmol/l an der Grundschule Meckenhausen.",
+        "facts": ["f29", "f28"],
+        "sources": [
+          {
+            "source": "Stadt Hilpoltstein: Wasserwerte für das Stadtgebiet 2026",
+            "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/B%C3%BCrger_Online/Wasserversorgung/wasserwerte_stadtgebiet_2026.pdf"
+          },
+          {
+            "source": "Stadt Hilpoltstein: Wasserwerte für die Ortsteile 2026",
+            "url": "https://www.hilpoltstein.de/fileadmin/Website/Dateien_Stadt/B%C3%BCrger_Online/Wasserversorgung/wasserwerte_ortsteile_2026.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Die Abwasserentsorgung liegt in Hilpoltstein beim Tiefbau der Stadt (Fachbereich Planen & Bauen), der auch die Entwässerungspläne betreut.",
+        "facts": ["f15", "f14"],
+        "sources": [
+          {
+            "source": "Stadt Hilpoltstein: Bautechnik – Ansprechpersonen Fachbereich Planen & Bauen (abgerufen 07.12.2026)",
+            "url": "https://www.hilpoltstein.de/rathaus-service/ansprechpersonen/fachbereich-planen-und-bauen/bautechnik"
+          }
+        ]
+      }
+    },
+    "hoechstadt-an-der-aisch": {
+      "kalk": {
+        "text": "Die Trinkwasseruntersuchung 2024 stuft das Wasser im Höchstadter Ortsnetz als hart und kalkabscheidend ein (17,9 °dH); an der Grundschule Süd ergab die Probe vom 09.09.2025 26,1 °dH.",
+        "facts": ["s4", "s5"],
+        "sources": [
+          {
+            "source": "Stadt Höchstadt a.d. Aisch, Trinkwasseruntersuchung Ortsnetz 2024",
+            "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Ver_Entsorgung/24.09502_Ortsnetz_TVO.pdf"
+          },
+          {
+            "source": "Stadt Höchstadt a.d. Aisch, Trinkwasseruntersuchung Ortsnetz, Probe vom 09.09.2025",
+            "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Ver_Entsorgung/Wasser_Abwasser/25.09199_TVO_ON_Grundschule.pdf"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Laut dem Klimaanpassungskonzept der Stadt führt Starkregen in Höchstadt auch zu Rückstau in Gebäuden. Für Rückstauschäden aus unvermeidbaren Betriebsstörungen haftet die Stadt nach ihrer Entwässerungssatzung nicht.",
+        "facts": ["f24", "f12"],
+        "sources": [
+          {
+            "source": "Stadt Höchstadt a.d. Aisch: Klimaanpassungskonzept, Endbericht (beschlossen 26.10.2026), Wirkketten Bauen",
+            "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Wirtschaft/Klimaanpassungsmanagement/Homepage/Endbericht_KLAK_Hoechstadt_a.d._Aisch_komprimiert.pdf"
+          },
+          {
+            "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 18 Abs. 1",
+            "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Verlauf und Nennweite der Grundstücksanschlüsse legt in Höchstadt die Stadt fest; Störungen und Schäden daran müssen Eigentümer ihr laut Entwässerungssatzung unverzüglich anzeigen.",
+        "facts": ["f3", "f11"],
+        "sources": [
+          {
+            "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 8 Abs. 2",
+            "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf"
+          },
+          {
+            "source": "Stadt Höchstadt a.d. Aisch: Entwässerungssatzung (EWS) vom 1. Juli 2022, § 12 Abs. 3",
+            "url": "https://www.hoechstadt.de/fileadmin/Dateien_Website_Hoechstadt/Buergerservice_Politik/Buergerservice/Satzungen_Verordungen/3_Entwaesserungssatzung_EWS-Hoechstadt-2022.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Im Wasserschutzgebiet Uehlfeld I und II, das auch in Höchstadt liegt, sind Abwasserleitungen in der weiteren Schutzzone alle 5 Jahre per Sichtprüfung und alle 10 Jahre per Druckprobe oder gleichwertigem Verfahren zu prüfen.",
+        "facts": ["f27"],
+        "sources": [
+          {
+            "source": "Regierung von Mittelfranken: Mittelfränkisches Amtsblatt Nr. 12 a/2016, Wasserschutzgebietsverordnung Uehlfeld I und II vom 28.12.2016, § 3 Nr. 3.7",
+            "url": "https://www.regierung.mittelfranken.bayern.de/mam/service/rabl12a_2016.pdf"
+          }
+        ]
+      }
+    },
+    "lauf-an-der-pegnitz": {
+      "kalk": {
+        "text": "Das Trinkwasser der Städtischen Werke Lauf, größtenteils aus den Wasserwerken Spitalwald und Rudolfshof, hat 12,8 °dH und liegt im Härtebereich mittel (Stand Januar 2026).",
+        "facts": ["f11", "f61"],
+        "sources": [
+          {
+            "source": "StWL Städtische Werke Lauf, Wasseranalyse 2026",
+            "url": "https://www.stwl-lauf.de/de/Wasser/Wasserqualitaet/Wasserqualitaet/2026-Wasseranalyseblatt-Veroeffentlichung.pdf"
+          },
+          {
+            "source": "StWL Städtische Werke Lauf: Wasserqualität (abgerufen 07.12.2026)",
+            "url": "https://www.stwl-lauf.de/de/Wasser/Wasserqualitaet/"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Laut Stadt Lauf kann das Wasser in der Kanalisation bis zur Rückstauebene steigen, der Straßenoberkante an der Anschlussstelle. Überflutete Keller nach heftigem Regen gehen meist auf ungenügende oder nicht funktionierende Sicherungen gegen Rückstau zurück.",
+        "facts": ["f47", "f46"],
+        "sources": [
+          {
+            "source": "Stadt Lauf a.d. Pegnitz: Kanalauskunft (abgerufen 07.12.2026)",
+            "url": "https://lauf.de/b%C3%BCrgerservice/bauen-und-wohnen/kanalauskunft"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Für die Leitung bis zum Anstich am Kanal der Stadt sind in Lauf die Eigentümer unterhaltspflichtig, auch für den Abschnitt im öffentlichen Grund hinter der Grundstücksgrenze (Stand April 2025).",
+        "facts": ["f74"],
+        "sources": [
+          {
+            "source": "Stadt Lauf a.d. Pegnitz, Pressemitteilung Dichtheitsprüfung bis Ende 2025 (Stand 23.04.2025)",
+            "url": "https://lauf.de/aktuelles/pressemitteilungen/pressemitteilung_-dichtheitspr%C3%BCfung-von-grundst%C3%BCcksentw%C3%A4sserungsanlagen-bis-ende-2025-1"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Nach der Laufer Entwässerungssatzung war der Dichtheitsnachweis bis zum 31.12.2025 vorzulegen.",
+        "facts": ["f76"],
+        "sources": [
+          {
+            "source": "Stadt Lauf a.d. Pegnitz: Abwasser – häufige Fragen (abgerufen 07.12.2026)",
+            "url": "https://lauf.de/abwasser"
+          }
+        ]
+      }
+    },
+    "neumarkt-in-der-oberpfalz": {
+      "kalk": {
+        "text": "Die Stadtwerke Neumarkt geben für den 26.05.2026 eine Gesamthärte von 14,8 °dH (Hochbehälter Staufer Berg) bis 20,9 °dH (Frickenhofen) an; als hart gilt Wasser ab 14 °dH.",
+        "facts": ["n10"],
+        "sources": [
+          {
+            "source": "Stadtwerke Neumarkt: Analysewerte des Trinkwassers 2026",
+            "url": "https://backend.swneumarkt.de/wp-content/uploads/2026/07/2026_Kurzbericht_AnalysewerteTrinkwasser.pdf"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Anfang Juli 2021 drückte im Neubaugebiet Kapellenäcker II, einem der höchsten Punkte Neumarkts, Wasser aus dem Gully im Lichtschacht hoch und drang durchs Fenster in einen Keller.",
+        "facts": ["n12"],
+        "sources": [
+          {
+            "source": "nordbayern.de, 07.07.2021",
+            "url": "https://www.nordbayern.de/oberpfalz/neumarkt/weshalb-laufen-keller-im-neuen-baugebiet-voll-1.11196610"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "In Neumarkt gehören Unterhalt und Wartung von Kanälen zu den Aufgaben des städtischen Bauhofs; Störungen und Schäden am Grundstücksanschluss müssen Eigentümer laut Entwässerungssatzung unverzüglich der Stadt anzeigen.",
+        "facts": ["f38", "f3"],
+        "sources": [
+          {
+            "source": "Stadt Neumarkt i.d.OPf.: Bauhof (abgerufen 07.12.2026)",
+            "url": "https://www.neumarkt.de/rathaus-buergerservice/aemter-und-dienstleistungen/aemter-staedtische-einrichtungen/bauwesen/bauhof-stadt-neumarkt-idopf/"
+          },
+          {
+            "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 12 Abs. 3",
+            "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Nach der Neumarkter Entwässerungssatzung muss der Eigentümer seine Grundstücksentwässerung vor dem Verdecken der Leitungen und vor der Inbetriebnahme von einer am Bau unbeteiligten, fachlich geeigneten Firma prüfen lassen.",
+        "facts": ["f11"],
+        "sources": [
+          {
+            "source": "Stadt Neumarkt i.d.OPf.: Entwässerungssatzung vom 01.10.2012 i. d. F. vom 23.03.2018, § 11 Abs. 3",
+            "url": "https://www.neumarkt.de/media/1596/621_entwaesserungssatzung_23032018__pdf_.pdf"
+          }
+        ]
+      }
+    },
+    "neustadt-an-der-aisch": {
+      "rueckstau": {
+        "text": "Laut den Kommunalbetrieben Neustadt a.d.Aisch müssen Eigentümer geeignete Sicherungen gegen Rückstau einbauen und betriebsbereit halten; die Rückstauebene liegt in ebenen Lagen auf Höhe der Straßenoberfläche an der Anschlussstelle.",
+        "facts": ["f16", "f13"],
+        "sources": [
+          {
+            "source": "Kommunalbetriebe Neustadt a.d.Aisch: Schutz vor Rückstau (abgerufen 07.12.2026)",
+            "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/schutz-vor-rueckstau/"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Zum Kanalnetz der Kommunalbetriebe Neustadt a.d.Aisch gehören mehr als 120 Kilometer Hauptkanal; im Stadtgebiet werden die Kanalsysteme nach ihren Angaben konsequent gespült und gereinigt.",
+        "facts": ["f1", "f28"],
+        "sources": [
+          {
+            "source": "Kommunalbetriebe Neustadt a.d.Aisch: Feuchttücher gehören nicht in die Toilette (abgerufen 07.12.2026)",
+            "url": "https://www.kommunalbetriebe.info/stadtentwaesserung/feuchtt%C3%BCcher-geh%C3%B6ren-nicht-in-die-toilette/"
+          },
+          {
+            "source": "Kommunalbetriebe Neustadt a.d.Aisch: Ratten in der Kanalisation (abgerufen 07.12.2026)",
+            "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung/ratten-in-der-kanalisation/"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Laut den Kommunalbetrieben Neustadt a.d.Aisch muss die Dichtheitsprüfung in regelmäßigen Abständen, spätestens nach 20 Jahren, wiederholt werden.",
+        "facts": ["n13"],
+        "sources": [
+          {
+            "source": "Kommunalbetriebe Neustadt a.d.Aisch, Dichtheitsprüfung",
+            "url": "https://www.kommunalbetriebe.info/grundstuecksentwaesserung-1/dichtheitspruefung/"
+          }
+        ]
+      }
+    },
+    "oberasbach": {
+      "kalk": {
+        "text": "Laut Bekanntmachung der Stadt Oberasbach vom 09.09.2026 liegt das Trinkwasser der Dillenberggruppe mit 14,2 °dH und das der infra fürth in Teilen Altenbergs mit 16,6 °dH im Härtebereich hart.",
+        "facts": ["f10"],
+        "sources": [
+          {
+            "source": "Stadt Oberasbach: Bekanntmachung über die Trinkwasserbeschaffenheit, 09.09.2026",
+            "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Buergerservice_und_Politik/Ver-_und_Entsorgung/20260910_Trinkwasserbeschaffenheit.pdf"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Laut Jahresbericht 2024 der Stadt Oberasbach staut sich bei sommerlichem Starkregen jedes Jahr Abwasser in den öffentlichen Kanälen zurück. Die Bemessung des Netzes erlaubt, dass es bis zur Straßenoberkante steigt.",
+        "facts": ["f9", "f54"],
+        "sources": [
+          {
+            "source": "Stadt Oberasbach: Jahresbericht 2024, S. 33",
+            "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Unsere_Stadt/Herzlich_Willkommen/Jahresbericht_2024_FINAL_komplett.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "In Oberasbach ist der Bauhof der Stadt für Abwasserbetrieb und Störungsbeseitigung zuständig; die städtischen Kanäle waren laut Jahresbericht 2024 rund 106 Kilometer lang.",
+        "facts": ["f12", "f3"],
+        "sources": [
+          {
+            "source": "Stadt Oberasbach: Bauhof",
+            "url": "https://www.oberasbach.de/buergerservice-politik/rathaus/organisationseinheiten/detail/bauhof-3670"
+          },
+          {
+            "source": "Stadt Oberasbach: Jahresbericht 2024, S. 31",
+            "url": "https://www.oberasbach.de/fileadmin/Gemeinde/Unsere_Stadt/Herzlich_Willkommen/Jahresbericht_2024_FINAL_komplett.pdf"
+          }
+        ]
+      }
+    },
+    "roethenbach-an-der-pegnitz": {
+      "kalk": {
+        "text": "Laut Stadtwerken Röthenbach ist das Leitungswasser mittelhart: 9,8 °dH im Stadtgebiet, ca. 13 °dH im Ortsteil Moritzberg (abgerufen im Dezember 2026).",
+        "facts": ["f8"],
+        "sources": [
+          {
+            "source": "Stadtwerke Röthenbach: Wasserhärte",
+            "url": "https://www.stadtwerke-roethenbach.de/wasser-wasserhaerte.html"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Laut Röthenbacher Entwässerungssatzung endet der Grundstücksanschluss bei Freispiegelkanälen am Kontrollschacht; Störungen und Schäden daran müssen Eigentümer unverzüglich der Stadt anzeigen.",
+        "facts": ["f29", "f46"],
+        "sources": [
+          {
+            "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 3 Nr. 7 und 9 (gescanntes PDF, S. 2)",
+            "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf"
+          },
+          {
+            "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 12 Abs. 3 (gescanntes PDF, S. 7)",
+            "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Röthenbachs seit 2024 gültige Entwässerungssatzung sieht für Anlagen am Misch- oder Schmutzwasserkanal alle 20 Jahre eine Mängelprüfung durch einen fachlich geeigneten Unternehmer vor; in Wasserschutzgebieten sind die Abstände kürzer.",
+        "facts": ["f14", "f15"],
+        "sources": [
+          {
+            "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 12 Abs. 1 (gescanntes PDF, S. 6)",
+            "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf"
+          },
+          {
+            "source": "Stadt Röthenbach a.d.Pegnitz: Entwässerungssatzung vom 8. August 2023, § 23 (gescanntes PDF, S. 11)",
+            "url": "https://www.roethenbach.de/media/uploads/dokumente/rathaus/ews_entwaesserungssatzung_2024.pdf"
+          }
+        ]
+      }
+    },
+    "roth": {
+      "kalk": {
+        "text": "Eckersmühlen, Hofstetten und Haimpfarrich haben laut Stadtwerken Roth weiches Wasser (6,3 °dH); für das Stadtgebiet Roth nennen sie 8,8 °dH, Härtebereich mittel (Stand September 2026).",
+        "facts": ["f11", "f12"],
+        "sources": [
+          {
+            "source": "Stadtwerke Roth: Wasserqualität / Härtegrade, Stand September 2026",
+            "url": "https://stadtwerke-roth.de/wasser/wasserqualitaet-haertegrade/"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Die Rother Entwässerungssatzung legt den Schutz gegen Rückstau in die Hand jedes Anschlussnehmers; für Rückstauschäden aus unvermeidbaren Betriebsstörungen haftet die Stadt nicht.",
+        "facts": ["f22", "f23"],
+        "sources": [
+          {
+            "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+            "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Laut Rother Satzung gehören bei Freispiegelkanälen die Abwassereinrichtungen eines Grundstücks bis einschließlich Kontrollschacht zur Grundstücksentwässerungsanlage; Störungen und Schäden daran muss der Eigentümer der Stadt unverzüglich melden.",
+        "facts": ["f20", "f39"],
+        "sources": [
+          {
+            "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+            "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Roths Satzung verlangt im Abstand von 20 Jahren eine Prüfung durch einen fachlich geeigneten Unternehmer; in Wasserschutzgebieten ohne eigene Regelung gilt: Sichtprüfung alle fünf Jahre, Druckprobe oder Gleichwertiges alle zehn.",
+        "facts": ["f24", "f25"],
+        "sources": [
+          {
+            "source": "Stadt Roth: Entwässerungssatzung (EWS) vom 29.01.2019",
+            "url": "https://www.stadt-roth.de/fileadmin/Dateien/Dateien/Ortsrecht/0280-21_Entw%C3%A4sserungsS_20190129.pdf"
+          }
+        ]
+      }
+    },
+    "schwabach": {
+      "kalk": {
+        "text": "Die Stadtwerke Schwabach messen in den Versorgungsbereichen Mitte und Süd 14,5 °dH, in Nord 14,2 °dH (Oktober 2025) und in Wolkersdorf, Dietersdorf, Ober- und Unterbaimbach 16,1 °dH (Februar 2025).",
+        "facts": ["f10", "f11", "f12"],
+        "sources": [
+          {
+            "source": "Stadtwerke Schwabach: Trinkwasseranalyse Mitte und Süd, 10/2025",
+            "url": "https://www.stadtwerke-schwabach.de/Top-Menue/Netze/Wassernetz/Wasseranalyse/2025-Analysewerte-des-Trinkwassers-Mitte-und-Sued.pdf"
+          },
+          {
+            "source": "Stadtwerke Schwabach: Trinkwasseranalyse Nord, 10/2025",
+            "url": "https://www.stadtwerke-schwabach.de/Top-Menue/Netze/Wassernetz/Wasseranalyse/2025-Analysewerte-des-Trinkwassers-Nord.pdf"
+          },
+          {
+            "source": "Stadtwerke Schwabach: Trinkwasseranalyse Wolkersdorf, 02/2025",
+            "url": "https://www.stadtwerke-schwabach.de/Top-Menue/Netze/Wassernetz/Wasseranalyse/2025-Analysewerte-des-Trinkwassers-Wolkersdorf.pdf"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "In Schwabach ist laut Entwässerungssatzung jeder Anschlussnehmer selbst für den Schutz gegen Rückstau zuständig; das Tiefbauamt weist darauf hin, dass sich Abwasser bei einem Pumpwerksausfall bis in private Kellerräume zurückstauen kann.",
+        "facts": ["townResearch:f15", "f30"],
+        "sources": [
+          {
+            "source": "Entwässerungssatzung der Stadt Schwabach, § 9 Abs. 5 (Stand 12/2017)",
+            "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf"
+          },
+          {
+            "source": "Stadt Schwabach, Tiefbauamt: Das gehört nicht in die Toilette",
+            "url": "https://www.schwabach.de/de/tiefbauamt/allgemeines-aus-dem-tiefbauamt/13072-das-gehoert-nicht-in-die-toilette.html"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "In Schwabach ist der Grundstücksanschluss nicht Teil der öffentlichen Entwässerungseinrichtung: Herstellen, Erneuern und Unterhalten übernimmt der Grundstückseigentümer; bei Freispiegelkanälen ist der Anschluss das Leitungsstück vom Kanal bis zum Kontrollschacht.",
+        "facts": ["f24", "f21", "f22"],
+        "sources": [
+          {
+            "source": "Entwässerungssatzung der Stadt Schwabach, § 8 Abs. 1 (Stand 12/2017)",
+            "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf"
+          },
+          {
+            "source": "Entwässerungssatzung der Stadt Schwabach, § 1 Abs. 4 (Stand 12/2017)",
+            "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf"
+          },
+          {
+            "source": "Entwässerungssatzung der Stadt Schwabach, § 3 Nr. 8 (Stand 12/2017)",
+            "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Die Schwabacher Satzung verlangt alle 20 Jahre eine Prüfung; im Wasserschutzgebiet Brünst/Nord gilt laut Verordnung vom 10.11.2023 für häusliches Abwasser: Zone III alle 10 Jahre eingehende Sichtprüfung, Zone II alle 5 Jahre Dichtheitsprüfung.",
+        "facts": ["f16", "f44", "f47"],
+        "sources": [
+          {
+            "source": "Entwässerungssatzung der Stadt Schwabach, § 12 Abs. 1 (Stand 12/2017)",
+            "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/EWS_Stand_12-2017.pdf"
+          },
+          {
+            "source": "Stadt Schwabach: Verordnung über das Wasserschutzgebiet Brünst / Nord vom 10.11.2023, Anlage 2 Tabelle 1",
+            "url": "https://schwabach.de/images/referate/referat_2/ortsrecht/WSGV_Nord.pdf"
+          }
+        ]
+      }
+    },
+    "stein": {
+      "kalk": {
+        "text": "Die Stadtwerke Stein nennen für ihr Trinkwasser ca. 17 °dH, also hart (abgerufen im Dezember 2026). Gutzberg, Loch, Sichersdorf, Ober- und Unterbüchlein beliefert der Wasserzweckverband Großweismannsdorf, Analyse 2026: 15,4 °dH.",
+        "facts": ["f3", "f40", "f39"],
+        "sources": [
+          {
+            "source": "Stadtwerke Stein: Wasserqualität",
+            "url": "https://www.stst.de/wasser/wasserqualitaet/"
+          },
+          {
+            "source": "Stadt Stein: Strom, Gas, Wasser, Fernwärme",
+            "url": "https://www.stadt-stein.de/rathaus-und-buergerservice/ver-und-entsorgung/strom-gas-wasser-fernwaerme"
+          },
+          {
+            "source": "Wasserzweckverband Großweismannsdorf: Wasserqualität",
+            "url": "https://www.wzv-grossweismannsdorf.de/wasserqualitaet"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Die Stadt Stein haftet laut Entwässerungssatzung nicht für Schäden aus unvermeidbaren Betriebsstörungen, insbesondere auch nicht für Schäden durch Rückstau.",
+        "facts": ["f47"],
+        "sources": [
+          {
+            "source": "Stadt Stein: Entwässerungssatzung (EWS) vom 03.12.2013, § 18 Abs. 1",
+            "url": "https://www.stadt-stein.de/fileadmin/Dateien/Bilder_und_Dateien/Rathaus_und_Buergerservice/Ortsrecht_und_Service/Satzungen/Entwaesserungssatzung_2014.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "In Stein liegt die Abwasserleitung eines Grundstücks laut städtischem Merkblatt bis einschließlich Anstich an den öffentlichen Kanal in der Verantwortung des Eigentümers.",
+        "facts": ["f10"],
+        "sources": [
+          {
+            "source": "Stadt Stein: Merkblatt Entwässerung – allgemeine Informationen",
+            "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_allgemeine_Informationen.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "In Stein sind Grundstücksentwässerungsanlagen laut Amtsblatt vom 20.11.2025 grundsätzlich alle 25 Jahre zu prüfen; das städtische Prüfformular trägt den Stempel einer nicht am Bau beteiligten Fachfirma.",
+        "facts": ["f27", "f21"],
+        "sources": [
+          {
+            "source": "Stadt Stein: Amtsblatt Nr. 19/2025 (20.11.2025)",
+            "url": "https://www.stadt-stein.de/fileadmin/Dateien/Amtsblatt/Amtsblatt_19_2025.pdf"
+          },
+          {
+            "source": "Stadt Stein: Formular wiederkehrende Prüfung der Grundstücksentwässerungsanlage",
+            "url": "https://www.stadt-stein.de/fileadmin/user_upload/Entwaesserung_Pruefung_wiederkehrend.pdf"
+          }
+        ]
+      }
+    },
+    "wendelstein": {
+      "kalk": {
+        "text": "Die Gemeindewerke Wendelstein liefern nach Wendelstein, Röthenbach b. St. Wolfgang, Raubersried und Sperberslohe weiches Wasser mit 5,3 °dH (Stand 26.03.2025).",
+        "facts": ["f12"],
+        "sources": [
+          {
+            "source": "Gemeindewerke Wendelstein: Wasseranalyse, Stand 26.03.2025",
+            "url": "https://www.gemeindewerke-wendelstein.de/fileadmin/Dateien/Cross7/Startseite/Wasser/Wasserqualitat/Wasseranalyse_Stand_26.03.2025.pdf"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Laut Merkblatt des Marktes Wendelstein können auch größere Fremdkörper, ein Rohrbruch oder ein ausgefallenes Pumpwerk Rückstau auslösen; tiefliegende Abläufe, vor allem im Keller, müssen Eigentümer in eigener Verantwortung mit Rückstauvorrichtungen sichern.",
+        "facts": ["f61", "f78"],
+        "sources": [
+          {
+            "source": "Markt Wendelstein: Merkblatt für den Grundstückseigentümer „Schutz gegen Rückstau aus dem Abwassernetz“",
+            "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Merkblatt-Schutz-gegen-Rueckstau-aus-dem-Abwasserkanal-1700696634.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Herstellung und Unterhalt des Anschlusskanals vom Hauptkanal bis zur Grundstücksgrenze übernehmen in Wendelstein ausschließlich Firmen, die der Markt beauftragt (Entwässerungsantrag 2025).",
+        "facts": ["f11"],
+        "sources": [
+          {
+            "source": "Markt Wendelstein: Entwässerungsantrag 2025",
+            "url": "https://wendelstein.de/fileadmin/Dateien/Cross7/Startseite/Burgerservice_%26_Politik/_Formulare/02_Entwaesserungsantrag_2025.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Wendelsteins Satzung verlangt alle 10 Jahre eine Prüfung durch einen fachlich geeigneten Unternehmer, insbesondere auf Dichtigkeit; das Formblatt des Marktes lässt dafür nur Firmen mit RAL-GZ 968 oder RAL-GZ 961 zu.",
+        "facts": ["f22", "f46"],
+        "sources": [
+          {
+            "source": "Entwässerungssatzung des Marktes Wendelstein vom 04.06.2009, § 12 Abs. 2",
+            "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Satzungen/2009-06-04-Entwaesserungssatzung-1700696643.pdf"
+          },
+          {
+            "source": "Markt Wendelstein: Formblatt „Niederschrift über die Dichtheitsprüfung der Grundstücksentwässerungsanlagen“",
+            "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Dichtheitspruefung-Grundstuecksentwaesserung-1700696633.pdf"
+          }
+        ]
+      }
+    },
+    "zirndorf": {
+      "kalk": {
+        "text": "Hart ist das Trinkwasser laut Stadtwerken Zirndorf in allen Stadtteilen; die Analyse vom 15.07.2025 ergab im Versorgungsbereich Weitersdorf 21,4 °dH, im Bereich Alte Veste 16,5 °dH.",
+        "facts": ["f10", "f11"],
+        "sources": [
+          {
+            "source": "Stadtwerke Zirndorf: Wasseranalyse",
+            "url": "https://www.stadtwerke-zirndorf.de/wasser/wasseranalyse.html"
+          }
+        ]
+      },
+      "rueckstau": {
+        "text": "Das Zirndorfer Bauamt erklärt, dass das Kanalsystem bei Starkregen hydraulisch überlastet ist und teils Abwasser austritt; Schutz vor Rückstau aus dem Abwassernetz verlangt die Satzung von jedem Anschlussnehmer selbst.",
+        "facts": ["f58", "f16"],
+        "sources": [
+          {
+            "source": "Stadt Zirndorf, Bauamt: Starkregen – ein Wetterphänomen unserer Zeit (09.10.2026)",
+            "url": "https://www.zirndorf.de/leben-wohnen/bauen-wohnen/informationen-aus-dem-bauamt/1157/starkregen-ein-wetterphaenomen-unser-zeit"
+          },
+          {
+            "source": "Stadt Zirndorf: Entwässerungssatzung, § 9 Abs. 3 und 5 (Fassung Januar 2025)",
+            "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf"
+          }
+        ]
+      },
+      "kanal": {
+        "text": "Zur städtischen Entwässerungsanlage gehören in Zirndorf die Grundstücksanschlüsse nicht; bei Freispiegelkanälen reichen sie vom Kanal bis zum Kontrollschacht, einem Übergabeschacht zur Kontrolle und Wartung.",
+        "facts": ["f15"],
+        "sources": [
+          {
+            "source": "Stadt Zirndorf: Entwässerungssatzung, § 1 Abs. 3 und § 3 (Fassung Januar 2025)",
+            "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf"
+          }
+        ]
+      },
+      "dichtheit": {
+        "text": "Die Zirndorfer Satzung verlangt den Dichtheitsnachweis durch einen fachlich geeigneten Unternehmer: in Wasserschutzgebieten erstmals bis 31.12.2014, dann alle 10 Jahre, auf allen sonstigen Grundstücken erstmals bis 31.12.2019, dann alle 25 Jahre.",
+        "facts": ["f6", "f61"],
+        "sources": [
+          {
+            "source": "Stadt Zirndorf: Entwässerungssatzung, § 12 Abs. 2 (Fassung Januar 2025)",
+            "url": "https://www.zirndorf.de/fileadmin/Dateien/01Website/Dateien/Ortsrecht/Bauen___Umwelt/Entw%C3%A4sserungsatzzung_25.10.2012_kons._Fassung_Januar_2025.pdf"
+          }
+        ]
+      }
+    }
+  }
+}

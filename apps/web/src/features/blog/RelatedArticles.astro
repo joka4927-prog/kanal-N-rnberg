@@ -1,5 +1,6 @@
 ---
 import type { BlogPost, SiteModel } from '@nsp/domain'
+import Icon from '../../components/ui/Icon.astro'
 import BlogCard from './BlogCard.astro'
 
 interface Props {
@@ -7,8 +8,10 @@ interface Props {
   posts: BlogPost[]
   heading: string
   id?: string
+  /** Titles only, as a list of links (town pages, owner 2026-12-09: no teaser text repeated on every town page). */
+  titles?: boolean
 }
-const { site, posts, heading, id = 'ratgeber-heading' } = Astro.props
+const { site, posts, heading, id = 'ratgeber-heading', titles = false } = Astro.props
 ---
 
 {posts.length > 0 && (
@@ -16,17 +19,36 @@ const { site, posts, heading, id = 'ratgeber-heading' } = Astro.props
     <div class="flex flex-wrap items-end justify-between gap-4">
       <h2 id={id} class="text-2xl sm:text-[1.75rem]">
         {heading}
-      </h2>
+      </h2>{' '}
       {site.registry.has('/ratgeber/') && (
         <a href="/ratgeber/" class="font-semibold">
           Alle Ratgeber-Beiträge
         </a>
       )}
     </div>
-    <div class="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-reveal-group>
-      {posts.map((post) => (
-        <BlogCard site={site} post={post} />
-      ))}
-    </div>
+    {titles ? (
+      <ul class="mt-6 grid gap-3 md:grid-cols-2" role="list">
+        {posts.map((post) => (
+          <li>
+            <a
+              href={site.postHref(post.id)}
+              class="group flex h-full items-center gap-4 rounded-2xl border border-line bg-surface p-4 pr-5 font-semibold text-navy no-underline transition-[border-color,box-shadow] duration-200 hover:border-teal-600 hover:text-navy hover:shadow-(--shadow-card)"
+            >
+              <span class="grid size-10 shrink-0 place-items-center rounded-xl bg-teal-50 text-teal-700" aria-hidden="true">
+                <Icon name="document" class="size-5" />
+              </span>
+              <span class="flex-1 leading-snug">{post.title}</span>
+              <Icon name="arrow-right" class="size-4 shrink-0 text-muted transition-transform duration-200 group-hover:translate-x-1" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <div class="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3" data-reveal-group>
+        {posts.map((post) => (
+          <BlogCard site={site} post={post} />
+        ))}
+      </div>
+    )}
   </section>
 )}

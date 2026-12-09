@@ -67,6 +67,7 @@ Every town page has two researched sections: the local sewer network (history, a
 - Every phrase appears once and without the town name. Google lists blocks of repeated keywords and places as [keyword stuffing](https://developers.google.com/search/docs/essentials/spam-policies).
 - The text is the same on all 24 pages, so it is kept short. Own text per town page (5-word shingles found on at most two pages): 66 % before, 55 % with the section. Keep it clearly above half when shared sections are added.
 - No request or search numbers: autocomplete has no volumes, and the business has no measured requests yet.
+- Local notes (2026-12-09, owner: localise the short answers where meaningful): 88 notes in 24 towns for Kalk, Rückstau, Kanal and Dichtheitsprüfung (`apps/web/src/lib/caseNotes.json`), each from quoted research facts with visible sources. With them, the local service-card sentences and the Ratgeber titles per town, the share of main-content words identical on three or more town pages fell from 48 % to 35 % (average 3-word-shingle similarity of two town pages 0.29 → 0.22).
 
 ## Not built, on purpose
 

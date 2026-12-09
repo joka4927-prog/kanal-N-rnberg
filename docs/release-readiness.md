@@ -90,32 +90,28 @@ Package totals: lead-api 98.8 %, contracts 97.5 %, publish-hook 97.1 %, web 98.0
 | Phone | owner's number 0151 112 68299 (accepted) |
 | Business model (own work vs. intermediary) | **done 2026-12-04** – own staff do all jobs (`businessModel = direct`) |
 | Callback form | inactive (no lead API configured); every callback button is hidden and the phone number takes its place (`callbackActive()`, 2026-12-08) |
-| Impressum, Datenschutz, AGB | rewritten 2026-12-04 for Kanalreinigung Zentrale; company data missing, not legally reviewed. The AGB do not block the build, they are left out until approved |
+| Impressum, Datenschutz, AGB | rewritten 2026-12-04 for Kanalreinigung Zentrale; operator MEDIA MARKETING LIMITED and Impressum cards since 2026-12-09; German address and director missing, not legally reviewed. The AGB do not block the build, they are left out until approved |
 | Homepage approval | in review |
 | Service areas | **done 2026-12-02** – the owner confirmed all 25 places. All 24 town pages pass the live rules. The older „nicht bestätigt“ / „geplant“ texts were rewritten the same day |
 | Service pages (6), Ratgeber posts (4), „Über uns“, „Kontakt“ | **done 2026-12-02** – approved by the owner. (The first version of this report did not list them; without approved services all 24 town pages would have been excluded.) |
 | Notdienst | **done 2026-12-02** – 24-hour service confirmed and page approved by the owner |
 
-## Company and Impressum details still missing (as of 2026-12-08)
+## Company and Impressum details still missing (as of 2026-12-09)
 
-Only the owner can provide these. Nothing here may be filled in from guesses, from the 25 branch addresses (the ones checked are town halls and trade offices, not company offices) or from MEDIA MARKETING LIMITED (named in the copyright line, but not the operator). Each bracket token stays visible on the noindexed legal pages until the real value arrives.
+Only the owner can provide these. Nothing here may be filled in from guesses or from the 25 branch addresses (the ones checked are town halls and trade offices, not company offices).
 
-| Detail | Bracket token (`seed/legal.ts`, Sanity page) | Where it is needed | Status |
-|---|---|---|---|
-| Legal form (and for a sole trader the owner's full name) | `[RECHTSFORM]` | Impressum, Datenschutz (controller), AGB (contract partner), `siteSettings.legalName` | missing; the name „Kanalreinigung Zentrale“ is given (2026-12-07). Have „Zentrale“ checked with the Impressum (§ 5 UWG, § 18 HGB) |
-| Company address (street, house number, postcode, town) | `[STRASSE UND HAUSNUMMER, PLZ ORT]` | Impressum, Datenschutz | missing; the address the owner gave on 2026-12-07 belongs to a town administration and was not used |
-| Representative | `[VOR- UND NACHNAME DER VERTRETUNGSBERECHTIGTEN PERSON]` | Impressum | missing |
-| Commercial register and court, register number | `[REGISTER UND REGISTERGERICHT]`, `[REGISTERNUMMER]` | Impressum | missing (leave the section out if the business is not registered) |
-| VAT identification number | `[UST-IDNR]` | Impressum | missing (leave out if there is none) |
-| Handwerkskammer and trade | `[HANDWERKSKAMMER, BEI DER DER BETRIEB EINGETRAGEN IST]` | Impressum | missing. The owner confirmed an entry in the Handwerksrolle (2026-12-07); chamber and trade are not known, so the text about Anlage B (handwerksähnliches Gewerbe) may need to change |
-| Professional liability insurance | `[NAME UND ANSCHRIFT DES VERSICHERERS, …]` | Impressum | missing (only if one exists) |
-| Person responsible for the Ratgeber (§ 18 Abs. 2 MStV) | `[VOR- UND NACHNAME, ANSCHRIFT]` | Impressum | missing |
-| E-mail address with a working mailbox | `[E-MAIL-ADRESSE]` | Impressum, Datenschutz, `siteSettings.email` | missing; no mailbox on the domain yet |
-| Means and terms of payment | `[ZAHLUNGSARTEN UND ZAHLUNGSFRIST]` | AGB | missing |
-| Place of jurisdiction (company seat) | `[ORT DES FIRMENSITZES]` | AGB | missing |
-| Lawyer's review of Impressum, Datenschutz, AGB | – (`legalReviewCompleted`) | all three pages | not done |
-| Branch addresses | – (`city.branchConfirmed`) | contact card per town | none confirmed; the owner must confirm per town that the address is the company's own office |
-| Qualification for official Dichtheitsprüfungen | – | pages that explain the local rules | unknown; the pages promise no certificate |
+On 2026-12-09 the owner named the operator: Kanalreinigung Zentrale is an offer of MEDIA MARKETING LIMITED (Private Limited Company nach englischem Recht, Companies House 17507679, Sitz Monomark House, 27 Old Gloucester Street, London WC1N 3AX), phone 0151 112 68299, e-mail kontakt@kanalreinigung-zentrale.de (mailbox to follow). The Impressum now has only the three cards of the owner's model (Angaben gemäß § 5 DDG, Registereintrag, Kontakt); the owner had the other sections deleted („do not mention nothing else“). Old text: `reports/content-edits-2026-12-09/legal-before.json`.
+
+| Detail | Where it is needed | Status |
+|---|---|---|
+| German office address („Büro in Deutschland“ in the owner's model) | Impressum | missing; the address the owner gave (Innerer Laufer Platz 3, 90403 Nürnberg) is the city's Ordnungsamt/Gewerbeamt and was not used |
+| Director (vertretungsberechtigte Person of the Ltd) | Impressum (§ 5 Abs. 1 Nr. 1 DDG) | missing; section removed at the owner's request, the lawyer decides |
+| VAT identification number, Handwerkskammer, liability insurance, person responsible for the Ratgeber (§ 18 Abs. 2 MStV), Verbraucherstreitbeilegung (§ 36 VSBG) | Impressum | sections removed at the owner's request (2026-12-09); the lawyer decides which must come back |
+| Means of payment, Verbraucherstreitbeilegung (§ 36 VSBG) | AGB | left out on 2026-12-09 like the owner's other AGB; Gerichtsstand for merchants is „unser Geschäftssitz“ (London). The lawyer decides |
+| Working mailbox for kontakt@kanalreinigung-zentrale.de | everywhere (`siteSettings.email` since 2026-12-09, legal pages) | the owner is setting it up; the address is already shown at the owner's request |
+| Lawyer's review of Impressum, Datenschutz, AGB | all three pages (`legalReviewCompleted`) | not done |
+| Branch addresses | contact card per town (`city.branchConfirmed`) | none confirmed; the owner must confirm per town that the address is the company's own office |
+| Qualification for official Dichtheitsprüfungen | pages that explain the local rules | unknown; the pages promise no certificate |
 
 ## GitHub preparation
 

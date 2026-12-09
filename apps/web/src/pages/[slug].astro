@@ -14,15 +14,14 @@ import {
 import RichText from '../components/content/RichText.astro'
 import AboutPage from '../components/sections/AboutPage.astro'
 import ContactPage from '../components/sections/ContactPage.astro'
+import ImprintCards from '../components/sections/ImprintCards.astro'
 import PageHero from '../components/sections/PageHero.astro'
 import ServicePage from '../components/sections/ServicePage.astro'
-import Icon from '../components/ui/Icon.astro'
 import TableOfContents from '../features/blog/TableOfContents.astro'
 import CityServicePage from '../features/services/CityServicePage.astro'
 import { getSite } from '../infrastructure/content'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import { tableOfContents } from '../lib/headings'
-import { showEditorNotes } from '../lib/view'
 
 /**
  * Root-level pages: CMS static pages (/ueber-uns/, /kontakt/, /impressum/, /datenschutz/ …),
@@ -61,7 +60,9 @@ const entry: Entry =
 const page = entry.kind === 'page' ? entry.page : undefined
 const path = page ? paths.page(page.slug) : paths.emergency()
 const crumbs = breadcrumbs(site, path)
-const toc = page?.kind === 'legal' ? tableOfContents(page.body) : []
+// The Impressum shows its few entries as cards (owner, 2026-12-09); the long legal texts keep the contents column.
+const imprint = page?.kind === 'legal' && page.slug === 'impressum'
+const toc = page?.kind === 'legal' && !imprint ? tableOfContents(page.body) : []
 const description = page ? buildMetaDescription(page.metaDescription, page.intro, richTextToPlain(page.body)) : ''
 ---
 
@@ -93,17 +94,16 @@ const description = page ? buildMetaDescription(page.metaDescription, page.intro
     {page.kind === 'legal' && (
       <PageHero id="page-title" crumbs={crumbs} title={page.title} lead={page.intro}>
         <p class="mt-4 text-sm text-white/75">Stand: {formatGermanDate(page.updatedAt)}</p>
-        {!page.legalReviewCompleted && showEditorNotes(site) && (
-          <p class="mt-5 flex max-w-3xl gap-2.5 rounded-lg border border-warn/30 bg-warn-bg p-4 text-sm text-warn">
-            <Icon name="alert" class="mt-0.5 size-5 shrink-0" />
-            Mustertext – vor der Veröffentlichung durch eine fachkundige Person prüfen und mit den tatsächlichen Angaben ergänzen. Ohne
-            Prüfung wird der Live-Build abgebrochen.
-          </p>
-        )}
       </PageHero>
     )}
 
-    {page.kind === 'legal' && (
+    {imprint && (
+      <div class="container-page py-12 sm:py-16">
+        <ImprintCards body={page.body} />
+      </div>
+    )}
+
+    {page.kind === 'legal' && !imprint && (
       <div class="container-page grid grid-cols-1 gap-10 py-12 sm:py-16 lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-16">
         <aside class="lg:sticky lg:top-28 lg:self-start">
           <TableOfContents entries={toc} />

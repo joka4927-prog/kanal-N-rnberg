@@ -7,7 +7,6 @@ import {
   nearbyCityLinks,
   organizationId,
   paths,
-  relatedPosts,
   richTextToPlain,
   type PublishedCityPage,
 } from '@nsp/domain'
@@ -28,6 +27,7 @@ import ContactForm from '../features/leads/ContactForm.astro'
 import ServicesGrid from '../features/services/ServicesGrid.astro'
 import { getSite } from '../infrastructure/content'
 import BaseLayout from '../layouts/BaseLayout.astro'
+import { townArticles } from '../lib/townArticles'
 import { callbackActive, showEditorNotes } from '../lib/view'
 
 /** City landing page template. One generated page per published CityLandingPage. */
@@ -52,7 +52,8 @@ const localServiceIds = new Set(site.cityServicePages.filter((e) => e.city.id ==
 const services = site.services
 // A small, contextual selection; the complete list lives on the area directory.
 const nearby = nearbyCityLinks(site, page, city, 6)
-const posts = relatedPosts(site, { postIds: page.articleIds, cityIds: [city.id], serviceIds: page.serviceIds, limit: 3 })
+// Titles chosen for this town: editorial picks, then the topics its own research names most (lib/townArticles).
+const posts = townArticles(site, page, city.id)
 const caseStudies = site.content.caseStudies.filter(
   (c) =>
     c.cityId === city.id && c.publicationAuthorized && (c.status === 'approved' || (site.env !== 'production' && c.status !== 'archived')),
@@ -224,7 +225,7 @@ const jsonLd = [
   {posts.length > 0 && (
     <section class="py-14 sm:py-20">
       <div class="container-page">
-        <RelatedArticles site={site} posts={posts} heading="Ratgeber: Rohre und Abflüsse richtig behandeln" />
+        <RelatedArticles site={site} posts={posts} heading="Ratgeber: Rohre und Abflüsse richtig behandeln" titles />
       </div>
     </section>
   )}

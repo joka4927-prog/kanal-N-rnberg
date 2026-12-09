@@ -1,4 +1,5 @@
 import { emergencyLink, serviceDetailLabel, type FaqItem, type InternalLink, type SiteModel } from '@nsp/domain'
+import caseNotes from './caseNotes.json'
 
 /**
  * „Ihr Fall“ on the town pages: what people type into Google, and how we help.
@@ -6,12 +7,32 @@ import { emergencyLink, serviceDetailLabel, type FaqItem, type InternalLink, typ
  * (docs/seo/keyword-research.md). Each phrase appears once and without the town name:
  * lists that repeat keyword + town are keyword stuffing (Google spam policies).
  * Methods match the service texts; no prices, arrival times or request numbers.
+ *
+ * Four cases carry a local note per town (owner, 2026-12-09: localise the short answers where it
+ * means something): the town's water hardness, its Rückstau rule, who looks after which part of the
+ * house connection, and its inspection rule. Each note rests on quoted facts of the town research
+ * (`caseNotes.json`, fact ids from `apps/studio/scripts/seed/cityServices/{town}.json` and
+ * `townResearch.json`) and shows its sources. No fitting fact → no note. Re-check once a year with
+ * the research (hardness, Satzung versions).
  */
+export type NoteKey = 'kalk' | 'rueckstau' | 'kanal' | 'dichtheit'
+export interface LocalNote {
+  text: string
+  sources: { source: string; url: string }[]
+}
+const NOTES: Readonly<Record<string, Partial<Record<NoteKey, LocalNote>>>> = caseNotes.towns
+
+/** The local note of a case in a town, if the research supports one. */
+export function localNote(citySlug: string | undefined, key: NoteKey | undefined): LocalNote | undefined {
+  return citySlug && key ? NOTES[citySlug]?.[key] : undefined
+}
+
 type Target = { service: string } | { post: string } | { emergency: true } | { anchor: string; label: string }
 interface CaseSeed {
   title: string
   text: string
   target: Target
+  note?: NoteKey
 }
 
 const GROUPS: { heading: string; cases: CaseSeed[] }[] = [
@@ -32,6 +53,7 @@ const GROUPS: { heading: string; cases: CaseSeed[] }[] = [
         title: 'Kanal verstopft',
         text: 'Wir spülen die Leitung unter Haus und Grundstück mit Hochdruck frei.',
         target: { service: 'kanalreinigung' },
+        note: 'kanal',
       },
       {
         title: 'Notdienst rund um die Uhr',
@@ -52,6 +74,7 @@ const GROUPS: { heading: string; cases: CaseSeed[] }[] = [
         title: 'Wasser kommt aus dem Abfluss hoch',
         text: 'Drehen Sie das Wasser ab. Wir klären, ob Ihre Leitung zu ist oder der Straßenkanal zurückdrückt.',
         target: { post: 'wasser-kommt-aus-dem-abfluss-hoch-rueckstau' },
+        note: 'rueckstau',
       },
       {
         title: 'Abfluss stinkt oder gluckert',
@@ -62,6 +85,7 @@ const GROUPS: { heading: string; cases: CaseSeed[] }[] = [
         title: 'Urinstein und Kalk im Rohr',
         text: 'Kein Reiniger löst die harte Kruste. Wir fräsen sie ab und spülen die Leitung.',
         target: { post: 'urinstein-kalk-im-abflussrohr-entfernen' },
+        note: 'kalk',
       },
       {
         title: 'Rohrreinigung Kosten',
@@ -92,6 +116,7 @@ const GROUPS: { heading: string; cases: CaseSeed[] }[] = [
         title: 'Dichtheitsprüfung',
         text: 'Wir reinigen und filmen die Leitung. Welche Frist wo gilt, steht im Ratgeber.',
         target: { post: 'dichtheitspruefung-abwasserleitung-fristen-nuernberg' },
+        note: 'dichtheit',
       },
       {
         title: 'Regelmäßige Wartung',
@@ -131,6 +156,8 @@ export interface Case {
   title: string
   text: string
   link: InternalLink
+  /** Local addition for the town of the page, shown after the general answer. */
+  note?: LocalNote
 }
 export interface CaseGroup {
   heading: string
@@ -153,13 +180,14 @@ function resolve(site: SiteModel, target: Target): InternalLink | undefined {
   return post && href ? { href, label: post.title } : undefined
 }
 
-/** Only cases whose service or article is part of this build; empty groups disappear. */
-export function caseGroups(site: SiteModel): CaseGroup[] {
+/** Only cases whose service or article is part of this build; empty groups disappear. With a town, cases get its local notes. */
+export function caseGroups(site: SiteModel, citySlug?: string): CaseGroup[] {
   return GROUPS.map(({ heading, cases }) => ({
     heading,
-    cases: cases.flatMap(({ title, text, target }) => {
+    cases: cases.flatMap(({ title, text, target, note: key }) => {
       const link = resolve(site, target)
-      return link ? [{ title, text, link }] : []
+      const note = localNote(citySlug, key)
+      return link ? [{ title, text, link, ...(note && { note }) }] : []
     }),
   })).filter((group) => group.cases.length > 0)
 }

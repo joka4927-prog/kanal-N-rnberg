@@ -10,7 +10,8 @@ export const siteSettings = {
   _id: 'siteSettings',
   _type: 'siteSettings',
   brandName: '',
-  legalName: 'Kanalreinigung Zentrale',
+  // Operator of Kanalreinigung Zentrale (owner, 2026-12-09).
+  legalName: 'MEDIA MARKETING LIMITED',
   copyrightHolder: 'MEDIA MARKETING LIMITED',
   businessModel: 'direct',
   addressVerified: false,

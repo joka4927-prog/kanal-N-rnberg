@@ -4,9 +4,10 @@ import Icon from '../../components/ui/Icon.astro'
 import SectionHeading from '../../components/ui/SectionHeading.astro'
 
 /**
- * Homepage "Nürnberg und Umgebung": photo cards for an editorial selection of
- * surrounding places (CMS: homePage.featuredCities) plus a link to the full area
- * directory. The complete list is intentionally not repeated on other pages.
+ * Homepage "Nürnberg und Umgebung": photo cards for an editorial selection of nearby places
+ * (CMS: homePage.featuredCities) under the heading „Unsere Einsatzgebiete rund um Nürnberg“, then
+ * every other place by population and a link to the full area directory. No rank numbers on the
+ * cards (owner, 2026-12-09): the selection is nearby towns, so „#3“ read as a wrong population rank.
  */
 interface Props {
   site: SiteModel
@@ -36,8 +37,6 @@ const photo = (city: City) => {
 }
 const badge = (city: City) =>
   !city.district ? undefined : city.district === 'kreisfreie Stadt' ? 'Kreisfreie Stadt' : city.district.replace(/^Landkreis /, 'Lkr. ')
-/** Rank badges only when every shown place has an official population (the list is sorted by it). */
-const ranked = links.length > 0 && links.every((l) => l.city.population)
 const dates = [...new Set([...links, ...more].flatMap((l) => (l.city.population ? [l.city.population.asOf] : [])))]
 ---
 
@@ -48,14 +47,16 @@ const dates = [...new Set([...links, ...more].flatMap((l) => (l.city.population 
 
       {links.length > 0 && (
         <>
-          <div
-            class="mt-10 flex items-center justify-between border-b border-line pb-3 text-[0.75rem] font-semibold tracking-[0.14em] text-muted uppercase"
-            style="font-stretch:100%"
-          >
-            <span>Großraum Nürnberg</span> <span>{total} Orte</span>
+          <div class="mt-10 flex items-end justify-between gap-4 border-b border-line pb-3">
+            <h3 id="umgebung-featured" class="text-xl leading-snug sm:text-[1.4rem]">
+              Unsere Einsatzgebiete rund um Nürnberg
+            </h3>{' '}
+            <span class="shrink-0 text-[0.75rem] font-semibold tracking-[0.14em] text-muted uppercase" style="font-stretch:100%">
+              {total} Orte
+            </span>
           </div>
-          <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4" data-reveal-group>
-            {links.map((link, index) => {
+          <ul class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4" aria-labelledby="umgebung-featured" data-reveal-group>
+            {links.map((link) => {
               const image = photo(link.city)
               const label = badge(link.city)
               return (
@@ -82,15 +83,6 @@ const dates = [...new Set([...links, ...more].flatMap((l) => (l.city.population 
                       {label && (
                         <span class="absolute top-3 left-3 rounded-md bg-navy/85 px-2 py-1 text-[0.66rem] font-semibold tracking-[0.12em] text-white uppercase">
                           {label}
-                        </span>
-                      )}{' '}
-                      {ranked && (
-                        <span
-                          class="absolute top-3 right-3 rounded-md bg-white/90 px-2 py-1 text-xs font-semibold text-navy"
-                          title={`Platz ${index + 1} in dieser Auswahl nach Einwohnerzahl`}
-                        >
-                          <span aria-hidden="true">#{index + 1}</span>{' '}
-                          <span class="sr-only">Platz {index + 1} in dieser Auswahl nach Einwohnerzahl</span>
                         </span>
                       )}
                     </div>

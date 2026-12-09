@@ -28,6 +28,8 @@ import {
   normalizePath,
   normalizeSlug,
   organizationJsonLd,
+  firstSentence,
+  leadSentence,
   contactPageJsonLd,
   parseEnvironment,
   paths,
@@ -650,6 +652,26 @@ describe('SEO metadata', () => {
     expect(buildPageTitle('Testbetrieb – Startseite', 'Testbetrieb')).toBe('Testbetrieb – Startseite')
     const long = 'Rohrreinigung Röthenbach an der Pegnitz – Abfluss und Kanal'
     expect(buildPageTitle(long, 'Testbetrieb Rohrtechnik')).toBe(long)
+  })
+
+  it('takes the first sentence without stopping at abbreviations, ordinals or quotes', () => {
+    expect(firstSentence('Erster Satz. Zweiter Satz.')).toBe('Erster Satz.')
+    expect(firstSentence('Was tun? Anrufen!')).toBe('Was tun?')
+    expect(firstSentence('Halt! Weiter.')).toBe('Halt!')
+    expect(firstSentence('Fett, z. B. Bratfett, setzt sich ab. Dann hilft Spülen.')).toBe('Fett, z. B. Bratfett, setzt sich ab.')
+    expect(firstSentence('Nach § 9 Abs. 7 EWS prüfen Sie. Danach nicht.')).toBe('Nach § 9 Abs. 7 EWS prüfen Sie.')
+    expect(firstSentence('Seit dem 1. Januar gilt das. Vorher nicht.')).toBe('Seit dem 1. Januar gilt das.')
+    expect(firstSentence('Häuser von 1949 bis 1978. Wurden sie erneuert?')).toBe('Häuser von 1949 bis 1978.')
+    expect(firstSentence('Rund ca. 20 Prozent. Rest.')).toBe('Rund ca. 20 Prozent.')
+    expect(firstSentence('Er sagte: Gut. „Neu“ beginnt hier.')).toBe('Er sagte: Gut.')
+    expect(firstSentence('kein satzende. klein weiter')).toBe('kein satzende. klein weiter')
+    expect(firstSentence('  Nur  ein   Satz  ')).toBe('Nur ein Satz')
+    expect(leadSentence(undefined)).toBeUndefined()
+    expect(leadSentence([])).toBeUndefined()
+    const block = (text: string) => ({ _type: 'block', _key: text.slice(0, 3), children: [{ _type: 'span', text }] })
+    expect(leadSentence([block('   '), block('Im Keller staut es. Wir helfen.'), block('Zweiter Absatz.')] as never)).toBe(
+      'Im Keller staut es.',
+    )
   })
 
   it('truncates descriptions at word boundaries', () => {
