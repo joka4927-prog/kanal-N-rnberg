@@ -1,5 +1,14 @@
 ---
-import { emergencyLink, paths, regionDirectory, type Breadcrumb, type SiteModel, type StaticPage } from '@nsp/domain'
+import {
+  emergencyLink,
+  findPlaceholder,
+  paths,
+  populationDirectory,
+  regionDirectory,
+  type Breadcrumb,
+  type SiteModel,
+  type StaticPage,
+} from '@nsp/domain'
 import MapConsent from '../../features/geography/MapConsent.astro'
 import RegionMap from '../../features/geography/RegionMap.astro'
 import ContactForm from '../../features/leads/ContactForm.astro'
@@ -38,6 +47,17 @@ const areasHref = site.registry.has(paths.areas()) ? paths.areas() : undefined
 const directory = regionDirectory(site)
 const places = directory.flatMap((group) => group.entries).filter((entry) => entry.city.isPrimary || entry.city.coverage === 'confirmed')
 const serviceCount = site.services.filter((service) => site.serviceHref(service.id)).length
+// Who offers the service (owner, 2026-12-09, after the model of the owner's other site): operator and
+// its registered office as in the Impressum. The model's „von den Standorten in Deutschland aus“ is not
+// taken over: no German office is confirmed, the work is done by the own Monteure in the region.
+const operator = settings.legalName.trim() && !findPlaceholder(settings.legalName) ? settings.legalName.trim() : undefined
+const OPERATOR_SEAT = 'London (Vereinigtes Königreich)'
+const imprintHref = site.pageHref('impressum')
+// „Einsatzgebiete“ card (owner, 2026-12-09, after the owner's other contact page): every place with a
+// published page as a linked chip, Nürnberg first, then by population – navigation, not a keyword list.
+const areaChips = populationDirectory(site)
+  .flatMap((group) => group.entries)
+  .filter((entry) => entry.href)
 const facts = [
   { label: 'Erreichbar', value: allDay ? 'Rund um die Uhr' : 'Telefonisch' },
   ownStaff && { label: 'Einsatz', value: 'Eigene Monteure' },
@@ -148,6 +168,31 @@ const phoneButton = 'btn btn-primary px-6 text-[1.05rem]'
           </a>
         )}
       </section>
+      {areaChips.length > 0 && (
+        <section
+          class="rounded-3xl border border-line bg-surface p-6 shadow-(--shadow-card) sm:p-8"
+          aria-labelledby="contact-areas"
+          data-area-chips
+        >
+          <h2 id="contact-areas" class="text-xl sm:text-[1.35rem]">
+            Einsatzgebiete
+          </h2>{' '}
+          <ul class="mt-4 flex flex-wrap gap-2" role="list">
+            {areaChips.map((entry) => (
+              <>
+                <li>
+                  <a
+                    href={entry.href}
+                    class="inline-flex rounded-full border border-line-strong px-3.5 py-1.5 text-sm font-medium text-navy no-underline transition-colors hover:border-teal hover:text-teal-700"
+                  >
+                    {entry.city.name}
+                  </a>
+                </li>{' '}
+              </>
+            ))}
+          </ul>
+        </section>
+      )}
     </div>
   </div>
 </section>
@@ -170,6 +215,18 @@ const phoneButton = 'btn btn-primary px-6 text-[1.05rem]'
         </a>
       )}
       <BusinessModelNote site={site} class="mt-6" />
+      {operator && operator !== site.brand && (
+        <p class="mt-6 max-w-xl text-sm leading-relaxed text-muted" data-operator>
+          {site.brand} ist ein Angebot der {operator} mit Sitz der Gesellschaft in {OPERATOR_SEAT}.
+          {ownStaff && ' Ihre Aufträge führen unsere eigenen Monteure in Nürnberg und Umgebung aus.'}
+          {imprintHref && (
+            <>
+              {' '}
+              <a href={imprintHref}>Impressum</a>
+            </>
+          )}
+        </p>
+      )}
     </div>
     <div class="rounded-3xl border border-line bg-surface p-4 shadow-(--shadow-card) sm:p-6">
       <MapConsent cities={directory.flatMap((group) => group.entries.map((entry) => entry.city))}>
