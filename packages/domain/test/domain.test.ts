@@ -28,6 +28,7 @@ import {
   normalizePath,
   normalizeSlug,
   organizationJsonLd,
+  contactPageJsonLd,
   parseEnvironment,
   paths,
   populationDirectory,
@@ -679,6 +680,22 @@ describe('SEO metadata', () => {
       true,
     )
     expect(verified).toHaveProperty('address.postalCode', '90402')
+  })
+
+  it('describes the contact page and names the business only for a verified identity', () => {
+    const base = { siteUrl: SITE, path: '/kontakt/', name: 'Kontakt – 24 h erreichbar', identityVerified: false }
+    const unverified = contactPageJsonLd(base)
+    expect(unverified).toMatchObject({
+      '@type': 'ContactPage',
+      name: 'Kontakt – 24 h erreichbar',
+      url: 'https://www.example.de/kontakt/',
+      inLanguage: 'de-DE',
+    })
+    expect(unverified).not.toHaveProperty('about')
+    expect(unverified).not.toHaveProperty('description')
+    const verified = contactPageJsonLd({ ...base, description: 'Rufen Sie an.', identityVerified: true })
+    expect(verified).toHaveProperty('about', { '@id': 'https://www.example.de/#organization' })
+    expect(verified).toHaveProperty('description', 'Rufen Sie an.')
   })
 
   it('escapes JSON-LD for inline scripts', () => {

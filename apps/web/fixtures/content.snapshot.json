@@ -84633,98 +84633,98 @@
     {
       "body": [
         {
-          "_key": "49321ba63513",
+          "_key": "c865a7b54778",
           "_type": "block",
           "children": [
             {
-              "_key": "8a0beb83d9ef",
+              "_key": "75e9bfb5af53",
               "_type": "span",
               "marks": [],
-              "text": "Worum es uns geht"
+              "text": "Wer wir sind"
             }
           ],
           "markDefs": [],
           "style": "h2"
         },
         {
-          "_key": "3371498a69b7",
+          "_key": "e94a4c1acded",
           "_type": "block",
           "children": [
             {
-              "_key": "289ad17a5663",
+              "_key": "9c38540686d7",
               "_type": "span",
               "marks": [],
-              "text": "Eine verstopfte Leitung ist ärgerlich genug. Umso wichtiger ist, dass Sie schnell verstehen, was los ist, wie wir helfen und womit Sie rechnen können. Deshalb gilt auf dieser Website ein einfacher Grundsatz: Wir veröffentlichen nur Angaben, die stimmen – zu Leistungen, Einsatzgebieten, Erreichbarkeit und Kosten."
+              "text": "Wir kümmern uns um alles, was in Haus und Hof abfließen soll: Abflüsse in Küche und Bad, Fall- und Grundleitungen, Keller- und Hofabläufe. Wir arbeiten für Haushalte, Hausverwaltungen und Gewerbebetriebe in Nürnberg und in den Städten und Gemeinden der Umgebung."
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "9ed6ba5cc683",
+          "_key": "1326860db3da",
           "_type": "block",
           "children": [
             {
-              "_key": "731831248a3a",
+              "_key": "1130ac94fe5a",
               "_type": "span",
               "marks": [],
-              "text": "Im Ratgeber erklären wir, was Sie bei einer Verstopfung selbst tun können und wann eine Fachfirma nötig ist. Auf den Leistungsseiten beschreiben wir, welche Verfahren es gibt und wofür sie geeignet sind."
+              "text": "Zu Ihnen kommen unsere eigenen, erfahrenen Monteure. Am Telefon erreichen Sie uns rund um die Uhr."
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "27d28b722c87",
+          "_key": "1de39098c307",
           "_type": "block",
           "children": [
             {
-              "_key": "cbf94161f9c2",
+              "_key": "0431d84a1124",
               "_type": "span",
               "marks": [],
-              "text": "Wie Ihre Anfrage bearbeitet wird"
+              "text": "Wie wir arbeiten"
             }
           ],
           "markDefs": [],
           "style": "h2"
         },
         {
-          "_key": "cc5fee7145d5",
+          "_key": "d397d5fba616",
           "_type": "block",
           "children": [
             {
-              "_key": "45c74fbfaace",
+              "_key": "878aee9c6e7a",
               "_type": "span",
               "marks": [],
-              "text": "Wenn Sie anrufen oder das Rückrufformular nutzen, wird zuerst geklärt, worum es geht und ob Ihr Einsatzort im Einsatzgebiet liegt. Danach besprechen wir das voraussichtliche Vorgehen und wie die Kosten berechnet werden. Erst wenn Sie einverstanden sind, wird ein Termin vereinbart."
+              "text": "Eine verstopfte Leitung ist ärgerlich genug. Deshalb sollen Sie bei uns schnell verstehen, was los ist, was wir tun und wie es weitergeht. Wir versprechen nur, was wir halten können."
             }
           ],
           "markDefs": [],
           "style": "normal"
         },
         {
-          "_key": "eacd462de706",
+          "_key": "f8338ef9221a",
           "_type": "block",
           "children": [
             {
-              "_key": "c4743c10b3f7",
+              "_key": "4a6e766c8911",
               "_type": "span",
               "marks": [],
-              "text": "Einsatzgebiet"
+              "text": "Wenn Sie anrufen, klären wir zuerst, was passiert ist und ob Ihr Einsatzort in unserem Einsatzgebiet liegt. Dann besprechen wir das Vorgehen und erklären, wovon der Preis abhängt. Erst wenn Sie einverstanden sind, vereinbaren wir den Einsatz."
             }
           ],
           "markDefs": [],
-          "style": "h2"
+          "style": "normal"
         },
         {
-          "_key": "3667103744c1",
+          "_key": "e10feb26f05b",
           "_type": "block",
           "children": [
             {
-              "_key": "1a0ff828d231",
+              "_key": "e719e57dc9a4",
               "_type": "span",
               "marks": [],
-              "text": "Unser Einsatzgebiet umfasst Nürnberg und die Umgebung, unter anderem Fürth, Erlangen, Schwabach und Zirndorf. Auf der Seite „Einsatzgebiete“ finden Sie alle Orte mit Karte und einer eigenen Seite für jede Stadt und Gemeinde."
+              "text": "Im Ratgeber erklären wir, was Sie bei einer Verstopfung selbst tun können und wann Sie besser uns rufen. Auf den Leistungsseiten beschreiben wir unsere Verfahren und wofür sie geeignet sind."
             }
           ],
           "markDefs": [],
@@ -84732,7 +84732,7 @@
         }
       ],
       "id": "ufY4NYI7Z2V9iWx08V00Va",
-      "intro": "Diese Website soll Menschen im Großraum Nürnberg helfen, bei Problemen mit Rohren, Abflüssen und Kanälen schnell die richtige Unterstützung zu finden – mit verständlichen Informationen und ehrlichen Angaben.",
+      "intro": "Wir sind Kanalreinigung Zentrale, Ihr Team für Rohr- und Kanalreinigung in Nürnberg und Umgebung. Unsere eigenen Monteure machen verstopfte Abflüsse wieder frei, reinigen Kanäle und prüfen Leitungen mit der Kamera.",
       "kind": "company",
       "legalReviewCompleted": false,
       "metaDescription": "Kanalreinigung Zentrale im Großraum Nürnberg: worum es uns geht, wie wir Ihre Anfrage bearbeiten und in welchen Orten wir im Einsatz sind.",
@@ -84740,7 +84740,7 @@
       "slug": "ueber-uns",
       "status": "in_review",
       "title": "Über uns",
-      "updatedAt": "2026-12-04T13:18:27Z"
+      "updatedAt": "2026-12-09T12:09:22Z"
     },
     {
       "body": [
@@ -84837,38 +84837,10 @@
           "listItem": "bullet",
           "markDefs": [],
           "style": "normal"
-        },
-        {
-          "_key": "7547361e9365",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "e52a95f781ea",
-              "_type": "span",
-              "marks": [],
-              "text": "Bei akutem Rückstau"
-            }
-          ],
-          "markDefs": [],
-          "style": "h2"
-        },
-        {
-          "_key": "65635d0fedf0",
-          "_type": "block",
-          "children": [
-            {
-              "_key": "4180420bf9d5",
-              "_type": "span",
-              "marks": [],
-              "text": "Wenn Abwasser im Keller austritt, rufen Sie unseren 24-h-Notdienst an und nutzen Sie bis zum Einsatz möglichst kein Wasser mehr im Haus. Hinweise zu Sofortmaßnahmen finden Sie im Ratgeber."
-            }
-          ],
-          "markDefs": [],
-          "style": "normal"
         }
       ],
       "id": "ufY4NYI7Z2V9iWx08V01CA",
-      "intro": "Rufen Sie uns an und schildern Sie kurz Ihr Anliegen. Je genauer Sie es beschreiben, desto besser kann die Situation eingeschätzt werden.",
+      "intro": "Ob akute Verstopfung, geplante Kanalreinigung oder eine Frage zu den Kosten: Rufen Sie uns an und schildern Sie kurz Ihr Anliegen. Je genauer Sie es beschreiben, desto besser können wir die Situation einschätzen.",
       "kind": "contact",
       "legalReviewCompleted": false,
       "metaDescription": "Kontakt für Rohr- und Kanalreinigung in Nürnberg und Umgebung: Rufen Sie an, schildern Sie kurz das Problem. Wir sind 24 Stunden erreichbar.",
@@ -84876,7 +84848,7 @@
       "slug": "kontakt",
       "status": "in_review",
       "title": "Kontakt",
-      "updatedAt": "2026-12-08T09:09:07Z"
+      "updatedAt": "2026-12-09T12:28:38Z"
     },
     {
       "body": [

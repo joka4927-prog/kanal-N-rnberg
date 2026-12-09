@@ -3,6 +3,7 @@ import {
   breadcrumbJsonLd,
   breadcrumbs,
   buildMetaDescription,
+  contactPageJsonLd,
   formatGermanDate,
   paths,
   richTextToPlain,
@@ -12,22 +13,16 @@ import {
 } from '@nsp/domain'
 import RichText from '../components/content/RichText.astro'
 import AboutPage from '../components/sections/AboutPage.astro'
-import BusinessModelNote from '../components/sections/BusinessModelNote.astro'
-import ContactCard from '../components/sections/ContactCard.astro'
+import ContactPage from '../components/sections/ContactPage.astro'
 import PageHero from '../components/sections/PageHero.astro'
 import ServicePage from '../components/sections/ServicePage.astro'
 import Icon from '../components/ui/Icon.astro'
 import TableOfContents from '../features/blog/TableOfContents.astro'
-import MapConsent from '../features/geography/MapConsent.astro'
-import RegionMap from '../features/geography/RegionMap.astro'
-import ContactForm from '../features/leads/ContactForm.astro'
 import CityServicePage from '../features/services/CityServicePage.astro'
 import { getSite } from '../infrastructure/content'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import { tableOfContents } from '../lib/headings'
-import { mapEntriesFromDirectory } from '../lib/mapLayout'
-import { callbackActive, phoneView, showEditorNotes } from '../lib/view'
-import { regionDirectory } from '@nsp/domain'
+import { showEditorNotes } from '../lib/view'
 
 /**
  * Root-level pages: CMS static pages (/ueber-uns/, /kontakt/, /impressum/, /datenschutz/ …),
@@ -66,10 +61,8 @@ const entry: Entry =
 const page = entry.kind === 'page' ? entry.page : undefined
 const path = page ? paths.page(page.slug) : paths.emergency()
 const crumbs = breadcrumbs(site, path)
-const phone = phoneView(site)
-const settings = site.content.settings
 const toc = page?.kind === 'legal' ? tableOfContents(page.body) : []
-const directory = page?.kind === 'contact' ? regionDirectory(site) : []
+const description = page ? buildMetaDescription(page.metaDescription, page.intro, richTextToPlain(page.body)) : ''
 ---
 
 {entry.kind === 'emergency' && <ServicePage site={site} service={entry.service} path={path} />}
@@ -79,26 +72,33 @@ const directory = page?.kind === 'contact' ? regionDirectory(site) : []
     site={site}
     path={path}
     title={page.seoTitle || page.title}
-    description={buildMetaDescription(page.metaDescription, page.intro, richTextToPlain(page.body))}
-    jsonLd={[breadcrumbJsonLd(crumbs, site.siteUrl, path)]}
+    description={description}
+    jsonLd={[
+      breadcrumbJsonLd(crumbs, site.siteUrl, path),
+      page.kind === 'contact'
+        ? contactPageJsonLd({
+            siteUrl: site.siteUrl,
+            path,
+            name: page.seoTitle || page.title,
+            description,
+            identityVerified: site.identity.passes,
+          })
+        : undefined,
+    ]}
   >
     {page.kind === 'company' && <AboutPage site={site} page={page} crumbs={crumbs} />}
 
-    {page.kind !== 'company' && (
+    {page.kind === 'contact' && <ContactPage site={site} page={page} crumbs={crumbs} />}
+
+    {page.kind === 'legal' && (
       <PageHero id="page-title" crumbs={crumbs} title={page.title} lead={page.intro}>
-        {page.kind === 'legal' && <p class="mt-4 text-sm text-white/75">Stand: {formatGermanDate(page.updatedAt)}</p>}
-        {page.kind === 'legal' && !page.legalReviewCompleted && showEditorNotes(site) && (
+        <p class="mt-4 text-sm text-white/75">Stand: {formatGermanDate(page.updatedAt)}</p>
+        {!page.legalReviewCompleted && showEditorNotes(site) && (
           <p class="mt-5 flex max-w-3xl gap-2.5 rounded-lg border border-warn/30 bg-warn-bg p-4 text-sm text-warn">
             <Icon name="alert" class="mt-0.5 size-5 shrink-0" />
             Mustertext – vor der Veröffentlichung durch eine fachkundige Person prüfen und mit den tatsächlichen Angaben ergänzen. Ohne
             Prüfung wird der Live-Build abgebrochen.
           </p>
-        )}
-        {page.kind === 'contact' && (
-          <a href={phone.href} class="btn btn-primary mt-8 px-6 text-[1.05rem]">
-            <Icon name="phone" class="size-5" />
-            <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
-          </a>
         )}
       </PageHero>
     )}
@@ -109,45 +109,6 @@ const directory = page?.kind === 'contact' ? regionDirectory(site) : []
           <TableOfContents entries={toc} />
         </aside>
         <RichText value={page.body} />
-      </div>
-    )}
-
-    {page.kind === 'contact' && (
-      <div class="container-page grid gap-10 py-12 sm:py-16 lg:grid-cols-[1fr_1.35fr] lg:items-start lg:gap-16">
-        <div class="space-y-8">
-          {site.primaryCity && (
-            <ContactCard
-              site={site}
-              city={site.primaryCity}
-              title={callbackActive() ? 'Lieber gleich sprechen? Rufen Sie an.' : 'So erreichen Sie uns.'}
-              button={false}
-              headingLevel="h2"
-            />
-          )}
-          {settings.openingHoursVerified && settings.openingHours.length > 0 && (
-            <div class="card flex items-start gap-4 p-5">
-              <span class="inline-flex size-12 shrink-0 items-center justify-center rounded-lg bg-teal-50 text-teal-700">
-                <Icon name="clock" class="size-6" />
-              </span>
-              <dl class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-[0.95rem]">
-                {settings.openingHours.map((row) => (
-                  <>
-                    <dt class="text-muted">{row.label}</dt>
-                    <dd class="font-medium text-navy">{row.hours}</dd>
-                  </>
-                ))}
-              </dl>
-            </div>
-          )}
-          <RichText value={page.body} />
-          <BusinessModelNote site={site} />
-          <div class="card p-4">
-            <MapConsent cities={directory.flatMap((g) => g.entries.map((e) => e.city))}>
-              <RegionMap entries={mapEntriesFromDirectory(directory)} height={420} />
-            </MapConsent>
-          </div>
-        </div>
-        <ContactForm site={site} />
       </div>
     )}
   </BaseLayout>

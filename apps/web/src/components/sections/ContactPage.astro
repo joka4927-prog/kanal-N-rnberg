@@ -1,0 +1,180 @@
+---
+import { emergencyLink, paths, regionDirectory, type Breadcrumb, type SiteModel, type StaticPage } from '@nsp/domain'
+import MapConsent from '../../features/geography/MapConsent.astro'
+import RegionMap from '../../features/geography/RegionMap.astro'
+import ContactForm from '../../features/leads/ContactForm.astro'
+import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
+import { mapEntriesFromDirectory } from '../../lib/mapLayout'
+import { callbackActive, phoneView } from '../../lib/view'
+import RichText from '../content/RichText.astro'
+import Icon from '../ui/Icon.astro'
+import BusinessModelNote from './BusinessModelNote.astro'
+import ContactCard from './ContactCard.astro'
+
+/**
+ * „Kontakt“ (owner, 2026-12-09: the structure of a reference page, in our style – never its claims):
+ * dark hero with the search phrase in the H1 and facts the owner confirmed, then „Direkter Kontakt“
+ * (contact card, emergency box) beside the request form, then the service area with the map.
+ * Not adopted from the reference: response times („werktags zeitnah“), „unverbindlich“, a second
+ * „Angebot“ form, a head office address (no own office is confirmed) and town names as chips.
+ * While the form cannot send (`callbackActive()`), its place shows what to have ready for the call;
+ * that card takes the id `rueckruf`, so every jump still lands.
+ */
+interface Props {
+  site: SiteModel
+  page: StaticPage
+  crumbs: Breadcrumb[]
+}
+const { site, page, crumbs } = Astro.props
+const settings = site.content.settings
+const phone = phoneView(site)
+const callback = callbackActive()
+const allDay = settings.emergencyServiceConfirmed
+const ownStaff = settings.businessModel === 'direct'
+const emergency = emergencyLink(site)
+const servicesHref = site.registry.has(paths.services()) ? paths.services() : undefined
+const areasHref = site.registry.has(paths.areas()) ? paths.areas() : undefined
+
+const directory = regionDirectory(site)
+const places = directory.flatMap((group) => group.entries).filter((entry) => entry.city.isPrimary || entry.city.coverage === 'confirmed')
+const serviceCount = site.services.filter((service) => site.serviceHref(service.id)).length
+const facts = [
+  { label: 'Erreichbar', value: allDay ? 'Rund um die Uhr' : 'Telefonisch' },
+  ownStaff && { label: 'Einsatz', value: 'Eigene Monteure' },
+  { label: 'Region', value: 'Nürnberg und Umgebung' },
+  serviceCount > 1 && { label: 'Leistungen', value: `${serviceCount} rund um Rohr und Kanal` },
+].filter((fact) => fact !== false)
+const brandLine = [settings.brandName, 'Kontakt'].filter(Boolean).join(' · ')
+const phoneButton = 'btn btn-primary px-6 text-[1.05rem]'
+---
+
+<section class="blueprint blueprint-hero text-white" aria-labelledby="page-title">
+  <div class="container-page pt-10 pb-14 sm:pt-12 sm:pb-16">
+    <Breadcrumbs items={crumbs} tone="dark" />
+    <div class="mt-8 max-w-4xl lg:mt-10">
+      <p class="eyebrow eyebrow-light">{brandLine}</p>
+      <h1 id="page-title" class="display display-long mt-4 text-white">
+        Kontakt zur Rohr- und Kanalreinigung <span class="text-teal-300">in Nürnberg und Umgebung</span>
+      </h1>
+      {page.intro && <p class="mt-6 max-w-2xl text-lg leading-relaxed text-white/80 sm:text-xl">{page.intro}</p>}
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <a href={phone.href} class={phoneButton}>
+          <Icon name="phone" class="size-5" />
+          <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
+        </a>{' '}
+        {servicesHref && (
+          <a href={servicesHref} class="btn btn-ghost-light px-6 text-[1.05rem]">
+            Alle Leistungen <Icon name="arrow-right" class="size-5" />
+          </a>
+        )}
+      </div>
+    </div>
+    <dl class="mt-12 grid grid-cols-2 gap-x-6 gap-y-6 border-t border-white/12 pt-8 lg:grid-cols-4">
+      {facts.map((fact) => (
+        <div>
+          <dt class="text-[0.72rem] font-semibold tracking-[0.14em] text-teal-300 uppercase">{fact.label}</dt>{' '}
+          <dd class="mt-1.5 leading-snug font-semibold text-white sm:text-lg">{fact.value}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</section>
+
+<section class="bg-canvas py-16 sm:py-24" aria-labelledby="contact-direct">
+  <div class="container-page grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] lg:items-start lg:gap-14">
+    <div class="space-y-6">
+      <div>
+        <p class="eyebrow">Direkter Kontakt</p>
+        <h2 id="contact-direct" class="mt-2 text-[1.9rem] leading-tight sm:text-[2.4rem]">
+          Am schnellsten geht es telefonisch
+        </h2>
+        <p class="mt-4 text-lg leading-relaxed text-muted">
+          {callback
+            ? 'Bei akuten Problemen ist ein Anruf immer der beste Weg. Für planbare Arbeiten können Sie uns Ihr Anliegen auch mit dem Formular senden, wir rufen Sie dann zurück.'
+            : 'Rufen Sie an und schildern Sie kurz, was passiert ist. Wir klären mit Ihnen den Einsatzort und das Vorgehen und erklären, wovon der Preis abhängt.'}
+        </p>
+      </div>
+      {site.primaryCity && (
+        <ContactCard site={site} city={site.primaryCity} title={settings.brandName || 'So erreichen Sie uns'} button={false} />
+      )}
+      {settings.openingHoursVerified && settings.openingHours.length > 0 && (
+        <div class="flex items-start gap-4 rounded-3xl border border-line bg-surface p-5">
+          <span class="inline-flex size-12 shrink-0 items-center justify-center rounded-xl bg-teal-50 text-teal-700">
+            <Icon name="clock" class="size-6" />
+          </span>
+          <dl class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-[0.95rem]">
+            {settings.openingHours.map((row) => (
+              <>
+                <dt class="text-muted">{row.label}</dt> <dd class="font-medium text-navy">{row.hours}</dd>
+              </>
+            ))}
+          </dl>
+        </div>
+      )}
+      <div class="rounded-3xl border border-orange/30 bg-orange-50 p-6 sm:p-7" role="group" aria-labelledby="contact-emergency">
+        <p id="contact-emergency" class="flex items-center gap-2.5 text-lg font-semibold text-navy">
+          <Icon name="alert" class="size-5 shrink-0 text-orange-600" /> Akuter Notfall?
+        </p>
+        <p class="mt-2 leading-relaxed text-ink">
+          Steht Abwasser im Keller oder läuft nichts mehr ab, rufen Sie bitte direkt an
+          {callback ? ' und warten Sie nicht auf einen Rückruf' : ''}. Nutzen Sie bis zum Einsatz möglichst kein Wasser mehr im Haus.
+          {allDay ? ' Wir sind rund um die Uhr erreichbar.' : ''}
+        </p>
+        <a href={phone.href} class:list={[phoneButton, 'mt-5 w-full']}>
+          <Icon name="phone" class="size-5" />
+          <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
+        </a>
+        {emergency && (
+          <a href={emergency.href} class="mt-4 inline-flex items-center gap-1 font-semibold">
+            {emergency.label} <Icon name="arrow-right" class="size-4" />
+          </a>
+        )}
+      </div>
+    </div>
+
+    <div class="space-y-6 lg:sticky lg:top-28">
+      {callback && <ContactForm site={site} />}
+      <section
+        id={callback ? undefined : 'rueckruf'}
+        class="scroll-mt-28 rounded-3xl border border-line bg-surface p-6 shadow-(--shadow-card) sm:p-8"
+        aria-label="Anruf vorbereiten"
+        data-call-panel={callback ? undefined : ''}
+      >
+        <RichText value={page.body} class="prose-content [&>:first-child]:mt-0" />
+        {!callback && (
+          <a href={phone.href} class:list={[phoneButton, 'mt-7 w-full sm:w-auto']}>
+            <Icon name="phone" class="size-5" />
+            <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
+          </a>
+        )}
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="bg-surface py-16 sm:py-24" aria-labelledby="contact-area">
+  <div class="container-page grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] lg:items-center lg:gap-16">
+    <div>
+      <p class="eyebrow">Einsatzgebiet</p>
+      <h2 id="contact-area" class="mt-2 text-[1.9rem] leading-tight sm:text-[2.4rem]">
+        Wir kommen zu Ihnen
+      </h2>
+      <p class="mt-4 max-w-xl text-lg leading-relaxed text-muted">
+        {places.length > 1
+          ? `Unsere Monteure sind in Nürnberg und ${places.length - 1} Städten und Gemeinden der Umgebung im Einsatz. Ob Ihr Ort dazugehört, sehen Sie auf der Karte.`
+          : 'Unsere Monteure sind in Nürnberg und Umgebung im Einsatz.'}
+      </p>
+      {areasHref && (
+        <a href={areasHref} class="btn btn-secondary mt-7 px-6">
+          Alle Einsatzgebiete mit Karte <Icon name="arrow-right" class="size-5" />
+        </a>
+      )}
+      <BusinessModelNote site={site} class="mt-6" />
+    </div>
+    <div class="rounded-3xl border border-line bg-surface p-4 shadow-(--shadow-card) sm:p-6">
+      <MapConsent cities={directory.flatMap((group) => group.entries.map((entry) => entry.city))}>
+        <RegionMap entries={mapEntriesFromDirectory(directory)} height={420} />
+      </MapConsent>
+    </div>
+  </div>
+</section>

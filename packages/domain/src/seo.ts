@@ -97,6 +97,26 @@ export function breadcrumbJsonLd(items: readonly Breadcrumb[], siteUrl: string, 
   }
 }
 
+/** The contact page; like the other types it names the business only once its identity is verified. */
+export function contactPageJsonLd(input: {
+  siteUrl: string
+  path: string
+  name: string
+  description?: string
+  identityVerified: boolean
+}): JsonLd {
+  const data: JsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'ContactPage',
+    name: input.name,
+    url: canonicalUrl(input.siteUrl, input.path),
+    inLanguage: 'de-DE',
+  }
+  if (input.description) data.description = input.description
+  if (input.identityVerified) data.about = { '@id': organizationId(input.siteUrl) }
+  return data
+}
+
 /** Service offered in confirmed areas only. */
 export function serviceJsonLd(input: {
   service: Service
