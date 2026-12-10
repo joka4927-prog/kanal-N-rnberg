@@ -1,0 +1,71 @@
+---
+import type { ProofItem } from '@nsp/domain'
+
+/**
+ * Real evidence as cards: vehicles, machines, qualifications, certificates (owner 2026-12-10).
+ * The caller passes only publishable items (`publishableProof`); without any, nothing is rendered,
+ * so no empty section and no placeholder ever reaches a page.
+ */
+interface Props {
+  items: ProofItem[]
+  heading: string
+  id: string
+  intro?: string
+}
+const { items, heading, id, intro } = Astro.props
+const longDate = (iso: string) =>
+  new Intl.DateTimeFormat('de-DE', { dateStyle: 'long', timeZone: 'Europe/Berlin' }).format(new Date(`${iso}T12:00:00Z`))
+---
+
+{items.length > 0 && (
+  <div id={id} class="mt-14" role="group" aria-labelledby={`${id}-heading`} data-proof={id}>
+    <h3 id={`${id}-heading`} class="text-xl font-semibold text-navy sm:text-2xl">
+      {heading}
+    </h3>
+    {intro && <p class="mt-3 max-w-2xl leading-relaxed text-muted">{intro}</p>}
+    <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {items.map((item) => (
+        <li class="flex flex-col overflow-hidden rounded-3xl border border-line bg-surface" data-proof-item={item.kind}>
+          {item.image && (
+            <figure>
+              <img
+                src={`${item.image.url}&w=720&h=540&fit=crop`}
+                srcset={[360, 540, 720, 960].map((w) => `${item.image!.url}&w=${w}&h=${(w * 3) / 4}&fit=crop ${w}w`).join(', ')}
+                sizes="(min-width: 1024px) 24rem, (min-width: 640px) 50vw, 100vw"
+                width="720"
+                height="540"
+                alt={item.image.alt}
+                loading="lazy"
+                decoding="async"
+                class="aspect-[4/3] w-full object-cover"
+              />
+              {item.image.credit && (
+                <figcaption data-nosnippet class="px-5 pt-3 text-xs text-muted">
+                  {item.image.credit}
+                </figcaption>
+              )}
+            </figure>
+          )}
+          <div class="flex flex-1 flex-col p-5">
+            <p class="font-semibold text-navy">{item.title}</p>
+            {item.description && <p class="mt-2 text-[0.95rem] leading-relaxed text-muted">{item.description}</p>}
+            {(item.issuer || item.validUntil) && (
+              <dl class="mt-3 space-y-1 text-sm">
+                {item.issuer && (
+                  <div class="flex flex-wrap gap-x-1">
+                    <dt class="text-muted">Ausgestellt von:</dt> <dd>{item.issuer}</dd>
+                  </div>
+                )}
+                {item.validUntil && (
+                  <div class="flex flex-wrap gap-x-1">
+                    <dt class="text-muted">Gültig bis:</dt> <dd>{longDate(item.validUntil)}</dd>
+                  </div>
+                )}
+              </dl>
+            )}
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+)}

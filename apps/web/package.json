@@ -10,12 +10,20 @@
     "preview": "wrangler dev --port 8787",
     "typecheck": "astro check",
     "check:output": "node scripts/check-output.ts",
+    "verify:live": "node scripts/verify-live.ts",
+    "perf:check": "node scripts/perf-check.ts",
     "fixtures:snapshot": "node --env-file-if-exists=.env scripts/snapshot-content.ts",
     "test:e2e": "playwright test",
     "deploy": "wrangler deploy",
     "preview:static": "node --max-http-header-size=65536 node_modules/astro/bin/astro.mjs preview",
     "test:mutation": "stryker run",
-    "test:e2e:smoke": "playwright test --grep @smoke"
+    "test:e2e:smoke": "playwright test --grep @smoke",
+    "report:calls": "node scripts/call-report.ts",
+    "report:gsc": "node scripts/gsc-report.ts",
+    "report:geo": "node scripts/geo-report.ts",
+    "gsc:fetch": "node scripts/gsc-fetch.ts",
+    "report:uniqueness": "node scripts/uniqueness-report.ts",
+    "check:sources": "node scripts/check-sources.ts"
   },
   "dependencies": {
     "@fontsource-variable/ibm-plex-sans": "^5.3.0",

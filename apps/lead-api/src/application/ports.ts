@@ -1,4 +1,4 @@
-import type { LeadServiceValue } from '@nsp/contracts'
+import type { CallClickCount, CallPlacement, LeadServiceValue } from '@nsp/contracts'
 
 /**
  * Ports of the lead application service. Adapters for Cloudflare (D1, Rate
@@ -88,6 +88,25 @@ export interface LeadDependencies {
   clock: Clock
   ids: IdGenerator
   hasher: Hasher
+  logger: Logger
+  ipHashSalt: string
+}
+
+/** Daily click counts of tel: links (no personal data; see migrations/0002_create_call_clicks.sql). */
+export interface CallClickStore {
+  /** Adds one click to the row of this day, path and placement. */
+  increment(day: string, path: string, placement: CallPlacement): Promise<void>
+  /** All rows from `from` to `to` (inclusive, YYYY-MM-DD), oldest first. */
+  report(from: string, to: string): Promise<CallClickCount[]>
+  /** Deletes rows of days before `day` and returns the number removed. */
+  deleteBefore(day: string): Promise<number>
+}
+
+export interface CallClickDependencies {
+  store: CallClickStore
+  rateLimiter: RateLimiter
+  hasher: Hasher
+  clock: Clock
   logger: Logger
   ipHashSalt: string
 }

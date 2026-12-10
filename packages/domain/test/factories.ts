@@ -249,6 +249,7 @@ export function content(overrides: Partial<SiteContent> = {}): SiteContent {
       post('post-b', 'kanalinspektion', { serviceIds: ['svc-rohr'], publishedAt: '2026-11-12T08:00:00Z' }),
     ],
     caseStudies: [],
+    proofItems: [],
     reviews: [],
     pages: [legalPage('impressum'), legalPage('datenschutz')],
     redirects: [],

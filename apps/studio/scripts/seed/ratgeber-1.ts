@@ -8,6 +8,8 @@ import { callout, faq, h2, h3, ol, p, pt, source, table, ul } from './pt'
  * cases: no invented clients, results or reviews. URLs of the older articles are kept.
  * No prices and no market ranges (owner, 2026-12-04): readers call or ask for a callback and
  * hear the price and the process from us.
+ * 2026-12-10 (Phase 3 §7): the price table also names type and severity, diagnosis and follow-up work, and
+ * the article says how a quote is given – still no figures, surcharges or guarantees.
  */
 const LFU = 'https://www.lfu.bayern.de/buerger/doc/uw_110_private_abwasserleitungen_pruefen_sanieren.pdf'
 
@@ -37,17 +39,20 @@ export const kosten: PostSeed = {
     ),
     h2('Wovon hängt der Preis einer Rohrreinigung ab?'),
     p(
-      'Ein Haarknäuel im Siphon und eine zugewachsene Leitung unter dem Haus haben kaum etwas gemeinsam. Deshalb gibt es keinen Preis, der für alle passt. Diese fünf Punkte entscheiden:',
+      'Ein Haarknäuel im Siphon und eine zugewachsene Leitung unter dem Haus haben kaum etwas gemeinsam. Deshalb gibt es keinen Preis, der für alle passt. Diese Punkte entscheiden:',
     ),
     table(
       'Was den Preis einer Rohrreinigung bestimmt',
       ['Punkt', 'Weniger Aufwand', 'Mehr Aufwand'],
       [
         ['Ort der Verstopfung', 'Direkt hinter dem Waschbecken', 'In der Leitung unter dem Haus'],
+        ['Art und Schwere', 'Haare, Seife, frischer Belag', 'Wurzeln, Kalk oder Fett über viele Meter'],
         ['Technik', 'Spirale', 'Hochdruck, Fräse oder Kamera'],
         ['Zugang', 'Freie Reinigungsöffnung', 'Zugestellter Keller, versteckter Schacht'],
+        ['Diagnose', 'Die Ursache ist sofort klar', 'Erst die Kamera zeigt, warum die Leitung zugeht'],
         ['Zeitpunkt', 'Termin am Werktag', 'Nacht, Wochenende oder Feiertag'],
         ['Gebäude', 'Einfamilienhaus', 'Mehrfamilienhaus mit langen Wegen'],
+        ['Folgearbeiten', 'Nur reinigen', 'Danach reparieren oder prüfen lassen'],
       ],
     ),
     h2('So erfahren Sie, was es bei Ihnen kostet'),
@@ -57,6 +62,9 @@ export const kosten: PostSeed = {
       '**Erfahren Sie Preis und Ablauf.** Wir erklären Ihnen beides in klaren Worten.',
       '**Entscheiden Sie.** Erst danach fangen wir an.',
     ]),
+    p(
+      'Zeigt sich vor Ort, dass mehr nötig ist als geplant, etwa eine Kamerainspektion oder eine Reparatur, sagen wir Ihnen das, bevor wir weitermachen. Für größere Arbeiten wie eine [Rohrsanierung](intern:service/abwasserrohre-erneuern) erhalten Sie vorher ein schriftliches Angebot, in dem jede Arbeit einzeln steht.',
+    ),
     h2('Fünf Fehler, die eine Rohrreinigung teurer machen'),
     p('Vielleicht erkennen Sie sich in einem davon wieder. Das geht den meisten so.'),
     ol([

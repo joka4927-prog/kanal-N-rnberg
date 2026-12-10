@@ -1,5 +1,14 @@
 ---
-import { emergencyLink, paths, regionDirectory, serviceLinks, type Breadcrumb, type SiteModel, type StaticPage } from '@nsp/domain'
+import {
+  emergencyLink,
+  paths,
+  publishableProof,
+  regionDirectory,
+  serviceLinks,
+  type Breadcrumb,
+  type SiteModel,
+  type StaticPage,
+} from '@nsp/domain'
 import RegionMap from '../../features/geography/RegionMap.astro'
 import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
 import { mapEntriesFromDirectory } from '../../lib/mapLayout'
@@ -8,6 +17,7 @@ import RichText from '../content/RichText.astro'
 import Icon from '../ui/Icon.astro'
 import BusinessModelNote from './BusinessModelNote.astro'
 import ContactCard from './ContactCard.astro'
+import ProofCards from './ProofCards.astro'
 
 /**
  * „Über uns“ (owner, 2026-12-08: the structure of a reference page, filled with this business; then
@@ -87,8 +97,9 @@ const roles = [
     : []),
 ]
 
-// Team photo: AI-generated symbol image (owner, 2026-12-08). The owner removed the visible caption the
-// same day; the alt text keeps „Symbolbild“.
+// Team photo: AI-generated symbol image (owner, 2026-12-08). It must not pass for a photo of our staff
+// (owner 2026-12-10; § 5 UWG, EU AI Act Art. 50): a small visible label on the image, „Symbolbild“ in the
+// alt text. A real team photo from the CMS (`proofItems`, kind team) replaces it without a label.
 const teamFiles = import.meta.glob<string>('../../assets/about/kanalreinigung-zentrale-team-nuernberg*.webp', {
   eager: true,
   query: '?url',
@@ -98,6 +109,13 @@ const teamSources = Object.entries(teamFiles)
   .map(([file, url]) => ({ url, width: file.endsWith('-800.webp') ? 800 : 1600 }))
   .sort((a, b) => a.width - b.width)
 const teamPhoto = teamSources.at(-1)
+
+// Real evidence from the CMS (`proofItem`): shown only when real, confirmed and approved (`publishableProof`).
+const proof = (kinds: Parameters<typeof publishableProof>[1]['kinds']) =>
+  publishableProof(site.content.proofItems, { env: site.env, today: new Date().toISOString().slice(0, 10), kinds })
+const realTeamPhoto = proof(['team'])[0]?.image
+const equipmentProof = proof(['vehicle', 'equipment'])
+const qualificationProof = proof(['qualification', 'certificate'])
 
 // 04 and the hero: counted from the content, so the numbers follow the CMS.
 const directory = regionDirectory(site)
@@ -223,6 +241,7 @@ const brandLine = [settings.brandName, 'Rohr- & Kanaltechnik'].filter(Boolean).j
           </li>
         ))}
       </ul>
+      <ProofCards items={equipmentProof} heading="Fahrzeuge und Geräte im Einsatz" id="technik-fotos" />
     </div>
   )}
 </section>
@@ -267,8 +286,28 @@ const brandLine = [settings.brandName, 'Rohr- & Kanaltechnik'].filter(Boolean).j
         Ihr Team für professionelle Rohr- und Kanaltechnik
       </h2>
     </div>
-    {teamPhoto ? (
+    {realTeamPhoto ? (
       <figure class="mt-10 sm:mt-14">
+        <img
+          src={`${realTeamPhoto.url}&w=1600&h=900&fit=crop`}
+          srcset={[800, 1200, 1600].map((w) => `${realTeamPhoto.url}&w=${w}&h=${(w * 9) / 16}&fit=crop ${w}w`).join(', ')}
+          sizes="(min-width: 1280px) 1216px, calc(100vw - 2.5rem)"
+          width="1600"
+          height="900"
+          alt={realTeamPhoto.alt}
+          loading="lazy"
+          decoding="async"
+          class="aspect-[16/9] w-full rounded-3xl object-cover lg:rounded-[2rem]"
+          data-team-photo="real"
+        />
+        {realTeamPhoto.credit && (
+          <figcaption data-nosnippet class="mt-2 text-sm text-muted">
+            {realTeamPhoto.credit}
+          </figcaption>
+        )}
+      </figure>
+    ) : teamPhoto ? (
+      <figure class="relative mt-10 sm:mt-14">
         <img
           src={teamPhoto.url}
           srcset={teamSources.map((source) => `${source.url} ${source.width}w`).join(', ')}
@@ -280,6 +319,13 @@ const brandLine = [settings.brandName, 'Rohr- & Kanaltechnik'].filter(Boolean).j
           decoding="async"
           class="aspect-[16/9] w-full rounded-3xl object-cover lg:rounded-[2rem]"
         />
+        <figcaption
+          class="absolute top-3 left-3 rounded-full bg-navy-950/75 px-3 py-1 text-xs font-medium text-white sm:top-5 sm:left-5"
+          data-nosnippet
+          data-ai-label
+        >
+          KI-generiertes Symbolbild
+        </figcaption>
       </figure>
     ) : (
       showEditorNotes(site) && (
@@ -288,7 +334,13 @@ const brandLine = [settings.brandName, 'Rohr- & Kanaltechnik'].filter(Boolean).j
         </p>
       )
     )}
-    <ul class:list={['relative z-10 mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4', teamPhoto && 'lg:-mt-16 lg:px-8']} data-reveal-group>
+    <ul
+      class:list={[
+        'relative z-10 mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4',
+        (realTeamPhoto || teamPhoto) && !realTeamPhoto?.credit && 'lg:-mt-16 lg:px-8',
+      ]}
+      data-reveal-group
+    >
       {roles.map((role) => (
         <li class="group relative flex flex-col rounded-3xl border border-line bg-surface p-6 shadow-(--shadow-lift) transition-[border-color,transform] duration-300 has-[a:hover]:-translate-y-1 has-[a:hover]:border-teal">
           <span class="inline-flex size-12 items-center justify-center rounded-2xl bg-orange-50 text-orange-600">
@@ -305,6 +357,7 @@ const brandLine = [settings.brandName, 'Rohr- & Kanaltechnik'].filter(Boolean).j
         </li>
       ))}
     </ul>
+    <ProofCards items={qualificationProof} heading="Qualifikationen und Nachweise" id="nachweise" />
   </div>
 </section>
 

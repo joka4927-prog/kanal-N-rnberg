@@ -1,4 +1,5 @@
 import type { SanityClient } from 'sanity'
+import { aiImageValue, type AiImageKey } from './aiImages'
 import { uploadPhoto } from './cityMediaImport'
 import type { CityPhotoSeed } from './cityMediaTypes'
 import { key, type Block } from './pt'
@@ -18,6 +19,9 @@ export async function uploadPhotos<T>(client: SanityClient, value: T): Promise<T
     return out as T
   }
   if (!value || typeof value !== 'object') return value
+  // AI symbol image from the repository (seed/aiImages.ts), e.g. inside an article text
+  const ai = (value as { _aiImage?: AiImageKey })._aiImage
+  if (ai) return (await aiImageValue(client, ai, { _key: (value as { _key?: string })._key })) as T
   const seed = (value as { _photo?: CityPhotoSeed })._photo
   if (seed) {
     if (!uploaded.has(seed.file)) uploaded.set(seed.file, uploadPhoto(client, seed))

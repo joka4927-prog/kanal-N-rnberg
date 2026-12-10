@@ -3,6 +3,7 @@ import { cityLinkLabel, linkableSurroundingCities, regionDirectory, type Interna
 import RegionMap from '../../features/geography/RegionMap.astro'
 import { mapEntriesFromDirectory } from '../../lib/mapLayout'
 import { showEditorNotes } from '../../lib/view'
+import AiLabel from '../ui/AiLabel.astro'
 import Icon from '../ui/Icon.astro'
 import SectionHeading from '../ui/SectionHeading.astro'
 import FeatureIllustration from './FeatureIllustration.astro'
@@ -44,7 +45,7 @@ const mapEntries = mapEntriesFromDirectory(directory).filter((entry) => entry.st
             <article class="grid items-center gap-8 md:grid-cols-2 md:gap-12 lg:gap-20" data-reveal>
               <div class:list={['group relative', reversed && 'md:order-2']}>
                 {showPhoto && row.image ? (
-                  <div class="overflow-hidden rounded-2xl shadow-(--shadow-card)">
+                  <div class="relative overflow-hidden rounded-2xl shadow-(--shadow-card)">
                     <img
                       src={`${row.image.url}&w=960&h=720&fit=crop`}
                       srcset={`${row.image.url}&w=640&h=480&fit=crop 640w, ${row.image.url}&w=960&h=720&fit=crop 960w`}
@@ -55,7 +56,9 @@ const mapEntries = mapEntriesFromDirectory(directory).filter((entry) => entry.st
                       loading="lazy"
                       decoding="async"
                       class="aspect-[4/3] w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                      data-ai-image={row.image.aiGenerated ? '' : undefined}
                     />
+                    {row.image.aiGenerated && <AiLabel />}
                   </div>
                 ) : row.visual === 'region' ? (
                   <div class="rounded-2xl border border-line bg-canvas p-4 shadow-(--shadow-card) sm:p-6">

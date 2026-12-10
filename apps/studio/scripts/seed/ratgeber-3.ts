@@ -39,6 +39,9 @@ export const toilette: PostSeed = {
       '**Mit Draht oder Kleiderbügel stochern.** Das zerkratzt die Keramik, und im Bogen bleibt der Draht gern stecken.',
       '**Eine Spirale hineinzwingen.** Im Abgang der Toilette verhakt sie sich leicht. Im schlimmsten Fall muss die Toilette abgebaut werden.',
     ]),
+    source(
+      'Quellen: [gesund.bund.de: Chemikalien im Haushalt](https://gesund.bund.de/chemikalien-im-haushalt), [Umweltbundesamt: Umweltfreundlich reinigen](https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/haushalt-wohnen/reinigung-im-haushalt)',
+    ),
     h2('Liegt es an der Toilette oder am Rohr dahinter?'),
     p('Drehen Sie kurz am Waschbecken und an der Dusche das Wasser auf. Nur kurz. Was Sie sehen, verrät Ihnen fast alles.'),
     table(
@@ -47,7 +50,7 @@ export const toilette: PostSeed = {
       [
         ['Nur die Toilette läuft schlecht ab', 'Der Pfropfen sitzt direkt dahinter'],
         ['Wasser kommt in der Dusche hoch', 'Die gemeinsame Leitung ist zu'],
-        ['Es gluckert im Waschbecken', 'Das Fallrohr wird eng'],
+        ['Es gluckert im Waschbecken', 'Die gemeinsame Leitung oder das Fallrohr wird eng'],
         ['Auch die Nachbarn haben Probleme', 'Fallrohr oder Grundleitung im Haus ist verstopft'],
         ['Es verstopft alle paar Wochen', 'Urinstein, Fremdkörper oder ein Schaden im Rohr'],
       ],
@@ -58,7 +61,7 @@ export const toilette: PostSeed = {
     h2('Wenn die Toilette immer wieder verstopft'),
     p('Einmal ist Pech. **Dreimal ist eine Ursache.**'),
     ul([
-      '**Feuchttücher:** Sie lösen sich nicht auf, auch wenn „spülbar“ auf der Packung steht.',
+      '**Feuchttücher:** Sie lösen sich nicht richtig auf, auch wenn [„spülbar“ auf der Packung steht](https://www.verbraucherzentrale.nrw/faq/feuchttuecher-in-der-toilette-entsorgen-109516).',
       '**Etwas ist hineingefallen:** ein Duftstein, eine Zahnbürste, ein Spielzeugauto. Daran bleibt jedes Papier hängen.',
       '**Eine harte Kruste:** Wie Sie sie loswerden, steht unter [Urinstein und Kalk im Abflussrohr entfernen](intern:post/urinstein-kalk-im-abflussrohr-entfernen).',
     ]),
@@ -81,6 +84,9 @@ export const toilette: PostSeed = {
       'tip',
       'Geben Sie es an unser Team ab',
       'Sagen Sie uns, ob das Wasser steht oder langsam sinkt, ob auch Dusche oder Waschbecken betroffen sind und was Sie schon versucht haben. Haben Sie Rohrreiniger benutzt, erwähnen Sie es bitte unbedingt.',
+    ),
+    source(
+      'Quellen: [Stiftung Warentest: Abfluss verstopft – wer zahlt die Reinigung?](https://www.test.de/Abfluss-verstopft-Wer-zahlt-die-Reinigung-5253426-0/), [Gesetze im Internet: § 538 BGB](https://www.gesetze-im-internet.de/bgb/__538.html), [Haufe: Rohrverstopfung (Mietrecht)](https://www.haufe.de/id/beitrag/rohrverstopfung-mietrecht-HI639296.html)',
     ),
   ),
   faqs: [
@@ -151,7 +157,7 @@ export const hausmittel: PostSeed = {
     ]),
     h2('Drei Dinge, die Sie besser lassen'),
     ul([
-      '**Chemische Rohrreiniger:** Sie lösen feste Pfropfen selten und greifen Dichtungen und ältere Metallrohre an.',
+      '**Chemische Rohrreiniger:** Sie lösen feste Pfropfen selten und können Rohre und Dichtungen angreifen.',
       '**Zwei Mittel mischen:** Treffen Säure und Chlorreiniger aufeinander, entsteht giftiges Chlorgas.',
       '**Immer weiter probieren:** Nach dem dritten Versuch ist der Pfropfen meistens nur fester.',
     ]),
@@ -239,13 +245,16 @@ export const dusche: PostSeed = {
     p(
       'Läuft es danach nur wenig besser, versuchen Sie die Saugglocke. Verschließen Sie dabei den Abfluss am Waschbecken, denn beide hängen oft an derselben Leitung.',
     ),
+    source('Quelle: [Bundesstadt Bonn: Belästigung durch Kanalgerüche](https://www.bonn.de/vv/produkte/Belaestigung-durch-Kanalgerueche)'),
     h2('Was ist bei bodengleichen Duschen anders?'),
-    p('Das Wasser hat **weniger Gefälle**. Deshalb bleibt mehr liegen, und der Ablauf setzt sich schneller zu.'),
+    p(
+      'Das Wasser fließt hier über eine **fast ebene Fläche** ab, und der Ablauf ist oft flach gebaut. Deshalb bleibt mehr liegen, und er setzt sich schneller zu.',
+    ),
     table(
       'Duschwanne und bodengleiche Dusche im Vergleich',
       ['Merkmal', 'Duschwanne', 'Bodengleiche Dusche'],
       [
-        ['Gefälle', 'Meist ausreichend', 'Sehr gering'],
+        ['Gefälle', 'Wanne leitet das Wasser zum Ablauf', 'Boden fast eben'],
         ['Reinigen', 'Sieb alle paar Wochen', 'Rinne und Einsatz häufiger'],
         ['Wenn es überläuft', 'Die Wanne hält Wasser zurück', 'Es läuft sofort ins Bad'],
       ],
@@ -262,9 +271,12 @@ export const dusche: PostSeed = {
     ul([
       '**Das Sieb herausnehmen, weil es „nur stört“.** Ohne Sieb landet jede Haarwäsche im Rohr.',
       '**Nach dem Renovieren die Eimer in der Dusche ausspülen.** Fugenmörtel wird im Rohr wieder hart.',
-      '**Rohrreiniger auf Vorrat.** Gegen Haare richtet er wenig aus, den Dichtungen schadet er.',
+      '**Rohrreiniger auf Vorrat.** Einen festen Pfropfen aus Haaren lösen sie oft nicht, und manchen Rohren schaden sie.',
       '**Warten, bis gar nichts mehr geht.** Ein langsamer Abfluss ist schneller gereinigt als ein verschlossener.',
     ]),
+    source(
+      'Quellen: [Verbraucherzentrale NRW: Rohrverstopfung vorbeugen](https://www.verbraucherzentrale.nrw/wissen/umwelt-haushalt/abfall/rohrverstopfung-vorbeugen-kein-fett-ins-waschbecken-kippen-45979), [ÖKO-TEST: Abflussreiniger im Test](https://www.oekotest.de/bauen-wohnen/Abflussreiniger-im-Test-Nur-ein-Rohrreiniger-ueberzeugt-in-der-Praxis_15196_1.html), [Stadt Nürnberg: Entwässerungssatzung, § 15](https://www.nuernberg.de/imperia/md/zentral/dokumente/stadtrecht/800_120.pdf)',
+    ),
     h2('So helfen wir'),
     ul([
       '**Haare und Seife im Rohr:** Unsere Monteure lösen sie bei der [Abflussreinigung](intern:service/abflussreinigung) mechanisch.',
@@ -279,11 +291,14 @@ export const dusche: PostSeed = {
       'Geben Sie es an unser Team ab',
       'Sagen Sie uns, ob es eine Duschwanne oder eine bodengleiche Dusche ist, ob es beim Spülen der Toilette gluckert und ob kürzlich renoviert wurde. Dann wissen wir, womit wir anfangen.',
     ),
+    source(
+      'Quellen: [gesund.bund.de: Chemikalien im Haushalt](https://gesund.bund.de/chemikalien-im-haushalt), [Stiftung Warentest: Abfluss verstopft – wer zahlt die Reinigung?](https://www.test.de/Abfluss-verstopft-Wer-zahlt-die-Reinigung-5253426-0/)',
+    ),
   ),
   faqs: [
     faq(
       'Was tun, wenn die Dusche trotz Rohrreiniger nicht abläuft?',
-      'Füllen Sie nichts nach. Haare lösen sich durch Rohrreiniger kaum auf. Spülen Sie mit viel Wasser nach, sofern es abläuft, und lassen Sie den Pfropfen mechanisch entfernen. Sagen Sie dem Monteur, welches Mittel im Rohr ist.',
+      'Füllen Sie nichts nach. Einen festen Haarpfropfen lösen Rohrreiniger oft nicht. Spülen Sie mit viel Wasser nach, sofern es abläuft, und lassen Sie den Pfropfen mechanisch entfernen. Sagen Sie dem Monteur, welches Mittel im Rohr ist.',
     ),
     faq(
       'Wie bekomme ich Haare aus dem Duschabfluss?',
@@ -291,11 +306,11 @@ export const dusche: PostSeed = {
     ),
     faq(
       'Warum läuft die bodengleiche Dusche so langsam ab?',
-      'Sie hat wenig Gefälle und einen flachen Geruchverschluss. Schon eine dünne Schicht aus Haaren und Seife bremst das Wasser. Reinigen Sie Rinne und Einsatz deshalb öfter als bei einer Duschwanne.',
+      'Die Fläche ist fast eben, und der Ablauf ist oft flach gebaut. Schon eine dünne Schicht aus Haaren und Seife bremst das Wasser. Reinigen Sie Rinne und Einsatz deshalb öfter als bei einer Duschwanne.',
     ),
     faq(
       'Dusche verstopft: Wer zahlt, Mieter oder Vermieter?',
-      'Haare gehören zur normalen Nutzung. Deshalb zahlt meist der Vermieter, wenn das Rohr gereinigt werden muss. Das Sieb sauber zu halten, ist dagegen Sache des Mieters.',
+      'Haare gehören zur normalen Nutzung. Deshalb zahlt meist der Vermieter, wenn das Rohr gereinigt werden muss. Halten Sie das Sieb trotzdem sauber, dann kommt es gar nicht erst so weit.',
     ),
   ],
 }
@@ -328,7 +343,7 @@ export const spuele: PostSeed = {
     h2('Warum läuft die Spüle nicht ab, obwohl der Siphon frei ist?'),
     p('Weil das Fett nicht im Siphon wohnt. Es wohnt **dahinter**.'),
     p(
-      'Im Siphon ist es noch warm und flüssig. In der Wand kühlt es ab und setzt sich fest. Monat für Monat, bis aus einem dicken Rohr ein dünnes geworden ist.',
+      'Im Siphon ist es noch warm und flüssig. In der Wand [kühlt es ab und setzt sich fest](https://www.verbraucherzentrale.nrw/wissen/umwelt-haushalt/abfall/rohrverstopfung-vorbeugen-kein-fett-ins-waschbecken-kippen-45979). Monat für Monat, bis aus einem dicken Rohr ein dünnes geworden ist.',
     ),
     table(
       'Was dahintersteckt, wenn der Siphon sauber ist',
@@ -337,7 +352,7 @@ export const spuele: PostSeed = {
         ['Läuft langsam ab und gluckert', 'Fettschicht im Rohr', 'Leitung spülen'],
         ['Läuft kurz ab, dann steht es', 'Pfropfen einige Meter weiter', 'Spirale oder Hochdruck'],
         ['Spülmaschine drückt ins Becken', 'Gemeinsame Leitung ist zu', 'Leitung reinigen'],
-        ['Läuft nur bei offenem Siphon', 'Im Rohr fehlt Luft', 'Entlüftung prüfen lassen'],
+        ['Gluckert laut, Siphon ist frei', 'Möglicherweise fehlt Luft im Rohr', 'Leitung und Entlüftung prüfen lassen'],
         ['Auch Nachbarn haben Probleme', 'Küchenstrang im Haus', 'Hausverwaltung anrufen'],
       ],
     ),
@@ -351,14 +366,17 @@ export const spuele: PostSeed = {
     h2('Sechs Dinge, die nie in die Spüle gehören'),
     ul([
       '**Bratfett und Öl,** auch nicht mit heißem Wasser dahinter',
-      '**Kaffeesatz,** er setzt sich wie Sand ab',
+      '**Kaffeesatz,** er verklumpt mit dem Fett im Rohr',
       '**Reis und Nudeln,** sie quellen im Rohr weiter',
       '**Mehl und Teig,** sie werden zu Kleister',
-      '**Soßenreste,** sie bestehen zum großen Teil aus Fett',
-      '**Katzenstreu und Farbreste,** beides wird fest',
+      '**Soßenreste,** sie enthalten viel Fett',
+      '**Katzenstreu und Farbreste:** Streu wird im Rohr fest, Farbe schadet Kanal und Kläranlage',
     ]),
     p(
       'Haben Sie bei zwei davon kurz weggeschaut? Dann sind Sie in guter Gesellschaft. Ab heute gehört ein Sieb in den Ausguss und das Fett in den Restmüll.',
+    ),
+    source(
+      'Quellen: [Stadtentwässerung Nürnberg: Welche Stoffe gehören nicht ins Abwasser?](https://www.nuernberg.de/imperia/md/sun/dokumente/sun/info_stoffe.pdf), [Verbraucherzentrale NRW: Rohrverstopfung vorbeugen](https://www.verbraucherzentrale.nrw/wissen/umwelt-haushalt/abfall/rohrverstopfung-vorbeugen-kein-fett-ins-waschbecken-kippen-45979), [ÖKO-TEST: Diese Dinge gehören keinesfalls in den Abfluss](https://www.oekotest.de/freizeit-technik/diese-dinge-gehoren-keinesfalls-in-den-abfluss_13219_1.html), [Umweltbundesamt: Was darf nicht in die Toilette?](https://www.umweltbundesamt.de/themen/was-darf-nicht-in-die-toilette)',
     ),
     h2('So helfen wir in der Küche'),
     ul([
@@ -373,6 +391,9 @@ export const spuele: PostSeed = {
       'tip',
       'Geben Sie es an unser Team ab',
       'Sagen Sie uns, ob Sie Siphon und Spirale schon versucht haben, ob die Spülmaschine am selben Abfluss hängt und in welchem Stockwerk die Küche liegt. Unsere Monteure bringen das passende Werkzeug mit und hinterlassen Ihre Küche sauber.',
+    ),
+    source(
+      'Quellen: [Haufe: Rohrverstopfung (Mietrecht)](https://www.haufe.de/id/beitrag/rohrverstopfung-mietrecht-HI639296.html), [Gesetze im Internet: § 538 BGB](https://www.gesetze-im-internet.de/bgb/__538.html)',
     ),
   ),
   faqs: [

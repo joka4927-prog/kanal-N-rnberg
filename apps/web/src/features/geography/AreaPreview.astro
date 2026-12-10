@@ -1,5 +1,6 @@
 ---
 import { cityLinkLabel, formatGermanDate, paths, type City, type NearbyCityLink, type SiteModel } from '@nsp/domain'
+import AiLabel from '../../components/ui/AiLabel.astro'
 import Icon from '../../components/ui/Icon.astro'
 import SectionHeading from '../../components/ui/SectionHeading.astro'
 
@@ -64,17 +65,21 @@ const dates = [...new Set([...links, ...more].flatMap((l) => (l.city.population 
                   <article class="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-(--shadow-card) transition-[transform,box-shadow] duration-300 hover:-translate-y-1.5 hover:shadow-(--shadow-lift)">
                     <div class="relative overflow-hidden">
                       {image ? (
-                        <img
-                          src={`${image.url}&w=800&h=500&fit=crop`}
-                          srcset={`${image.url}&w=480&h=300&fit=crop 480w, ${image.url}&w=800&h=500&fit=crop 800w, ${image.url}&w=1200&h=750&fit=crop 1200w`}
-                          sizes="(min-width: 1024px) 24rem, (min-width: 640px) 50vw, 100vw"
-                          width="800"
-                          height="500"
-                          alt={image.alt}
-                          loading="lazy"
-                          decoding="async"
-                          class="aspect-[16/10] w-full object-cover transition-transform duration-700 group-hover:scale-[1.07]"
-                        />
+                        <Fragment>
+                          <img
+                            src={`${image.url}&w=800&h=500&fit=crop`}
+                            srcset={`${image.url}&w=480&h=300&fit=crop 480w, ${image.url}&w=800&h=500&fit=crop 800w, ${image.url}&w=1200&h=750&fit=crop 1200w`}
+                            sizes="(min-width: 1024px) 24rem, (min-width: 640px) 50vw, 100vw"
+                            width="800"
+                            height="500"
+                            alt={image.alt}
+                            loading="lazy"
+                            decoding="async"
+                            class="aspect-[16/10] w-full object-cover transition-transform duration-700 group-hover:scale-[1.07]"
+                            data-ai-image={image.aiGenerated ? '' : undefined}
+                          />
+                          {image.aiGenerated && <AiLabel position="bottom" />}
+                        </Fragment>
                       ) : (
                         <div class="blueprint flex aspect-[16/10] items-end p-5" aria-hidden="true">
                           <span class="font-mono text-xs tracking-[0.2em] text-teal-300 uppercase">{link.city.name}</span>

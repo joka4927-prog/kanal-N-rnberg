@@ -168,6 +168,7 @@ export const structure: StructureResolver = (S) =>
             ]),
         ),
       S.documentTypeListItem('caseStudy').title('Referenzen'),
+      S.documentTypeListItem('proofItem').title('Nachweise (Team, Technik, Qualifikationen)'),
       S.documentTypeListItem('review').title('Kundenbewertungen'),
       S.documentTypeListItem('page').title('Seiten'),
       S.documentTypeListItem('redirect').title('Weiterleitungen'),

@@ -1,4 +1,4 @@
-import type { LeadStore, Logger, Notifier } from './ports'
+import type { CallClickStore, LeadStore, Logger, Notifier } from './ports'
 
 export const MAX_NOTIFICATION_ATTEMPTS = 5
 /** A lead still "pending" after this long lost its notification (e.g. the Worker was evicted). */
@@ -57,4 +57,14 @@ export async function runMaintenance(deps: MaintenanceDependencies): Promise<Mai
   result.deleted = await deps.store.deleteCreatedBefore(cutoff)
   deps.logger.info('lead.maintenance', { ...result })
   return result
+}
+
+export const DEFAULT_CALL_CLICK_RETENTION_DAYS = 400
+
+/** Daily job for the click counts: rows older than the retention period are deleted. */
+export async function pruneCallClicks(deps: { store: CallClickStore; logger: Logger; now: Date; retentionDays: number }): Promise<number> {
+  const cutoff = new Date(deps.now.getTime() - deps.retentionDays * 24 * 60 * 60_000).toISOString().slice(0, 10)
+  const deleted = await deps.store.deleteBefore(cutoff)
+  deps.logger.info('call_click.maintenance', { deleted })
+  return deleted
 }

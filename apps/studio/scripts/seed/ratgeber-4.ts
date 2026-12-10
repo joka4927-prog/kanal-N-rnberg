@@ -35,7 +35,7 @@ export const rohrVerstopft: PostSeed = {
     ol([
       '**Die Nachbar-Probe:** Öffnen Sie im selben Raum einen zweiten Hahn. Läuft es dort normal ab, sitzt es nur an Ihrem Abfluss.',
       '**Die WC-Probe:** Spülen Sie einmal die Toilette, aber nur, wenn sie selbst normal abläuft. Gluckert es in Dusche oder Waschbecken, ist die gemeinsame Leitung eng.',
-      '**Die Keller-Probe:** Gehen Sie zum tiefsten Ablauf im Haus. Steht dort Wasser oder ist er feucht, liegt die Verstopfung in der Grundleitung.',
+      `**Die Keller-Probe:** Gehen Sie zum tiefsten Ablauf im Haus. Steht dort Wasser über dem Gitter, sitzt die Verstopfung meist in der Grundleitung. Regnet es gerade stark, kann das Wasser auch [aus dem öffentlichen Kanal zurückdrücken](${SUN}/grundstuecksentwaesserung_rueckstau.html).`,
     ]),
     p('Hören Sie auf, sobald irgendwo Wasser hochkommt. Dann wissen Sie genug.'),
     h2('Wo sitzt die Verstopfung? Das Ergebnis'),
@@ -51,6 +51,9 @@ export const rohrVerstopft: PostSeed = {
         ['auch die Nachbarhäuser', 'im öffentlichen Kanal', 'Kanalbetrieb der Gemeinde'],
       ],
     ),
+    source(
+      `Quellen: [Stadtentwässerung Nürnberg: Grundlagen der Grundstücksentwässerung](${SUN}/grundstuecksentwaesserung_grundlage.html), [Gesetze im Internet: § 536c BGB](https://www.gesetze-im-internet.de/bgb/__536c.html)`,
+    ),
     h2('Abflussrohr in der Wand verstopft: Was geht noch selbst?'),
     p('Wenig, und das ist keine Schande. Hinter der Wand sehen Sie weder den Bogen noch den Abzweig.'),
     p(
@@ -63,6 +66,9 @@ export const rohrVerstopft: PostSeed = {
       '**WC:** Feuchttücher, Hygieneartikel und [Urinstein](intern:post/urinstein-kalk-im-abflussrohr-entfernen).',
       '**Keller und Hof:** Sand, Wurzeln oder ein [defektes Abwasserrohr](intern:post/abwasserrohr-defekt-erkennen).',
     ]),
+    source(
+      `Quellen: [Bayerisches Landesamt für Umwelt: Private Abwasserleitungen prüfen und sanieren](${LFU}), [Verbraucherzentrale NRW: Rohrverstopfung vorbeugen](https://www.verbraucherzentrale.nrw/wissen/umwelt-haushalt/abfall/rohrverstopfung-vorbeugen-kein-fett-ins-waschbecken-kippen-45979)`,
+    ),
     h2('Was aus „Das schaue ich mir morgen an“ wird'),
     p('Heute steht ein Waschbecken. Das ist lästig.'),
     p(
@@ -254,6 +260,9 @@ export const notfall: PostSeed = {
       '**Weg frei machen.** Zum Abfluss, zur Reinigungsöffnung im Keller, zum Schacht im Hof.',
       '**Fotos machen.** Für Vermieter und Versicherung.',
     ]),
+    source(
+      'Quellen: [Stadt Nürnberg: Starkregen und Hochwasser](https://www.nuernberg.de/internet/hinweis_zum_selbstschutz_fuer_die_bevoelkerung/starkregen_hochwasser.html), [GDV – Die Versicherer: Wasserschäden](https://dieversicherer.de/versicherer/haus-garten/news/wasserschaden-versicherung-29296)',
+    ),
     h2('Die vier Sätze, die am Telefon Zeit sparen'),
     p('In der Aufregung vergisst man die Hälfte. Lesen Sie einfach diese vier Zeilen vor:'),
     ul([
@@ -300,7 +309,7 @@ export const notfall: PostSeed = {
     ),
     faq(
       'Darf ich als Mieter den Notdienst rufen?',
-      'Versuchen Sie zuerst, Vermieter oder Hausverwaltung zu erreichen. Läuft Abwasser aus und niemand geht ans Telefon, dürfen Sie selbst handeln. Notieren Sie, wann Sie wen angerufen haben.',
+      'Versuchen Sie zuerst, Vermieter oder Hausverwaltung zu erreichen. Läuft Abwasser aus und niemand geht ans Telefon, dürfen Sie nach § 536a BGB selbst handeln. Notieren Sie, wann Sie wen angerufen haben.',
     ),
   ],
 }

@@ -18,7 +18,22 @@
  * - the emergency service stays unconfirmed → /notdienst/ must NOT exist
  * - one CMS redirect (old URL scheme → city page) to prove the _redirects pipeline
  * - clearly labelled TEST reviews: four verified + consented (shown, average 4,8), one unverified (must stay hidden)
+ * - evidence (proofItem): a confirmed machine photo and a confirmed qualification are shown on „Über uns“;
+ *   an unconfirmed qualification, an expired certificate and an AI image are not; no team photo, so the
+ *   AI symbol image keeps its visible label
+ * - the AI symbol images where the owner wants them (owner 2026-12-10; src/lib/aiImageMap.ts): service
+ *   pages, two article headers, the Schlauchliner picture in one article text – each with its label
  */
+
+import {
+  AI_IMAGES,
+  AI_POST_HEADERS,
+  AI_POST_INLINE,
+  AI_SERVICE_IMAGES,
+  insertAfterListItem,
+  type AiImageKey,
+  type Crop,
+} from '../src/lib/aiImageMap'
 
 type Doc = Record<string, unknown>
 type Snapshot = Record<string, unknown> & {
@@ -113,6 +128,39 @@ export function applyScenario(input: unknown): Snapshot {
       page.intro = 'Testfassung für automatisierte Prüfungen.'
     }
   }
+  const testPhoto = (data.posts.find((p) => p.heroImage)?.heroImage ?? null) as Doc | null
+  const proof = (id: string, over: Doc) => ({
+    id,
+    kind: 'qualification',
+    title: 'Testnachweis (Testdaten)',
+    description: null,
+    image: null,
+    issuer: null,
+    validUntil: null,
+    verified: true,
+    consentGiven: false,
+    aiGenerated: false,
+    order: 10,
+    status: 'approved',
+    ...over,
+  })
+  data.proofItems = [
+    proof('proof-test-equipment', {
+      kind: 'equipment',
+      title: 'Testgerät für Kamerabefahrungen (Testdaten)',
+      description: 'Testeintrag für automatisierte Prüfungen.',
+      image: testPhoto && { ...testPhoto, rightsConfirmed: true, alt: 'Testfoto eines Geräts' },
+    }),
+    proof('proof-test-qualification', { title: 'Testnachweis Sachkunde (Testdaten)', issuer: 'Testkammer', validUntil: '2099-12-31' }),
+    proof('proof-test-unverified', { title: 'Unbestätigter Testnachweis', verified: false }),
+    proof('proof-test-expired', { kind: 'certificate', title: 'Abgelaufenes Testzertifikat', validUntil: '2020-01-01' }),
+    proof('proof-test-ai', {
+      kind: 'equipment',
+      title: 'KI-Testbild',
+      image: testPhoto && { ...testPhoto, rightsConfirmed: true },
+      aiGenerated: true,
+    }),
+  ]
   data.reviews = [
     {
       id: 'review-test-verified',
@@ -161,5 +209,48 @@ export function applyScenario(input: unknown): Snapshot {
     },
   ]
   data.redirects = [{ id: 'redirect-fixture', from: '/fuerth/', to: '/rohrreinigung-fuerth/', statusCode: 301 }]
+  applyAiImages(data)
   return data
+}
+
+/**
+ * The AI symbol images where the owner wants them (src/lib/aiImageMap.ts), with the asset ids and
+ * URLs Sanity gives the files: service pages, article headers and the Schlauchliner picture inside
+ * „Wurzeln im Abwasserrohr“. A post that is not in the snapshot (yet) is skipped.
+ */
+function applyAiImages(data: Snapshot) {
+  const image = (key: AiImageKey, crop?: Crop) => {
+    const { sha1, width, height, filename, alt } = AI_IMAGES[key]
+    return {
+      alt,
+      credit: null,
+      rightsConfirmed: true,
+      aiGenerated: true,
+      crop: crop ? { _type: 'sanity.imageCrop', ...crop } : null,
+      hotspot: null,
+      asset: {
+        _id: `image-${sha1}-${width}x${height}-webp`,
+        url: `https://cdn.sanity.io/images/ooyooxhm/production/${sha1}-${width}x${height}.webp`,
+        originalFilename: filename,
+        width,
+        height,
+        lqip: null,
+      },
+    }
+  }
+  for (const service of data.services) {
+    const key = AI_SERVICE_IMAGES[service.slug as string]
+    if (key) service.heroImage = image(key)
+  }
+  for (const post of data.posts) {
+    const header = AI_POST_HEADERS[post.slug as string]
+    if (header) post.heroImage = image(header.image, header.crop)
+    const inline = AI_POST_INLINE[post.slug as string]
+    if (inline)
+      post.body = insertAfterListItem(post.body as Doc[], inline.after, {
+        _type: 'imageWithRights',
+        _key: 'ai-inline',
+        ...image(inline.image),
+      }).body
+  }
 }

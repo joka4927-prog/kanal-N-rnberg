@@ -1,5 +1,6 @@
 ---
 import { faqsToPlain, formatGermanDate, readingMinutes, richTextToPlain, type BlogPost, type SiteModel } from '@nsp/domain'
+import AiLabel from '../../components/ui/AiLabel.astro'
 import Icon from '../../components/ui/Icon.astro'
 
 interface Props {
@@ -21,7 +22,7 @@ const image = post.heroImage && (post.heroImage.rightsConfirmed || site.env !== 
   data-category={category?.slug}
 >
   {image ? (
-    <div class="overflow-hidden">
+    <div class="relative overflow-hidden">
       <img
         src={`${image.url}&w=640&h=360&fit=crop`}
         srcset={`${image.url}&w=480&h=270&fit=crop 480w, ${image.url}&w=640&h=360&fit=crop 640w, ${image.url}&w=960&h=540&fit=crop 960w`}
@@ -32,7 +33,9 @@ const image = post.heroImage && (post.heroImage.rightsConfirmed || site.env !== 
         loading="lazy"
         decoding="async"
         class="aspect-[16/9] w-full object-cover transition-transform duration-700 group-hover:scale-[1.07]"
+        data-ai-image={image.aiGenerated ? '' : undefined}
       />
+      {image.aiGenerated && <AiLabel />}
     </div>
   ) : (
     <div class="blueprint flex aspect-[16/9] items-end p-5" aria-hidden="true">

@@ -1,5 +1,5 @@
 import type { PostSeed } from './blog'
-import { callout, faq, h2, ol, p, pt, table, ul } from './pt'
+import { callout, faq, h2, ol, p, pt, source, table, ul } from './pt'
 
 /**
  * Example story for „wie läuft eine Rohrreinigung ab“. Anna is invented, and the page says so in
@@ -61,6 +61,9 @@ export const beispielEinsatz: PostSeed = {
     ),
     p(
       'Der Monteur sagt ihr offen: Die Wurzel ist weg, **die Öffnung ist geblieben**. Wird sie nicht abgedichtet, wächst die Birke wieder hinein. Anna bekommt die Aufnahmen und kann die Reparatur in Ruhe planen.',
+    ),
+    source(
+      'Quellen: [Bayerisches Landesamt für Umwelt: Private Abwasserleitungen prüfen und sanieren](https://www.lfu.bayern.de/buerger/doc/uw_110_private_abwasserleitungen_pruefen_sanieren.pdf), [Münchner Stadtentwässerung: Häufige Schadensarten am Anschlusskanal](https://lhm.muenchen.swm.de/dam/jcr:b74fda86-52e8-4f72-9120-376e6de287d5/Schadensarten_am_AK.pdf)',
     ),
     h2('Der Abend im Überblick'),
     table(

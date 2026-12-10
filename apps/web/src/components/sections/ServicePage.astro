@@ -16,6 +16,7 @@ import FAQAccordion from '../ui/FAQAccordion.astro'
 import Icon from '../ui/Icon.astro'
 import InPageNav from '../ui/InPageNav.astro'
 import RelatedArticles from '../../features/blog/RelatedArticles.astro'
+import ServiceImage from '../../features/services/ServiceImage.astro'
 import ServiceScene from '../../features/services/ServiceScene.astro'
 import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
@@ -39,6 +40,8 @@ const cityLinks = linkableSurroundingCities(site)
   .slice(0, 12)
   .map((city) => ({ href: site.cityHref(city.id) as string, label: cityLinkLabel(city) }))
 const pending = service.isEmergency && !site.content.settings.emergencyServiceConfirmed
+// Same rule as article photos: production only with confirmed usage rights.
+const image = service.heroImage && (service.heroImage.rightsConfirmed || site.env !== 'production') ? service.heroImage : undefined
 const areaServed = site.content.cities.filter((c) => c.isPrimary || site.cityHref(c.id))
 const pageNav = [
   ...service.sections.map((section) => ({ id: `section-${section.key}`, label: section.heading })),
@@ -112,14 +115,18 @@ const jsonLd = [
 
   <div class="container-page grid gap-14 py-14 sm:py-20 lg:grid-cols-[1.6fr_1fr] lg:gap-16">
     <div class="space-y-14">
-      {service.sections.map((section) => (
-        <section id={`section-${section.key}`} aria-labelledby={`section-${section.key}-heading`} data-reveal>
-          <h2 id={`section-${section.key}-heading`} class="text-2xl sm:text-[1.75rem]">
-            {section.heading}
-          </h2>
-          <RichText value={section.body} class="prose-content mt-4" />
-        </section>
+      {service.sections.map((section, index) => (
+        <Fragment>
+          <section id={`section-${section.key}`} aria-labelledby={`section-${section.key}-heading`} data-reveal>
+            <h2 id={`section-${section.key}-heading`} class="text-2xl sm:text-[1.75rem]">
+              {section.heading}
+            </h2>
+            <RichText value={section.body} class="prose-content mt-4" />
+          </section>
+          {index === 0 && image && <ServiceImage image={image} />}
+        </Fragment>
       ))}
+      {service.sections.length === 0 && image && <ServiceImage image={image} />}
       {service.faqs.length > 0 && (
         <section id="fragen" aria-labelledby="service-faq-heading">
           <h2 id="service-faq-heading" class="text-2xl sm:text-[1.75rem]">

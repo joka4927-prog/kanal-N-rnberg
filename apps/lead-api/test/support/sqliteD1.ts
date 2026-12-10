@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { DatabaseSync } from 'node:sqlite'
 import type { D1DatabaseLike, D1PreparedStatementLike, D1ResultLike } from '../../src/adapters/bindings'
 
@@ -39,7 +39,12 @@ class SqliteStatement implements D1PreparedStatementLike {
 
 export function createSqliteD1(): D1DatabaseLike & { sqlite: DatabaseSync } {
   const sqlite = new DatabaseSync(':memory:')
-  sqlite.exec(readFileSync(new URL('../../migrations/0001_create_leads.sql', import.meta.url), 'utf8'))
+  // Every migration in order, as `wrangler d1 migrations apply` would run them.
+  const dir = new URL('../../migrations/', import.meta.url)
+  for (const file of readdirSync(dir)
+    .filter((name) => name.endsWith('.sql'))
+    .sort())
+    sqlite.exec(readFileSync(new URL(file, dir), 'utf8'))
   return {
     sqlite,
     prepare: (query: string) => new SqliteStatement(sqlite, query),

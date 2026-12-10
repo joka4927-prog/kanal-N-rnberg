@@ -1,6 +1,15 @@
 import { describe, expect, it } from 'vitest'
 import type { City } from '@nsp/domain'
-import { checkOutput, exposedPhones, extractFacts, gluedWords, linkPhrase } from '../scripts/output-checks'
+import {
+  checkOutput,
+  contactLinkIssues,
+  educationalOnlyImages,
+  exposedPhones,
+  extractFacts,
+  gluedWords,
+  linkPhrase,
+  unlabelledAiImages,
+} from '../scripts/output-checks'
 import { validateLeadForm } from '../src/features/leads/validate'
 import { dropCallbackOffers, isCallbackHref, phoneInsteadOfCallback, withoutCallbackOffers } from '../src/lib/callback'
 import { hideOtherPhones, phoneDigits } from '../src/lib/snippets'
@@ -315,6 +324,66 @@ describe('phone numbers of others stay out of snippets', () => {
   })
 })
 
+describe('AI images (owner 2026-12-10)', () => {
+  const label = '<span class="absolute" data-nosnippet data-ai-label>KI-generiertes Symbolbild</span>'
+  const ai = (alt: string) => `<img src="https://cdn.sanity.io/x.webp?w=960" alt="${alt}" loading="lazy" data-ai-image>`
+
+  it('accepts an AI image only with its label as the very next element', () => {
+    expect(unlabelledAiImages(`<div class="relative">${ai('Hochdruck')}${label}</div>`)).toEqual([])
+    expect(unlabelledAiImages(`<div>${ai('Hochdruck')}\n  ${label}</div>`)).toEqual([])
+    // missing, elsewhere on the page, with other wording, or a different element first
+    expect(unlabelledAiImages(`<div>${ai('Hochdruck')}</div>`)).toEqual(['Hochdruck'])
+    expect(unlabelledAiImages(`${label}<div>${ai('Hochdruck')}</div>`)).toEqual(['Hochdruck'])
+    expect(unlabelledAiImages(`${ai('Hochdruck')}<span data-ai-label>Symbolbild</span>`)).toEqual(['Hochdruck'])
+    expect(unlabelledAiImages(`${ai('Hochdruck')}<p>Text</p>${label}`)).toEqual(['Hochdruck'])
+    // every image counts on its own; ordinary photos need no label
+    expect(unlabelledAiImages(`${ai('A')}${label}${ai('B &amp; C')}`)).toEqual(['B & C'])
+    expect(unlabelledAiImages('<img src="x.jpg" alt="Foto">')).toEqual([])
+    expect(unlabelledAiImages('<img src="x.jpg" alt="Foto" data-ai-imagex>')).toEqual([])
+  })
+
+  it('reads the marker and the label wherever their attributes and line breaks stand', () => {
+    const first = '<img data-ai-image src="x.webp" alt="Spirale">'
+    const wrapped = '<span data-ai-label class="absolute left-3">\n  KI-generiertes Symbolbild\n</span>'
+    expect(unlabelledAiImages(first)).toEqual(['Spirale'])
+    expect(unlabelledAiImages(`${first}${wrapped}`)).toEqual([])
+  })
+
+  it('finds the Schlauchliner image by file name or alt text', () => {
+    const vanity =
+      '<img src="https://cdn.sanity.io/a-1448x1086.webp/grabenlose-rohrsanierung-symbolbild.webp?w=960" alt="Grabenlose Rohrsanierung">'
+    expect(educationalOnlyImages(vanity)).toEqual(['Grabenlose Rohrsanierung'])
+    expect(educationalOnlyImages('<img src="a.webp" srcset="a.webp?w=480 480w" alt="Ein Schlauchliner wird eingezogen">')).toEqual([
+      'Ein Schlauchliner wird eingezogen',
+    ])
+    expect(educationalOnlyImages('<img src="b.webp" srcset="grabenlose-rohrsanierung.webp 480w" alt="x">')).toEqual(['x'])
+    expect(educationalOnlyImages('<img alt="Foto" src="a/grabenlose-rohrsanierung-symbolbild.webp">')).toEqual(['Foto'])
+    expect(educationalOnlyImages('<img src="hochdruck-kanalreinigung-symbolbild.webp" alt="Hochdruck">')).toEqual([])
+  })
+
+  it('fails the output check on a missing label and on the Schlauchliner image outside the Ratgeber', () => {
+    const html = (body: string) =>
+      `<html><head><title>T</title><meta name="description" content="D"><meta name="robots" content="noindex"><link rel="canonical" href="https://x.de/a/"></head><body><h1>A</h1>${body}</body></html>`
+    const run = (path: string, body: string) =>
+      checkOutput({
+        siteUrl: 'https://x.de',
+        sitemap: [],
+        redirectSources: [],
+        assets: new Set(),
+        pages: [{ path, html: html(body).replace('https://x.de/a/', `https://x.de${path}`) }],
+      }).map((i) => i.message)
+    const liner = `${ai('Grabenlose Rohrsanierung mittels Schlauchliner')}${label}`
+    expect(run('/leistungen/kanalreinigung/', `${ai('Hochdruck')}${label}`)).toEqual([])
+    expect(run('/leistungen/kanalreinigung/', ai('Hochdruck'))).toEqual([
+      'AI image without the label „KI-generiertes Symbolbild“: "Hochdruck"',
+    ])
+    expect(run('/ratgeber/wurzeln-im-abwasserrohr/', liner)).toEqual([])
+    expect(run('/leistungen/abwasserrohre-erneuern/', liner)).toEqual([
+      'image of an unconfirmed method outside the Ratgeber: "Grabenlose Rohrsanierung mittels Schlauchliner"',
+    ])
+  })
+})
+
 describe('table of contents', () => {
   it('creates stable ids from H2/H3 headings', () => {
     const toc = tableOfContents([
@@ -618,6 +687,71 @@ describe('output checks', () => {
         '<a href="/b/#kosten">Rohrreinigung in Fürth</a> <a href="/a/">Kontakt</a> <a href="https://a.de/">Anrufen</a> <a href="//b.de/">Kontakt</a>',
       ),
     ).toEqual([])
+  })
+
+  describe('tel: and mailto: links use the central contact data', () => {
+    const contact = { phoneE164: '+4915111268299', email: 'kontakt@firma.de' }
+
+    it('accepts the configured number in any notation and the configured address', () => {
+      const html =
+        '<a href="tel:+4915111268299">0151 112 68299</a> <a href="tel:015111268299"><svg></svg>Anrufen</a>' +
+        '<a href="mailto:Kontakt@Firma.de?subject=Anfrage">kontakt@firma.de</a> <a href="mailto:kontakt%40firma.de">E-Mail</a>'
+      expect(contactLinkIssues(html, contact)).toEqual([])
+    })
+
+    it('reports another number, a shown number that differs from the dialled one and another address', () => {
+      expect(contactLinkIssues('<a href="tel:+49911123456">Anrufen</a>', contact)).toEqual([
+        'tel: link "tel:+49911123456" does not dial the configured number +4915111268299',
+      ])
+      expect(contactLinkIssues('<a href="tel:+4915111268299">0911 123456</a>', contact)).toEqual([
+        'tel: link shows "0911 123456" but dials "tel:+4915111268299"',
+      ])
+      expect(contactLinkIssues('<a href="mailto:info@firma.de">E-Mail</a>', contact)).toEqual([
+        'mailto: link "mailto:info@firma.de" does not write to the configured address kontakt@firma.de',
+      ])
+      // reported once per page, not once per link
+      expect(contactLinkIssues('<a href="mailto:a@b.de">a</a><a href="mailto:a@b.de">a</a>', contact)).toHaveLength(1)
+    })
+
+    it('accepts the town addresses besides the central one, and nothing else', () => {
+      const withTowns = { ...contact, townEmails: [' Zirndorf@Firma.de ', 'roth@firma.de'] }
+      const html =
+        '<a href="mailto:zirndorf@firma.de">E-Mail</a><a href="mailto:ROTH@firma.de">E-Mail</a><a href="mailto:kontakt@firma.de">E</a>'
+      expect(contactLinkIssues(html, withTowns)).toEqual([])
+      expect(contactLinkIssues('<a href="mailto:fuerth@firma.de">E-Mail</a>', withTowns)).toEqual([
+        'mailto: link "mailto:fuerth@firma.de" does not write to the configured address kontakt@firma.de or one of 2 town addresses',
+      ])
+    })
+
+    it('accepts a town address while no central address is configured', () => {
+      const townsOnly = { townEmails: ['zirndorf@firma.de', ' '] }
+      expect(contactLinkIssues('<a href="mailto:zirndorf@firma.de">E-Mail</a>', townsOnly)).toEqual([])
+      expect(contactLinkIssues('<a href="mailto:a@b.de">E-Mail</a>', townsOnly)).toEqual([
+        'mailto: link "mailto:a@b.de" does not write to the configured address (none) or one of 1 town addresses',
+      ])
+      expect(contactLinkIssues('<a href="mailto:a@b.de">E-Mail</a>', { email: null, townEmails: null })).toEqual([
+        'mailto: link "mailto:a@b.de", but no e-mail address is configured',
+      ])
+    })
+
+    it('reports links while no number or address is configured', () => {
+      expect(contactLinkIssues('<a href="tel:+4915111268299">Anrufen</a><a href="mailto:a@b.de">E-Mail</a>', {})).toEqual([
+        'tel: link "tel:+4915111268299", but no phone number is configured',
+        'mailto: link "mailto:a@b.de", but no e-mail address is configured',
+      ])
+      expect(contactLinkIssues('<a href="/kontakt/">Kontakt</a><a href="tel:%E0%A4%A">x</a>', { phoneE164: null })).toEqual([
+        'tel: link "tel:%E0%A4%A", but no phone number is configured',
+      ])
+    })
+
+    it('runs on every page of checkOutput only when the contact data is given', () => {
+      const pages = [{ path: '/a/', html: page('/a/', '<h1>A</h1><a href="tel:+49911123456">Anrufen</a>') }]
+      const base = { siteUrl: 'https://x.de', sitemap: ['/a/'], redirectSources: [], assets: new Set<string>(), pages }
+      expect(checkOutput(base)).toEqual([])
+      expect(checkOutput({ ...base, contact }).map((i) => `${i.path} ${i.message}`)).toEqual([
+        '/a/ tel: link "tel:+49911123456" does not dial the configured number +4915111268299',
+      ])
+    })
   })
 })
 

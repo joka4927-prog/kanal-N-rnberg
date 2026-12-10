@@ -10,9 +10,10 @@ const IMAGE = /* groq */ `{
   alt,
   credit,
   rightsConfirmed,
+  aiGenerated,
   crop,
   hotspot,
-  "asset": asset->{ _id, url, "width": metadata.dimensions.width, "height": metadata.dimensions.height, "lqip": metadata.lqip }
+  "asset": asset->{ _id, url, originalFilename, "width": metadata.dimensions.width, "height": metadata.dimensions.height, "lqip": metadata.lqip }
 }`
 
 const RICH_TEXT = /* groq */ `[]{
@@ -84,7 +85,11 @@ export const SITE_CONTENT_QUERY = defineQuery(/* groq */ `{
   },
   "caseStudies": *[_type == "caseStudy"]{
     "id": _id, title, "serviceId": service._ref, "cityId": city._ref, locationDetail, date,
-    "description": description${RICH_TEXT}, "photos": photos[]${IMAGE}, publicationAuthorized, status
+    "description": description${RICH_TEXT}, "photos": photos[]${IMAGE}, "beforeImage": beforeImage${IMAGE},
+    "afterImage": afterImage${IMAGE}, publicationAuthorized, status
+  },
+  "proofItems": *[_type == "proofItem"] | order(order asc){
+    "id": _id, kind, title, description, "image": image${IMAGE}, issuer, validUntil, verified, consentGiven, aiGenerated, order, status
   },
   "reviews": *[_type == "review"] | order(date desc){
     "id": _id, authorName, customerType, locationLabel, "cityId": city._ref, rating, text, date, source, sourceUrl, verified, consentGiven, status

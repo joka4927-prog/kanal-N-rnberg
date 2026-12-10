@@ -14,6 +14,7 @@
  */
 import { getCliClient } from 'sanity/cli'
 import articlePhotos from './seed/articlePhotos.json' with { type: 'json' }
+import { AI_IMAGES, AI_POST_HEADERS, AI_POST_INLINE, AI_SERVICE_IMAGES, aiImageValue, insertAfterListItem } from './seed/aiImages'
 import { author, categories, posts } from './seed/blog'
 import { LOCAL_POST_SLUGS } from './seed/blog-nuernberg'
 import { cityMediaBySlug } from './seed/cityMedia'
@@ -24,7 +25,7 @@ import { cities, regions } from './seed/geography'
 import { landingPages } from './seed/landingPages'
 import { pages } from './seed/pages'
 import { photo, uploadPhotos } from './seed/photos'
-import { ref, resolveInternalLinks, singleRef } from './seed/pt'
+import { key, ref, resolveInternalLinks, singleRef } from './seed/pt'
 import { services } from './seed/services'
 import { FEATURED_CITY_SLUGS, homePage, siteSettings } from './seed/settings'
 import { townAdditions } from './seed/townResearch'
@@ -59,7 +60,7 @@ function need(map: Map<string, string>, slug: string, what: string): string {
 }
 
 /** Texts with links to other documents or photos are written once all targets exist (`finish`). */
-const deferred = (value: unknown) => /"(intern:|_photo")/.test(JSON.stringify(value ?? null))
+const deferred = (value: unknown) => /"(intern:|_photo"|_aiImage")/.test(JSON.stringify(value ?? null))
 const later = <T>(value: T[]): T[] => (deferred(value) ? [] : value)
 
 async function main() {
@@ -247,14 +248,41 @@ async function main() {
     }
 
   for (const s of services) await finish(need(serviceIds, s.slug, 'Leistung'), 'sections', s.sections)
+  const hasHero = (id: string) => client.fetch<boolean>('defined(*[_id == $id][0].heroImage.asset)', { id })
   for (const post of posts) {
     const id = need(postIds, post.slug, 'Beitrag')
-    await finish(id, 'body', post.body)
+    // AI symbol image inside the text (seed/aiImages.ts), written together with the text
+    const inline = AI_POST_INLINE[post.slug]
+    const body = inline
+      ? insertAfterListItem(post.body, inline.after, {
+          _type: 'imageWithRights',
+          _key: key(),
+          _aiImage: inline.image,
+          alt: AI_IMAGES[inline.image].alt,
+        }).body
+      : post.body
+    await finish(id, 'body', body)
+    // Header: the AI symbol image where the owner assigned one, otherwise the Wikimedia photo
+    const aiHeader = AI_POST_HEADERS[post.slug]
     const heroPhoto = articlePhotos[post.slug as keyof typeof articlePhotos]
-    if (heroPhoto && (UPDATE || !(await client.fetch<boolean>('defined(*[_id == $id][0].heroImage.asset)', { id }))))
+    if ((aiHeader || heroPhoto) && (UPDATE || !(await hasHero(id))))
       await client
         .patch(id)
-        .set({ heroImage: await uploadPhotos(client, photo(heroPhoto)) })
+        .set({
+          heroImage: aiHeader
+            ? await aiImageValue(client, aiHeader.image, { crop: aiHeader.crop })
+            : await uploadPhotos(client, photo(heroPhoto!)),
+        })
+        .commit()
+  }
+
+  // AI symbol images of the service pages (owner 2026-12-10); an existing picture is kept
+  for (const [slug, image] of Object.entries(AI_SERVICE_IMAGES)) {
+    const id = serviceIds.get(slug)
+    if (id && (UPDATE || !(await hasHero(id))))
+      await client
+        .patch(id)
+        .set({ heroImage: await aiImageValue(client, image) })
         .commit()
   }
 

@@ -1,0 +1,222 @@
+{
+  "targets": {
+    "live-local": {
+      "capturedAt": "2026-12-10T08:28:38.409Z",
+      "base": "https://kanalreinigung-zentrale.de",
+      "runs": 3,
+      "results": {
+        "home": {
+          "mobile": {
+            "lcp": 1732,
+            "fcp": 1732,
+            "ttfb": 211,
+            "tbt": 420,
+            "cls": 0,
+            "jsBytes": 2406,
+            "cssBytes": 17002,
+            "imageBytes": 0,
+            "fontBytes": 65912,
+            "totalBytes": 123627,
+            "domNodes": 1910,
+            "requests": 8
+          },
+          "desktop": {
+            "lcp": 484,
+            "fcp": 484,
+            "ttfb": 103,
+            "tbt": 39,
+            "cls": 0.0002,
+            "jsBytes": 2409,
+            "cssBytes": 16996,
+            "imageBytes": 0,
+            "fontBytes": 65909,
+            "totalBytes": 123621,
+            "domNodes": 1910,
+            "requests": 8
+          }
+        },
+        "town": {
+          "mobile": {
+            "lcp": 1564,
+            "fcp": 1564,
+            "ttfb": 209,
+            "tbt": 312,
+            "cls": 0,
+            "jsBytes": 2939,
+            "cssBytes": 17000,
+            "imageBytes": 53069,
+            "fontBytes": 65927,
+            "totalBytes": 167799,
+            "domNodes": 1254,
+            "requests": 7
+          },
+          "desktop": {
+            "lcp": 428,
+            "fcp": 428,
+            "ttfb": 101,
+            "tbt": 0,
+            "cls": 0.0003,
+            "jsBytes": 2941,
+            "cssBytes": 17001,
+            "imageBytes": 21218,
+            "fontBytes": 65907,
+            "totalBytes": 135948,
+            "domNodes": 1254,
+            "requests": 7
+          }
+        },
+        "service": {
+          "mobile": {
+            "lcp": 1252,
+            "fcp": 1252,
+            "ttfb": 212,
+            "tbt": 187,
+            "cls": 0,
+            "jsBytes": 0,
+            "cssBytes": 16995,
+            "imageBytes": 0,
+            "fontBytes": 65907,
+            "totalBytes": 98642,
+            "domNodes": 593,
+            "requests": 5
+          },
+          "desktop": {
+            "lcp": 388,
+            "fcp": 388,
+            "ttfb": 106,
+            "tbt": 0,
+            "cls": 0,
+            "jsBytes": 0,
+            "cssBytes": 17002,
+            "imageBytes": 0,
+            "fontBytes": 65911,
+            "totalBytes": 98638,
+            "domNodes": 593,
+            "requests": 5
+          }
+        },
+        "serviceTown": {
+          "mobile": {
+            "lcp": 1340,
+            "fcp": 1340,
+            "ttfb": 211,
+            "tbt": 204,
+            "cls": 0,
+            "jsBytes": 2937,
+            "cssBytes": 16996,
+            "imageBytes": 0,
+            "fontBytes": 65907,
+            "totalBytes": 103251,
+            "domNodes": 685,
+            "requests": 6
+          },
+          "desktop": {
+            "lcp": 384,
+            "fcp": 384,
+            "ttfb": 101,
+            "tbt": 0,
+            "cls": 0.0003,
+            "jsBytes": 2939,
+            "cssBytes": 16997,
+            "imageBytes": 0,
+            "fontBytes": 65906,
+            "totalBytes": 103252,
+            "domNodes": 685,
+            "requests": 6
+          }
+        },
+        "article": {
+          "mobile": {
+            "lcp": 1312,
+            "fcp": 1312,
+            "ttfb": 212,
+            "tbt": 198,
+            "cls": 0,
+            "jsBytes": 0,
+            "cssBytes": 16997,
+            "imageBytes": 13394,
+            "fontBytes": 65913,
+            "totalBytes": 113236,
+            "domNodes": 626,
+            "requests": 6
+          },
+          "desktop": {
+            "lcp": 416,
+            "fcp": 416,
+            "ttfb": 101,
+            "tbt": 0,
+            "cls": 0,
+            "jsBytes": 0,
+            "cssBytes": 17005,
+            "imageBytes": 28627,
+            "fontBytes": 65909,
+            "totalBytes": 128450,
+            "domNodes": 626,
+            "requests": 6
+          }
+        },
+        "contact": {
+          "mobile": {
+            "lcp": 1156,
+            "fcp": 1156,
+            "ttfb": 210,
+            "tbt": 160,
+            "cls": 0,
+            "jsBytes": 0,
+            "cssBytes": 16996,
+            "imageBytes": 0,
+            "fontBytes": 65904,
+            "totalBytes": 98260,
+            "domNodes": 631,
+            "requests": 5
+          },
+          "desktop": {
+            "lcp": 368,
+            "fcp": 368,
+            "ttfb": 100,
+            "tbt": 0,
+            "cls": 0,
+            "jsBytes": 0,
+            "cssBytes": 16994,
+            "imageBytes": 0,
+            "fontBytes": 65900,
+            "totalBytes": 98259,
+            "domNodes": 631,
+            "requests": 5
+          }
+        },
+        "areas": {
+          "mobile": {
+            "lcp": 1100,
+            "fcp": 1100,
+            "ttfb": 174,
+            "tbt": 163,
+            "cls": 0,
+            "jsBytes": 0,
+            "cssBytes": 16995,
+            "imageBytes": 0,
+            "fontBytes": 65905,
+            "totalBytes": 98176,
+            "domNodes": 740,
+            "requests": 5
+          },
+          "desktop": {
+            "lcp": 348,
+            "fcp": 348,
+            "ttfb": 64,
+            "tbt": 0,
+            "cls": 0,
+            "jsBytes": 0,
+            "cssBytes": 16994,
+            "imageBytes": 0,
+            "fontBytes": 65907,
+            "totalBytes": 98176,
+            "domNodes": 740,
+            "requests": 5
+          }
+        }
+      },
+      "note": "Measured on the developer machine (Windows, Edge) on 2026-12-10; article and contact re-measured the same day after a connection stall on this machine (3.2 s TTFB, curl showed 90 ms). Compare only with runs on the same machine; CI uses target live-ci."
+    }
+  }
+}

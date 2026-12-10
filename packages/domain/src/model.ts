@@ -52,6 +52,11 @@ export interface ImageAsset {
   rightsConfirmed: boolean
   credit?: string
   lqip?: string
+  /**
+   * Generated with AI: an illustration, never a photo of a real job. Shown only with the visible
+   * label „KI-generiertes Symbolbild“ (`AiLabel`), never as evidence (`beforeAfterPair`, proof items).
+   */
+  aiGenerated?: boolean
 }
 
 export interface FaqItem {
@@ -238,7 +243,34 @@ export interface CaseStudy {
   date?: string
   description: RichText
   photos: ImageAsset[]
+  /** Own photos of the same job before and after the work; shown only as a pair. */
+  beforeImage?: ImageAsset
+  afterImage?: ImageAsset
   publicationAuthorized: boolean
+  status: PublicationStatus
+}
+
+/** Kinds of real evidence about the business (owner 2026-12-10: prepared, shown only once real items exist). */
+export type ProofKind = 'team' | 'vehicle' | 'equipment' | 'qualification' | 'certificate'
+
+/** One piece of real evidence: a team photo, a vehicle, a machine, a qualification or a certificate. */
+export interface ProofItem {
+  id: string
+  kind: ProofKind
+  title: string
+  description?: string
+  image?: ImageAsset
+  /** Qualifications and certificates: who issued them (e.g. a chamber or an association). */
+  issuer?: string
+  /** ISO date; an expired certificate is never shown. */
+  validUntil?: string
+  /** The owner confirmed that it is real and the company's own (vehicle, machine, document). */
+  verified: boolean
+  /** Everyone recognisable in the photo agreed to its publication (team photos, § 22 KUG). */
+  consentGiven: boolean
+  /** AI-generated images are never evidence. */
+  aiGenerated: boolean
+  order: number
   status: PublicationStatus
 }
 
@@ -398,6 +430,7 @@ export interface SiteContent {
   authors: Author[]
   posts: BlogPost[]
   caseStudies: CaseStudy[]
+  proofItems: ProofItem[]
   reviews: Review[]
   pages: StaticPage[]
   redirects: Redirect[]

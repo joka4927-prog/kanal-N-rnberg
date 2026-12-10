@@ -1,4 +1,4 @@
-import { buildSite, type SiteModel } from '@nsp/domain'
+import { PLACEHOLDER_IDENTITY, buildSite, contactEmail, townContactEmail, type SiteModel } from '@nsp/domain'
 import { CONTENT_SOURCE, PREVIEW_INDEXING, SITE_ENV } from 'astro:env/server'
 import { withoutCallbackOffers } from '../../lib/callback'
 import { callbackActive } from '../../lib/view'
@@ -58,5 +58,15 @@ export function buildReport(site: SiteModel) {
     qualityErrors: failing.length,
     quality: site.reports.filter((r) => r.issues.length > 0),
     redirects: site.redirects,
+    // The central contact data; scripts/check-output.ts compares every tel: and mailto: link with it.
+    contact: {
+      phoneE164: site.content.settings.phoneE164 ?? null,
+      phoneIsPlaceholder: site.content.settings.phoneE164 === PLACEHOLDER_IDENTITY.phoneE164,
+      email: contactEmail(site.content.settings) ?? null,
+      // the towns' own addresses (owner, 2026-12-10), shown on their contact cards
+      townEmails: [
+        ...new Set(site.content.cities.flatMap((city) => (city.email ? [townContactEmail(city, site.content.settings)] : []))),
+      ].filter((email): email is string => Boolean(email)),
+    },
   }
 }

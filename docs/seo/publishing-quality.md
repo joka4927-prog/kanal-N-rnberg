@@ -87,6 +87,17 @@ Two more checks came with the owner's review of 2026-12-08:
 
 Header, menu, mobile call bar, footer, cookie dialog, source lines and photo credits carry `data-nosnippet`, so that Google builds snippets from the page's own content (before, it showed the phone number twice and a municipal phone number). Never put it on main content, with one exception: each phone number of others in the main text (town halls, sewer services, utilities) is wrapped in its own `<span data-nosnippet>` while the page is built (`src/middleware.ts` → `hideOtherPhones` in `lib/snippets.ts`). Readers still see the number; Google can quote the sentence but not the number. Editor notes appear only in builds that search engines do not index (`showEditorNotes`). Snippet changes are confirmed only after Google has recrawled the page (URL inspection in Search Console).
 
+### External sources (monthly, since 2026-12-10)
+
+Every cited source is checked once a month and after larger content changes: `pnpm --filter @nsp/web check:sources` (live site from its sitemap; `--dist dist` for a local build). It requests each external URL once with a generic user agent, one request at a time per host, and writes `sources-<date>.md/.json` with the difference to the previous run. Handling:
+
+- **404/410 or unreachable after a retry:** find the document again at its publisher (or an archived copy) and correct the source; if the fact can no longer be sourced, take it out.
+- **Permanent redirect (301/308):** replace the URL with the verified target (as done on 2026-12-10, `reports/phase3-2026-12-10/source-redirects.json`).
+- **Temporary redirect (302/307):** keep the URL and watch it.
+- **403/429 or a bot filter:** check in a browser. Never remove a source for this status alone, and never try to get around the block.
+
+The yearly re-check of figures (fault numbers, water hardness, inspection intervals, building dates) stays as in CLAUDE.md.
+
 ## 3. Editorial requirements (human review)
 
 Before setting **Freigabestatus → Freigegeben**, the reviewer confirms:

@@ -1,3 +1,4 @@
+import { D1CallClickStore } from './adapters/d1CallClickStore'
 import { D1LeadStore } from './adapters/d1LeadStore'
 import type { D1DatabaseLike, RateLimitBindingLike } from './adapters/bindings'
 import { LogNotifier, ResendNotifier } from './adapters/notifiers'
@@ -10,7 +11,8 @@ import {
   UuidGenerator,
   WebCryptoHasher,
 } from './adapters/runtime'
-import type { LeadApiMode, LeadDependencies, Logger } from './application/ports'
+import { DEFAULT_CALL_CLICK_RETENTION_DAYS } from './application/maintenance'
+import type { CallClickDependencies, LeadApiMode, LeadDependencies, Logger } from './application/ports'
 
 /** Bindings, variables and secrets of the Worker (see wrangler.jsonc and .dev.vars.example). */
 export interface Env {
@@ -24,6 +26,12 @@ export interface Env {
   IP_HASH_SALT?: string
   LEADS_DB?: D1DatabaseLike
   LEAD_RATE_LIMITER?: RateLimitBindingLike
+  /** Phone-click counter (owner 2026-12-10): off unless exactly "true". */
+  CALL_TRACKING_ENABLED?: string
+  /** Bearer token for GET /v1/events/call-click/report (secret). */
+  CALL_REPORT_TOKEN?: string
+  CALL_CLICK_RETENTION_DAYS?: string
+  CALL_RATE_LIMITER?: RateLimitBindingLike
 }
 
 export interface LeadApiConfig {
@@ -88,6 +96,48 @@ export function createDependencies(env: Env, config: LeadApiConfig, logger: Logg
     clock: new SystemClock(),
     ids: new UuidGenerator(),
     hasher: new WebCryptoHasher(),
+    logger,
+    ipHashSalt: present(env.IP_HASH_SALT) ? (env.IP_HASH_SALT as string) : DEVELOPMENT_SALT,
+  }
+}
+
+export interface CallTrackingConfig {
+  enabled: boolean
+  retentionDays: number
+  /** Names of missing settings; non-empty means the counter refuses clicks (503). */
+  missing: string[]
+}
+
+/** The phone-click counter is off by default and fails closed in production until fully configured. */
+export function resolveCallConfig(env: Env): CallTrackingConfig {
+  const mode = resolveMode(env.LEAD_API_MODE)
+  const enabled = env.CALL_TRACKING_ENABLED?.trim() === 'true'
+  const parsed = Number.parseInt(env.CALL_CLICK_RETENTION_DAYS ?? '', 10)
+  const retentionDays = Number.isFinite(parsed) && parsed > 0 ? parsed : DEFAULT_CALL_CLICK_RETENTION_DAYS
+  const missing: string[] = []
+  if (!enabled) missing.push('CALL_TRACKING_ENABLED')
+  if (!env.LEADS_DB) missing.push('LEADS_DB')
+  if (!(env.ALLOWED_ORIGINS ?? '').split(',').some((o) => o.trim())) missing.push('ALLOWED_ORIGINS')
+  if (mode === 'production') {
+    if (!present(env.IP_HASH_SALT)) missing.push('IP_HASH_SALT')
+    if (!present(env.CALL_REPORT_TOKEN)) missing.push('CALL_REPORT_TOKEN')
+    if (!env.CALL_RATE_LIMITER) missing.push('CALL_RATE_LIMITER')
+  }
+  return { enabled, retentionDays, missing }
+}
+
+/** Wires the counter; null while it is off or incomplete. */
+export function createCallDependencies(
+  env: Env,
+  config: CallTrackingConfig,
+  logger: Logger = new ConsoleLogger(),
+): CallClickDependencies | null {
+  if (config.missing.length > 0 || !env.LEADS_DB) return null
+  return {
+    store: new D1CallClickStore(env.LEADS_DB),
+    rateLimiter: env.CALL_RATE_LIMITER ? new BindingRateLimiter(env.CALL_RATE_LIMITER) : new AllowAllRateLimiter(),
+    hasher: new WebCryptoHasher(),
+    clock: new SystemClock(),
     logger,
     ipHashSalt: present(env.IP_HASH_SALT) ? (env.IP_HASH_SALT as string) : DEVELOPMENT_SALT,
   }

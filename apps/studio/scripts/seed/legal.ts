@@ -84,12 +84,18 @@ export const legalPages: PageSeed[] = [
       'Welche Daten wir verarbeiten, wenn Sie diese Website besuchen, uns anrufen oder einen Rückruf anfordern, und welche Rechte Sie haben.',
     seoTitle: 'Datenschutzerklärung',
     metaDescription:
-      'Datenschutzerklärung von Kanalreinigung Zentrale: Hosting, Bilder, Anrufe und Rückrufformular, Karte und Ihre Rechte.',
+      'Datenschutzerklärung von Kanalreinigung Zentrale: Hosting, Bilder, Anrufe und Rückrufformular, Karte, Statistik und Ihre Rechte.',
     // Order and wording follow the owner's other privacy policy (2026-12-09), adapted to this site
     // (checked in the code that day): images from cdn.sanity.io, OpenStreetMap after consent (choice in
     // localStorage), callback form stored in Cloudflare D1 with an IP hash, deleted after 180 days,
     // honeypot + fill time + Turnstile, Resend for notifications. Not taken over: the Frankfurt office,
     // the mailbox provider (not known yet), partner companies (own staff do all jobs), Google Maps.
+    // 2026-12-10 (Phase 3 §2/§14): section 7 „Statistik“ replaces the claim that the site uses no
+    // analytics. Variant B of docs/legal/datenschutz-statistik.md: phone-click counter and Cloudflare Web
+    // Analytics load only after consent (components/layout/Statistics.astro). Publish it only together
+    // with the statistics go-live; until then the Cloudflare dashboard must not inject the beacon.
+    // Facts: Cloudflare docs of 2026-12-10 (reports/phase3-2026-12-10/research/cf-web-analytics.md),
+    // lead-api migration 0002 (day, path, placement, count; 400 days). Lawyer review pending.
     body: pt(
       h2('1. Verantwortlicher'),
       p('Verantwortlich für die Datenverarbeitung auf dieser Website (Kanalreinigung Zentrale) ist:'),
@@ -97,7 +103,7 @@ export const legalPages: PageSeed[] = [
       ul([`**Anschrift:** ${ADDRESS}`, `**Telefon:** ${PHONE}`, `**E-Mail:** [${EMAIL}](mailto:${EMAIL})`]),
       h2('2. Das Wichtigste in Kürze'),
       ul([
-        'Diese Website setzt keine Analyse-, Tracking- oder Werbedienste ein und keine Cookies für solche Zwecke.',
+        'Werbedienste und Cookies für Analyse oder Werbung setzen wir nicht ein. Statistiken erheben wir nur, wenn Sie zustimmen (Abschnitt 7).',
         'Schriftarten werden von unserem eigenen Server geladen, nicht von Google.',
         'Eine Karte von OpenStreetMap wird erst geladen, wenn Sie zustimmen.',
         'Personenbezogene Daten verarbeiten wir nur, um die Website bereitzustellen und Ihre Anfragen zu beantworten.',
@@ -142,9 +148,42 @@ export const legalPages: PageSeed[] = [
       p(
         'Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Ihre Auswahl merkt sich Ihr Browser im lokalen Speicher, damit wir Sie nicht jedes Mal fragen; diese Information bleibt auf Ihrem Gerät (§ 25 Abs. 2 Nr. 2 TDDDG). Sie können die Einwilligung jederzeit über „Datenschutz-Einstellungen“ am Ende jeder Seite widerrufen.',
       ),
-      h2('7. Verschlüsselung'),
+      h2('7. Statistik (nur mit Ihrer Einwilligung)'),
+      p(
+        'Wenn Sie unter „Datenschutz-Einstellungen“ der Statistik zustimmen, messen wir, wie unsere Website genutzt wird. Ohne Ihre Zustimmung wird dafür nichts geladen und nichts gesendet. Wir nutzen zwei Verfahren.',
+      ),
+      h3('Zähler für Klicks auf unsere Telefonnummer'),
+      p(
+        'Klicken Sie auf eine unserer Telefonnummern, sendet Ihr Browser an unseren Server bei Cloudflare (siehe Abschnitt 3), auf welcher Seite und an welcher Stelle der Seite Sie geklickt haben, zum Beispiel in der Kopfzeile oder in der Kontaktkarte. Gespeichert werden nur der Tag, die Seite, die Stelle und die Zahl der Klicks, ohne Cookie und ohne Kennung. Ob danach ein Anruf zustande kam, erfahren wir daraus nicht.',
+      ),
+      p(
+        'Um Missbrauch zu begrenzen, prüft unser Server anhand eines Prüfwerts (Hash) Ihrer IP-Adresse, ob von derselben Verbindung auffällig oft geklickt wird. Weder die IP-Adresse noch der Prüfwert werden in unserer Datenbank gespeichert. Die Tageszahlen löschen wir nach 400 Tagen.',
+      ),
+      h3('Cloudflare Web Analytics'),
+      p(
+        'Außerdem lädt Ihr Browser nach Ihrer Zustimmung ein kleines Programm (Skript) von Cloudflare, Inc. (Anschrift siehe Abschnitt 3) von static.cloudflareinsights.com. Es zeigt uns in zusammengefasster Form, wie oft unsere Seiten aufgerufen werden, von welchen Websites Besucher kommen und wie schnell die Seiten laden. Angaben zu einzelnen Besuchern sehen wir nicht. Wenn eine Seite geladen ist und wenn Sie sie verlassen, sendet das Skript diese Angaben an Cloudflare:',
+      ),
+      ul([
+        'die Adresse der aufgerufenen und der vorher besuchten Seite, jeweils ohne Zusätze nach „?“ oder „#“',
+        'Ladezeiten und Messwerte zur Darstellung der Seite, dabei auch, welches Seitenelement langsam geladen oder verschoben wurde',
+        'die Art des Aufrufs (zum Beispiel Link oder Neuladen) und bei einer langsamen Bedienung, ob sie mit Maus, Finger oder Tastatur erfolgte',
+        'Browser und Betriebssystem mit Versionsnummer',
+        'die Speichernutzung des Browsers, falls der Browser sie mitteilt',
+        'eine Zufallskennung, die nur für diesen einen Seitenaufruf gilt',
+      ]),
+      p(
+        'Dabei erhält Cloudflare Ihre IP-Adresse. Nach Angaben von Cloudflare wird sie im nächstgelegenen Rechenzentrum verworfen und nicht gespeichert; gespeichert wird das Land, aus dem der Aufruf kommt. Nach Angaben von Cloudflare setzt das Skript keine Cookies und speichert nichts in Ihrem Browser. Cloudflare bewahrt die einzelnen Messwerte 7 Tage auf, danach nur eine zusammengefasste Stichprobe von etwa 10 Prozent. Wir können die Auswertungen der letzten sechs Monate abrufen.',
+      ),
+      p(
+        'Cloudflare verarbeitet die Daten in unserem Auftrag (Art. 28 DSGVO). Die Messwerte können in Rechenzentren außerhalb der EU verarbeitet werden, auch in den USA. Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert; für die USA besteht damit ein Angemessenheitsbeschluss der EU-Kommission vom 10. Juli 2023. Ergänzend gelten die Standardvertragsklauseln der EU-Kommission (Art. 46 DSGVO).',
+      ),
+      h3('Rechtsgrundlage und Widerruf'),
+      p(
+        'Rechtsgrundlage für beide Verfahren ist Ihre Einwilligung (§ 25 Abs. 1 TDDDG, Art. 6 Abs. 1 lit. a DSGVO). Sie können sie jederzeit über „Datenschutz-Einstellungen“ am Ende jeder Seite widerrufen. Danach zählen wir keine Klicks mehr, und ab dem nächsten Seitenaufruf wird das Skript von Cloudflare nicht mehr geladen. Der Widerruf ändert nichts daran, dass die Verarbeitung bis dahin rechtmäßig war (Art. 7 Abs. 3 DSGVO). Ihre Auswahl merkt sich Ihr Browser im lokalen Speicher (siehe Abschnitt 6).',
+      ),
+      h2('8. Verschlüsselung'),
       p('Diese Website wird nur verschlüsselt über HTTPS ausgeliefert. So können Dritte die Daten, die Sie an uns senden, nicht mitlesen.'),
-      h2('8. Ihre Rechte'),
+      h2('9. Ihre Rechte'),
       p('Sie haben das Recht auf:'),
       ul([
         'Auskunft über Ihre gespeicherten Daten (Art. 15 DSGVO)',
@@ -161,7 +200,7 @@ export const legalPages: PageSeed[] = [
       p(
         'Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel bei der Behörde Ihres Bundeslandes. In Bayern ist das für Unternehmen das Bayerische Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach.',
       ),
-      h2('9. Stand'),
+      h2('10. Stand'),
       p('Stand: Dezember 2026. Wir passen diese Erklärung an, wenn sich die Website oder die Rechtslage ändert.'),
     ),
   },

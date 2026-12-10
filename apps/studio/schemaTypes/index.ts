@@ -1,4 +1,4 @@
-import { blogCategory, blogPost, author, caseStudy, page, redirect, service } from './documents/content'
+import { blogCategory, blogPost, author, caseStudy, page, proofItem, redirect, service } from './documents/content'
 import { district } from './documents/district'
 import { city, cityLandingPage, cityServicePage, region } from './documents/geography'
 import { homePage, siteSettings } from './documents/settings'
@@ -21,6 +21,7 @@ export const schemaTypes = [
   blogCategory,
   author,
   caseStudy,
+  proofItem,
   review,
   page,
   redirect,

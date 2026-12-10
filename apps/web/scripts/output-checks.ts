@@ -142,6 +142,86 @@ export function exposedPhones(html: string): string[] {
   return [...found]
 }
 
+const AI_IMAGE = /<img\b[^>]*\sdata-ai-image\b[^>]*>/gi
+/** The label is the very next element after the image (`AiLabel`), with its fixed wording. */
+const AI_LABEL_NEXT = /^\s*<span\b[^>]*\sdata-ai-label\b[^>]*>\s*KI-generiertes Symbolbild\s*<\/span>/i
+
+/**
+ * AI images (`data-ai-image`) whose visible label „KI-generiertes Symbolbild“ is missing (owner 2026-12-10,
+ * § 5 UWG, EU AI Act Art. 50). Returns the alt text of each such image.
+ */
+export function unlabelledAiImages(html: string): string[] {
+  return [...html.matchAll(AI_IMAGE)]
+    .filter((m) => !AI_LABEL_NEXT.test(html.slice(m.index + m[0].length)))
+    .map((m) => decodeEntities(attr(m[0], 'alt') ?? ''))
+}
+
+/**
+ * Pictures of methods the business has not confirmed as its own service (owner 2026-12-10: the
+ * Schlauchliner image) may only explain the method in a Ratgeber article, never advertise it on a
+ * service, town or other page. Matched by file name and by alt text.
+ */
+const EDUCATIONAL_ONLY_IMAGE = /grabenlose-rohrsanierung|schlauchliner/i
+
+export function educationalOnlyImages(html: string): string[] {
+  return (html.match(/<img\b[^>]*>/gi) ?? [])
+    .filter((tag) =>
+      EDUCATIONAL_ONLY_IMAGE.test(`${attr(tag, 'src') ?? ''} ${attr(tag, 'srcset') ?? ''} ${decodeEntities(attr(tag, 'alt') ?? '')}`),
+    )
+    .map((tag) => decodeEntities(attr(tag, 'alt') ?? ''))
+}
+
+/** The central contact data of the site settings (build report `contact`). */
+export interface ContactConfig {
+  /** siteSettings.phoneE164; null or missing while no number is set. */
+  phoneE164?: string | null
+  /** The address visitors may write to (`contactEmail`); null or missing while there is none. */
+  email?: string | null
+  /** The towns' own addresses (`townContactEmail`), shown on their contact cards; also allowed in mailto: links. */
+  townEmails?: readonly string[] | null
+}
+
+/**
+ * Every `tel:` link dials the central phone number and every `mailto:` link writes to the central
+ * address or one of the towns' addresses, so no page keeps an outdated or mistyped number or address.
+ * A number shown as link text is the one the link dials.
+ */
+export function contactLinkIssues(html: string, contact: ContactConfig): string[] {
+  const issues = new Set<string>()
+  const phone = contact.phoneE164 ? phoneDigits(contact.phoneE164) : undefined
+  const email = contact.email?.trim().toLowerCase()
+  const towns = (contact.townEmails ?? []).map((town) => town.trim().toLowerCase()).filter(Boolean)
+  const allowed = new Set(email ? [email, ...towns] : towns)
+  const others = towns.length > 0 ? ` or one of ${towns.length} town addresses` : ''
+  for (const [, tag = '', inner = ''] of html.matchAll(/(<a\b[^>]*>)([\s\S]*?)<\/a>/gi)) {
+    const href = decodeEntities(attr(tag, 'href') ?? '').trim()
+    if (/^tel:/i.test(href)) {
+      const dialled = phoneDigits(safeDecode(href.slice(4)))
+      if (!phone) issues.add(`tel: link "${href}", but no phone number is configured`)
+      else if (dialled !== phone) issues.add(`tel: link "${href}" does not dial the configured number ${contact.phoneE164}`)
+      const shown = decodeEntities(inner.replace(/<[^>]+>/g, ' '))
+      for (const [number] of shown.matchAll(PHONE_IN_TEXT))
+        if (phoneDigits(number) !== dialled) issues.add(`tel: link shows "${number}" but dials "${href}"`)
+    } else if (/^mailto:/i.test(href)) {
+      const address = safeDecode(href.slice('mailto:'.length).split('?')[0] ?? '')
+        .trim()
+        .toLowerCase()
+      if (allowed.size === 0) issues.add(`mailto: link "${href}", but no e-mail address is configured`)
+      else if (!allowed.has(address))
+        issues.add(`mailto: link "${href}" does not write to the configured address ${contact.email ?? '(none)'}${others}`)
+    }
+  }
+  return [...issues]
+}
+
+function safeDecode(value: string): string {
+  try {
+    return decodeURIComponent(value)
+  } catch {
+    return value
+  }
+}
+
 /** "Rohrreinigung in Fürth" and "Rohrreinigung Fürth" are the same search phrase. */
 export function linkPhrase(text: string): string {
   return text
@@ -201,6 +281,8 @@ export interface CheckInput {
    * (see `sitemapEntries`). A preview opened with PREVIEW_INDEXING is checked like production.
    */
   preview?: boolean
+  /** Central phone and e-mail; when given, every tel: and mailto: link is compared with them. */
+  contact?: ContactConfig
 }
 
 /** Runs all checks and returns every problem found. */
@@ -280,6 +362,12 @@ export function checkOutput(input: CheckInput): OutputIssue[] {
     for (const pair of gluedWords(page.html)) add(`words run together between two elements: "${pair.replace('|', '')}"`)
 
     for (const number of exposedPhones(page.html)) add(`phone number of others without data-nosnippet: "${number}"`)
+
+    for (const alt of unlabelledAiImages(page.html)) add(`AI image without the label „KI-generiertes Symbolbild“: "${alt}"`)
+    if (!page.path.startsWith('/ratgeber/'))
+      for (const alt of educationalOnlyImages(page.html)) add(`image of an unconfirmed method outside the Ratgeber: "${alt}"`)
+
+    if (input.contact) for (const message of contactLinkIssues(page.html, input.contact)) add(message)
 
     // A request for a callback must reach a form that can take it (not the phone panel in its place).
     for (const raw of facts.links) {

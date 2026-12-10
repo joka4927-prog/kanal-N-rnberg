@@ -1,6 +1,7 @@
 import type {
   BlogPost,
   CaseStudy,
+  ProofItem,
   City,
   DistrictGroup,
   DistrictLabel,
@@ -59,11 +60,22 @@ const rawImageSchema = z
     alt: optStr,
     credit: optStr,
     rightsConfirmed: bool,
+    aiGenerated: bool,
     crop: z.unknown().optional(),
     hotspot: z.unknown().optional(),
-    asset: z.object({ _id: str, url: str, width: z.number().nullish(), height: z.number().nullish(), lqip: optStr }).nullish(),
+    asset: z
+      .object({ _id: str, url: str, originalFilename: optStr, width: z.number().nullish(), height: z.number().nullish(), lqip: optStr })
+      .nullish(),
   })
   .nullish()
+
+/**
+ * The uploaded file name, kept in the image URL (`…/abc-1448x1086.webp/hochdruck-kanalreinigung-symbolbild.webp`)
+ * when it is a clean German slug. Camera or Wikimedia names („IMG_0042.JPG“, „Nuernberg_Hufelandstr.JPG“) are left out.
+ */
+export function vanityFilename(name: string | undefined): string | undefined {
+  return name && /^[a-z0-9]+(?:-[a-z0-9]+)*\.(?:webp|jpe?g|png|avif)$/.test(name) ? name : undefined
+}
 
 const trustPointsSchema = z.array(z.object({ title: strDefault(), text: strDefault(), icon: strDefault('document') })).nullish()
 const faqSchema = z.array(z.object({ question: strDefault(), answer: strDefault() })).nullish()
@@ -278,10 +290,31 @@ export const rawContentSchema = z.object({
       date: optStr,
       description: richTextSchema,
       photos: z.array(rawImageSchema).nullish(),
+      beforeImage: rawImageSchema,
+      afterImage: rawImageSchema,
       publicationAuthorized: bool,
       status: statusSchema,
     }),
   ),
+  // Recorded snapshots before 2026-12-10 have no proof items.
+  proofItems: z
+    .array(
+      z.object({
+        id: str,
+        kind: z.enum(['team', 'vehicle', 'equipment', 'qualification', 'certificate']),
+        title: strDefault(),
+        description: optStr,
+        image: rawImageSchema,
+        issuer: optStr,
+        validUntil: optStr,
+        verified: bool,
+        consentGiven: bool,
+        aiGenerated: bool,
+        order: z.number().nullish(),
+        status: statusSchema,
+      }),
+    )
+    .nullish(),
   reviews: z
     .array(
       z.object({
@@ -397,10 +430,9 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
   const builder = createImageUrlBuilder({ projectId: options.projectId, dataset: options.dataset })
   const image = (img: RawImage): ImageAsset | undefined => {
     if (!img?.asset) return undefined
-    const url = builder
-      .image({ asset: { _ref: img.asset._id }, crop: img.crop as never, hotspot: img.hotspot as never })
-      .auto('format')
-      .url()
+    const source = builder.image({ asset: { _ref: img.asset._id }, crop: img.crop as never, hotspot: img.hotspot as never }).auto('format')
+    const vanity = vanityFilename(img.asset.originalFilename)
+    const url = (vanity ? source.vanityName(vanity) : source).url()
     return {
       url,
       width: img.asset.width ?? 1600,
@@ -409,6 +441,7 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
       rightsConfirmed: img.rightsConfirmed,
       credit: img.credit,
       lqip: img.asset.lqip,
+      ...(img.aiGenerated ? { aiGenerated: true } : {}),
     }
   }
 
@@ -591,8 +624,25 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
     date: c.date,
     description: c.description,
     photos: (c.photos ?? []).map(image).filter((i): i is ImageAsset => Boolean(i)),
+    beforeImage: image(c.beforeImage),
+    afterImage: image(c.afterImage),
     publicationAuthorized: c.publicationAuthorized,
     status: c.status,
+  }))
+
+  const proofItems: ProofItem[] = (data.proofItems ?? []).map((p) => ({
+    id: p.id,
+    kind: p.kind,
+    title: p.title,
+    description: p.description,
+    image: image(p.image),
+    issuer: p.issuer,
+    validUntil: p.validUntil,
+    verified: p.verified,
+    consentGiven: p.consentGiven,
+    aiGenerated: p.aiGenerated,
+    order: p.order ?? 10,
+    status: p.status,
   }))
 
   const pages: StaticPage[] = data.pages.map((p) => ({
@@ -621,6 +671,7 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
     authors: data.authors.map((a) => ({ ...a, isOrganization: a.isOrganization ?? true })),
     posts,
     caseStudies,
+    proofItems,
     reviews: (data.reviews ?? []).map((r) => ({
       id: r.id,
       authorName: r.authorName,

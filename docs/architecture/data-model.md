@@ -31,7 +31,7 @@ erDiagram
   HOME_PAGE }o--o{ BLOG_POST : "featuredPosts (max 3)"
 ```
 
-`SITE_SETTINGS` (`siteSettings`) and `HOME_PAGE` (`homePage`) are singletons with fixed document ids. `PAGE` and `REDIRECT` stand alone.
+`SITE_SETTINGS` (`siteSettings`) and `HOME_PAGE` (`homePage`) are singletons with fixed document ids. `PAGE`, `PROOF_ITEM` and `REDIRECT` stand alone.
 
 ## Shared conventions
 
@@ -41,7 +41,7 @@ erDiagram
 | `status` (Freigabestatus) | `draft` \| `in_review` \| `approved` \| `archived`; default `draft`. Present on region, service, cityLandingPage, cityServicePage, blogPost, caseStudy, page, homePage. Production routes only `approved`; preview shows everything except `archived`. |
 | Sanity publish vs. approval | *Publishing* in the Studio makes a document readable by builds (public dataset, `published` perspective; drafts are never read). *Approval* (`status = approved`) makes it eligible for production. This two-step model is the editorial workflow on the Free plan. |
 | Slugs | Generated with `normalizeSlug` from `packages/domain` (ä→ae, ö→oe, ü→ue, ß→ss), validated with `isValidSlug`, unique per type. Root page slugs cannot use reserved segments (`leistungen`, `einsatzgebiete`, `ratgeber`, `notdienst`, …). |
-| Images (`imageWithRights`) | Image with hotspot, **required alt text**, optional credit, `rightsConfirmed` flag. Production never shows unconfirmed images, and unconfirmed images fail the quality check. |
+| Images (`imageWithRights`) | Image with hotspot, **required alt text**, optional credit, `rightsConfirmed` flag, `aiGenerated` flag (2026-12-10: the site shows the label „KI-generiertes Symbolbild“ after every such image, `AiLabel`; never evidence). The uploaded file name stays in the image URL when it is a clean slug (`asset->originalFilename`, `vanityFilename`). Production never shows unconfirmed images, and unconfirmed images fail the quality check. |
 | Rich text (`richText`) | Portable Text: normal, H2–H4, bullet/number lists, strong/em, `internalLink` (reference to service, cityLandingPage, blogPost or page; rendered as plain text if the target is not generated), external `link` (https/mailto/tel), inline image, `callout` (tip/warning), `dataTable` (caption, 2–3 columns, rows; three columns become labelled blocks on phones). |
 | FAQ (`faqItem`) | Inline `question` + plain-text `answer`. Location FAQs live on the city page, so generic FAQs are not repeated across cities. |
 
@@ -77,7 +77,7 @@ erDiagram
 
 A city may exist without a landing page; it then appears in preview directories as „in Planung“ and nowhere in production unless its coverage is confirmed.
 
-City can store the company's own office: `branchStreet`, `branchPostalCode` and `branchConfirmed`. `branchAddress(city, indexed)` returns it on builds that search engines index (production, an opened preview) only when confirmed; closed builds show unconfirmed addresses too. Never enter town halls or other people's addresses. City also has `email` (owner, 2026-12-10): the address of that place, shown on its contact card; `townContactEmail(city, settings)` falls back to `siteSettings.email` when it is empty or invalid. Company pages (Kontakt, Über uns, Ratgeber), footer, legal pages and JSON-LD use `siteSettings.email`.
+City can store the company's own office: `branchStreet`, `branchPostalCode` and `branchConfirmed`. `branchAddress(city, indexed)` returns it on builds that search engines index (production, an opened preview) only when confirmed; closed builds show unconfirmed addresses too. Never enter town halls or other people's addresses. City also has `email` (owner, 2026-12-10): the address of that place, shown on its contact card; `townContactEmail(city, settings)` falls back to `siteSettings.email` when it is empty or invalid. Company pages (Kontakt, Über uns, Ratgeber), footer, legal pages and JSON-LD use `siteSettings.email`. The build report lists the town addresses (`contact.townEmails`), and `check:output` accepts mailto links only to these and the central address.
 
 City also stores `population`, `populationAsOf` and `populationSource` (Bayerisches Landesamt für Statistik); the homepage cards and the area directory sort by population and show the reference date. Town photos live on the landing page (`heroImage`, Wikimedia Commons with credit and licence).
 
@@ -138,15 +138,18 @@ Source of the seeded texts: `apps/studio/scripts/seed/cityServices/{town}.json` 
 - **Author:** `name`, `role`, `bio`, `isOrganization` (default true). The seeded author is „Redaktion“. Real persons are only added with their consent.
 
 ### Case study (`caseStudy`)
-`title`, `service` (required), `city` (actual location, required), `locationDetail` (district only, no street), `date`, `description` (approved text), `photos[]` (own photographs), `publicationAuthorized` (an approved status without it fails validation), `status`. Shown on the city page only when authorised. No case studies are seeded, because none exist.
+`title`, `service` (required), `city` (actual location, required), `locationDetail` (district only, no street), `date`, `description` (approved text), `photos[]` (own photographs), `beforeImage` / `afterImage` (own photos of the same job; `beforeAfterPair()` returns them only as a pair with confirmed rights for both, 2026-12-10), `publicationAuthorized` (an approved status without it fails validation), `status`. Shown on the city page only when authorised. No case studies are seeded, because none exist.
+
+### Evidence (`proofItem`, 2026-12-10)
+`kind` (`team` | `vehicle` | `equipment` | `qualification` | `certificate`), `title` (≤ 80), `description` (≤ 280), `image` (`imageWithRights`; required for team, vehicle, equipment), `issuer` and `validUntil` (qualifications and certificates), `verified` (set by the owner only: real and the company’s own), `consentGiven` (team photos, § 22 KUG), `aiGenerated` (validation rejects `true`: AI images are never evidence), `order`, `status`. `publishableProof(items, { env, today, kinds })` shows an item only when its status is visible for the build, it is verified, not AI-generated, its image has confirmed rights, photo kinds have a photo, team photos have consent and a certificate is still valid. Rendered by `ProofCards` on Über uns (Technik: vehicles and equipment; Team: qualifications and certificates); a verified team photo replaces the AI symbol image there. Nothing is seeded: the section stays invisible until real items exist.
 
 ### Page (`page`)
 `title`, `slug` (root level, reserved segments rejected), `kind` (`company` \| `contact` \| `legal`: Impressum, Datenschutz, AGB), `intro`, `body`, `seoTitle`, `metaDescription`, `legalReviewCompleted` (legal pages), `status`. `impressum` and `datenschutz` are **required** for production.
 
 ### Site settings (`siteSettings`, singleton) — "Business Settings"
-`brandName`, `legalName` (operator named in the Impressum), `copyrightHolder` (only the copyright line in the footer; falls back to `legalName`, then the brand), `businessModel` (`unconfirmed` \| `direct` \| `intermediary`), `intermediaryDisclosure` (required when intermediary), `phoneDisplay`, `phoneE164` (E.164), `email`, `address {street, postalCode, city}`, `addressVerified`, `openingHours[]`, `openingHoursVerified`, `emergencyServiceConfirmed`, `serviceAreaStatement`, `socialLinks[]`, `defaultMetaDescription`, `defaultOgImage`.
+`brandName`, `legalName` (operator named in the Impressum), `copyrightHolder` (only the copyright line in the footer, „© {Jahr} {copyrightHolder} – All Rights Reserved“; falls back to `legalName`, then the brand; since 2026-12-10 „Zentral Rohr & Kanalreinigung“), `businessModel` (`unconfirmed` \| `direct` \| `intermediary`), `intermediaryDisclosure` (required when intermediary), `phoneDisplay`, `phoneE164` (E.164), `email`, `address {street, postalCode, city}`, `addressVerified`, `openingHours[]`, `openingHoursVerified`, `emergencyServiceConfirmed`, `serviceAreaStatement`, `socialLinks[]`, `defaultMetaDescription`, `defaultOgImage`.
 
-`address` is the company's office in Germany (owner 2026-12-09: Katzwanger Straße 150, 90461 Nürnberg), `addressVerified` is set by the owner once the right to use it is contractually confirmed. `officeAddress(settings, indexed)` returns it on indexed builds only when verified; `contactAddress(city, settings, indexed)` puts it on the primary city's contact card (otherwise the town's branch). Verified, it also appears in the footer, the Kontakt operator line, the Impressum („Büro in Deutschland“) and the homepage JSON-LD (`HomeAndConstructionBusiness` with `PostalAddress`; without it `Organization`).
+`address` is the company's office in Germany (owner 2026-12-09: Katzwanger Straße 150, 90461 Nürnberg), `addressVerified` is set by the owner once the right to use it is contractually confirmed. `officeAddress(settings, indexed)` returns it on indexed builds only when verified; `contactAddress(city, settings, indexed)` puts it on the primary city's contact card (otherwise the town's branch). Verified, it also appears in the footer, the Kontakt operator line and the homepage JSON-LD (the Impressum names the address in its CMS text since 2026-12-10, owner) (`HomeAndConstructionBusiness` with `PostalAddress`; without it `Organization`).
 
 Unverified opening hours and addresses are never shown or emitted as structured data. An incomplete identity blocks production builds.
 
@@ -161,4 +164,9 @@ Hero (eyebrow, H1, intro, points, image), `highlights[]` (max. 3 `trustPoint`s d
 
 ## Raw snapshot shape
 
-`SITE_CONTENT_QUERY` returns one object with keys `settings`, `home`, `regions`, `cities`, `services`, `landingPages`, `categories`, `authors`, `posts`, `caseStudies`, `pages`, `redirects`. References are flattened to id arrays (`servicesIds`, `nearbyCitiesIds`, `relatedPostsIds`, …). The same shape is stored in `apps/web/fixtures/content.snapshot.json` for deterministic tests.
+`SITE_CONTENT_QUERY` returns one object with keys `settings`, `home`, `regions`, `cities`, `services`, `landingPages`, `cityServicePages`, `categories`, `authors`, `posts`, `caseStudies`, `proofItems`, `reviews`, `pages`, `redirects`. References are flattened to id arrays (`servicesIds`, `nearbyCitiesIds`, `relatedPostsIds`, …). The same shape is stored in `apps/web/fixtures/content.snapshot.json` for deterministic tests.
+
+## Lead API tables (Cloudflare D1, not Sanity)
+
+- `leads` (migration `0001`): callback requests, see `docs/deployment/deployment-guide.md`.
+- `call_clicks_daily` (migration `0002`, prepared 2026-12-10, off): `day` (Europe/Berlin), `path`, `placement` (`header` | `call-bar` | `contact-card` | `main` | `footer`), `clicks`; primary key (day, path, placement). Counted only after consent; no IP address, user agent, time of day or identifier is stored; rows older than `CALL_CLICK_RETENTION_DAYS` (400) are deleted by the daily cron. Details: `docs/privacy/phone-click-tracking.md`.

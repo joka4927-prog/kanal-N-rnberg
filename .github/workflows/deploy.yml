@@ -119,6 +119,23 @@ jobs:
         shell: bash
         run: pnpm --filter @nsp/web exec wrangler deploy $WRANGLER_ARGS
 
+      # Read-only checks of what is now live (owner 2026-12-10). They change nothing; a failure marks the
+      # run red, and GitHub notifies by e-mail. Reports: job summary and the artifact below.
+      - name: Wait until the new version is served
+        run: sleep 45
+
+      - name: Install browser for the live checks
+        run: pnpm --filter @nsp/web exec playwright install --with-deps chromium
+
+      - name: Post-deployment check (read-only)
+        run: pnpm --filter @nsp/web run verify:live --base "$PUBLIC_SITE_URL" --dist dist --mobile
+
+      - name: Performance check (lab, read-only)
+        if: ${{ !cancelled() }}
+        # Fails only on a regression against the stored CI baseline (perf/baseline.json, target live-ci);
+        # budget breaches are reported in the summary.
+        run: pnpm --filter @nsp/web run perf:check --base "$PUBLIC_SITE_URL" --target live-ci --runs 3 --assert-regressions
+
       - name: Upload build report
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4

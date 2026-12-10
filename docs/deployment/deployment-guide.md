@@ -145,6 +145,10 @@ Remove-Item Env:SITE_ENV, Env:PUBLIC_SITE_URL, Env:DEPLOY
 
 Deploy only happens when every check passes. A failed production build (`ProductionReadinessError`, Zod validation, output check) leaves the last deployed version live.
 
+**After the upload (read-only, since 2026-12-10):** `verify:live` loads every sitemap URL of the deployed site (status, canonical, robots, tel:/mailto: links, mobile view) and `perf:check --target live-ci --assert-regressions` measures seven page types in the lab. Both change nothing; a failure marks the run red (GitHub e-mails the owner), but the new version stays live – roll back as in § 7 if needed. Reports: job summary and the `build-report-deploy` artifact (`.reports/`).
+
+**CI performance baseline (one-time step):** `perf/baseline.json` holds only the local baseline (`live-local`). Until a `live-ci` baseline exists, the CI step checks the budgets only and cannot detect regressions. After the first deploy with this step, take `results` from `perf-live-ci.json` in the artifact and store it as `targets["live-ci"]` (same shape as `live-local`, with `capturedAt`, `base`, `runs`), review the numbers, and commit. Measurements from a local machine are not a substitute: the CI runner is slower.
+
 ## 5. Configuration reference
 
 ### 5.1 Website (`apps/web`) — build-time
@@ -159,6 +163,8 @@ Deploy only happens when every check passes. A failed production build (`Product
 | `PUBLIC_TURNSTILE_SITE_KEY` | env | when the lead API runs in production | Public |
 | `DEPLOY` | env | set by deploy pipeline | Refuses fixture content |
 | `ASTRO_OUT_DIR` | env | internal | Used by `build:fixtures` |
+| `PUBLIC_CALL_TRACKING_URL` | env | no (empty = off) | Lead API origin for the consent-based phone-click counter (`docs/privacy/phone-click-tracking.md`); set only with the owner's approval |
+| `PUBLIC_CF_BEACON_TOKEN` | env | no (empty = off) | Cloudflare Web Analytics token for the JS snippet after consent; the dashboard's automatic injection must be off |
 
 ### 5.2 Lead API (`apps/lead-api`)
 

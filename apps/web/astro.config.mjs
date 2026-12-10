@@ -46,6 +46,10 @@ export default defineConfig({
       }),
       PUBLIC_LEAD_API_URL: envField.string({ context: 'client', access: 'public', optional: true }),
       PUBLIC_TURNSTILE_SITE_KEY: envField.string({ context: 'client', access: 'public', optional: true }),
+      // Consent-based statistics (prepared 2026-12-10, off): lead-api base URL for the phone-click counter and
+      // the Cloudflare Web Analytics site token (JS snippet). Set only after the owner's approval.
+      PUBLIC_CALL_TRACKING_URL: envField.string({ context: 'client', access: 'public', optional: true }),
+      PUBLIC_CF_BEACON_TOKEN: envField.string({ context: 'client', access: 'public', optional: true }),
     },
   },
   vite: {

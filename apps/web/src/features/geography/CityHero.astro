@@ -1,6 +1,7 @@
 ---
 import { emergencyLink, type Breadcrumb, type City, type CityLandingPage, type ServiceIcon, type SiteModel } from '@nsp/domain'
 import RichText from '../../components/content/RichText.astro'
+import AiLabel from '../../components/ui/AiLabel.astro'
 import Icon from '../../components/ui/Icon.astro'
 import { callbackActive, phoneView } from '../../lib/view'
 import ServiceScene from '../services/ServiceScene.astro'
@@ -60,7 +61,7 @@ const image = page.heroImage && (page.heroImage.rightsConfirmed || site.env !== 
     </div>
 
     {image && (
-      <figure class="w-full">
+      <figure class="relative w-full">
         <img
           src={`${image.url}&w=640&h=640&fit=crop`}
           srcset={`${image.url}&w=360&h=360&fit=crop 360w, ${image.url}&w=480&h=480&fit=crop 480w, ${image.url}&w=640&h=640&fit=crop 640w, ${image.url}&w=800&h=800&fit=crop 800w, ${image.url}&w=1100&h=1100&fit=crop 1100w`}
@@ -70,7 +71,9 @@ const image = page.heroImage && (page.heroImage.rightsConfirmed || site.env !== 
           alt={image.alt}
           decoding="async"
           class="aspect-[4/3] w-full rounded-3xl object-cover shadow-2xl shadow-navy-950/50 lg:aspect-square"
+          data-ai-image={image.aiGenerated ? '' : undefined}
         />
+        {image.aiGenerated && <AiLabel />}
         {image.credit && (
           <figcaption data-nosnippet class="mt-3 text-xs leading-snug text-white/65">
             {image.credit}

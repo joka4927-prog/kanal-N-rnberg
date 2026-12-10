@@ -1335,7 +1335,7 @@
         "id": "e9",
         "claim": "Stadtgebiet und Dechsendorf: Härtebereich mittel; südliche Ortsteile (Eltersdorfer Gruppe): hart.",
         "quote": "Im Versorgungsgebiet der Stadt (Nord, Süd, Mitte) liegt das Trinkwasser im Härtebereich mittel. […] In diesem Versorgungsgebiet liegt das Trinkwasser im Härtebereich hart. […] Dechsendorf gehört zum Versorgungsgebiet des Zweckverbandes zur Wasserversorgung der Seebachgruppe",
-        "url": "https://www.estw.de/de/Energie-Wasser/Wasser/Trinkwasserqualitaet/Wasserhaerte-in-Grenzen/Wasserhaerte-in-Grenzen.html",
+        "url": "https://www.estw.de/de/Energie-Wasser/Wasser/Trinkwasserqualitaet/wasserhaerte/Wasserhaerte-in-Grenzen.html",
         "source": "Erlanger Stadtwerke, Wasserhärte in Grenzen, Stand 03.02.2026"
       },
       {
@@ -1442,7 +1442,7 @@
         "sources": [
           {
             "label": "Erlanger Stadtwerke: Wasserhärte in Grenzen",
-            "url": "https://www.estw.de/de/Energie-Wasser/Wasser/Trinkwasserqualitaet/Wasserhaerte-in-Grenzen/Wasserhaerte-in-Grenzen.html"
+            "url": "https://www.estw.de/de/Energie-Wasser/Wasser/Trinkwasserqualitaet/wasserhaerte/Wasserhaerte-in-Grenzen.html"
           },
           {
             "label": "Erlanger Stadtwerke: Enthärtung in der Eltersdorfer Gruppe",
@@ -2145,14 +2145,14 @@
         "id": "h3",
         "claim": "Das Hersbrucker Klärwerk ging Anfang Februar 1968 in Betrieb und kostete rund 3,7 Millionen Mark.",
         "quote": "nahm vor einigen Tagen auch die Stadt Hersbruck ihr vom Nürnberger Ingenieurbüro Artur Drechsler entworfenes und für rund 3,7 Millionen Mark erbautes Klärwerk in Betrieb",
-        "url": "https://nordbayern.de/region/nuernberg/9-februar-1968-pegnitz-klar-und-rein-1.7197714",
+        "url": "https://www.nordbayern.de/nuernberg/9-februar-1968-pegnitz-klar-und-rein-1.7197714",
         "source": "nordbayern.de: Zeitungsbericht vom 9. Februar 1968 (Archivserie)"
       },
       {
         "id": "h4",
         "claim": "Zwischen Hersbruck und Röthenbach entstand damals eine lückenlose Kette von Kläranlagen, damit die Pegnitz sauber wird.",
         "quote": "Die Kette der Kläranlagen soll in absehbarer Zeit zwischen Hersbruck und Röthenbach lückenlos sein",
-        "url": "https://nordbayern.de/region/nuernberg/9-februar-1968-pegnitz-klar-und-rein-1.7197714",
+        "url": "https://www.nordbayern.de/nuernberg/9-februar-1968-pegnitz-klar-und-rein-1.7197714",
         "source": "nordbayern.de: Zeitungsbericht vom 9. Februar 1968 (Archivserie)"
       },
       {
@@ -2278,7 +2278,7 @@
           },
           {
             "label": "nordbayern.de: 9. Februar 1968, Pegnitz klar und rein",
-            "url": "https://nordbayern.de/region/nuernberg/9-februar-1968-pegnitz-klar-und-rein-1.7197714"
+            "url": "https://www.nordbayern.de/nuernberg/9-februar-1968-pegnitz-klar-und-rein-1.7197714"
           },
           {
             "label": "Chronik Großviehberg (PDF)",
@@ -2589,21 +2589,21 @@
         "id": "f5",
         "claim": "In Oberrödel wurde 2012 noch in Kammergruben geklärt.",
         "quote": "Das Abwasser des Ortsteils Oberrödel wird derzeit noch im Kammersystem geklärt.",
-        "url": "https://www.nordbayern.de/region/roth/millionensummen-fliessen-in-abwasser-und-wasser-1.2510907",
+        "url": "https://www.nordbayern.de/franken/roth/millionensummen-fliessen-in-abwasser-und-wasser-1.2510907",
         "source": "nordbayern.de: Millionensummen fließen in Abwasser und Wasser, 16.11.2012"
       },
       {
         "id": "f6",
         "claim": "Zell und Unterrödel hatten eigene Kläranlagen, die durch den Anschluss an Hilpoltstein entfallen sollten.",
         "quote": "Mit dem Anschluss von Oberrödel, Zell und Unterrödel an die zentrale Kläranlage Hilpoltstein werden sowohl die Kläranlagen in Zell als auch in Unterrödel, die im Mischsystem arbeiten, aufgelassen.",
-        "url": "https://www.nordbayern.de/region/roth/millionensummen-fliessen-in-abwasser-und-wasser-1.2510907",
+        "url": "https://www.nordbayern.de/franken/roth/millionensummen-fliessen-in-abwasser-und-wasser-1.2510907",
         "source": "nordbayern.de: Millionensummen fließen in Abwasser und Wasser, 16.11.2012"
       },
       {
         "id": "f7",
         "claim": "Der Anschluss war mit Pumpwerken und Druckleitung geplant.",
         "quote": "der über Pumpwerke und Druckleitung funktionieren solle",
-        "url": "https://www.nordbayern.de/region/roth/millionensummen-fliessen-in-abwasser-und-wasser-1.2510907",
+        "url": "https://www.nordbayern.de/franken/roth/millionensummen-fliessen-in-abwasser-und-wasser-1.2510907",
         "source": "nordbayern.de: Millionensummen fließen in Abwasser und Wasser, 16.11.2012"
       },
       {
@@ -2645,14 +2645,14 @@
         "id": "f13",
         "claim": "Im Juli 2021 wurden in Zell vollgelaufene Keller ausgepumpt.",
         "quote": "kämpften im Ortsteil Zell gegen die Wassermassen. […] wurden die vollgelaufenen Keller mit Hochleistungspumpen",
-        "url": "https://nordbayern.de/region/roth/hochwasser-land-unter-im-landkreis-roth-1.11208591",
+        "url": "https://www.nordbayern.de/franken/roth/hochwasser-land-unter-im-landkreis-roth-1.11208591",
         "source": "nordbayern.de: Hochwasser – Land unter im Landkreis Roth, 10.07.2021"
       },
       {
         "id": "f14",
         "claim": "In Hofstetten schützten Sandsackbarrieren vor dem Mühlbach.",
         "quote": "Gemeinsam mit der Ortsfeuerwehr wurden Sandsackbarrieren im Ortskern errichtet, um präventiv die Anwohner vor weiteren Ausuferungen des Mühlbachs zu schützen.",
-        "url": "https://nordbayern.de/region/roth/hochwasser-land-unter-im-landkreis-roth-1.11208591",
+        "url": "https://www.nordbayern.de/franken/roth/hochwasser-land-unter-im-landkreis-roth-1.11208591",
         "source": "nordbayern.de: Hochwasser – Land unter im Landkreis Roth, 10.07.2021"
       },
       {
@@ -2716,7 +2716,7 @@
           },
           {
             "label": "nordbayern.de: Millionensummen fließen in Abwasser und Wasser (2012)",
-            "url": "https://www.nordbayern.de/region/roth/millionensummen-fliessen-in-abwasser-und-wasser-1.2510907"
+            "url": "https://www.nordbayern.de/franken/roth/millionensummen-fliessen-in-abwasser-und-wasser-1.2510907"
           },
           {
             "label": "nordbayern.de: Zentrale Lösung für Abwasser östlich der A 9 (2015)",
@@ -2772,7 +2772,7 @@
           },
           {
             "label": "nordbayern.de: Hochwasser – Land unter im Landkreis Roth (2021)",
-            "url": "https://nordbayern.de/region/roth/hochwasser-land-unter-im-landkreis-roth-1.11208591"
+            "url": "https://www.nordbayern.de/franken/roth/hochwasser-land-unter-im-landkreis-roth-1.11208591"
           },
           {
             "label": "Stadt Hilpoltstein: Kommunale Wärmeplanung, Abschlussbericht (Januar 2025)",
@@ -4262,28 +4262,28 @@
         "id": "f7",
         "claim": "Das gesamte Kanalnetz samt Ortsteilen wurde in den zehn Jahren vor 2021 befahren.",
         "quote": "In den vergangenen zehn Jahren ist, so Baier, zwar das gesamte Kanalnetz der Stadt Roth und ihrer Ortsteile befahren worden.",
-        "url": "https://www.nordbayern.de/region/roth/kanal-locher-unter-der-erde-1.11419468",
+        "url": "https://www.nordbayern.de/franken/roth/kanal-locher-unter-der-erde-1.11419468",
         "source": "nordbayern.de: Kanal – Löcher unter der Erde, 09.10.2021"
       },
       {
         "id": "f8",
         "claim": "In der Hopfenstraße in Untersteinbach fehlte dem Mischwasserkanal auf 300 m die Sohle.",
         "quote": "In der Hopfenstraße hat das Rohr des Mischwasserkanals auf 300 Metern Länge keine Sohle mehr.",
-        "url": "https://www.nordbayern.de/region/roth/kanal-locher-unter-der-erde-1.11419468",
+        "url": "https://www.nordbayern.de/franken/roth/kanal-locher-unter-der-erde-1.11419468",
         "source": "nordbayern.de: Kanal – Löcher unter der Erde, 09.10.2021"
       },
       {
         "id": "f9",
         "claim": "Der Stadtbaumeister will wegen mehr Starkregen auf die Dimensionierung der Kanäle achten.",
         "quote": "müsse die Bauverwaltung auch in Bezug auf mehr Starkregen „unser Augenmerk auf die Dimensionierung der Kanäle richten“",
-        "url": "https://www.nordbayern.de/region/roth/kanal-locher-unter-der-erde-1.11419468",
+        "url": "https://www.nordbayern.de/franken/roth/kanal-locher-unter-der-erde-1.11419468",
         "source": "nordbayern.de: Kanal – Löcher unter der Erde, 09.10.2021"
       },
       {
         "id": "f10",
         "claim": "Geplant war dort ein Rohr mit 400 statt 300 mm Durchmesser.",
         "quote": "Der Durchmesser der Leitung unter der Hopfenstraße liegt bei 300 Millimetern, künftig werden es 400 sein.",
-        "url": "https://www.nordbayern.de/region/roth/kanal-locher-unter-der-erde-1.11419468",
+        "url": "https://www.nordbayern.de/franken/roth/kanal-locher-unter-der-erde-1.11419468",
         "source": "nordbayern.de: Kanal – Löcher unter der Erde, 09.10.2021"
       },
       {
@@ -4347,7 +4347,7 @@
           },
           {
             "label": "nordbayern.de: Kanal – Löcher unter der Erde (2021)",
-            "url": "https://www.nordbayern.de/region/roth/kanal-locher-unter-der-erde-1.11419468"
+            "url": "https://www.nordbayern.de/franken/roth/kanal-locher-unter-der-erde-1.11419468"
           }
         ],
         "photo": {
@@ -4390,7 +4390,7 @@
           },
           {
             "label": "nordbayern.de: Kanal – Löcher unter der Erde (2021)",
-            "url": "https://www.nordbayern.de/region/roth/kanal-locher-unter-der-erde-1.11419468"
+            "url": "https://www.nordbayern.de/franken/roth/kanal-locher-unter-der-erde-1.11419468"
           }
         ],
         "photo": {
@@ -4961,7 +4961,7 @@
         "id": "f6",
         "claim": "Die Kamerabefahrung war Anfang 2016 abgeschlossen, die Kanäle sind zum Teil in schlechtem Zustand.",
         "quote": "Das Verfilmen des Kanalnetzes ist abgeschlossen, das Ergebnis ist ernüchternd. Die Kanäle sind zum Teil in schlechtem Zustand und müssen repariert werden.",
-        "url": "https://www.nordbayern.de/region/schwabach/wendelstein-investiert-in-kinder-senioren-und-kanale-1.4898704",
+        "url": "https://www.nordbayern.de/franken/schwabach/wendelstein-investiert-in-kinder-senioren-und-kanale-1.4898704",
         "source": "nordbayern.de: Wendelstein investiert in Kinder, Senioren und Kanäle, 06.01.2016"
       },
       {
@@ -4996,7 +4996,7 @@
         "id": "f11",
         "claim": "Am Anschlusskanal bis zur Grundstücksgrenze arbeiten nur vom Markt beauftragte Firmen.",
         "quote": "Arbeiten (Herstellung, Unterhalt) am Grundstücksanschluss (Anschlusskanal vom Hauptkanal bis zur Grundstücksgrenze) führen ausschließlich vom Markt Wendelstein beauftragte Firmen aus",
-        "url": "https://wendelstein.de/fileadmin/Dateien/Cross7/Startseite/Burgerservice_%26_Politik/_Formulare/02_Entwaesserungsantrag_2025.pdf",
+        "url": "https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/Burgerservice_%26_Politik/_Formulare/02_Entwaesserungsantrag_2025.pdf",
         "source": "Markt Wendelstein: Entwässerungsantrag 2025"
       },
       {
@@ -5117,7 +5117,7 @@
           },
           {
             "label": "nordbayern.de: Wendelstein investiert in Kinder, Senioren und Kanäle (2016)",
-            "url": "https://www.nordbayern.de/region/schwabach/wendelstein-investiert-in-kinder-senioren-und-kanale-1.4898704"
+            "url": "https://www.nordbayern.de/franken/schwabach/wendelstein-investiert-in-kinder-senioren-und-kanale-1.4898704"
           },
           {
             "label": "meier-magazin.de: Bürgermeister informiert (September 2026)",

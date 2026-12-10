@@ -13,7 +13,7 @@ const VERIVOX = 'https://www.verivox.de/wohngebaeudeversicherung/ratgeber/lohnt-
 const WENDELSTEIN =
   'https://www.wendelstein.de/fileadmin/Dateien/Cross7/Startseite/import/Burgerservice_%26_Politik/_Formulare/Merkblatt-Schutz-gegen-Rueckstau-aus-dem-Abwasserkanal-1700696634.pdf'
 const VZ_NRW =
-  'https://www.verbraucherzentrale.nrw/aktuelle-meldungen/umwelt-haushalt/starkregen-und-rueckstau-so-laeuft-das-haus-nicht-voll-wasser-13669'
+  'https://www.verbraucherzentrale.nrw/wissen/umwelt-haushalt/wasser/starkregenueberflutung-und-rueckstau-so-laeuft-das-haus-nicht-voll-wasser-13669'
 const VZ =
   'https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/versicherungsschutz-gegen-elementarschaeden-11440'
 

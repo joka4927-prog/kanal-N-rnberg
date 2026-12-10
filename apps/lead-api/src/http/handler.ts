@@ -1,7 +1,18 @@
-import { LEAD_ERROR_MESSAGES, LEAD_LIMITS, type LeadErrorCode, type LeadResponse } from '@nsp/contracts'
+import {
+  CALL_CLICK_PATH,
+  CALL_CLICK_REPORT_PATH,
+  LEAD_ERROR_MESSAGES,
+  LEAD_LIMITS,
+  type LeadErrorCode,
+  type LeadResponse,
+} from '@nsp/contracts'
 import { processLead } from '../application/processLead'
-import type { LeadDependencies, Logger } from '../application/ports'
-import type { LeadApiConfig } from '../config'
+import type { CallClickDependencies, LeadDependencies, Logger } from '../application/ports'
+import type { CallTrackingConfig, LeadApiConfig } from '../config'
+import { handleCallClick, handleCallClickReport } from './callClicks'
+import { PayloadTooLargeError, SECURITY_HEADERS, allowedOrigin, clientIp, corsHeaders, plain, readBodyLimited } from './shared'
+
+export { allowedOrigin, readBodyLimited }
 
 /**
  * HTTP adapter. Owns transport concerns only: routing, CORS, content type,
@@ -22,28 +33,18 @@ const ERROR_STATUS: Record<LeadErrorCode, number> = {
   internal_error: 500,
 }
 
-const SECURITY_HEADERS: Record<string, string> = {
-  'cache-control': 'no-store',
-  'x-content-type-options': 'nosniff',
-  'referrer-policy': 'no-referrer',
-  'content-security-policy': "default-src 'none'; frame-ancestors 'none'",
-}
-
 export interface LeadApp {
   config: LeadApiConfig
   deps: LeadDependencies | null
   logger: Logger
+  /** Phone-click counter; absent or incomplete means it answers 503. */
+  calls?: CallApp
 }
 
-function corsHeaders(origin: string | null): Record<string, string> {
-  if (!origin) return {}
-  return {
-    'access-control-allow-origin': origin,
-    'access-control-allow-methods': 'POST, OPTIONS',
-    'access-control-allow-headers': 'content-type',
-    'access-control-max-age': '86400',
-    vary: 'Origin',
-  }
+export interface CallApp {
+  config: CallTrackingConfig
+  deps: CallClickDependencies | null
+  reportToken: string | null
 }
 
 function json(
@@ -69,49 +70,6 @@ function errorResponse(
   return json(body, options.status ?? ERROR_STATUS[error], origin, extra)
 }
 
-function plain(status: number, text: string, extra: Record<string, string> = {}): Response {
-  return new Response(text, { status, headers: { 'content-type': 'text/plain; charset=utf-8', ...SECURITY_HEADERS, ...extra } })
-}
-
-/** Returns the request origin if it is on the allow-list, otherwise null. */
-export function allowedOrigin(request: Request, config: LeadApiConfig): string | null {
-  const origin = request.headers.get('origin')?.replace(/\/+$/, '')
-  return origin && config.allowedOrigins.includes(origin) ? origin : null
-}
-
-class PayloadTooLargeError extends Error {}
-
-/** Reads the body as text and aborts as soon as it exceeds `maxBytes`. */
-export async function readBodyLimited(request: Request, maxBytes: number): Promise<string> {
-  const declared = Number(request.headers.get('content-length') ?? '0')
-  if (Number.isFinite(declared) && declared > maxBytes) throw new PayloadTooLargeError()
-  if (!request.body) return ''
-  const reader = request.body.getReader()
-  const chunks: Uint8Array[] = []
-  let total = 0
-  for (;;) {
-    const { done, value } = await reader.read()
-    if (done) break
-    total += value.byteLength
-    if (total > maxBytes) {
-      await reader.cancel()
-      throw new PayloadTooLargeError()
-    }
-    chunks.push(value)
-  }
-  const bytes = new Uint8Array(total)
-  let offset = 0
-  for (const chunk of chunks) {
-    bytes.set(chunk, offset)
-    offset += chunk.byteLength
-  }
-  return new TextDecoder().decode(bytes)
-}
-
-function clientIp(request: Request): string | null {
-  return request.headers.get('cf-connecting-ip') ?? null
-}
-
 export async function handleRequest(request: Request, app: LeadApp): Promise<Response> {
   const url = new URL(request.url)
 
@@ -120,6 +78,8 @@ export async function handleRequest(request: Request, app: LeadApp): Promise<Res
     return json({ ok: true, mode: app.config.mode, configured: app.config.missing.length === 0 }, 200, null)
   }
 
+  if (url.pathname === CALL_CLICK_PATH) return handleCallClick(request, app)
+  if (url.pathname === CALL_CLICK_REPORT_PATH) return handleCallClickReport(request, app)
   if (url.pathname !== LEADS_PATH) return plain(404, 'Not Found')
 
   const origin = allowedOrigin(request, app.config)

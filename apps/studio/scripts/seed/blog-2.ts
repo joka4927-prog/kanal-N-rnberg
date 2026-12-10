@@ -1,11 +1,13 @@
 import type { PostSeed } from './blog'
-import { callout, h2, h3, ol, p, pt, ul } from './pt'
+import { callout, h2, h3, ol, p, pt, source, ul } from './pt'
 
 /**
  * Ratgeber articles from the keyword research of 2026-12-03 (docs/seo/keyword-research.md).
  * Each article answers one search intent that the service and town pages do not cover.
  * Legal and technical statements link to the source they were checked against.
- * All linked sources were read on 2026-12-03.
+ * All linked sources were read on 2026-12-03; the sources added to „Rohrreinigung in der Nähe“
+ * and „Abfluss gluckert oder stinkt“ were read on 2026-12-10
+ * (reports/phase3-2026-12-10/research/sources-A2.md).
  */
 
 export const postsFromResearch: PostSeed[] = [
@@ -58,6 +60,9 @@ export const postsFromResearch: PostSeed[] = [
         'Füllen Sie keinen chemischen Reiniger ein. So können wir sicher arbeiten, und Ihre Rohre werden geschont.',
         'Ist nur ein einzelnes Becken betroffen, hilft oft die Saugglocke. Die Anleitung steht unter [Abfluss verstopft: Was können Sie selbst tun?](intern:post/abfluss-verstopft-was-koennen-sie-selbst-tun)',
       ]),
+      source(
+        'Quellen: [Verbraucherzentrale: Abfälle nicht in Toilette und Waschbecken entsorgen](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/abfaelle-kein-fall-fuer-den-abfluss-10508), [gesund.bund.de: Chemikalien im Haushalt](https://gesund.bund.de/chemikalien-im-haushalt)',
+      ),
       h2('Diese Angaben helfen uns am Telefon'),
       ul([
         'Ort, Straße und Stockwerk',
@@ -81,7 +86,7 @@ export const postsFromResearch: PostSeed[] = [
     slug: 'abfluss-gluckert-oder-stinkt',
     title: 'Abfluss gluckert oder stinkt: Ursachen und was wirklich hilft',
     excerpt:
-      'Das Wasser läuft noch ab, aber es gluckert oder riecht nach Kanal. Beides hat fast immer mit Luft und mit dem Wasser im Siphon zu tun. So finden Sie heraus, was dahintersteckt.',
+      'Das Wasser läuft noch ab, aber es gluckert oder riecht nach Kanal. Beides hat häufig mit Luft und mit dem Wasser im Siphon zu tun. So finden Sie heraus, was dahintersteckt.',
     categorySlug: 'abflussprobleme',
     publishedAt: '2026-12-03T08:20:00Z',
     serviceSlugs: ['abflussreinigung', 'rohrreinigung', 'kanalinspektion'],
@@ -91,11 +96,14 @@ export const postsFromResearch: PostSeed[] = [
       'Abfluss gluckert, obwohl das Wasser abläuft, oder stinkt trotz Reinigung? Ursachen Schritt für Schritt finden und wissen, wann Hilfe nötig ist.',
     body: pt(
       p(
-        'Ein Abfluss, der gluckert, meldet sich früh. Das Wasser läuft noch ab, aber in der Leitung fehlt Luft oder Platz. Riecht es zusätzlich nach Kanal, ist meistens der Geruchsverschluss leer. Beide Zeichen sollten Sie ernst nehmen, solange sich die Ursache noch leicht beheben lässt.',
+        'Ein Abfluss, der gluckert, meldet sich früh. Das Wasser läuft noch ab, aber in der Leitung fehlt Luft oder Platz. Riecht es zusätzlich nach Kanal, ist häufig der Geruchsverschluss leer. Leises Gluckern ist oft harmlos. Gluckert es laut, an mehreren Abflüssen oder riecht es danach nach Kanal, sollten Sie die Ursache klären, solange sie sich noch leicht beheben lässt.',
       ),
       h2('Was beim Gluckern passiert'),
       p(
         'Unter jedem Waschbecken, jeder Dusche und in jeder Toilette steht etwas Wasser in einem gebogenen Rohrstück. Dieser Geruchsverschluss, meist Siphon genannt, hält die Luft aus dem Kanal draußen. Fließt viel Wasser durch die Leitung, braucht sie Luft zum Nachströmen. Bekommt sie die nicht über die Entlüftung am Dach, zieht sie sie durch den nächsten Siphon. Sie hören dann die Luftblasen.',
+      ),
+      source(
+        'Quellen: [Bundesstadt Bonn: Belästigung durch Kanalgerüche](https://www.bonn.de/vv/produkte/Belaestigung-durch-Kanalgerueche), [Abwasserbeseitigungsbetrieb Wolfenbüttel: Spülunfälle und Entlüftung](https://www.stadtwerke-wf.de/_Resources/Persistent/4fe33e7d5bc8d5856bc385307dd845bcbe388d88/ABW-Abwasser-Info_Entlueftung.pdf)',
       ),
       h2('Die Ursache eingrenzen'),
       p('Achten Sie darauf, wann es gluckert. Das sagt mehr als jede Vermutung.'),
@@ -113,17 +121,23 @@ export const postsFromResearch: PostSeed[] = [
       ),
       h3('Es gluckert bei starkem Regen'),
       p(
-        'In vielen Straßen fließen Regen und Schmutzwasser durch denselben Kanal. Füllt er sich, drückt er Luft in die Hausleitungen. Gluckert es vor allem im Keller, prüfen Sie Ihre Rückstausicherung. Was sie leisten muss, erklärt der Beitrag [Wasser kommt aus dem Abfluss hoch](intern:post/wasser-kommt-aus-dem-abfluss-hoch-rueckstau).',
+        'In vielen Straßen fließen Regen und Schmutzwasser durch denselben Kanal. Füllt er sich, kann das Wasser aus dem Haus schlechter abfließen, und es staut sich zurück. Gluckert es vor allem im Keller, prüfen Sie Ihre Rückstausicherung. Was sie leisten muss, erklärt der Beitrag [Wasser kommt aus dem Abfluss hoch](intern:post/wasser-kommt-aus-dem-abfluss-hoch-rueckstau).',
+      ),
+      source(
+        'Quellen: [Abwasserbeseitigungsbetrieb Wolfenbüttel: Spülunfälle und Entlüftung](https://www.stadtwerke-wf.de/_Resources/Persistent/4fe33e7d5bc8d5856bc385307dd845bcbe388d88/ABW-Abwasser-Info_Entlueftung.pdf), [Stadtentwässerung Nürnberg: Kanalnetz – Kurzbeschreibung](https://www.nuernberg.de/imperia/md/sun/dokumente/sun/info_kanal_jugendl.pdf), [Stadtentwässerung Nürnberg: Schutz vor Rückstau](https://www.nuernberg.de/internet/sun/grundstuecksentwaesserung_rueckstau.html)',
       ),
       h2('Abfluss stinkt, ist aber nicht verstopft'),
       p('Wenn das Wasser gut abläuft und es trotzdem riecht, kommen vor allem diese Ursachen infrage:'),
       ul([
-        '**Ausgetrockneter Siphon:** In der Gästedusche oder im Kellerablauf verdunstet das Sperrwasser nach einigen Wochen. Lassen Sie einen Liter Wasser nachlaufen. Ein Schuss Speiseöl obenauf bremst das Verdunsten.',
+        '**Ausgetrockneter Siphon:** In der Gästedusche oder im Kellerablauf verdunstet das Sperrwasser mit der Zeit. Lassen Sie einen Liter Wasser nachlaufen. Füllen Sie selten genutzte Abläufe regelmäßig nach.',
         '**Leergesaugter Siphon:** Riecht es kurz nach dem Baden oder Waschen, wurde das Wasser vermutlich aus dem Siphon gezogen. Dann fehlt Luft in der Leitung.',
         '**Belag im Siphon und im Überlauf:** Seifenreste und Haare bilden einen Film, der nach faulen Eiern riechen kann. Der Überlauf am Waschbecken wird beim Putzen oft vergessen.',
         '**Anschluss von Spül- oder Waschmaschine:** Sitzt der Schlauch locker oder fehlt die Dichtung, riecht es beim Abpumpen.',
         '**Undichte Leitung:** Bleibt der Geruch dauerhaft, vor allem im Keller, kann eine Verbindung oder ein Rohr beschädigt sein.',
       ]),
+      source(
+        'Quellen: [Bundesstadt Bonn: Belästigung durch Kanalgerüche](https://www.bonn.de/vv/produkte/Belaestigung-durch-Kanalgerueche), [Abwasserbeseitigungsbetrieb Wolfenbüttel: Spülunfälle und Entlüftung](https://www.stadtwerke-wf.de/_Resources/Persistent/4fe33e7d5bc8d5856bc385307dd845bcbe388d88/ABW-Abwasser-Info_Entlueftung.pdf), [Bayerisches Landesamt für Umwelt: Gerüche und Geruchsbelästigungen](https://www.lfu.bayern.de/buerger/doc/uw_23_geruchsbelaestigungen.pdf)',
+      ),
       h2('In dieser Reihenfolge vorgehen'),
       ol([
         'In alle selten benutzten Abläufe Wasser nachfüllen und einen Tag abwarten.',
@@ -133,7 +147,7 @@ export const postsFromResearch: PostSeed[] = [
         'Wenn mehrere Abflüsse betroffen sind oder das Wasser langsamer wird, die Leitung professionell reinigen lassen.',
       ]),
       p(
-        'Natron und Essig nehmen Gerüche und lösen frischen Belag. Einen Pfropfen aus Haaren oder Fett lösen sie in der Regel nicht. Von ätzenden Rohrreinigern raten wir ab, weil sie Dichtungen und ältere Metallrohre angreifen können.',
+        'Natron und Essig können Gerüche mildern und frischen Belag lösen. Einen Pfropfen aus Haaren oder Fett lösen sie in der Regel nicht. Von ätzenden Rohrreinigern raten wir ab, weil sie laut [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/abfaelle-kein-fall-fuer-den-abfluss-10508) Rohre und Dichtungen angreifen können.',
       ),
       h2('Wann Sie Hilfe holen sollten'),
       ul([

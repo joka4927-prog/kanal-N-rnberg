@@ -1,5 +1,6 @@
 import { BookIcon } from '@sanity/icons/Book'
 import { CaseIcon } from '@sanity/icons/Case'
+import { CheckmarkCircleIcon } from '@sanity/icons/CheckmarkCircle'
 import { DocumentIcon } from '@sanity/icons/Document'
 import { LinkIcon } from '@sanity/icons/Link'
 import { TagIcon } from '@sanity/icons/Tag'
@@ -252,6 +253,19 @@ export const caseStudy = defineType({
     defineField({ name: 'description', title: 'Freigegebene Beschreibung', type: 'richText', validation: (rule) => rule.required() }),
     defineField({ name: 'photos', title: 'Eigene Fotos', type: 'array', of: [{ type: 'imageWithRights' }] }),
     defineField({
+      name: 'beforeImage',
+      title: 'Foto vorher',
+      type: 'imageWithRights',
+      description:
+        'Eigenes Foto dieses Einsatzes vor der Arbeit (z. B. Kamerabild der Verstopfung). Erscheint nur zusammen mit „Foto nachher“.',
+    }),
+    defineField({
+      name: 'afterImage',
+      title: 'Foto nachher',
+      type: 'imageWithRights',
+      description: 'Eigenes Foto desselben Einsatzes nach der Arbeit, gleiche Stelle. Keine Fotos aus anderen Einsätzen oder dem Internet.',
+    }),
+    defineField({
       name: 'publicationAuthorized',
       title: 'Veröffentlichung vom Kunden genehmigt',
       type: 'boolean',
@@ -266,6 +280,100 @@ export const caseStudy = defineType({
     statusField(),
   ],
   preview: { select: { title: 'title', subtitle: 'city.name' } },
+})
+
+const PROOF_KINDS = [
+  { title: 'Teamfoto', value: 'team' },
+  { title: 'Fahrzeug', value: 'vehicle' },
+  { title: 'Technik / Gerät', value: 'equipment' },
+  { title: 'Qualifikation', value: 'qualification' },
+  { title: 'Zertifikat / Mitgliedschaft', value: 'certificate' },
+]
+
+/**
+ * Real evidence about the business (owner 2026-12-10). Shown on „Über uns“ only when it is real:
+ * confirmed by the owner, approved, never AI-generated, photos with confirmed rights, team photos
+ * with consent, certificates while valid (`publishableProof` in @nsp/domain).
+ */
+export const proofItem = defineType({
+  name: 'proofItem',
+  title: 'Nachweis',
+  type: 'document',
+  icon: CheckmarkCircleIcon,
+  description:
+    'Echte Fotos und Nachweise: Team, Fahrzeuge, Technik, Qualifikationen, Zertifikate. Nichts erfinden, keine KI-Bilder, keine Fotos aus dem Internet.',
+  fields: [
+    defineField({
+      name: 'kind',
+      title: 'Art',
+      type: 'string',
+      options: { list: PROOF_KINDS, layout: 'radio' },
+      validation: (rule) => rule.required(),
+    }),
+    defineField({
+      name: 'title',
+      title: 'Titel',
+      type: 'string',
+      description: 'Sachlich, z. B. „Kamerawagen für die Kanalinspektion“ oder „Sachkundenachweis Dichtheitsprüfung“.',
+      validation: (rule) => rule.required().max(80),
+    }),
+    defineField({ name: 'description', title: 'Kurzbeschreibung', type: 'text', rows: 3, validation: (rule) => rule.max(280) }),
+    defineField({
+      name: 'image',
+      title: 'Foto oder Scan',
+      type: 'imageWithRights',
+      description: 'Pflicht für Teamfoto, Fahrzeug und Technik. Bei Dokumenten keine Ausweis- oder Kundendaten zeigen.',
+      validation: (rule) =>
+        rule.custom((value, context) =>
+          ['team', 'vehicle', 'equipment'].includes(String(context.document?.kind)) && !value ? 'Für diese Art ist ein Foto nötig.' : true,
+        ),
+    }),
+    defineField({
+      name: 'issuer',
+      title: 'Ausgestellt von',
+      type: 'string',
+      hidden: ({ document }) => !['qualification', 'certificate'].includes(String(document?.kind)),
+    }),
+    defineField({
+      name: 'validUntil',
+      title: 'Gültig bis',
+      type: 'date',
+      description: 'Nach diesem Tag verschwindet der Nachweis von der Website.',
+      hidden: ({ document }) => !['qualification', 'certificate'].includes(String(document?.kind)),
+    }),
+    defineField({
+      name: 'verified',
+      title: 'Vom Inhaber bestätigt',
+      type: 'boolean',
+      initialValue: false,
+      description: 'Nur der Inhaber setzt das: echt, aktuell und eigenes (Fahrzeug, Gerät, Dokument, Mitarbeitende).',
+    }),
+    defineField({
+      name: 'consentGiven',
+      title: 'Einwilligung der abgebildeten Personen liegt vor',
+      type: 'boolean',
+      initialValue: false,
+      hidden: ({ document }) => document?.kind !== 'team',
+    }),
+    defineField({
+      name: 'aiGenerated',
+      title: 'KI-generiert',
+      type: 'boolean',
+      initialValue: false,
+      description: 'KI-Bilder sind keine Nachweise und erscheinen hier nie.',
+      validation: (rule) => rule.custom((value) => (value ? 'KI-Bilder sind keine Nachweise.' : true)),
+    }),
+    defineField({ name: 'order', title: 'Reihenfolge', type: 'number', initialValue: 10 }),
+    statusField(),
+  ],
+  preview: {
+    select: { title: 'title', kind: 'kind', media: 'image' },
+    prepare: ({ title, kind, media }) => ({
+      title,
+      subtitle: PROOF_KINDS.find((k) => k.value === kind)?.title ?? kind,
+      media,
+    }),
+  },
 })
 
 export const page = defineType({

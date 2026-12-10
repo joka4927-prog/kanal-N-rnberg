@@ -1,7 +1,8 @@
 import { D1LeadStore } from './adapters/d1LeadStore'
 import { ConsoleLogger } from './adapters/runtime'
-import { runMaintenance } from './application/maintenance'
-import { type Env, createDependencies, resolveConfig } from './config'
+import { D1CallClickStore } from './adapters/d1CallClickStore'
+import { pruneCallClicks, runMaintenance } from './application/maintenance'
+import { type Env, createCallDependencies, createDependencies, resolveCallConfig, resolveConfig } from './config'
 import { handleRequest } from './http/handler'
 
 /**
@@ -23,7 +24,17 @@ const logger = new ConsoleLogger()
 export default {
   async fetch(request: Request, env: Env, _ctx: ExecutionContextLike): Promise<Response> {
     const config = resolveConfig(env)
-    return handleRequest(request, { config, deps: createDependencies(env, config, logger), logger })
+    const callConfig = resolveCallConfig(env)
+    return handleRequest(request, {
+      config,
+      deps: createDependencies(env, config, logger),
+      logger,
+      calls: {
+        config: callConfig,
+        deps: createCallDependencies(env, callConfig, logger),
+        reportToken: env.CALL_REPORT_TOKEN?.trim() || null,
+      },
+    })
   },
 
   async scheduled(controller: ScheduledControllerLike, env: Env, ctx: ExecutionContextLike): Promise<void> {
@@ -41,6 +52,17 @@ export default {
         logger,
         now: new Date(controller.scheduledTime),
         retentionDays: config.retentionDays,
+      }),
+    )
+    // Phone-click rows are pruned even while the counter is switched off (old rows must still go).
+    ctx.waitUntil(
+      pruneCallClicks({
+        store: new D1CallClickStore(env.LEADS_DB),
+        logger,
+        now: new Date(controller.scheduledTime),
+        retentionDays: resolveCallConfig(env).retentionDays,
+      }).catch((error: unknown) => {
+        logger.error('call_click.maintenance_failed', { error: error instanceof Error ? error.message : String(error) })
       }),
     )
   },

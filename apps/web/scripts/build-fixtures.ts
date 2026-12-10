@@ -20,6 +20,9 @@ const result = spawnSync('pnpm', ['exec', 'astro', 'build'], {
     // Points at a URL that Playwright intercepts; no real backend is contacted.
     PUBLIC_LEAD_API_URL: 'http://127.0.0.1:8790/__mock-lead-api',
     PUBLIC_TURNSTILE_SITE_KEY: '',
+    // The consent-based phone-click counter is tested against the same intercepted URL (e2e/statistics.spec.ts).
+    PUBLIC_CALL_TRACKING_URL: 'http://127.0.0.1:8790/__mock-lead-api',
+    PUBLIC_CF_BEACON_TOKEN: '',
     DEPLOY: 'false',
   },
 })

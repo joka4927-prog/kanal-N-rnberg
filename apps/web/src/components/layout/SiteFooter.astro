@@ -1,5 +1,5 @@
 ---
-import { cityLinkLabel, copyrightName, linkableSurroundingCities, officeAddress, paths, serviceLinks, type SiteModel } from '@nsp/domain'
+import { copyrightName, linkableSurroundingCities, officeAddress, paths, serviceLinks, type SiteModel } from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
 import Logo from '../ui/Logo.astro'
 import { CURRENT_YEAR, emailView, phoneView } from '../../lib/view'
@@ -16,10 +16,11 @@ const services = serviceLinks(
   [...site.services, ...(site.emergencyService ? [site.emergencyService] : [])].map((s) => s.id),
   { withPlace: true },
 )
-// Nürnberg first, then every published town by population (owner decision 2026-12-02)
+// Nürnberg first, then every published town by population (owner decision 2026-12-02). Link text is the
+// place name under a heading that names the service (owner 2026-12-10: no „Rohrreinigung {Ort}“ on every page).
 const areaLinks = [
-  ...(site.primaryCity ? [{ href: paths.home(), label: cityLinkLabel(site.primaryCity) }] : []),
-  ...linkableSurroundingCities(site).map((city) => ({ href: site.cityHref(city.id) as string, label: cityLinkLabel(city) })),
+  ...(site.primaryCity ? [{ href: paths.home(), label: site.primaryCity.name }] : []),
+  ...linkableSurroundingCities(site).map((city) => ({ href: site.cityHref(city.id) as string, label: city.name })),
 ]
 const companyLinks = [
   { href: paths.page('ueber-uns'), label: 'Über uns' },
@@ -132,11 +133,11 @@ const office = officeAddress(settings, site.indexing)
     </nav>
   </div>
 
-  <nav aria-label="Einsatzgebiete" class="border-t border-white/10">
+  <nav aria-labelledby="footer-areas-heading" class="border-t border-white/10">
     <div class="container-page py-10">
       <div class="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-        <h3 class="text-sm font-semibold tracking-[0.12em] text-white uppercase" style="font-stretch:100%">
-          Einsatzgebiete
+        <h3 id="footer-areas-heading" class="text-sm font-semibold tracking-[0.12em] text-white uppercase" style="font-stretch:100%">
+          Unsere Einsatzgebiete für Rohr- und Kanalreinigung
         </h3>
         <a href={paths.areas()} class="inline-flex items-center gap-1 text-sm font-medium text-teal-300 no-underline hover:text-white">
           Alle Einsatzgebiete mit Karte <Icon name="arrow-right" class="size-4" />

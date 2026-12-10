@@ -2,7 +2,7 @@ import type { SiteContent } from '@nsp/domain'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { ContentValidationError, mapContent, toDistricts, type MapOptions } from '../src/infrastructure/content/schema'
+import { ContentValidationError, mapContent, toDistricts, vanityFilename, type MapOptions } from '../src/infrastructure/content/schema'
 
 /**
  * Field-level mapping of the GROQ result (Zod validation → domain types).
@@ -230,6 +230,134 @@ describe('image mapping', () => {
     expect(content.home.heroImage).toEqual(MAPPED_IMAGE)
     expect(first(content.services).heroImage).toEqual(MAPPED_IMAGE)
     expect(first(content.landingPages).heroImage).toEqual(MAPPED_IMAGE)
+  })
+
+  it('marks AI images and leaves the flag out of every other image', () => {
+    const content = mapPatched((raw) => {
+      first(raw.services).heroImage = { ...IMAGE, aiGenerated: true }
+      first(raw.posts).heroImage = { ...IMAGE, aiGenerated: false }
+      first(raw.landingPages).heroImage = { ...IMAGE, aiGenerated: null }
+    })
+    expect(first(content.services).heroImage).toEqual({ ...MAPPED_IMAGE, aiGenerated: true })
+    expect(first(content.posts).heroImage).toEqual(MAPPED_IMAGE)
+    expect(first(content.posts).heroImage).not.toHaveProperty('aiGenerated')
+    expect(first(content.landingPages).heroImage).not.toHaveProperty('aiGenerated')
+  })
+
+  it('keeps a clean German file name in the image URL, but no camera or Wikimedia names', () => {
+    const named = (originalFilename: string | null) =>
+      mapPatched((raw) => {
+        first(raw.posts).heroImage = { ...IMAGE, asset: { ...IMAGE.asset, originalFilename } }
+      })
+    const url = (originalFilename: string | null) => first(named(originalFilename).posts).heroImage?.url
+    expect(url('hochdruck-kanalreinigung-symbolbild.webp')).toBe(
+      `https://cdn.sanity.io/images/ooyooxhm/production/${CDN_FILE}/hochdruck-kanalreinigung-symbolbild.webp?auto=format`,
+    )
+    for (const name of [
+      null,
+      'IMG_0042.JPG',
+      'Nuernberg_Hufelandstr._10_001.JPG',
+      'rohr reinigung.webp',
+      'rohr--spirale.webp',
+      'datei.gif',
+    ])
+      expect(url(name), String(name)).toBe(MAPPED_IMAGE.url)
+  })
+})
+
+describe('vanity file names', () => {
+  it('accepts lower-case words joined by single hyphens with an image extension', () => {
+    for (const name of ['kanal-tv-untersuchung-symbolbild.webp', 'rohr.jpg', 'rohr-2.jpeg', 'a1.png', 'bild.avif'])
+      expect(vanityFilename(name), name).toBe(name)
+    for (const name of [
+      undefined,
+      '',
+      'Rohr.jpg',
+      '-rohr.jpg',
+      'rohr-.jpg',
+      'rohr_1.jpg',
+      'rohr.webp.exe',
+      'rohr',
+      'x/rohr.jpg',
+      'rohr.jpg ',
+      'ümlaut.jpg',
+    ])
+      expect(vanityFilename(name), String(name)).toBeUndefined()
+  })
+})
+
+describe('evidence items (proofItems)', () => {
+  const withProof = (items: Doc[] | null | undefined) =>
+    mapPatched((raw) => {
+      ;(raw as RawSnapshot & { proofItems?: Doc[] | null }).proofItems = items
+    })
+
+  it('maps every field and keeps the given order', () => {
+    const content = withProof([
+      {
+        id: 'proof-1',
+        kind: 'certificate',
+        title: 'Sachkundenachweis Dichtheitsprüfung',
+        description: 'Lehrgang mit Prüfung',
+        image: IMAGE,
+        issuer: 'Prüfstelle',
+        validUntil: '2027-12-31',
+        verified: true,
+        consentGiven: false,
+        aiGenerated: false,
+        order: 3,
+        status: 'approved',
+      },
+    ])
+    expect(content.proofItems).toEqual([
+      {
+        id: 'proof-1',
+        kind: 'certificate',
+        title: 'Sachkundenachweis Dichtheitsprüfung',
+        description: 'Lehrgang mit Prüfung',
+        image: MAPPED_IMAGE,
+        issuer: 'Prüfstelle',
+        validUntil: '2027-12-31',
+        verified: true,
+        consentGiven: false,
+        aiGenerated: false,
+        order: 3,
+        status: 'approved',
+      },
+    ])
+  })
+
+  it('turns missing values into safe defaults: unverified, no consent, order 10, draft', () => {
+    const content = withProof([{ id: 'proof-2', kind: 'team', title: 'Team', aiGenerated: true, image: null, order: null }])
+    expect(first(content.proofItems)).toEqual({
+      id: 'proof-2',
+      kind: 'team',
+      title: 'Team',
+      description: undefined,
+      image: undefined,
+      issuer: undefined,
+      validUntil: undefined,
+      verified: false,
+      consentGiven: false,
+      aiGenerated: true,
+      order: 10,
+      status: 'draft',
+    })
+  })
+
+  it('accepts the five kinds and rejects any other', () => {
+    const kinds = ['team', 'vehicle', 'equipment', 'qualification', 'certificate']
+    const content = withProof(kinds.map((kind, i) => ({ id: `p${i}`, kind, title: kind })))
+    expect(content.proofItems.map((p) => p.kind)).toEqual(kinds)
+    const error = validationError((raw) => {
+      ;(raw as RawSnapshot & { proofItems?: Doc[] }).proofItems = [{ id: 'x', kind: 'drone', title: 'Drohne' }]
+    })
+    expect(error.issues.map((issue) => issue.path)).toEqual([['proofItems', 0, 'kind']])
+  })
+
+  it('reads snapshots without proof items as an empty list', () => {
+    expect(withProof(undefined).proofItems).toEqual([])
+    expect(withProof(null).proofItems).toEqual([])
   })
 })
 

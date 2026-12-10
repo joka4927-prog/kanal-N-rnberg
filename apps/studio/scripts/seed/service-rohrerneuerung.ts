@@ -10,11 +10,17 @@ import type { ServiceSeed } from './services'
  * inspect. Source: Handwerkskammer Flensburg, Tätigkeitsverzeichnis Rohr- und Kanalreiniger.
  * Search demand: people type „Abwasserrohr erneuern/verlegen“, hardly „Rohrinstallation“.
  * Methods and service lives: Bayerisches Landesamt für Umwelt, UmweltWissen 110 (read 2026-12-03).
+ *
+ * 2026-12-10 (owner's Phase 3, approved for local preparation): the page targets „Rohrsanierung Nürnberg“ –
+ * the same service the 24 town pages call „Rohrsanierung {Ort}“ (routing.ts maps the slug). Title, H1 and the
+ * link label changed; URL, canonical and links stay. No new claims: which methods our own Monteure carry out
+ * (Kurzliner, Schlauchliner/Inliner, grabenlose Verfahren, Neuverlegung im Graben) is NOT confirmed – the
+ * methods section explains them as possibilities, it does not promise them. Open list: docs/seo/phase3-content.md.
  */
 export const rohrerneuerung: ServiceSeed = {
   slug: 'abwasserrohre-erneuern',
-  title: 'Abwasserrohre erneuern und verlegen',
-  shortTitle: 'Rohrerneuerung',
+  title: 'Rohrsanierung in Nürnberg und Umgebung',
+  shortTitle: 'Rohrsanierung',
   summary:
     'Rohrinstallation für Abwasser: Beschädigte Leitungen im Haus und auf dem Grundstück werden repariert, ausgekleidet oder neu verlegt, je nachdem, was die Kamera zeigt.',
   icon: 'wrench',
@@ -45,7 +51,7 @@ export const rohrerneuerung: ServiceSeed = {
     section(
       'Welche Verfahren es gibt',
       p(
-        'Das [Bayerische Landesamt für Umwelt](https://www.lfu.bayern.de/buerger/doc/uw_110_private_abwasserleitungen_pruefen_sanieren.pdf) unterscheidet drei Wege und nennt zur Orientierung, wie lange das Ergebnis üblicherweise hält.',
+        'Reparieren, auskleiden oder neu verlegen: Alle drei Wege sind Rohrsanierung, bei Grundleitungen und Hausanschlüssen spricht man auch von Kanalsanierung. Das [Bayerische Landesamt für Umwelt](https://www.lfu.bayern.de/buerger/doc/uw_110_private_abwasserleitungen_pruefen_sanieren.pdf) unterscheidet sie und nennt zur Orientierung, wie lange das Ergebnis üblicherweise hält.',
       ),
       h3('Reparatur einzelner Stellen'),
       p(
@@ -88,8 +94,9 @@ export const rohrerneuerung: ServiceSeed = {
         'Vorgaben der Gemeinde, zum Beispiel ein Kontrollschacht oder eine Dichtheitsprüfung',
       ]),
       p(
-        'Deshalb steht am Anfang die Kamera. Mit den Aufnahmen können Sie auch andere Angebote einholen. Bei größeren Arbeiten empfehlen wir das ausdrücklich.',
+        'Deshalb steht am Anfang die Kamera. Erst mit den Aufnahmen lässt sich sagen, welches Verfahren passt und welche Arbeiten dazugehören. Danach erhalten Sie ein schriftliches Angebot, in dem jede Arbeit einzeln steht.',
       ),
+      p('Rufen Sie uns an oder [fordern Sie einen Rückruf an](/kontakt/#rueckruf). Wir informieren Sie über Preis und Ablauf.'),
     ),
   ],
   faqs: [
@@ -113,8 +120,8 @@ export const rohrerneuerung: ServiceSeed = {
   related: ['kanalinspektion', 'kanalreinigung', 'rohrreinigung'],
   isEmergency: false,
   order: 45,
-  seoTitle: 'Abwasserrohr erneuern Nürnberg – Verfahren & Ablauf',
+  seoTitle: 'Rohrsanierung Nürnberg – Abwasserrohre fachgerecht sanieren',
   metaDescription:
-    'Abwasserrohr erneuern in Nürnberg: wann Reparatur, Schlauchliner oder Neuverlegung passt, wie es abläuft und was den Preis bestimmt.',
+    'Rohrsanierung in Nürnberg: Rohr undicht oder gerissen? Wir zeigen den Schaden per Kamera und erklären, was passt. Jetzt anrufen!',
   status: 'in_review',
 }

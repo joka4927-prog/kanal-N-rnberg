@@ -1,37 +1,48 @@
 ---
 import type { TypedObject } from 'astro-portabletext/types'
 import { getSite } from '../../infrastructure/content'
+import { vanityFilename } from '../../infrastructure/content/schema'
+import AiLabel from '../ui/AiLabel.astro'
 
 /** Image inside rich text. Only images with confirmed usage rights are shown in production. */
 interface ImageNode extends TypedObject {
   alt?: string
   credit?: string
   rightsConfirmed?: boolean
-  asset?: { url: string; width?: number; height?: number }
+  aiGenerated?: boolean | null
+  asset?: { url: string; width?: number; height?: number; originalFilename?: string | null }
 }
 const { node } = Astro.props as { node: ImageNode }
 const site = await getSite()
 const show = node.asset?.url && node.alt && (node.rightsConfirmed || site.env !== 'production')
-const url = node.asset?.url ?? ''
+const vanity = vanityFilename(node.asset?.originalFilename ?? undefined)
+const url = `${node.asset?.url ?? ''}${vanity ? `/${vanity}` : ''}`
 const width = node.asset?.width ?? 1600
 const height = node.asset?.height ?? 900
 // Portrait and nearly square photos are shown narrower so they do not dominate the text column.
 const portrait = height > width * 0.85
+// Never wider than the file: the image CDN does not enlarge, a larger candidate would only repeat it.
+const largest = Math.min(width, 1200)
+const widths = [480, 640, 960].filter((w) => w < largest).concat(largest)
 ---
 
 {show && (
   <figure class:list={[portrait && 'max-w-sm']}>
-    <img
-      src={`${url}?w=1200&auto=format`}
-      srcset={`${url}?w=480&auto=format 480w, ${url}?w=640&auto=format 640w, ${url}?w=960&auto=format 960w, ${url}?w=1200&auto=format 1200w`}
-      sizes={portrait ? '24rem' : '(min-width: 768px) 44rem, 100vw'}
-      width={width}
-      height={height}
-      alt={node.alt}
-      loading="lazy"
-      decoding="async"
-      class="h-auto w-full rounded-(--radius-card)"
-    />
+    <div class="relative">
+      <img
+        src={`${url}?w=${largest}&auto=format`}
+        srcset={widths.map((w) => `${url}?w=${w}&auto=format ${w}w`).join(', ')}
+        sizes={portrait ? '24rem' : '(min-width: 768px) 44rem, 100vw'}
+        width={width}
+        height={height}
+        alt={node.alt}
+        loading="lazy"
+        decoding="async"
+        class="h-auto w-full rounded-(--radius-card)"
+        data-ai-image={node.aiGenerated ? '' : undefined}
+      />
+      {node.aiGenerated && <AiLabel />}
+    </div>
     {node.credit && (
       <figcaption data-nosnippet class="mt-2 text-sm text-muted">
         {node.credit}

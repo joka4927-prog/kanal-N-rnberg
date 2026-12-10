@@ -371,14 +371,12 @@ test.describe('new homepage sections', () => {
   test('footer links every published town on each page, Nürnberg first, then by population', async ({ page }) => {
     for (const path of ['/', '/rohrreinigung-zirndorf/', '/ratgeber/']) {
       await page.goto(path)
-      const links = page.getByRole('contentinfo').locator('[data-footer-areas] a')
-      // fixture: only confirmed towns with a published page
-      await expect(links, path).toHaveText([
-        'Rohrreinigung Nürnberg',
-        'Rohrreinigung Fürth',
-        'Rohrreinigung Erlangen',
-        'Rohrreinigung Zirndorf',
-      ])
+      const areas = page.getByRole('contentinfo').getByRole('navigation', { name: 'Unsere Einsatzgebiete für Rohr- und Kanalreinigung' })
+      await expect(areas.getByRole('heading')).toHaveText('Unsere Einsatzgebiete für Rohr- und Kanalreinigung')
+      const links = areas.locator('[data-footer-areas] a')
+      // fixture: only confirmed towns with a published page; the heading names the service, the links
+      // only the place (owner 2026-12-10: no „Rohrreinigung {Ort}“ on every page)
+      await expect(links, path).toHaveText(['Nürnberg', 'Fürth', 'Erlangen', 'Zirndorf'])
       expect(await links.evaluateAll((els) => els.map((e) => e.getAttribute('href')))).toEqual([
         '/',
         '/rohrreinigung-fuerth/',
@@ -415,6 +413,29 @@ test.describe('new homepage sections', () => {
     await expect(section.locator('[data-district]:visible')).toHaveCount(87)
     await section.getByRole('button', { name: 'Alle einklappen' }).click()
     await expect(section.locator('[data-district]:visible')).toHaveCount(0)
+  })
+
+  test('Über uns: the AI team image is visibly labelled; only confirmed evidence is shown', async ({ page }) => {
+    await page.goto('/ueber-uns/')
+    const team = page.locator('#team')
+    // no real team photo in the fixture: the AI symbol image stays, with a label a visitor can see
+    await expect(team.getByRole('img', { name: /^Symbolbild/ })).toBeVisible()
+    await expect(team.locator('[data-ai-label]')).toBeVisible()
+    await expect(team.locator('[data-ai-label]')).toHaveText('KI-generiertes Symbolbild')
+    await expect(team.locator('[data-team-photo="real"]')).toHaveCount(0)
+
+    // evidence: the confirmed machine photo and qualification, never an unconfirmed, expired or AI item
+    const machines = page.locator('[data-proof="technik-fotos"]')
+    await expect(machines.getByRole('heading', { name: 'Fahrzeuge und Geräte im Einsatz' })).toBeVisible()
+    await expect(machines.locator('[data-proof-item]')).toHaveText([/Testgerät für Kamerabefahrungen/])
+    await expect(machines.getByRole('img', { name: 'Testfoto eines Geräts' })).toHaveCount(1)
+    const documents = page.locator('[data-proof="nachweise"]')
+    await expect(documents.locator('[data-proof-item]')).toHaveCount(1)
+    await expect(documents).toContainText('Testnachweis Sachkunde (Testdaten)')
+    await expect(documents).toContainText('Ausgestellt von: Testkammer')
+    await expect(documents).toContainText('Gültig bis: 31. Dezember 2099')
+    for (const hidden of ['Unbestätigter Testnachweis', 'Abgelaufenes Testzertifikat', 'KI-Testbild'])
+      await expect(page.getByText(hidden)).toHaveCount(0)
   })
 
   test('footer lists the legal pages and names the copyright holder', async ({ page }) => {

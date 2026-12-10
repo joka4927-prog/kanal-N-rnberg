@@ -7,6 +7,7 @@ import { defekt, inspektion, rueckstau } from './ratgeber-2'
 import { dusche, hausmittel, spuele, toilette } from './ratgeber-3'
 import { altesHaus, kanalreinigungKosten, notfall, rohrVerstopft } from './ratgeber-4'
 import { beispielEinsatz } from './ratgeber-5'
+import { spiraleOderHochdruck } from './ratgeber-6'
 import type { Block } from './pt'
 
 export const author = {
@@ -69,6 +70,7 @@ export const posts: PostSeed[] = [
   notfall,
   altesHaus,
   beispielEinsatz,
+  spiraleOderHochdruck,
   ...postsFromResearch,
   ...postsNuernberg,
   urinstein,

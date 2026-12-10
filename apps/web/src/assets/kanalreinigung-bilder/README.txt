@@ -1,0 +1,1 @@
+Alle sechs Bilder sind KI-generierte Symbolbilder. Sie dokumentieren keine tatsächlichen Einsätze, Mitarbeiter, Fahrzeuge oder Ergebnisse des Unternehmens. Bei Verwendung auf der Website sichtbar als „KI-generiertes Symbolbild“ kennzeichnen. Nur zur Illustration der jeweiligen Verfahren verwenden.

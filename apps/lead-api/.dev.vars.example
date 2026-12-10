@@ -13,3 +13,7 @@ LEAD_NOTIFY_TO=
 LEAD_MAIL_FROM=
 # Random secret (32+ characters) used to hash client IPs for rate limiting.
 IP_HASH_SALT=
+
+# Phone-click counter (off unless CALL_TRACKING_ENABLED=true in wrangler.jsonc vars).
+# Bearer token for GET /v1/events/call-click/report – required in production, 32+ random characters.
+CALL_REPORT_TOKEN=

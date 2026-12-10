@@ -6,6 +6,8 @@ import PipeDefs from '../components/pipes/PipeDefs.astro'
 import PrivacySettings from '../components/layout/PrivacySettings.astro'
 import SiteFooter from '../components/layout/SiteFooter.astro'
 import SiteHeader from '../components/layout/SiteHeader.astro'
+import Statistics from '../components/layout/Statistics.astro'
+import { statisticsEnabled } from '../lib/statistics'
 import Icon from '../components/ui/Icon.astro'
 import SeoHead from '../features/seo/SeoHead.astro'
 import '../styles/global.css'
@@ -32,7 +34,7 @@ const { site, path, ...seo } = Astro.props
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#102B46" />
-    <!-- ICO (16–48 px), 192-px PNG and touch icon: Google shows favicons whose size is a multiple of 48 px; SVG for modern browsers. -->
+    <!-- ICO (16–48 px), 192-px PNG and touch icon for Google Search (square, at least 8×8 px, larger than 48×48 recommended; SVG is not in its list); SVG for modern browsers. -->
     <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192" />
@@ -49,6 +51,7 @@ const { site, path, ...seo } = Astro.props
     <SiteFooter site={site} />
     <MobileCallBar site={site} />
     <PrivacySettings />
+    {statisticsEnabled() && <Statistics />}
     <button
       type="button"
       hidden

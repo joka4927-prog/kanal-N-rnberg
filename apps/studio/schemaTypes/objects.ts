@@ -28,6 +28,14 @@ export const imageWithRights = defineType({
         'Nur bestätigen, wenn das Bild selbst aufgenommen oder ordnungsgemäß lizenziert ist. Bilder ohne Bestätigung werden auf der Live-Website nicht verwendet.',
       initialValue: false,
     }),
+    defineField({
+      name: 'aiGenerated',
+      title: 'KI-generiert (Symbolbild)',
+      type: 'boolean',
+      description:
+        'Mit KI erzeugt: zeigt keinen echten Einsatz und kein echtes Team. Die Website kennzeichnet das Bild sichtbar als „KI-generiertes Symbolbild“ und nutzt es nie als Nachweis (Vorher/Nachher, Referenzen).',
+      initialValue: false,
+    }),
   ],
 })
 

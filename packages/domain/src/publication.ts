@@ -1,4 +1,15 @@
-import type { City, CityBranch, PostalAddress, PublicationStatus, SiteEnvironment, SiteSettings } from './model'
+import type {
+  CaseStudy,
+  City,
+  CityBranch,
+  ImageAsset,
+  PostalAddress,
+  ProofItem,
+  ProofKind,
+  PublicationStatus,
+  SiteEnvironment,
+  SiteSettings,
+} from './model'
 
 /**
  * Publication policy (fail-safe).
@@ -48,6 +59,42 @@ export function contactAddress(
   if (office) return { ...office, office: true }
   const branch = branchAddress(city, indexed)
   return branch && { street: branch.street, postalCode: branch.postalCode, city: city.name, office: false }
+}
+
+/**
+ * Real evidence that may be shown (team photos, vehicles, machines, qualifications, certificates).
+ * Nothing is invented and nothing empty is shown: an item needs the owner's confirmation that it is
+ * real (`verified`), never an AI image, an image only with confirmed rights, a team photo only with
+ * the consent of the people in it, vehicles, machines and team only with a photo, and a certificate
+ * only while it is valid. Status as everywhere: production shows approved items, previews all but archived.
+ */
+export function publishableProof(
+  items: readonly ProofItem[],
+  options: { env: SiteEnvironment; today: string; kinds?: readonly ProofKind[] },
+): ProofItem[] {
+  return items
+    .filter((item) => !options.kinds || options.kinds.includes(item.kind))
+    .filter((item) => isStatusVisible(item.status, options.env) && item.verified && !item.aiGenerated)
+    .filter((item) => !item.image || item.image.rightsConfirmed)
+    .filter((item) => (PHOTO_KINDS.has(item.kind) ? Boolean(item.image) : true))
+    .filter((item) => item.kind !== 'team' || item.consentGiven)
+    .filter((item) => !item.validUntil || item.validUntil >= options.today)
+    .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title, 'de'))
+}
+
+/** Evidence that is only meaningful as a photo. */
+const PHOTO_KINDS: ReadonlySet<ProofKind> = new Set(['team', 'vehicle', 'equipment'])
+
+/**
+ * Before/after photos of a job: only as a pair, only with confirmed rights for both, and never an AI
+ * image (an illustration shows no real result, even with its label).
+ */
+export function beforeAfterPair(
+  study: Pick<CaseStudy, 'beforeImage' | 'afterImage'>,
+): { before: ImageAsset; after: ImageAsset } | undefined {
+  const { beforeImage: before, afterImage: after } = study
+  const real = (image: ImageAsset | undefined): image is ImageAsset => Boolean(image?.rightsConfirmed && !image.aiGenerated)
+  return real(before) && real(after) ? { before, after } : undefined
 }
 
 /** Unknown or misspelled values fall back to the most restrictive environment's opposite: never indexable. */

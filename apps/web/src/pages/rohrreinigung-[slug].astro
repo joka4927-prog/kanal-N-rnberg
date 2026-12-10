@@ -1,5 +1,6 @@
 ---
 import {
+  beforeAfterPair,
   breadcrumbJsonLd,
   breadcrumbs,
   buildMetaDescription,
@@ -169,6 +170,37 @@ const jsonLd = [
                 <h3 class="text-lg">{study.title}</h3>
                 {study.locationDetail && <p class="text-sm text-muted">{study.locationDetail}</p>}
                 <RichText value={study.description} class="prose-content mt-3" />
+                {beforeAfterPair(study) && (
+                  <div class="mt-5 grid gap-4 sm:grid-cols-2" data-before-after>
+                    {[
+                      { label: 'Vorher', photo: beforeAfterPair(study)!.before },
+                      { label: 'Nachher', photo: beforeAfterPair(study)!.after },
+                    ].map(({ label, photo }) => (
+                      <figure>
+                        <img
+                          src={`${photo.url}&w=640&h=480&fit=crop`}
+                          srcset={[320, 480, 640].map((w) => `${photo.url}&w=${w}&h=${(w * 3) / 4}&fit=crop ${w}w`).join(', ')}
+                          sizes="(min-width: 640px) 20rem, 100vw"
+                          width="640"
+                          height="480"
+                          alt={photo.alt}
+                          loading="lazy"
+                          decoding="async"
+                          class="aspect-[4/3] w-full rounded-2xl object-cover"
+                        />
+                        <figcaption class="mt-2 text-sm font-semibold text-navy">
+                          {label}
+                          {photo.credit && (
+                            <span data-nosnippet class="font-normal text-muted">
+                              {' '}
+                              · {photo.credit}
+                            </span>
+                          )}
+                        </figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                )}
               </article>
             ))}
           </div>

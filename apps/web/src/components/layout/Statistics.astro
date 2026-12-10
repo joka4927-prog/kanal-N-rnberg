@@ -1,0 +1,57 @@
+---
+import { statisticsConfig } from '../../lib/statistics'
+
+/**
+ * Consent-based statistics (prepared 2026-12-10, off until the owner approves and the Datenschutz is
+ * updated). BaseLayout renders it only when PUBLIC_CALL_TRACKING_URL or PUBLIC_CF_BEACON_TOKEN is set, so
+ * pages without them carry neither the element nor the script. In the browser nothing is sent before the
+ * visitor switches „Statistik“ on.
+ */
+const config = statisticsConfig()
+---
+
+<div hidden data-statistics data-call-endpoint={config.callEndpoint} data-beacon-token={config.beaconToken}></div>
+<script>
+  import { countablePath, placementOf } from '../../lib/statisticsRules'
+
+  type Consent = { statistics?: boolean }
+  const root = document.querySelector<HTMLElement>('[data-statistics]')
+  const endpoint = root?.dataset.callEndpoint
+  const token = root?.dataset.beaconToken
+  const consented = () => (window as unknown as { nspConsent?: { read: () => Consent } }).nspConsent?.read().statistics === true
+
+  if (endpoint) {
+    document.addEventListener(
+      'click',
+      (event) => {
+        const link = (event.target as Element | null)?.closest?.('a[href^="tel:"]')
+        if (!link || !consented()) return
+        const path = countablePath(location.pathname)
+        if (!path) return
+        // text/plain + no-cors: no preflight, no cookies, no response read. Failures are ignored.
+        void fetch(endpoint, {
+          method: 'POST',
+          mode: 'no-cors',
+          credentials: 'omit',
+          keepalive: true,
+          body: JSON.stringify({ path, placement: placementOf(link) }),
+        }).catch(() => undefined)
+      },
+      { capture: true },
+    )
+  }
+
+  let beaconLoaded = false
+  const loadBeacon = () => {
+    if (!token || beaconLoaded || !consented()) return
+    beaconLoaded = true
+    const script = document.createElement('script')
+    script.defer = true
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js'
+    script.dataset.cfBeacon = JSON.stringify({ token, spa: false })
+    script.dataset.statisticsBeacon = ''
+    document.head.append(script)
+  }
+  loadBeacon()
+  window.addEventListener('nsp:consent', loadBeacon)
+</script>

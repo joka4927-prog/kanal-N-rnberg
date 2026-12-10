@@ -1,0 +1,40 @@
+---
+import type { ImageAsset } from '@nsp/domain'
+import AiLabel from '../../components/ui/AiLabel.astro'
+
+/**
+ * Picture of a service page (`service.heroImage`), shown after the first section: always below the
+ * first screen, so it loads lazily and never becomes the LCP element. Cut to 4:3 by the image CDN, so
+ * width/height hold the space before it loads (no layout shift) whatever crop an editor sets.
+ */
+interface Props {
+  image: ImageAsset
+}
+const { image } = Astro.props
+const largest = Math.min(image.width, 1280)
+const widths = [480, 640, 960].filter((w) => w < largest).concat(largest)
+const at = (w: number) => `${image.url}&w=${w}&h=${Math.round((w * 3) / 4)}&fit=crop`
+---
+
+<figure data-service-image>
+  <div class="relative">
+    <img
+      src={at(Math.min(largest, 960))}
+      srcset={widths.map((w) => `${at(w)} ${w}w`).join(', ')}
+      sizes="(min-width: 1216px) 42rem, (min-width: 1024px) 62vw, calc(100vw - 2.5rem)"
+      width="960"
+      height="720"
+      alt={image.alt}
+      loading="lazy"
+      decoding="async"
+      class="aspect-[4/3] w-full rounded-3xl object-cover"
+      data-ai-image={image.aiGenerated ? '' : undefined}
+    />
+    {image.aiGenerated && <AiLabel />}
+  </div>
+  {image.credit && (
+    <figcaption data-nosnippet class="mt-2 text-sm text-muted">
+      {image.credit}
+    </figcaption>
+  )}
+</figure>
