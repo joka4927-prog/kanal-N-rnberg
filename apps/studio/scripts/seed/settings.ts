@@ -10,9 +10,10 @@ export const siteSettings = {
   _id: 'siteSettings',
   _type: 'siteSettings',
   brandName: '',
-  // Operator of Kanalreinigung Zentrale (owner, 2026-12-09).
-  legalName: 'MEDIA MARKETING LIMITED',
-  copyrightHolder: 'MEDIA MARKETING LIMITED',
+  // Operator of Kanalreinigung Zentrale (owner, 2026-12-10; before: MEDIA MARKETING LIMITED).
+  legalName: 'Zentral Rohr & Kanalreinigung',
+  // Footer line „© {Jahr} Zentral Rohr & Kanalreinigung – All Rights Reserved“ (owner, 2026-12-10).
+  copyrightHolder: 'Zentral Rohr & Kanalreinigung',
   businessModel: 'direct',
   // Office in Nürnberg (owner, 2026-12-09). Shown on the indexed site only after the owner confirms the
   // contractual right to use it (Studio: „Anschrift bestätigt“) – never set that on the owner's behalf.

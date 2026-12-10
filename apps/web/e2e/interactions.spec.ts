@@ -422,7 +422,7 @@ test.describe('new homepage sections', () => {
     const footer = page.getByRole('contentinfo')
     const legal = footer.getByRole('navigation', { name: 'Rechtliches' })
     expect(await legal.getByRole('link').allInnerTexts()).toEqual(['Impressum', 'Datenschutz', 'AGB'])
-    await expect(footer).toContainText(`© ${new Date().getFullYear()} Testagentur Limited (Testdaten)`)
+    await expect(footer).toContainText(`© ${new Date().getFullYear()} Testagentur Limited (Testdaten) – All Rights Reserved`)
     await footer.getByRole('button', { name: 'Datenschutz-Einstellungen' }).click()
     await expect(page.getByRole('dialog', { name: 'Datenschutz-Einstellungen' })).toBeVisible()
     await page.keyboard.press('Escape')

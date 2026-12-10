@@ -5,7 +5,6 @@ import {
   buildMetaDescription,
   contactPageJsonLd,
   formatGermanDate,
-  officeAddress,
   paths,
   richTextToPlain,
   type PublishedCityServicePage,
@@ -15,7 +14,6 @@ import {
 import RichText from '../components/content/RichText.astro'
 import AboutPage from '../components/sections/AboutPage.astro'
 import ContactPage from '../components/sections/ContactPage.astro'
-import ImprintCards from '../components/sections/ImprintCards.astro'
 import PageHero from '../components/sections/PageHero.astro'
 import ServicePage from '../components/sections/ServicePage.astro'
 import TableOfContents from '../features/blog/TableOfContents.astro'
@@ -61,7 +59,7 @@ const entry: Entry =
 const page = entry.kind === 'page' ? entry.page : undefined
 const path = page ? paths.page(page.slug) : paths.emergency()
 const crumbs = breadcrumbs(site, path)
-// The Impressum shows its few entries as cards (owner, 2026-12-09); the long legal texts keep the contents column.
+// The Impressum is plain text in one column (owner, 2026-12-10: no cards); the long legal texts keep the contents column.
 const imprint = page?.kind === 'legal' && page.slug === 'impressum'
 const toc = page?.kind === 'legal' && !imprint ? tableOfContents(page.body) : []
 const description = page ? buildMetaDescription(page.metaDescription, page.intro, richTextToPlain(page.body)) : ''
@@ -100,7 +98,7 @@ const description = page ? buildMetaDescription(page.metaDescription, page.intro
 
     {imprint && (
       <div class="container-page py-12 sm:py-16">
-        <ImprintCards body={page.body} office={officeAddress(site.content.settings, site.indexing)} />
+        <RichText value={page.body} />
       </div>
     )}
 

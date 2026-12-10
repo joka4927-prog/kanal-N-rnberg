@@ -49,10 +49,10 @@ const directory = regionDirectory(site)
 const places = directory.flatMap((group) => group.entries).filter((entry) => entry.city.isPrimary || entry.city.coverage === 'confirmed')
 const serviceCount = site.services.filter((service) => site.serviceHref(service.id)).length
 // Who offers the service (owner, 2026-12-09, after the model of the owner's other site): operator and
-// its registered office as in the Impressum. The model's „von den Standorten in Deutschland aus“ is not
-// taken over: no German office is confirmed, the work is done by the own Monteure in the region.
+// its seat as in the Impressum (since 2026-12-10 Zentral Rohr & Kanalreinigung, Nürnberg). The model's
+// „von den Standorten in Deutschland aus“ is not taken over: the work is done by the own Monteure in the region.
 const operator = settings.legalName.trim() && !findPlaceholder(settings.legalName) ? settings.legalName.trim() : undefined
-const OPERATOR_SEAT = 'London (Vereinigtes Königreich)'
+const OPERATOR_SEAT = 'Nürnberg'
 const imprintHref = site.pageHref('impressum')
 const office = officeAddress(settings, site.indexing)
 // „Einsatzgebiete“ card (owner, 2026-12-09, after the owner's other contact page): every place with a
@@ -219,7 +219,7 @@ const phoneButton = 'btn btn-primary px-6 text-[1.05rem]'
       <BusinessModelNote site={site} class="mt-6" />
       {operator && operator !== site.brand && (
         <p class="mt-6 max-w-xl text-sm leading-relaxed text-muted" data-operator>
-          {site.brand} ist ein Angebot der {operator} mit Sitz der Gesellschaft in {OPERATOR_SEAT}.
+          {site.brand} ist ein Angebot der {operator} mit Sitz in {OPERATOR_SEAT}.
           {office && ` Unser Büro in Nürnberg: ${office.street}, ${office.postalCode} ${office.city}.`}
           {ownStaff && ' Ihre Aufträge führen unsere eigenen Monteure in Nürnberg und Umgebung aus.'}
           {imprintHref && (

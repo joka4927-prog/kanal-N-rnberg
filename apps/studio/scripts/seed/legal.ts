@@ -9,34 +9,71 @@ import { h2, h3, p, pt, ul } from './pt'
  * (Anlage 1 and 2 zu Art. 246a EGBGB). A lawyer has to review all three before
  * `legalReviewCompleted` is set.
  */
-// Operator (owner, 2026-12-09): Kanalreinigung Zentrale is offered by MEDIA MARKETING LIMITED,
-// Companies House 17507679; registered office as in the owner's other Impressum. The e-mail address
-// is the one the owner is setting up („i will make it soon“). No German office address yet: the
-// address first given (Innerer Laufer Platz 3, Nürnberg) is the city's Ordnungsamt/Gewerbeamt.
-const COMPANY = 'MEDIA MARKETING LIMITED'
-const ADDRESS = 'Monomark House, 27 Old Gloucester Street, London WC1N 3AX, England'
+// Operator (owner, 2026-12-10): Zentral Rohr & Kanalreinigung, Katzwanger Straße 150, 90461 Nürnberg –
+// the data of the new Impressum, also for Datenschutz and AGB („update them too“). Replaces MEDIA MARKETING
+// LIMITED, London (2026-12-09). The address first given (Innerer Laufer Platz 3) is the city's
+// Ordnungsamt/Gewerbeamt and is never used.
+const COMPANY = 'Zentral Rohr & Kanalreinigung'
+const ADDRESS = 'Katzwanger Straße 150, 90461 Nürnberg, Deutschland'
 const EMAIL = 'kontakt@kanalreinigung-zentrale.de'
-const PHONE = '[0151 112 68299](tel:+4915111268299)'
+// Written exactly as the owner gave it (2026-12-10: „start with 49 exactly how i wrote“).
+const PHONE = '[+49203 7090 7342](tel:+4920370907342)'
+const PROVIDER = COMPANY
+const PROVIDER_ADDRESS = 'Katzwanger Straße 150\n90461 Nürnberg\nDeutschland'
+const MANAGER = 'Johan Nowak'
 
 export const legalPages: PageSeed[] = [
   {
     slug: 'impressum',
     title: 'Impressum',
     kind: 'legal',
-    intro: 'Wer hinter Kanalreinigung Zentrale steht und wie Sie uns erreichen. Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG).',
     seoTitle: 'Impressum',
     metaDescription: 'Impressum von Kanalreinigung Zentrale: Anbieter, Registereintrag und Kontakt gemäß § 5 DDG.',
-    // Layout like the owner's model (2026-12-09): three cards, rows written as „**Label:** Wert“.
+    // Plain text in one column with the data the owner sent on 2026-12-10 („make it simple … this right
+    // data“; replaces the cards and the MEDIA MARKETING LIMITED entries of 2026-12-09). Not taken over from
+    // that paste: the website www.professionelle-kanalreinigung.de (the owner's Frankfurt site, its own
+    // Impressum names another company) → this site's domain.
+    // „Zertifizierungen und behördliche Genehmigungen“: left out at first (no certificate of this business
+    // was known, a Berlin authority does not fit a Nürnberg business, the numbers are not found online);
+    // added on the owner's renewed instruction the same day. Typo fixed: „Senatsentwicklung“ → „Senatsverwaltung“.
+    // The owner has to check name, authority and numbers against the certificate (the authority has had a
+    // different name since 2016).
+    // „Anschrift wie oben“ under „Verantwortlich für den Inhalt“ was removed at the owner's request
+    // (2026-12-10); § 18 Abs. 2 MStV asks for name and address – the lawyer checks it. Lawyer review pending.
     body: pt(
-      h2('Angaben gemäß § 5 DDG'),
-      p('Kanalreinigung Zentrale ist ein Angebot der'),
-      p(`**${COMPANY}**`),
-      p('Private Limited Company nach englischem Recht'),
-      ul([`**Sitz der Gesellschaft:** ${ADDRESS}`]),
-      h2('Registereintrag'),
-      ul(['**Registerbehörde:** Companies House, Vereinigtes Königreich', '**Company number:** 17507679']),
+      p(`**${PROVIDER}**\n${PROVIDER_ADDRESS}`),
       h2('Kontakt'),
-      ul([`**Telefon:** ${PHONE}`, `**E-Mail:** [${EMAIL}](mailto:${EMAIL})`, '**Website:** kanalreinigung-zentrale.de']),
+      p(`Telefon: ${PHONE} (24-Stunden-Notdienst)\nE-Mail: [${EMAIL}](mailto:${EMAIL})\nWeb: www.kanalreinigung-zentrale.de`),
+      h2('Geschäftsführer'),
+      p(MANAGER),
+      h2('Handelsregister'),
+      p('Registergericht: Amtsgericht Nürnberg'),
+      h2('Verantwortlich für den Inhalt'),
+      p(MANAGER),
+      h2('Verbraucherstreitbeilegung'),
+      p(`Die ${PROVIDER} nimmt nicht an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teil (§§ 36, 37 VSBG).`),
+      h2('Zertifizierungen und behördliche Genehmigungen'),
+      p('Zertifizierter Entsorgungsfachbetrieb'),
+      p('Mitglied der Entsorgergemeinschaft Abfall Berlin-Brandenburg e.V.'),
+      p('Zuständige Aufsichtsbehörde:\nSenatsverwaltung für Stadtentwicklung und Umwelt\nBrückenstraße 6\n10179 Berlin'),
+      p('Zertifikat-Nr.: 0220473 EB\nBeförderer-Nr.: PT2000069'),
+      h2('Datenschutz'),
+      p('Weitere Informationen zur Verarbeitung personenbezogener Daten finden Sie in unserer [Datenschutzerklärung](/datenschutz/).'),
+      h2('Haftungsausschluss'),
+      h3('Haftung für Inhalte'),
+      p(
+        'Für eigene Inhalte dieser Website gelten die allgemeinen gesetzlichen Vorschriften. Eine allgemeine Verpflichtung zur Überwachung fremder Informationen besteht nicht. Gesetzliche Verpflichtungen zur Entfernung oder Sperrung rechtswidriger Inhalte bleiben bestehen. Werden konkrete Rechtsverletzungen bekannt, werden die betroffenen Inhalte entfernt.',
+      ),
+      h3('Haftung für Links'),
+      p(
+        'Diese Website enthält Verweise auf externe Internetseiten. Für deren Inhalte sind die jeweiligen Betreiber verantwortlich. Eine fortlaufende Überprüfung externer Inhalte ohne konkrete Hinweise auf Rechtsverletzungen erfolgt nicht. Bei Bekanntwerden rechtswidriger Inhalte werden entsprechende Verlinkungen entfernt.',
+      ),
+      h3('Urheberrecht'),
+      p(
+        'Die auf dieser Website veröffentlichten Inhalte und Werke unterliegen dem deutschen Urheberrecht. Eine Nutzung außerhalb der gesetzlich zulässigen Grenzen bedarf der Zustimmung des jeweiligen Rechteinhabers. Rechte Dritter werden berücksichtigt. Bei Bekanntwerden von Urheberrechtsverletzungen werden die entsprechenden Inhalte entfernt.',
+      ),
+      h2('Copyrights'),
+      p(`Quellverweis: e-recht24.de\n© 2026 ${PROVIDER} – All Rights Reserved`),
     ),
   },
   {
@@ -57,7 +94,7 @@ export const legalPages: PageSeed[] = [
       h2('1. Verantwortlicher'),
       p('Verantwortlich für die Datenverarbeitung auf dieser Website (Kanalreinigung Zentrale) ist:'),
       p(`**${COMPANY}**`),
-      ul([`**Sitz der Gesellschaft:** ${ADDRESS}`, `**Telefon:** ${PHONE}`, `**E-Mail:** [${EMAIL}](mailto:${EMAIL})`]),
+      ul([`**Anschrift:** ${ADDRESS}`, `**Telefon:** ${PHONE}`, `**E-Mail:** [${EMAIL}](mailto:${EMAIL})`]),
       h2('2. Das Wichtigste in Kürze'),
       ul([
         'Diese Website setzt keine Analyse-, Tracking- oder Werbedienste ein und keine Cookies für solche Zwecke.',
@@ -142,7 +179,7 @@ export const legalPages: PageSeed[] = [
     body: pt(
       h2('§ 1 Geltungsbereich'),
       p(
-        `Diese Allgemeinen Geschäftsbedingungen gelten für alle Verträge über Leistungen von Kanalreinigung Zentrale, einem Angebot der ${COMPANY} (Sitz der Gesellschaft: ${ADDRESS}), im Folgenden „wir“, insbesondere Rohrreinigung, Abflussreinigung, Kanalreinigung, Kanalinspektion, Hochdruckspülung, Rohrwartung sowie die Erneuerung von Abwasserrohren.`,
+        `Diese Allgemeinen Geschäftsbedingungen gelten für alle Verträge über Leistungen von Kanalreinigung Zentrale, einem Angebot der ${COMPANY} (${ADDRESS}), im Folgenden „wir“, insbesondere Rohrreinigung, Abflussreinigung, Kanalreinigung, Kanalinspektion, Hochdruckspülung, Rohrwartung sowie die Erneuerung von Abwasserrohren.`,
       ),
       p(
         'Sie gelten für Verbraucher (§ 13 BGB) und Unternehmer (§ 14 BGB). Abweichende Bedingungen des Kunden gelten nur, wenn wir ihnen ausdrücklich zustimmen.',
