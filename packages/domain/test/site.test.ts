@@ -5,6 +5,7 @@ import {
   ProductionReadinessError,
   buildSite,
   contactEmail,
+  townContactEmail,
   copyrightName,
   findPlaceholder,
   siteRobotsTxt,
@@ -264,6 +265,29 @@ describe('contact e-mail shown to visitors', () => {
     [undefined, undefined],
   ])('%j → %j', (email, expected) => {
     expect(contactEmail({ email })).toBe(expected)
+  })
+})
+
+describe('contact e-mail of a town (its own address first)', () => {
+  const company = { email: 'kontakt@firma.de' }
+  it.each([
+    ['zirndorf@firma.de', 'zirndorf@firma.de'],
+    [' lauf_an_der_pegnitz@firma.de ', 'lauf_an_der_pegnitz@firma.de'],
+    ['keine-adresse', 'kontakt@firma.de'],
+    ['   ', 'kontakt@firma.de'],
+    ['', 'kontakt@firma.de'],
+    [undefined, 'kontakt@firma.de'],
+  ])('%j → %j', (email, expected) => {
+    expect(townContactEmail({ email }, company)).toBe(expected)
+  })
+
+  it('has nothing to show when neither the town nor the company has a valid address', () => {
+    expect(townContactEmail({ email: undefined }, { email: undefined })).toBeUndefined()
+    expect(townContactEmail({ email: 'ungültig' }, { email: PLACEHOLDER_IDENTITY.email })).toBeUndefined()
+  })
+
+  it('keeps the town address even while the company address is a placeholder', () => {
+    expect(townContactEmail({ email: 'roth@firma.de' }, { email: PLACEHOLDER_IDENTITY.email })).toBe('roth@firma.de')
   })
 })
 

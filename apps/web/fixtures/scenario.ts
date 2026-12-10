@@ -12,6 +12,8 @@
  *   (the scenario is independent of what the editors have approved in the live dataset)
  * - branch addresses: Fürth confirmed (shown), Erlangen unconfirmed (must stay hidden), all others none;
  *   the company office (Nürnberg card, footer, Impressum, LocalBusiness) is confirmed
+ * - town e-mail: Fürth and Nürnberg have their own address (town card, homepage card), all others none;
+ *   Kontakt, Über uns and Ratgeber keep the company address
  * - one blog post kept "in_review" → must NOT be routed
  * - the emergency service stays unconfirmed → /notdienst/ must NOT exist
  * - one CMS redirect (old URL scheme → city page) to prove the _redirects pipeline
@@ -75,6 +77,7 @@ export function applyScenario(input: unknown): Snapshot {
     city.branchStreet = branch ?? null
     city.branchPostalCode = branch ? '99999' : null
     city.branchConfirmed = city.slug === 'fuerth'
+    city.email = { fuerth: 'fuerth@example.org', nuernberg: 'nuernberg@example.org' }[city.slug as string] ?? null
   }
   for (const service of data.services) if (!service.isEmergency) service.status = 'approved'
 

@@ -475,6 +475,24 @@ test.describe('new homepage sections', () => {
     await expect(card).not.toContainText('Vorschau')
   })
 
+  test('contact card e-mail: the place’s own address, the company address on company pages', async ({ page }) => {
+    const mail = (scope: string) => page.locator(`${scope} [data-contact-card] a[href^="mailto:"]`)
+    await page.goto('/rohrreinigung-fuerth/')
+    await expect(mail('#verfuegbarkeit')).toHaveAttribute('href', 'mailto:fuerth@example.org')
+    await expect(mail('#verfuegbarkeit')).toContainText('fuerth@example.org')
+    // a town without its own address shows the company address
+    await page.goto('/rohrreinigung-erlangen/')
+    await expect(mail('#verfuegbarkeit')).toHaveAttribute('href', 'mailto:kontakt@example.org')
+    // the homepage is the Nürnberg page
+    await page.goto('/')
+    for (const link of await mail('main').all()) await expect(link).toHaveAttribute('href', 'mailto:nuernberg@example.org')
+    await expect(mail('main')).not.toHaveCount(0)
+    // company pages keep the company address, also on their Nürnberg card
+    await page.goto('/kontakt/')
+    await expect(mail('main')).toHaveAttribute('href', 'mailto:kontakt@example.org')
+    await expect(page.locator('main a[href="mailto:nuernberg@example.org"]')).toHaveCount(0)
+  })
+
   test('a town page lists its own Stadtteile in the in-page navigation', async ({ page }) => {
     await page.goto('/rohrreinigung-fuerth/')
     const section = page.locator('#stadtteile')

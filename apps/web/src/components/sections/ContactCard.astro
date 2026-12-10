@@ -7,7 +7,8 @@ import Icon from '../ui/Icon.astro'
  * Contact card for one town: a schematic street map with the pin as header, then the call
  * button, the request button (only while the form can send) and one list with address and
  * e-mail. Nürnberg shows the company office, other towns their branch; live only after the business
- * confirmed it (domain: contactAddress); otherwise the row names the service area.
+ * confirmed it (domain: contactAddress); otherwise the row names the service area. The e-mail is the
+ * town's own address (owner, 2026-12-10); pages about the company pass companyEmail for kontakt@.
  */
 interface Props {
   site: SiteModel
@@ -18,14 +19,25 @@ interface Props {
   /** Pages without their own form pass the form on the contact page. */
   requestHref?: string
   headingLevel?: 'h2' | 'h3'
+  /** Kontakt, Über uns, Ratgeber: the company address instead of the town's. */
+  companyEmail?: boolean
   class?: string
 }
-const { site, city, title, button = true, requestHref = '#rueckruf', headingLevel = 'h3', class: className } = Astro.props
+const {
+  site,
+  city,
+  title,
+  button = true,
+  requestHref = '#rueckruf',
+  headingLevel = 'h3',
+  companyEmail = false,
+  class: className,
+} = Astro.props
 const Heading = headingLevel
 const callback = callbackActive()
 const heading = title ?? (callback ? 'Anliegen kurz schildern – wir melden uns.' : 'Rufen Sie an und schildern Sie kurz Ihr Anliegen.')
 const phone = phoneView(site)
-const email = emailView(site)
+const email = emailView(site, companyEmail ? undefined : city)
 const address = contactAddress(city, site.content.settings, site.indexing)
 const mapHref =
   address &&

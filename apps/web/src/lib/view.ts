@@ -1,4 +1,4 @@
-import { contactEmail, type SiteModel } from '@nsp/domain'
+import { contactEmail, townContactEmail, type City, type SiteModel } from '@nsp/domain'
 import { PUBLIC_LEAD_API_URL, PUBLIC_TURNSTILE_SITE_KEY } from 'astro:env/client'
 
 /** Small view helpers shared by templates. No business rules live here. */
@@ -18,10 +18,14 @@ export function phoneView(site: SiteModel): PhoneView {
 
 /**
  * The real address; a visible placeholder while there is none; nothing at all where search engines
- * index the site (no placeholder in Google, and no address before its mailbox works).
+ * index the site (no placeholder in Google, and no address before its mailbox works). With a place,
+ * that place's own address comes first (townContactEmail).
  */
-export function emailView(site: SiteModel): { href?: string; display: string; isPlaceholder: boolean } | undefined {
-  const email = contactEmail(site.content.settings)
+export function emailView(
+  site: SiteModel,
+  city?: Pick<City, 'email'>,
+): { href?: string; display: string; isPlaceholder: boolean } | undefined {
+  const email = city ? townContactEmail(city, site.content.settings) : contactEmail(site.content.settings)
   if (email) return { href: `mailto:${email}`, display: email, isPlaceholder: false }
   return site.indexing ? undefined : { display: '[E-MAIL]', isPlaceholder: true }
 }

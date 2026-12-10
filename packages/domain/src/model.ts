@@ -104,6 +104,8 @@ export interface City {
   population?: { count: number; asOf: string }
   /** The company's own office in this place. Use branchAddress() to display it. */
   branch?: CityBranch
+  /** E-mail address of this place (owner, 2026-12-10), shown on its contact card. Use townContactEmail(). */
+  email?: string
 }
 
 export interface CityBranch {

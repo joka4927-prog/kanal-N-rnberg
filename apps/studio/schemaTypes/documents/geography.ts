@@ -150,6 +150,15 @@ export const city = defineType({
         ),
     }),
     defineField({
+      name: 'email',
+      title: 'E-Mail für diesen Ort',
+      type: 'string',
+      group: 'coverage',
+      description:
+        'Erscheint auf der Kontaktkarte dieses Ortes (Startseite für Nürnberg). Leer = die zentrale Adresse aus den Einstellungen. Nur eine Adresse mit funktionierendem Postfach eintragen.',
+      validation: (rule) => rule.email().error('Gültige E-Mail-Adresse eintragen.'),
+    }),
+    defineField({
       name: 'rolloutPhase',
       title: 'Ausbaustufe',
       type: 'number',

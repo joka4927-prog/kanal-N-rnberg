@@ -172,6 +172,7 @@ export const rawContentSchema = z.object({
         .regex(/^\d{5}$/)
         .nullish(),
       branchConfirmed: bool,
+      email: optStr,
       districts: z
         .array(
           z.object({ name: str, group: optStr, kind: z.enum(['stadtteil', 'ortsteil', 'gemeindeteil', 'statistischer_bezirk']).nullish() }),
@@ -500,6 +501,7 @@ export function mapContent(raw: unknown, options: MapOptions): SiteContent {
       c.branchStreet && c.branchPostalCode
         ? { street: c.branchStreet, postalCode: c.branchPostalCode, confirmed: c.branchConfirmed }
         : undefined,
+    email: c.email ?? undefined,
   }))
 
   const services: Service[] = data.services.map((svc) => ({

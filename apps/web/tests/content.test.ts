@@ -167,6 +167,11 @@ describe('district and population mapping', () => {
     expect(() => withFirstCity({ branchStreet: 'Teststraße 1', branchPostalCode: '9076' })).toThrow(ContentValidationError)
   })
 
+  it('maps the e-mail address of a town, none when it is empty', () => {
+    expect(withFirstCity({ email: 'zirndorf@firma.de' }).email).toBe('zirndorf@firma.de')
+    expect(withFirstCity({ email: null }).email).toBeUndefined()
+  })
+
   it('rejects impossible population values', () => {
     expect(() => withFirstCity({ population: -5, populationAsOf: '2025-12-31' })).toThrow(ContentValidationError)
     expect(() => withFirstCity({ population: 12.5, populationAsOf: '2025-12-31' })).toThrow(ContentValidationError)

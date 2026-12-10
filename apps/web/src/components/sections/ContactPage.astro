@@ -117,7 +117,7 @@ const phoneButton = 'btn btn-primary px-6 text-[1.05rem]'
         </p>
       </div>
       {site.primaryCity && (
-        <ContactCard site={site} city={site.primaryCity} title={settings.brandName || 'So erreichen Sie uns'} button={false} />
+        <ContactCard site={site} city={site.primaryCity} title={settings.brandName || 'So erreichen Sie uns'} button={false} companyEmail />
       )}
       {settings.openingHoursVerified && settings.openingHours.length > 0 && (
         <div class="flex items-start gap-4 rounded-3xl border border-line bg-surface p-5">

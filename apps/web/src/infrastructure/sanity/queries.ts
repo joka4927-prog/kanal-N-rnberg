@@ -51,7 +51,7 @@ export const SITE_CONTENT_QUERY = defineQuery(/* groq */ `{
   "cities": *[_type == "city" && defined(slug.current)] | order(name asc){
     "id": _id, name, "slug": slug.current, state, district, "regionId": region._ref,
     postalCodes, postalCodesVerified, coverage, location, rolloutPhase, isPrimary, population, populationAsOf,
-    branchStreet, branchPostalCode, branchConfirmed,
+    branchStreet, branchPostalCode, branchConfirmed, email,
     "districts": *[_type == "district" && city._ref == ^._id] | order(order asc){ name, group, kind },
     ${REFS('services')}, ${REFS('nearbyCities')}
   },

@@ -385,6 +385,15 @@ export function contactEmail(settings: Pick<SiteSettings, 'email'>): string | un
   return email && EMAIL_PATTERN.test(email) && email.toLowerCase() !== PLACEHOLDER_IDENTITY.email ? email : undefined
 }
 
+/**
+ * E-mail on the contact card of one place (owner, 2026-12-10: one address per town, e.g.
+ * zirndorf@…): the town's own address when it is a valid one, otherwise the company address.
+ */
+export function townContactEmail(city: Pick<City, 'email'>, settings: Pick<SiteSettings, 'email'>): string | undefined {
+  const own = city.email?.trim()
+  return own && EMAIL_PATTERN.test(own) ? own : contactEmail(settings)
+}
+
 export function validateBusinessIdentity(settings: SiteSettings): QualityReport {
   const issues: QualityIssue[] = []
   if (!settings.brandName.trim() || findPlaceholder(settings.brandName))
