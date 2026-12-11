@@ -57,8 +57,8 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
               href={item.href}
               aria-current={currentPath === item.href ? 'page' : undefined}
               class:list={[
-                'relative block px-3.5 py-2 text-[0.98rem] font-medium no-underline transition-colors',
-                'after:absolute after:inset-x-3.5 after:bottom-0.5 after:h-1 after:origin-left after:rounded-full after:transition-transform after:duration-300',
+                'relative block whitespace-nowrap px-2.5 py-2 text-[0.98rem] font-medium no-underline transition-colors xl:px-3.5',
+                'after:absolute after:inset-x-2.5 xl:after:inset-x-3.5 after:bottom-0.5 after:h-1 after:origin-left after:rounded-full after:transition-transform after:duration-300',
                 isActive(item.href)
                   ? 'text-navy after:bg-orange'
                   : 'text-ink/80 after:scale-x-0 after:bg-water hover:text-navy hover:after:scale-x-100',
@@ -72,9 +72,9 @@ const isActive = (href: string) => currentPath === href || (href !== '/' && curr
     </nav>
 
     <div class="flex items-center gap-2">
-      <a href={phone.href} class="btn btn-primary hidden sm:inline-flex">
+      <a href={phone.href} class="btn btn-primary hidden whitespace-nowrap sm:inline-flex">
         <Icon name="phone" class="size-[1.15rem]" />
-        <span>Jetzt anrufen</span>
+        <span>{phone.isPlaceholder ? 'Jetzt anrufen' : phone.display}</span>
       </a>
       <button
         type="button"
