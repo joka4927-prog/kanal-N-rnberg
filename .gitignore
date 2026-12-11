@@ -20,3 +20,6 @@ apps/web/dist-fixtures/
 
 # generated test reports (mutation)
 reports/
+
+# local folder listing (owner, not part of the project)
+project-structure.txt
