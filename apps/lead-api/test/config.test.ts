@@ -124,7 +124,7 @@ describe('createDependencies', () => {
     expect(mailUrl).toBe('https://api.resend.com/emails')
     expect((mailInit?.headers as Record<string, string>).authorization).toBe('Bearer re_live')
     expect(JSON.parse(String(mailInit?.body))).toMatchObject({
-      from: 'Website <anfrage@example.de>',
+      from: `"${lead.name}" <anfrage@example.de>`, // customer's name at the configured address
       to: ['buero@example.de', 'notdienst@example.de'],
     })
 

@@ -33,10 +33,10 @@ function recordingFetch(response: Response) {
 describe('formatLeadEmail', () => {
   it('builds a single-line German subject and a plain-text body', () => {
     const { subject, text } = formatLeadEmail(lead)
-    expect(subject).toBe('Neue Anfrage: WC verstopft – Zirndorf Bcc: evil@example.org')
+    expect(subject).toBe('Neue Anfrage: WC verstopft – Zirndorf Bcc: evil@example.org (Nr. 20261130-LEAD)')
     expect(subject).not.toMatch(/[\r\n]/)
-    expect(text).toContain('Telefon:    0911 123456')
-    expect(text).toContain('Vorgangsnummer: lead-42')
+    expect(text).toContain('Telefon:     0911 123456')
+    expect(text).toContain('Vorgangsnr.: 20261130-LEAD')
   })
 })
 
@@ -50,7 +50,7 @@ describe('ResendNotifier', () => {
     expect(headers.authorization).toBe('Bearer re_test')
     expect(headers['idempotency-key']).toBe('lead-lead-42')
     const body = JSON.parse(String(calls[0]?.init?.body))
-    expect(body).toMatchObject({ from: 'Website <a@example.de>', to: ['b@example.de'], reply_to: 'erika@example.org' })
+    expect(body).toMatchObject({ from: '"Erika Mustermann" <a@example.de>', to: ['b@example.de'], reply_to: 'erika@example.org' })
   })
 
   it('throws when Resend rejects the request', async () => {
@@ -113,43 +113,50 @@ describe('formatLeadEmail – what the business receives', () => {
   it('lists every lead field under its label, with the service label instead of the code', () => {
     const lines = formatLeadEmail(plainLead).text.split('\n')
 
-    expect(lines[0]).toMatch(/\S/) // intro sentence
+    expect(lines[0]).toMatch(/\S/) // heading
     expect(lines[1]).toBe('')
-    expect(lines.slice(2, 9)).toEqual([
-      'Anliegen:   WC verstopft',
-      'Name:       Erika Mustermann',
-      'Telefon:    0911 123456',
-      'E-Mail:     erika@example.org',
-      'Ort / PLZ:  90513 Zirndorf',
-      'Eingang:    2026-11-30T10:00:00.000Z',
-      'Seite:      https://www.example.de/rohrreinigung-zirndorf/',
+    expect(lines.slice(2, 7)).toEqual([
+      'Anliegen:    WC verstopft',
+      'Name:        Erika Mustermann',
+      'Telefon:     0911 123456',
+      'E-Mail:      erika@example.org',
+      'Ort / PLZ:   90513 Zirndorf',
     ])
-    expect(lines.slice(9, 14)).toEqual(['', 'Nachricht:', 'WC läuft über.', '', 'Vorgangsnummer: lead-42'])
-    expect(lines[14]).toMatch(/\S/) // handling note for the business
-    expect(lines).toHaveLength(15)
+    expect(lines.slice(7, 11)).toEqual(['', 'Nachricht:', 'WC läuft über.', ''])
+    expect(lines.slice(11, 14)).toEqual([
+      'Eingang:     Mo., 30.11.2026, 11:00 Uhr',
+      'Seite:       https://www.example.de/rohrreinigung-zirndorf/',
+      'Vorgangsnr.: 20261130-LEAD',
+    ])
+    expect(lines[14]).toBe('')
+    expect(lines[15]).toMatch(/\S/) // handling note for the business
+    expect(lines).toHaveLength(16)
     expect(lines.join('\n')).not.toContain('wc-verstopfung')
   })
 
   it('shows "–" when e-mail, page and message are missing', () => {
     const lines = formatLeadEmail({ ...plainLead, email: '', pageUrl: null, message: '' }).text.split('\n')
-    expect(lines).toContain('E-Mail:     –')
-    expect(lines).toContain('Seite:      –')
+    expect(lines).toContain('E-Mail:      –')
+    expect(lines).toContain('Seite:       –')
     expect(lines[lines.indexOf('Nachricht:') + 1]).toBe('–')
   })
 
   it('falls back to the stored code for a service that is no longer offered (old leads retried by the cron job)', () => {
     const legacy = 'dichtheitspruefung' as string as LeadServiceValue
     const { subject, text } = formatLeadEmail({ ...plainLead, service: legacy })
-    expect(subject).toBe('Neue Anfrage: dichtheitspruefung – 90513 Zirndorf')
-    expect(text.split('\n')).toContain('Anliegen:   dichtheitspruefung')
+    expect(subject).toBe('Neue Anfrage: dichtheitspruefung – 90513 Zirndorf (Nr. 20261130-LEAD)')
+    expect(text.split('\n')).toContain('Anliegen:    dichtheitspruefung')
   })
 
-  it('keeps the subject on one trimmed line and caps it at 180 characters', () => {
-    expect(formatLeadEmail({ ...plainLead, location: 'Zirndorf\r\n' }).subject).toBe('Neue Anfrage: WC verstopft – Zirndorf')
+  it('keeps the subject on one trimmed line and caps it at 180 characters without cutting the reference', () => {
+    expect(formatLeadEmail({ ...plainLead, location: 'Zirndorf\r\n' }).subject).toBe(
+      'Neue Anfrage: WC verstopft – Zirndorf (Nr. 20261130-LEAD)',
+    )
 
     const long = formatLeadEmail({ ...plainLead, location: 'x'.repeat(300) }).subject
     expect(long).toHaveLength(180)
     expect(long.startsWith('Neue Anfrage: WC verstopft – xxx')).toBe(true)
+    expect(long.endsWith('xxx (Nr. 20261130-LEAD)')).toBe(true)
   })
 })
 
@@ -165,10 +172,10 @@ describe('ResendNotifier – request details', () => {
     const headers = calls[0]?.init?.headers as Record<string, string>
     expect(headers['content-type']).toBe('application/json')
     expect(JSON.parse(String(calls[0]?.init?.body))).toEqual({
-      from: 'Website <a@example.de>',
+      from: '"Erika Mustermann" <a@example.de>',
       to: ['b@example.de', 'c@example.de'],
       reply_to: 'erika@example.org',
-      ...formatLeadEmail(plainLead),
+      ...formatLeadEmail(plainLead, options.from),
     })
   })
 
