@@ -8,6 +8,7 @@ import {
   townContactEmail,
   copyrightName,
   findPlaceholder,
+  legalReviewWaived,
   siteRobotsTxt,
   sitemapEntries,
   validateBusinessIdentity,
@@ -616,6 +617,57 @@ describe('static pages in the site model', () => {
     expect(site.pages.map((p) => p.slug)).toEqual(['impressum', 'datenschutz'])
     expect(site.pageHref('impressum')).toBe('/impressum/')
     expect(site.pageHref('ueber-uns')).toBeUndefined()
+  })
+})
+
+describe('legal pages before the lawyer’s review (owner, 2026-12-11: „i want them indexable“)', () => {
+  const pending = (slug: string, overrides: Partial<StaticPage> = {}) => legalPage(slug, { legalReviewCompleted: false, ...overrides })
+  const open = (c: SiteContent) => buildSite(c, { env: 'preview', siteUrl: SITE, now: NOW, previewIndexing: true })
+  const indexed = (site: SiteModel) => site.registry.indexable().map((e) => e.path)
+
+  it('are indexed on an open preview when only the review is missing, and listed in the sitemap', () => {
+    const site = open(content({ pages: [pending('impressum'), pending('datenschutz'), pending('agb')] }))
+    expect(indexed(site)).toEqual(expect.arrayContaining(['/impressum/', '/datenschutz/', '/agb/']))
+    expect(sitemapEntries(site).map((e) => e.path)).toEqual(expect.arrayContaining(['/impressum/', '/datenschutz/', '/agb/']))
+    // the report still names the open review
+    expect(site.reports.find((r) => r.entity === 'page:impressum')?.passes).toBe(false)
+  })
+
+  it('stay out of Google with a placeholder or a missing text, also on the open preview', () => {
+    const site = open(
+      content({
+        pages: [pending('impressum', { intro: 'Inhaber: [INHABER]' }), pending('datenschutz', { body: paragraph(countedWords(10)) })],
+      }),
+    )
+    expect(indexed(site)).not.toContain('/impressum/')
+    expect(indexed(site)).not.toContain('/datenschutz/')
+    expect(site.pageHref('impressum')).toBe('/impressum/')
+  })
+
+  it('are not indexed on a closed preview', () => {
+    const site = build(content({ pages: [pending('impressum'), pending('datenschutz')] }), 'preview')
+    expect(indexed(site)).toEqual([])
+  })
+
+  it('still stop the production build without the review', () => {
+    expect(readinessProblems(content({ pages: [pending('impressum'), legalPage('datenschutz')] }))).toEqual(
+      expect.arrayContaining([expect.stringContaining('/impressum/')]),
+    )
+  })
+
+  it('waives only the review, only outside production and only when it is the sole error', () => {
+    const report = (codes: string[], severity: 'error' | 'warning' = 'error') => ({
+      entity: 'page:impressum',
+      passes: severity !== 'error' || codes.length === 0,
+      issues: codes.map((code) => ({ code, severity, message: code })),
+    })
+    expect(legalReviewWaived(report(['legal_review_pending']), 'preview')).toBe(true)
+    expect(legalReviewWaived(report(['legal_review_pending']), 'development')).toBe(true)
+    expect(legalReviewWaived(report(['legal_review_pending']), 'production')).toBe(false)
+    expect(legalReviewWaived(report(['legal_review_pending', 'placeholder_text']), 'preview')).toBe(false)
+    expect(legalReviewWaived(report(['legal_text_missing']), 'preview')).toBe(false)
+    expect(legalReviewWaived(report([]), 'preview')).toBe(false)
+    expect(legalReviewWaived(report(['legal_review_pending'], 'warning'), 'preview')).toBe(false)
   })
 })
 

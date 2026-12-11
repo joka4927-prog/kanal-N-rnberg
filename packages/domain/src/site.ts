@@ -131,6 +131,18 @@ export function copyrightName(site: Pick<SiteModel, 'brand' | 'content'>): strin
 }
 
 /**
+ * Owner, 2026-12-11 („Impressum, Datenschutz and AGB – i want them indexable“): on a preview that search engines may
+ * index, a legal page whose only error is the missing lawyer's review is indexed anyway. Nothing else is waived –
+ * placeholders or a missing text still keep it out of Google – and production still requires the review (the page
+ * fails its check there and the build stops with ProductionReadinessError). `legalReviewCompleted` itself stays
+ * false until a lawyer has checked the text.
+ */
+export function legalReviewWaived(report: QualityReport, env: SiteEnvironment): boolean {
+  const errors = report.issues.filter((i) => i.severity === 'error')
+  return env !== 'production' && errors.length > 0 && errors.every((i) => i.code === 'legal_review_pending')
+}
+
+/**
  * Turns validated CMS content into the set of pages that exist in this build.
  * All publication, quality and linking decisions are made here, once, so that
  * page templates only render what the model allows.
@@ -299,7 +311,7 @@ export function buildSite(content: SiteContent, options: BuildOptions): SiteMode
   for (const page of content.pages) {
     const quality = validateStaticPage(page)
     reports.push(quality)
-    if (quality.passes) passing.add(page.id)
+    if (quality.passes || legalReviewWaived(quality, env)) passing.add(page.id)
     const slugProblem = validateRootPageSlug(page.slug)
     if (slugProblem) {
       excluded.push({ entity: quality.entity, reason: slugProblem })
