@@ -43,6 +43,8 @@ pnpm --filter @nsp/studio exec sanity login          # Sanity (project ooyooxhm)
 
 ### 2.3 Lead API (`apps/lead-api`)
 
+> **Done 2026-12-11** (owner): `wrangler d1 create nsp-leads --jurisdiction eu` (data stays in the EU; id in `wrangler.jsonc`), `pnpm db:migrate:remote` (0001, 0002), `ALLOWED_ORIGINS` = apex + www, `pnpm run deploy` → `https://nsp-lead-api.kanal-nuernberg.workers.dev`, all five secrets set (`/health` → `configured: true`). The website gets the URL and the Turnstile site key from `deploy.yml`. Secrets were passed on stdin (`printf … | wrangler secret put NAME`), never written to a file.
+
 ```powershell
 cd apps\lead-api
 pnpm exec wrangler d1 create nsp-leads                # copy the database_id into wrangler.jsonc

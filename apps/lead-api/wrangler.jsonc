@@ -16,7 +16,7 @@
   "vars": {
     "LEAD_API_MODE": "production",
     // Replace with the live website origin(s), comma separated.
-    "ALLOWED_ORIGINS": "https://www.example.invalid",
+    "ALLOWED_ORIGINS": "https://kanalreinigung-zentrale.de,https://www.kanalreinigung-zentrale.de",
     "LEAD_RETENTION_DAYS": "180",
     "CALL_TRACKING_ENABLED": "false",
     "CALL_CLICK_RETENTION_DAYS": "400",
@@ -26,7 +26,7 @@
       "binding": "LEADS_DB",
       "database_name": "nsp-leads",
       // Placeholder: replace with the id printed by `wrangler d1 create nsp-leads` before the first remote deploy.
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "627ef5a5-29aa-4119-96bd-658757556f61",
       "migrations_dir": "migrations",
     },
   ],

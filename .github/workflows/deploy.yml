@@ -57,8 +57,11 @@ jobs:
       # Owner, 2026-12-06: Google may index the preview before the final version. 'false' closes it again
       # (noindex everywhere). Pages that fail their quality check stay noindex either way.
       PREVIEW_INDEXING: 'true'
-      PUBLIC_LEAD_API_URL: ${{ vars.PUBLIC_LEAD_API_URL }}
-      PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.PUBLIC_TURNSTILE_SITE_KEY }}
+      # Contact form (owner, 2026-12-11): lead API nsp-lead-api (D1 nsp-leads, EU jurisdiction) and the Turnstile
+      # widget "Kontaktformular". Both values are public (they end up in the page); the secrets live in the Worker.
+      # Repository variables of the same name override them.
+      PUBLIC_LEAD_API_URL: ${{ vars.PUBLIC_LEAD_API_URL || 'https://nsp-lead-api.kanal-nuernberg.workers.dev' }}
+      PUBLIC_TURNSTILE_SITE_KEY: ${{ vars.PUBLIC_TURNSTILE_SITE_KEY || '0x4AAAAAAGq2qWAtUUK8c3sd' }}
       CONTENT_SOURCE: sanity
       DEPLOY: 'true'
       ASTRO_TELEMETRY_DISABLED: '1'
