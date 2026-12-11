@@ -27,8 +27,8 @@ export interface AiImage {
 /**
  * Visible label „KI-generiertes Symbolbild“ on the AI images of services and articles (`AiLabel`). Owner
  * 2026-12-10: shown; 2026-12-11: removed („delete this text“) after being told about § 5 UWG and EU AI Act
- * Art. 50. `true` brings it back on every page, and `check:output` then requires it again. The team picture
- * on Über uns keeps its own label (AboutPage).
+ * Art. 50; the team picture on Über uns followed the same day („i dont want to see them no where“). `true`
+ * brings the label back on every page, the team picture included, and `check:output` then requires it again.
  */
 export const SHOW_AI_IMAGE_LABEL = false
 

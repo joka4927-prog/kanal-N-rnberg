@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { SHOW_AI_IMAGE_LABEL } from '../src/lib/aiImageMap'
 
 test.describe('interactive sections', () => {
   test('drainage diagram explains each point and is keyboard operable', async ({ page }) => {
@@ -415,13 +416,14 @@ test.describe('new homepage sections', () => {
     await expect(section.locator('[data-district]:visible')).toHaveCount(0)
   })
 
-  test('Über uns: the AI team image is visibly labelled; only confirmed evidence is shown', async ({ page }) => {
+  test('Über uns: the AI team image follows the label switch; only confirmed evidence is shown', async ({ page }) => {
     await page.goto('/ueber-uns/')
     const team = page.locator('#team')
-    // no real team photo in the fixture: the AI symbol image stays, with a label a visitor can see
+    // no real team photo in the fixture: the AI symbol image stays ("Symbolbild" in its alt text); the visible
+    // label follows SHOW_AI_IMAGE_LABEL (owner 2026-12-11: off everywhere)
     await expect(team.getByRole('img', { name: /^Symbolbild/ })).toBeVisible()
-    await expect(team.locator('[data-ai-label]')).toBeVisible()
-    await expect(team.locator('[data-ai-label]')).toHaveText('KI-generiertes Symbolbild')
+    if (SHOW_AI_IMAGE_LABEL) await expect(team.locator('[data-ai-label]')).toHaveText('KI-generiertes Symbolbild')
+    else await expect(team.locator('[data-ai-label]')).toHaveCount(0)
     await expect(team.locator('[data-team-photo="real"]')).toHaveCount(0)
 
     // evidence: the confirmed machine photo and qualification, never an unconfirmed, expired or AI item

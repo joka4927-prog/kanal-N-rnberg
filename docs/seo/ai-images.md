@@ -30,7 +30,7 @@ Checked on the fixture build with the local files served in place of the CDN (Ed
 
 ## Label removed (owner, 2026-12-11)
 
-The owner asked to delete the visible label („KI-generiertes Symbolbild delete this text“) after it went live; the risk was named (§ 5 UWG: realistic pictures of workers and a service vehicle can be taken for the business's own; EU AI Act Art. 50 (4), applicable since 2026-08-02, asks deployers to disclose realistic AI images that could pass as real). `SHOW_AI_IMAGE_LABEL = false` in `apps/web/src/lib/aiImageMap.ts` hides it on every page; the flag `aiGenerated` and the marker `data-ai-image` stay, so `true` brings it back at once and `check:output` requires it again. The Schlauchliner rule (only in the Ratgeber) and the rule that AI images are never evidence are unchanged. The team picture on Über uns keeps its own label.
+The owner asked to delete the visible label („KI-generiertes Symbolbild delete this text“) after it went live; the risk was named (§ 5 UWG: realistic pictures of workers and a service vehicle can be taken for the business's own; EU AI Act Art. 50 (4), applicable since 2026-08-02, asks deployers to disclose realistic AI images that could pass as real). `SHOW_AI_IMAGE_LABEL = false` in `apps/web/src/lib/aiImageMap.ts` hides it on every page; the flag `aiGenerated` and the marker `data-ai-image` stay, so `true` brings it back at once and `check:output` requires it again. The Schlauchliner rule (only in the Ratgeber) and the rule that AI images are never evidence are unchanged. The same day the owner had the team picture's label on Über uns removed as well („i dont want to see them no where“); it follows the same switch, and „Symbolbild“ stays in its alt text.
 
 ## Applied (owner: „push all“, 2026-12-10)
 

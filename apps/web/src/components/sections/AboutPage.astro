@@ -11,6 +11,7 @@ import {
 } from '@nsp/domain'
 import RegionMap from '../../features/geography/RegionMap.astro'
 import Breadcrumbs from '../../features/seo/Breadcrumbs.astro'
+import { SHOW_AI_IMAGE_LABEL } from '../../lib/aiImageMap'
 import { mapEntriesFromDirectory } from '../../lib/mapLayout'
 import { phoneView, showEditorNotes } from '../../lib/view'
 import RichText from '../content/RichText.astro'
@@ -319,13 +320,15 @@ const brandLine = [settings.brandName, 'Rohr- & Kanaltechnik'].filter(Boolean).j
           decoding="async"
           class="aspect-[16/9] w-full rounded-3xl object-cover lg:rounded-[2rem]"
         />
-        <figcaption
-          class="absolute top-3 left-3 rounded-full bg-navy-950/75 px-3 py-1 text-xs font-medium text-white sm:top-5 sm:left-5"
-          data-nosnippet
-          data-ai-label
-        >
-          KI-generiertes Symbolbild
-        </figcaption>
+        {SHOW_AI_IMAGE_LABEL && (
+          <figcaption
+            class="absolute top-3 left-3 rounded-full bg-navy-950/75 px-3 py-1 text-xs font-medium text-white sm:top-5 sm:left-5"
+            data-nosnippet
+            data-ai-label
+          >
+            KI-generiertes Symbolbild
+          </figcaption>
+        )}
       </figure>
     ) : (
       showEditorNotes(site) && (
