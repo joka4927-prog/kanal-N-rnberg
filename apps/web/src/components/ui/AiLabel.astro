@@ -2,8 +2,11 @@
 /**
  * Visible label on an AI image (§ 5 UWG, EU AI Act Art. 50; owner 2026-12-10): the picture is an
  * illustration, not a photo of a real job, vehicle or team. Put it right after the <img> inside a
- * `relative` wrapper; `pnpm check:output` fails on an image marked `data-ai-image` without it.
+ * `relative` wrapper. Renders only while SHOW_AI_IMAGE_LABEL is on (owner 2026-12-11: off); then
+ * `pnpm check:output` fails on an image marked `data-ai-image` without it.
  */
+import { SHOW_AI_IMAGE_LABEL } from '../../lib/aiImageMap'
+
 interface Props {
   /** `bottom` where the top-left corner already carries a badge (town cards). */
   position?: 'top' | 'bottom'
@@ -12,14 +15,16 @@ interface Props {
 const { position = 'top', class: className } = Astro.props
 ---
 
-<span
-  class:list={[
-    'pointer-events-none absolute left-3 z-10 rounded-full bg-navy-950/75 px-3 py-1 text-xs font-medium text-white',
-    position === 'top' ? 'top-3' : 'bottom-3',
-    className,
-  ]}
-  data-nosnippet
-  data-ai-label
->
-  KI-generiertes Symbolbild
-</span>
+{SHOW_AI_IMAGE_LABEL && (
+  <span
+    class:list={[
+      'pointer-events-none absolute left-3 z-10 rounded-full bg-navy-950/75 px-3 py-1 text-xs font-medium text-white',
+      position === 'top' ? 'top-3' : 'bottom-3',
+      className,
+    ]}
+    data-nosnippet
+    data-ai-label
+  >
+    KI-generiertes Symbolbild
+  </span>
+)}

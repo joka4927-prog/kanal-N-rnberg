@@ -281,6 +281,8 @@ export interface CheckInput {
    * (see `sitemapEntries`). A preview opened with PREVIEW_INDEXING is checked like production.
    */
   preview?: boolean
+  /** AI images must carry their visible label (SHOW_AI_IMAGE_LABEL in src/lib/aiImageMap.ts). Default: required. */
+  aiImageLabel?: boolean
   /** Central phone and e-mail; when given, every tel: and mailto: link is compared with them. */
   contact?: ContactConfig
 }
@@ -363,7 +365,8 @@ export function checkOutput(input: CheckInput): OutputIssue[] {
 
     for (const number of exposedPhones(page.html)) add(`phone number of others without data-nosnippet: "${number}"`)
 
-    for (const alt of unlabelledAiImages(page.html)) add(`AI image without the label „KI-generiertes Symbolbild“: "${alt}"`)
+    if (input.aiImageLabel !== false)
+      for (const alt of unlabelledAiImages(page.html)) add(`AI image without the label „KI-generiertes Symbolbild“: "${alt}"`)
     if (!page.path.startsWith('/ratgeber/'))
       for (const alt of educationalOnlyImages(page.html)) add(`image of an unconfirmed method outside the Ratgeber: "${alt}"`)
 

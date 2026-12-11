@@ -53,8 +53,9 @@ export interface ImageAsset {
   credit?: string
   lqip?: string
   /**
-   * Generated with AI: an illustration, never a photo of a real job. Shown only with the visible
-   * label „KI-generiertes Symbolbild“ (`AiLabel`), never as evidence (`beforeAfterPair`, proof items).
+   * Generated with AI: an illustration, never a photo of a real job and never evidence (`beforeAfterPair`,
+   * proof items). The visible label „KI-generiertes Symbolbild“ (`AiLabel`) follows SHOW_AI_IMAGE_LABEL in
+   * apps/web/src/lib/aiImageMap.ts (owner 2026-12-11: off).
    */
   aiGenerated?: boolean
 }

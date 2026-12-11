@@ -364,12 +364,13 @@ describe('AI images (owner 2026-12-10)', () => {
   it('fails the output check on a missing label and on the Schlauchliner image outside the Ratgeber', () => {
     const html = (body: string) =>
       `<html><head><title>T</title><meta name="description" content="D"><meta name="robots" content="noindex"><link rel="canonical" href="https://x.de/a/"></head><body><h1>A</h1>${body}</body></html>`
-    const run = (path: string, body: string) =>
+    const run = (path: string, body: string, aiImageLabel?: boolean) =>
       checkOutput({
         siteUrl: 'https://x.de',
         sitemap: [],
         redirectSources: [],
         assets: new Set(),
+        aiImageLabel,
         pages: [{ path, html: html(body).replace('https://x.de/a/', `https://x.de${path}`) }],
       }).map((i) => i.message)
     const liner = `${ai('Grabenlose Rohrsanierung mittels Schlauchliner')}${label}`
@@ -379,6 +380,12 @@ describe('AI images (owner 2026-12-10)', () => {
     ])
     expect(run('/ratgeber/wurzeln-im-abwasserrohr/', liner)).toEqual([])
     expect(run('/leistungen/abwasserrohre-erneuern/', liner)).toEqual([
+      'image of an unconfirmed method outside the Ratgeber: "Grabenlose Rohrsanierung mittels Schlauchliner"',
+    ])
+    // required unless switched off (SHOW_AI_IMAGE_LABEL); the Schlauchliner rule applies either way
+    expect(run('/leistungen/kanalreinigung/', ai('Hochdruck'), true)).toHaveLength(1)
+    expect(run('/leistungen/kanalreinigung/', ai('Hochdruck'), false)).toEqual([])
+    expect(run('/leistungen/abwasserrohre-erneuern/', ai('Grabenlose Rohrsanierung mittels Schlauchliner'), false)).toEqual([
       'image of an unconfirmed method outside the Ratgeber: "Grabenlose Rohrsanierung mittels Schlauchliner"',
     ])
   })

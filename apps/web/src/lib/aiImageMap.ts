@@ -2,8 +2,8 @@
  * AI symbol images (owner, 2026-12-10): which picture goes where. Six WebP files in
  * apps/web/src/assets/kanalreinigung-bilder/, uploaded under their German names plus „-symbolbild“ (the
  * site keeps that name in the image URL). Each one is an illustration, not a photo of a real job, vehicle
- * or team: `aiGenerated` makes every page show the label „KI-generiertes Symbolbild“, and no AI image
- * counts as evidence. Alt texts are the owner's, word for word, without place names. `rightsConfirmed`:
+ * or team: `aiGenerated` marks it (`data-ai-image`), the visible label follows SHOW_AI_IMAGE_LABEL, and no AI
+ * image counts as evidence. Alt texts are the owner's, word for word, without place names. `rightsConfirmed`:
  * the owner supplied them for the site.
  *
  * Data and pure helpers only, no imports: read by the fixture scenario and by the studio seed and migration
@@ -23,6 +23,14 @@ export interface AiImage {
   filename: string
   alt: string
 }
+
+/**
+ * Visible label „KI-generiertes Symbolbild“ on the AI images of services and articles (`AiLabel`). Owner
+ * 2026-12-10: shown; 2026-12-11: removed („delete this text“) after being told about § 5 UWG and EU AI Act
+ * Art. 50. `true` brings it back on every page, and `check:output` then requires it again. The team picture
+ * on Über uns keeps its own label (AboutPage).
+ */
+export const SHOW_AI_IMAGE_LABEL = false
 
 export const AI_IMAGES: Record<AiImageKey, AiImage> = {
   hochdruck: {

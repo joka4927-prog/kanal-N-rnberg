@@ -5,6 +5,7 @@
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join, relative, resolve, sep } from 'node:path'
+import { SHOW_AI_IMAGE_LABEL } from '../src/lib/aiImageMap.ts'
 import { checkOutput, type ContactConfig, type PageFile } from './output-checks.ts'
 
 const root = join(import.meta.dirname, '..')
@@ -71,6 +72,7 @@ const issues = checkOutput({
   assets,
   siteUrl: canonicalOrigin,
   preview: process.env.SITE_ENV === 'preview' && process.env.PREVIEW_INDEXING !== 'true',
+  aiImageLabel: SHOW_AI_IMAGE_LABEL,
   contact,
 })
 const indexable = pages.filter((p) => /<meta name="robots" content="index/.test(p.html)).length
