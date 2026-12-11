@@ -1,13 +1,25 @@
 ---
-import { copyrightName, linkableSurroundingCities, officeAddress, paths, serviceLinks, type SiteModel } from '@nsp/domain'
+import {
+  copyrightName,
+  linkableSurroundingCities,
+  mapsSearchUrl,
+  officeAddress,
+  paths,
+  serviceLinks,
+  townFooterContact,
+  type City,
+  type SiteModel,
+} from '@nsp/domain'
 import Icon from '../ui/Icon.astro'
 import Logo from '../ui/Logo.astro'
 import { CURRENT_YEAR, emailView, phoneView } from '../../lib/view'
 
 interface Props {
   site: SiteModel
+  /** The town the page is about: its own address and e-mail in a block above the company block. */
+  city?: City
 }
-const { site } = Astro.props
+const { site, city } = Astro.props
 const settings = site.content.settings
 const phone = phoneView(site)
 const email = emailView(site)
@@ -35,6 +47,11 @@ const legalLinks = [
 const owner = copyrightName(site)
 // The company office (owner 2026-12-09) completes name, address and phone; live only once confirmed.
 const office = officeAddress(settings, site.indexing)
+// Owner, 2026-12-11: on a town's pages the footer also shows that town's address (map link) and e-mail; the company
+// block with office, phone and kontakt@ stays on every page („stay too“).
+const town = townFooterContact(city, settings, site.indexing)
+const blockHeading = 'mb-2.5 text-sm font-semibold text-white'
+const rowLink = 'inline-flex items-start gap-2 no-underline hover:text-orange'
 ---
 
 <footer class="bg-navy-950 text-white/75" aria-labelledby="footer-heading" data-nosnippet>
@@ -48,43 +65,79 @@ const office = officeAddress(settings, site.indexing)
         <span class="sr-only"> – zur Startseite</span>
       </a>
       {settings.serviceAreaStatement && <p class="max-w-sm text-sm leading-relaxed">{settings.serviceAreaStatement}</p>}
-      <ul class="space-y-2.5 text-sm">
-        {office && (
-          <li class="flex items-start gap-2" data-office-address>
-            <Icon name="pin" class="mt-0.5 size-4 shrink-0 text-orange" />
-            <span>
-              {office.street}, {office.postalCode} {office.city}
-            </span>
-          </li>
-        )}
-        <li>
-          <a href={phone.href} class="inline-flex items-center gap-2 text-white no-underline hover:text-orange">
-            <Icon name="phone" class="size-4 text-orange" />
-            <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
-          </a>
-        </li>
-        {email && (
-          <li class="inline-flex items-center gap-2">
-            <Icon name="mail" class="size-4 text-orange" />
-            {email.href ? (
-              <a href={email.href} class="text-white no-underline hover:text-orange">
-                {email.display}
-              </a>
-            ) : (
-              <span class="placeholder-token">{email.display}</span>
+      {town && (
+        <div data-footer-town>
+          <p class={blockHeading} data-footer-place>
+            Kontakt {town.name}
+          </p>
+          <ul class="space-y-2.5 text-sm">
+            {town.address && (
+              <li>
+                <a href={mapsSearchUrl(town.address)} rel="noopener noreferrer" class={`${rowLink} text-white/75`} data-branch-address>
+                  <Icon name="pin" class="mt-0.5 size-4 shrink-0 text-orange" />
+                  <span>
+                    {town.address.street}, {town.address.postalCode} {town.address.city}
+                  </span>
+                </a>
+              </li>
             )}
-          </li>
+            {town.email && (
+              <li>
+                <a href={`mailto:${town.email}`} class={`${rowLink} items-center text-white`} data-town-email>
+                  <Icon name="mail" class="size-4 shrink-0 text-orange" />
+                  <span>{town.email}</span>
+                </a>
+              </li>
+            )}
+          </ul>
+        </div>
+      )}
+      <div>
+        {town && (
+          <p class={blockHeading} data-footer-company>
+            Zentrale{office ? ` ${office.city}` : ''}
+          </p>
         )}
-        {settings.openingHoursVerified &&
-          settings.openingHours.map((row) => (
-            <li class="flex items-center gap-2">
-              <Icon name="clock" class="size-4 text-orange" />
-              <span>
-                {row.label}: {row.hours}
-              </span>
+        <ul class="space-y-2.5 text-sm">
+          {office && (
+            <li>
+              <a href={mapsSearchUrl(office)} rel="noopener noreferrer" class={`${rowLink} text-white/75`} data-office-address>
+                <Icon name="pin" class="mt-0.5 size-4 shrink-0 text-orange" />
+                <span>
+                  {office.street}, {office.postalCode} {office.city}
+                </span>
+              </a>
             </li>
-          ))}
-      </ul>
+          )}
+          <li>
+            <a href={phone.href} class="inline-flex items-center gap-2 text-white no-underline hover:text-orange">
+              <Icon name="phone" class="size-4 text-orange" />
+              <span class:list={[phone.isPlaceholder && 'placeholder-token']}>{phone.display}</span>
+            </a>
+          </li>
+          {email && (
+            <li class="inline-flex items-center gap-2">
+              <Icon name="mail" class="size-4 text-orange" />
+              {email.href ? (
+                <a href={email.href} class="text-white no-underline hover:text-orange">
+                  {email.display}
+                </a>
+              ) : (
+                <span class="placeholder-token">{email.display}</span>
+              )}
+            </li>
+          )}
+          {settings.openingHoursVerified &&
+            settings.openingHours.map((row) => (
+              <li class="flex items-center gap-2">
+                <Icon name="clock" class="size-4 text-orange" />
+                <span>
+                  {row.label}: {row.hours}
+                </span>
+              </li>
+            ))}
+        </ul>
+      </div>
     </div>
 
     <nav aria-label="Leistungen">

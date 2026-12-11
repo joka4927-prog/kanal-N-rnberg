@@ -10,6 +10,7 @@ import type {
   SiteEnvironment,
   SiteSettings,
 } from './model'
+import { contactEmail, townOwnEmail } from './quality'
 
 /**
  * Publication policy (fail-safe).
@@ -59,6 +60,30 @@ export function contactAddress(
   if (office) return { ...office, office: true }
   const branch = branchAddress(city, indexed)
   return branch && { street: branch.street, postalCode: branch.postalCode, city: city.name, office: false }
+}
+
+/**
+ * Contact block of a town in the footer of its pages (owner, 2026-12-11: on the Erlangen page the footer shows
+ * Erlangen's address with map link and e-mail, „the same for other cities“, and the company block – office,
+ * phone, kontakt@ – „stay too“). The town's shown branch address and its own e-mail; none for Nürnberg (its page is
+ * the homepage, the company block names the office), for pages without a town, or when the town has neither.
+ */
+export function townFooterContact(
+  city: City | undefined,
+  settings: Pick<SiteSettings, 'email'>,
+  indexed: boolean,
+): { name: string; address?: PostalAddress; email?: string } | undefined {
+  if (!city || city.isPrimary) return undefined
+  const branch = branchAddress(city, indexed)
+  const address = branch && { street: branch.street, postalCode: branch.postalCode, city: city.name }
+  const own = townOwnEmail(city)
+  const email = own && own.toLowerCase() !== contactEmail(settings)?.toLowerCase() ? own : undefined
+  return address || email ? { name: city.name, ...(address && { address }), ...(email && { email }) } : undefined
+}
+
+/** Google Maps search for an address (contact cards and footer). */
+export function mapsSearchUrl(address: PostalAddress): string {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${address.street}, ${address.postalCode} ${address.city}`)}`
 }
 
 /**

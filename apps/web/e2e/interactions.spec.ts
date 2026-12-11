@@ -516,6 +516,43 @@ test.describe('new homepage sections', () => {
     await expect(page.locator('main a[href="mailto:nuernberg@example.org"]')).toHaveCount(0)
   })
 
+  test('footer: a town’s pages add its own address and e-mail; the company block stays on every page', async ({ page }) => {
+    const footer = page.getByRole('contentinfo')
+    const company = async () => {
+      await expect(footer.locator('[data-office-address]')).toHaveText(/Testweg 3, 99999 Nürnberg/)
+      await expect(footer.locator('[data-office-address]')).toHaveAttribute(
+        'href',
+        /^https:\/\/www\.google\.com\/maps\/search\/\?api=1&query=Testweg/,
+      )
+      await expect(footer.locator('a[href="tel:+499110000000"]')).toHaveCount(1)
+      await expect(footer.locator('a[href="mailto:kontakt@example.org"]')).toHaveCount(1)
+    }
+    for (const path of ['/rohrreinigung-fuerth/', '/kanalreinigung-fuerth/']) {
+      await page.goto(path)
+      const town = footer.locator('[data-footer-town]')
+      await expect(town.locator('[data-footer-place]')).toHaveText('Kontakt Fürth')
+      await expect(town.getByRole('link', { name: 'Teststraße 1, 99999 Fürth' })).toHaveAttribute(
+        'href',
+        /^https:\/\/www\.google\.com\/maps\/search\/\?api=1&query=Teststra/,
+      )
+      await expect(town.locator('a[href^="mailto:"]')).toHaveAttribute('href', 'mailto:fuerth@example.org')
+      await expect(footer.locator('[data-footer-company]')).toHaveText('Zentrale Nürnberg')
+      await company()
+    }
+    // Erlangen has neither a confirmed branch nor an own address: only the company block
+    await page.goto('/rohrreinigung-erlangen/')
+    await expect(footer.locator('[data-footer-town]')).toHaveCount(0)
+    await expect(footer.locator('[data-footer-company]')).toHaveCount(0)
+    await company()
+    // homepage (Nürnberg) and company pages: the company block as before, without headings
+    for (const path of ['/', '/kontakt/']) {
+      await page.goto(path)
+      await expect(footer.locator('[data-footer-town]')).toHaveCount(0)
+      await expect(footer.locator('[data-footer-company]')).toHaveCount(0)
+      await company()
+    }
+  })
+
   test('a town page lists its own Stadtteile in the in-page navigation', async ({ page }) => {
     await page.goto('/rohrreinigung-fuerth/')
     const section = page.locator('#stadtteile')

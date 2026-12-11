@@ -390,8 +390,13 @@ export function contactEmail(settings: Pick<SiteSettings, 'email'>): string | un
  * zirndorf@…): the town's own address when it is a valid one, otherwise the company address.
  */
 export function townContactEmail(city: Pick<City, 'email'>, settings: Pick<SiteSettings, 'email'>): string | undefined {
+  return townOwnEmail(city) ?? contactEmail(settings)
+}
+
+/** The town's own e-mail address (e.g. erlangen@…) when it is a valid one; no fallback. */
+export function townOwnEmail(city: Pick<City, 'email'>): string | undefined {
   const own = city.email?.trim()
-  return own && EMAIL_PATTERN.test(own) ? own : contactEmail(settings)
+  return own && EMAIL_PATTERN.test(own) ? own : undefined
 }
 
 export function validateBusinessIdentity(settings: SiteSettings): QualityReport {

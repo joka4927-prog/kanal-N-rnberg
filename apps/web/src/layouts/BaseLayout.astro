@@ -1,5 +1,5 @@
 ---
-import type { ImageAsset, SiteModel } from '@nsp/domain'
+import type { City, ImageAsset, SiteModel } from '@nsp/domain'
 import fontUrl from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-wdth-normal.woff2?url'
 import MobileCallBar from '../components/layout/MobileCallBar.astro'
 import PipeDefs from '../components/pipes/PipeDefs.astro'
@@ -21,8 +21,10 @@ interface Props {
   type?: 'website' | 'article'
   jsonLd?: (Record<string, unknown> | null | undefined)[]
   forceNoindex?: boolean
+  /** The town the page is about (town page and its service pages): its own contact block in the footer. */
+  city?: City
 }
-const { site, path, ...seo } = Astro.props
+const { site, path, city, ...seo } = Astro.props
 ---
 
 <!doctype html>
@@ -48,7 +50,7 @@ const { site, path, ...seo } = Astro.props
     <main id="inhalt" class="flex-1" tabindex="-1">
       <slot />
     </main>
-    <SiteFooter site={site} />
+    <SiteFooter site={site} city={city} />
     <MobileCallBar site={site} />
     <PrivacySettings />
     {statisticsEnabled() && <Statistics />}

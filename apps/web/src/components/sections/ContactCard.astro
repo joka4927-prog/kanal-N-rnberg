@@ -1,5 +1,5 @@
 ---
-import { contactAddress, type City, type SiteModel } from '@nsp/domain'
+import { contactAddress, mapsSearchUrl, type City, type SiteModel } from '@nsp/domain'
 import { callbackActive, emailView, phoneView } from '../../lib/view'
 import Icon from '../ui/Icon.astro'
 
@@ -39,9 +39,7 @@ const heading = title ?? (callback ? 'Anliegen kurz schildern – wir melden uns
 const phone = phoneView(site)
 const email = emailView(site, companyEmail ? undefined : city)
 const address = contactAddress(city, site.content.settings, site.indexing)
-const mapHref =
-  address &&
-  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${address.street}, ${address.postalCode} ${address.city}`)}`
+const mapHref = address && mapsSearchUrl(address)
 const [mailName, mailDomain] = email?.display.split('@') ?? []
 const row = 'flex items-center gap-3.5 px-4 py-3.5 text-navy no-underline'
 const rowLink = `${row} transition-colors duration-300 hover:bg-canvas hover:text-navy`

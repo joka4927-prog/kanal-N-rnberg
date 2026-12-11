@@ -8,6 +8,8 @@ import {
   RouteRegistry,
   branchAddress,
   contactAddress,
+  mapsSearchUrl,
+  townFooterContact,
   officeAddress,
   breadcrumbs,
   buildMetaDescription,
@@ -556,6 +558,49 @@ describe('internal linking', () => {
       office: false,
     })
     expect(contactAddress(city('roth', 'Roth'), { address, addressVerified: true }, true)).toBeUndefined()
+  })
+
+  it('footer: a town block with its shown address and own e-mail, beside the company block', () => {
+    const company = { email: 'kontakt@firma.de' }
+    const branch = { street: 'Rathausplatz 1', postalCode: '91052' }
+    const erlangen = city('erlangen', 'Erlangen', { branch: { ...branch, confirmed: true }, email: 'erlangen@firma.de' })
+
+    expect(townFooterContact(erlangen, company, true)).toEqual({
+      name: 'Erlangen',
+      address: { street: 'Rathausplatz 1', postalCode: '91052', city: 'Erlangen' },
+      email: 'erlangen@firma.de',
+    })
+    // an unconfirmed branch only on closed builds; the e-mail alone still makes a block
+    const open = city('erlangen', 'Erlangen', { branch: { ...branch, confirmed: false }, email: 'erlangen@firma.de' })
+    expect(townFooterContact(open, company, true)).toEqual({ name: 'Erlangen', email: 'erlangen@firma.de' })
+    expect(townFooterContact(open, company, false)).toMatchObject({ address: { street: 'Rathausplatz 1' } })
+    // the address alone makes a block too
+    expect(townFooterContact(city('erlangen', 'Erlangen', { branch: { ...branch, confirmed: true } }), company, true)).toEqual({
+      name: 'Erlangen',
+      address: { street: 'Rathausplatz 1', postalCode: '91052', city: 'Erlangen' },
+    })
+    // the company address is not repeated as the town's, an invalid one is no address
+    expect(townFooterContact(city('roth', 'Roth', { email: 'Kontakt@Firma.de' }), company, true)).toBeUndefined()
+    expect(townFooterContact(city('roth', 'Roth', { email: 'roth-at-firma' }), company, true)).toBeUndefined()
+    expect(townFooterContact(city('roth', 'Roth', { email: 'roth@firma.de' }), { email: undefined }, true)).toEqual({
+      name: 'Roth',
+      email: 'roth@firma.de',
+    })
+    // nothing of its own, Nürnberg (homepage) and pages without a town: no block
+    expect(townFooterContact(city('roth', 'Roth'), company, true)).toBeUndefined()
+    const nuernberg = city('nuernberg', 'Nürnberg', {
+      isPrimary: true,
+      branch: { ...branch, confirmed: true },
+      email: 'nuernberg@firma.de',
+    })
+    expect(townFooterContact(nuernberg, company, true)).toBeUndefined()
+    expect(townFooterContact(undefined, company, true)).toBeUndefined()
+  })
+
+  it('links an address to the Google Maps search', () => {
+    expect(mapsSearchUrl({ street: 'Katzwanger Straße 150', postalCode: '90461', city: 'Nürnberg' })).toBe(
+      'https://www.google.com/maps/search/?api=1&query=Katzwanger%20Stra%C3%9Fe%20150%2C%2090461%20N%C3%BCrnberg',
+    )
   })
 
   describe('link texts: one search phrase, one URL', () => {
