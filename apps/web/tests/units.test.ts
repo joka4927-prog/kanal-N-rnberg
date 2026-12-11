@@ -14,6 +14,7 @@ import { validateLeadForm } from '../src/features/leads/validate'
 import { dropCallbackOffers, isCallbackHref, phoneInsteadOfCallback, withoutCallbackOffers } from '../src/lib/callback'
 import { hideOtherPhones, phoneDigits } from '../src/lib/snippets'
 import { tableOfContents } from '../src/lib/headings'
+import { SHOW_AI_IMAGE_LABEL } from '../src/lib/aiImageMap'
 import { layoutMap } from '../src/lib/mapLayout'
 import { autoCleanPosition, cleaningStatus, LAB_FREE_FROM, waterState, type DrainSection } from '../src/lib/pipes'
 import { railState } from '../src/lib/rail'
@@ -375,15 +376,15 @@ describe('AI images (owner 2026-12-10)', () => {
       }).map((i) => i.message)
     const liner = `${ai('Grabenlose Rohrsanierung mittels Schlauchliner')}${label}`
     expect(run('/leistungen/kanalreinigung/', `${ai('Hochdruck')}${label}`)).toEqual([])
-    expect(run('/leistungen/kanalreinigung/', ai('Hochdruck'))).toEqual([
+    expect(run('/leistungen/kanalreinigung/', ai('Hochdruck'), true)).toEqual([
       'AI image without the label „KI-generiertes Symbolbild“: "Hochdruck"',
     ])
     expect(run('/ratgeber/wurzeln-im-abwasserrohr/', liner)).toEqual([])
     expect(run('/leistungen/abwasserrohre-erneuern/', liner)).toEqual([
       'image of an unconfirmed method outside the Ratgeber: "Grabenlose Rohrsanierung mittels Schlauchliner"',
     ])
-    // required unless switched off (SHOW_AI_IMAGE_LABEL); the Schlauchliner rule applies either way
-    expect(run('/leistungen/kanalreinigung/', ai('Hochdruck'), true)).toHaveLength(1)
+    // by default the switch decides (build and post-deployment check alike); the Schlauchliner rule applies either way
+    expect(run('/leistungen/kanalreinigung/', ai('Hochdruck'))).toHaveLength(SHOW_AI_IMAGE_LABEL ? 1 : 0)
     expect(run('/leistungen/kanalreinigung/', ai('Hochdruck'), false)).toEqual([])
     expect(run('/leistungen/abwasserrohre-erneuern/', ai('Grabenlose Rohrsanierung mittels Schlauchliner'), false)).toEqual([
       'image of an unconfirmed method outside the Ratgeber: "Grabenlose Rohrsanierung mittels Schlauchliner"',

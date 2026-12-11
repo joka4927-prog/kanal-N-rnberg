@@ -4,6 +4,7 @@
  */
 // The file itself, not the package: Node runs this script without a bundler.
 import { SERP_LIMITS, descriptionWidthPx, titleWidthPx } from '../../../packages/domain/src/serp.ts'
+import { SHOW_AI_IMAGE_LABEL } from '../src/lib/aiImageMap.ts'
 import { PHONE_IN_TEXT, phoneDigits } from '../src/lib/snippets.ts'
 
 export interface PageFile {
@@ -281,7 +282,10 @@ export interface CheckInput {
    * (see `sitemapEntries`). A preview opened with PREVIEW_INDEXING is checked like production.
    */
   preview?: boolean
-  /** AI images must carry their visible label (SHOW_AI_IMAGE_LABEL in src/lib/aiImageMap.ts). Default: required. */
+  /**
+   * AI images must carry their visible label. Default: SHOW_AI_IMAGE_LABEL (src/lib/aiImageMap.ts), so the build
+   * check and the post-deployment check (verify-live) follow the same switch.
+   */
   aiImageLabel?: boolean
   /** Central phone and e-mail; when given, every tel: and mailto: link is compared with them. */
   contact?: ContactConfig
@@ -365,7 +369,7 @@ export function checkOutput(input: CheckInput): OutputIssue[] {
 
     for (const number of exposedPhones(page.html)) add(`phone number of others without data-nosnippet: "${number}"`)
 
-    if (input.aiImageLabel !== false)
+    if (input.aiImageLabel ?? SHOW_AI_IMAGE_LABEL)
       for (const alt of unlabelledAiImages(page.html)) add(`AI image without the label „KI-generiertes Symbolbild“: "${alt}"`)
     if (!page.path.startsWith('/ratgeber/'))
       for (const alt of educationalOnlyImages(page.html)) add(`image of an unconfirmed method outside the Ratgeber: "${alt}"`)
