@@ -83247,7 +83247,7 @@
               "marks": [
                 "ebf211adbfde"
               ],
-              "text": "+49203 7090 7342"
+              "text": "+49 911 9289694"
             },
             {
               "_key": "a713ce1aca17",
@@ -83260,7 +83260,7 @@
             {
               "_key": "ebf211adbfde",
               "_type": "link",
-              "href": "tel:+4920370907342"
+              "href": "tel:+499119289694"
             }
           ],
           "style": "normal"
@@ -83697,7 +83697,7 @@
               "marks": [
                 "4bc1103d293a"
               ],
-              "text": "+49203 7090 7342"
+              "text": "+49 911 9289694"
             }
           ],
           "level": 1,
@@ -83706,7 +83706,7 @@
             {
               "_key": "4bc1103d293a",
               "_type": "link",
-              "href": "tel:+4920370907342"
+              "href": "tel:+499119289694"
             }
           ],
           "style": "normal"
@@ -84601,7 +84601,7 @@
               "marks": [
                 "bdfb62e8ffd5"
               ],
-              "text": "+49203 7090 7342"
+              "text": "+49 911 9289694"
             },
             {
               "_key": "531127d2a635",
@@ -84628,7 +84628,7 @@
             {
               "_key": "bdfb62e8ffd5",
               "_type": "link",
-              "href": "tel:+4920370907342"
+              "href": "tel:+499119289694"
             },
             {
               "_key": "b3145c730bb7",
@@ -109670,8 +109670,8 @@
     "legalName": "Zentral Rohr & Kanalreinigung",
     "openingHours": [],
     "openingHoursVerified": false,
-    "phoneDisplay": "+49203 7090 7342",
-    "phoneE164": "+4920370907342",
+    "phoneDisplay": "+49 911 9289694",
+    "phoneE164": "+499119289694",
     "serviceAreaStatement": "Einsatzgebiet: Nürnberg und umliegende Städte und Gemeinden, darunter Fürth, Erlangen und Schwabach.",
     "socialLinks": []
   }

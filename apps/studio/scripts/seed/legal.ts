@@ -16,8 +16,9 @@ import { h2, h3, p, pt, ul } from './pt'
 const COMPANY = 'Zentral Rohr & Kanalreinigung'
 const ADDRESS = 'Katzwanger Straße 150, 90461 Nürnberg, Deutschland'
 const EMAIL = 'kontakt@kanalreinigung-zentrale.de'
-// Written exactly as the owner gave it (2026-12-10: „start with 49 exactly how i wrote“).
-const PHONE = '[+49203 7090 7342](tel:+4920370907342)'
+// Written exactly as the owner gave it (2026-12-10: „start with 49 exactly how i wrote“; number since
+// 2026-12-17: „+49 911 9289694“, everywhere – before +49203 7090 7342).
+const PHONE = '[+49 911 9289694](tel:+499119289694)'
 const PROVIDER = COMPANY
 const PROVIDER_ADDRESS = 'Katzwanger Straße 150\n90461 Nürnberg\nDeutschland'
 const MANAGER = 'Johan Nowak'
